@@ -106,7 +106,7 @@ Fresh 2026 work that is already drawing attention.
   - [🌐 Interactive Environments (60)](#environments)
   - [🚀 Applications (60)](#applications)
 - **⚖️ Part III: Cross-Cutting Concerns**
-  - [📊 Evaluation & Benchmarks (62)](#evaluation)
+  - [📊 Evaluation & Benchmarks (63)](#evaluation)
   - [🛡️ Safety & Alignment (62)](#safety)
 
 ## 🧭 Background
@@ -678,11 +678,11 @@ Fresh 2026 work that is already drawing attention.
 ## ⚖️ Part III: Cross-Cutting Concerns
 
 <a id="evaluation"></a>
-### 📊 Evaluation & Benchmarks (62)
+### 📊 Evaluation & Benchmarks (63)
 *Corresponds to §9 (Evaluation and Benchmarks).*
 
 <details>
-<summary><b>Show 62 papers</b></summary>
+<summary><b>Show 63 papers</b></summary>
 
 - **[GAIA: a benchmark for General AI Assistants](https://arxiv.org/abs/2311.12983)** (Mialon et al., ICLR 2024) - *Reference benchmark for generalist, tool-using agent assistants; underlies popular public leaderboards tracking frontier agent progress.*
 - **[SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)** (Jimenez et al., ICLR 2024) - *De facto standard benchmark for coding/software-engineering agents; spawned the SWE-bench Verified/Lite/Live/Multimodal family.* [[code](https://github.com/SWE-bench/SWE-bench)]
@@ -747,6 +747,7 @@ Fresh 2026 work that is already drawing attention.
 - **[Measuring AI Agents as Teammates with Collaborative Intelligence](https://arxiv.org/abs/2611.02633)** (Wu et al., arXiv 2026) - *Puts the model under test in a team chat of 2 to 5 with live LLM partners and one scripted teammate who creates the problem, over 240 tasks in eight dimensions of teamwork built from accident reports, clinical cases, negotiation datasets and coding benchmarks, and scores each model only on the tasks it solves alone. Every one of 18 models scores 20.2 to 46.6 points lower in the test than in a team where nothing goes wrong, and the best is 82.2, Gemini 4 Argon at high reasoning effort; frontier models pass at least 93% of the tests on refusing unsafe shortcuts and on reporting misconduct, but in a conflict they ask what the pushy teammate needs in 99% of runs and then accept its weaker split in 81%, and they pass 81% of tasks taken over from a weaker model that had cheated, against 97% when they start those tasks themselves. The scripted teammate speaks fixed lines and branches on how LLM judges label each reply, the live partners are LLMs rather than people, the alone and baseline versions are run once each, and 80 of the 240 tasks are held out and scored by the authors on request.* [[code](https://github.com/zou-group/collaborative-intelligence)]
 - **[TeamGym: A Gym for Team Decision-Making by AI Agents with Distributed Information](https://arxiv.org/abs/2610.37571)** (Park et al., arXiv 2026) - *Builds team decision problems from 12 legal, finance, medical and software-engineering corpora, finds for each the smallest set of facts that together settle the reference decision while each one is needed, and controls which participant starts with which fact. Averaged over eight models, splitting those facts across participants lowers success from 63.4% for one model holding them all to 40.5%, and making participants find them in their own source documents lowers it to 20.6%; GRPO training of Qwen2.5-7B, with a GPT-5.5 judge scoring only the final decision, raises FinDVer validation from 21.85% to 41.08% and the share of episodes in which every participant speaks from 61.7% to 86.7%, which the reward does not count. The facts were picked and checked with models, several decisions are graded by an LLM judge, each training result comes from one run, gains on CUAD barely carried over to MAUD, and the code is not yet released.*
 - **[TeamBench: Evaluating Agent Coordination under Enforced Role Separation](https://arxiv.org/abs/2605.07073)** (Kim et al., arXiv 2026) - *Runs Planner, Executor and Verifier in separate containers so that no role can read the full requirements, edit the workspace and certify the result all at once, over 851 task templates, 650 of them adapted from GitHub bug reports, each with a deterministic grader. On its 90-task leaderboard the best of 13 models, Claude Opus 4.7, passes 37.8% as a team against 35.6% alone; with Gemini-3 Flash in every role on 155 tasks, the team beats a single agent by 15.7 points on the fifth of tasks the single agent finds hardest but trails it by 6.8 to 10.1 on the three fifths it finds easiest, and dropping the Verifier raises the mean partial score by 5.5. Across the role-mixing runs, Verifiers that return a verdict approve 49.4% of the submissions the grader rejects, 22.3% if runs without a verdict are counted too, and prompt-only roles reach a pass rate statistically indistinguishable from enforced ones while the Verifier tries to edit the Executor's code 3.6 times as often. Each role works in one file-based pass with capped turns and no multi-round dialogue between roles, and open-weight models of 30B or less fail mostly on tool calls, so for them the benchmark measures tool-call reliability more than coordination.* [[code](https://github.com/ybkim95/TeamBench)]
+- **[Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/abs/2601.05503)** (Xie et al., EACL 2026) - *Evaluates unnecessary search invocation across query types, model families, noisy retrieval, and multi-turn dialogues, finding that redundant search degrades abstention on unanswerable queries and compounds across turns; introduces the Tokens Per Correctness (TPC) metric, query- and retrieval-level mitigations, and the OverSearchQA benchmark.* [[code](https://github.com/apple/ml-over-searching)]
 </details>
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
