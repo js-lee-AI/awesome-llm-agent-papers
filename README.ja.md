@@ -106,7 +106,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
   - [🌐 インタラクティブ環境 (60)](#environments)
   - [🚀 応用分野 (60)](#applications)
 - **⚖️ 第3部：横断的な課題**
-  - [📊 評価とベンチマーク (62)](#evaluation)
+  - [📊 評価とベンチマーク (63)](#evaluation)
   - [🛡️ 安全性とアライメント (62)](#safety)
 
 ## 🧭 背景
@@ -678,11 +678,11 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 ## ⚖️ 第3部：横断的な課題
 
 <a id="evaluation"></a>
-### 📊 評価とベンチマーク (62)
+### 📊 評価とベンチマーク (63)
 *サーベイの§9（評価とベンチマーク）に対応します。*
 
 <details>
-<summary><b>62本の論文を表示</b></summary>
+<summary><b>63本の論文を表示</b></summary>
 
 - **[GAIA: a benchmark for General AI Assistants](https://arxiv.org/abs/2311.12983)** (Mialon et al., ICLR 2024) - *ツールを使う汎用エージェントアシスタントの基準となるベンチマーク。フロンティアエージェントの進歩を追う、人気の公開リーダーボードの土台になっている。*
 - **[SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)** (Jimenez et al., ICLR 2024) - *コーディング／ソフトウェア工学エージェントの事実上の標準ベンチマーク。SWE-bench Verified/Lite/Live/Multimodalといった派生版を生んだ。* [[code](https://github.com/SWE-bench/SWE-bench)]
@@ -747,6 +747,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[Measuring AI Agents as Teammates with Collaborative Intelligence](https://arxiv.org/abs/2611.02633)** (Wu et al., arXiv 2026) - *評価対象のモデルを、実際に応答するLLMの仲間と、問題を起こすよう台本が組まれた仲間一人がいる 2 人から 5 人のチームの会話に入れ、事故報告、臨床症例、交渉データセット、コーディングベンチマークから作ったチームワークの八つの次元にわたるタスク 240 件を解かせ、各モデルを一人で解けるタスクだけで採点する。18 個のモデルはいずれも、何も問題が起きないチームより本番のテストで 20.2 点から 46.6 点低く、最高は高いreasoning effortのGemini 4 Argonの 82.2 である。フロンティアモデルは危険な近道を断るテストと不正を報告するテストの 93% 以上に合格するが、対立の場面では強く押してくる仲間に何が必要かを 99% の実行で尋ねながら、81% でその仲間の不利な配分案を受け入れ、弱いモデルが不正をしたタスクを引き継ぐと合格は 81% で、同じタスクを自分で始めたときの 97% を下回る。台本の仲間は決まった台詞を話し、LLMの評価者が各返答に付けたラベルで分岐する。実際に応答する仲間も人ではなくLLMで、一人で解く版とbaselineの版は一回ずつしか実行しない。240 件のうち 80 件はheld-outとして公開されず、依頼すれば著者が採点する。* [[code](https://github.com/zou-group/collaborative-intelligence)]
 - **[TeamGym: A Gym for Team Decision-Making by AI Agents with Distributed Information](https://arxiv.org/abs/2610.37571)** (Park et al., arXiv 2026) - *法律、金融、医療、ソフトウェア工学のコーパス 12 個からチームの意思決定問題を作り、問題ごとに、合わせれば参照の決定を裏付け、しかも一つ一つが欠かせない最小の事実の集合を見つけ、どの参加者がどの事実を持って始めるかを制御する。八つのモデルの平均で、それらの事実を参加者に分けると成功率は一つのモデルがすべて持つときの 63.4% から 40.5% に下がり、参加者が自分の原文書から探し出さなければならないと 20.6% まで下がる。最終的な決定だけを採点するGPT-5.5の評価者を報酬にしてQwen2.5-7BをGRPOで学習させると、FinDVerの検証セットで 21.85% から 41.08% に上がり、報酬には入っていない、参加者全員が発言するエピソードの割合も 61.7% から 86.7% に上がる。事実の集合はモデルで選んで確かめたもので、決定の一部はLLMの評価者が採点し、学習の結果はそれぞれ一回の実行によるもので、CUADでの向上はMAUDにほとんど持ち越されず、コードはまだ公開されていない。*
 - **[TeamBench: Evaluating Agent Coordination under Enforced Role Separation](https://arxiv.org/abs/2605.07073)** (Kim et al., arXiv 2026) - *Planner、Executor、Verifierを別々のコンテナで動かし、どの役割も完全な要件を読むこと、ワークスペースを編集すること、結果を認証することを一度にはできないようにして、決定的な採点器付きのタスクテンプレート 851 件（うち 650 件はGitHubのバグ報告を基にしたもの）で評価する。90 タスクのリーダーボードでは 13 個のモデルのうち最良のClaude Opus 4.7がチームで 37.8%、単独で 35.6% に合格する。155 タスクですべての役割をGemini-3 Flashにすると、単一エージェントが最も苦手とする五分の一のタスクではチームが 15.7 点上回るが、最も得意とする五分の三では 6.8 点から 10.1 点下回り、Verifierを外すと平均の部分点が 5.5 点上がる。役割を混ぜた実行では、判定を出したVerifierは採点器が不合格とした提出物の 49.4% を承認し（判定のない実行も数えると 22.3%）、プロンプトだけで役割を決めると強制した場合と統計的に区別できない合格率になる一方、VerifierがExecutorのコードを書き換えようとする回数は 3.6 倍になる。各役割はターン数に上限のあるファイルベースの一回の流れで作業し、役割間で何度もやり取りする対話はない。30B 以下のopen-weightモデルは主にツール呼び出しで失敗するため、それらについてはこのベンチマークは協調よりツール呼び出しの信頼性を測ることになる。* [[code](https://github.com/ybkim95/TeamBench)]
+- **[Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/abs/2601.05503)** (Xie et al., EACL 2026) - *OverSearchQAを構築する。1,188 問のうち半分は答えられない質問（答えが分かっていない、前提が誤っている、情報が足りない）で、それぞれ話題と長さが近い答えられる質問と対になっている。九つのモデルに、一問あたり最大十回検索できるWikipediaの検索器を与えて評価する。九つのモデルの平均では、検索によって答えられる質問の正答率は 55.5% から 68.8% に上がるが、答えられない質問で回答を控える割合は 54.7% から 47.7% に下がり、正解一つあたりのコストはおよそ二倍になる。このコストは論文が提案する指標で、検索の呼び出しにもコストを課す。o4-miniでreasoning effortをlowからhighに上げると、このコストは三倍近くになるのに、回答を控える割合は 46.6% から 45.4% に下がり、o4-mini-deep-researchは検索なしのGPT-4o-miniの 221 倍を正解一つに費やす。検索された文書がすべて答えられないことを示していれば、モデルはほぼ必ず回答を控えるが、答えられない質問でそうした文書は検索結果の 13% から 22% にすぎない。六つのモデルで、回答を控えてよいと伝えるか例を示すプロンプトはこの割合を 50.2% から 60.2% ないし 63.4% に上げ、正答率は最大 1.8 点下がる。一方、質問ごとにそうした合成文書を十件コーパスに加えても 3.6 点しか上がらない。正答かどうかと回答を控えたかどうかは、評価対象のモデルでもあるGPT-4o-miniが評価者として採点し、一人のアノテーターが 100 件の応答で照合した一致率は 84% である。表には設定ごとに数値が一つしかなくばらつきは報告されておらず、複数ターンの結果はGPT-4o-miniだけを扱い、リポジトリには非営利・改変禁止のライセンスで質問だけが公開されていて、検索を動かすコード、採点コード、モデルの出力はない。* [[code](https://github.com/apple/ml-over-searching)]
 </details>
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
@@ -880,10 +881,11 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 このリストはコミュニティの手で保守されています。論文の提案、確認、説明文の執筆に協力してくださったすべての方に感謝します。
 
 <details>
-<summary><b>28人のコントリビューターを表示</b></summary>
+<summary><b>29人のコントリビューターを表示</b></summary>
 
 | | コントリビューター | 貢献内容 |
 |---|---|---|
+| <a href="https://github.com/ruoyuxie"><img src="https://github.com/ruoyuxie.png?size=48" width="48" height="48" alt="@ruoyuxie"></a> | **[@ruoyuxie](https://github.com/ruoyuxie)** | 「評価とベンチマーク」に、答えられない質問で検索が回答の控えをどれだけ減らし、正解一つにどれだけのコストがかかるかを測るOver-Searching in Search-Augmented Large Language Models（[#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)）。第一著者本人による投稿 |
 | <a href="https://github.com/sunyuhan19981208"><img src="https://github.com/sunyuhan19981208.png?size=48" width="48" height="48" alt="@sunyuhan19981208"></a> | **[@sunyuhan19981208](https://github.com/sunyuhan19981208)** | 「マルチエージェントシステム」に、Leader-Searcher-AnswererのチームのうちSearcherを凍結した教師から、残る二つの役割を最終回答から学習させるMultiAgent-OPD。第一著者本人による投稿（[#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)）。「応用分野」に、harnessが変わっても動き続けるよう小さなモデルを学習させるTaoLiveのレポート。著者の一人による投稿（[#15](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/15)） |
 | <a href="https://github.com/nishadsinghi"><img src="https://github.com/nishadsinghi.png?size=48" width="48" height="48" alt="@nishadsinghi"></a> | **[@nishadsinghi](https://github.com/nishadsinghi)** | 「計画と推論」に、合成した失敗で学習させた検証器がMLLMエージェントの 16 個の候補から行動を選ぶThink Twice, Act Once (VegAS)（[#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)）。第一著者本人による投稿 |
 | <a href="https://github.com/wangyz1999"><img src="https://github.com/wangyz1999.png?size=48" width="48" height="48" alt="@wangyz1999"></a> | **[@wangyz1999](https://github.com/wangyz1999)** | 「メモリ」に、多くのユーザーとエージェントから得た教訓を組、ユーザー、エージェント、全体の範囲に分けて保存するメモリWho Remembers What? (MixUA)（[#37](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/37)）。第一著者本人による投稿 |
@@ -924,6 +926,7 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 
 ## 🗓️ 更新履歴
 
+- **2026-12-01**: 第一著者の[@ruoyuxie](https://github.com/ruoyuxie)が送ってくれたOver-Searching in Search-Augmented Large Language Modelsを「評価とベンチマーク」に追加しました（[#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)）。九つのモデルの平均で、Wikipediaの検索ツールを使うと正答率は 55.5% から 68.8% に上がりますが、答えられない質問で回答を控える割合は 54.7% から 47.7% に下がります。588 本から 589 本になりました。
 - **2026-11-28**: 第一著者の[@sunyuhan19981208](https://github.com/sunyuhan19981208)が送ってくれたMultiAgent-OPDを「マルチエージェントシステム」に追加しました（[#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)）。七つのQAデータセットで、Searcherを凍結した教師から学習させると完全一致は 38.68% になり、最終回答の報酬で学習させると検索をしなくなって 17.78% にとどまります。587 本から 588 本になりました。
 - **2026-11-14**: 第一著者の[@nishadsinghi](https://github.com/nishadsinghi)が送ってくれたThink Twice, Act Once (VegAS)を「計画と推論」に追加しました（[#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)）。LangRでは、微調整した検証器で 16 個の候補から行動を選ぶと成功率が 65% から 71% に上がり、同じモデルをzero-shotの検証器にすると 64% です。586 本から 587 本になりました。
 - **2026-11-14**: 第一著者の[@wangyz1999](https://github.com/wangyz1999)が送ってくれたWho Remembers What? (MixUA)を「メモリ」に追加しました（[#37](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/37)）。合成ユーザー五人と七つのエージェント構成で、教訓を四つの共有範囲に分けると、第 3 ラウンドの合格率がメモリなしの 72.0% から 89.8% に上がります。585 本から 586 本になりました。

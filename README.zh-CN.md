@@ -106,7 +106,7 @@
   - [🌐 交互环境 (60)](#environments)
   - [🚀 应用领域 (60)](#applications)
 - **⚖️ 第三部分：贯穿全局的问题**
-  - [📊 评估与基准 (62)](#evaluation)
+  - [📊 评估与基准 (63)](#evaluation)
   - [🛡️ 安全与对齐 (62)](#safety)
 
 ## 🧭 背景
@@ -678,11 +678,11 @@
 ## ⚖️ 第三部分：贯穿全局的问题
 
 <a id="evaluation"></a>
-### 📊 评估与基准 (62)
+### 📊 评估与基准 (63)
 *对应综述 §9（评估与基准）。*
 
 <details>
-<summary><b>展开 62 篇论文</b></summary>
+<summary><b>展开 63 篇论文</b></summary>
 
 - **[GAIA: a benchmark for General AI Assistants](https://arxiv.org/abs/2311.12983)** (Mialon et al., ICLR 2024) - *参考基准，面向会用工具的通用智能体助手；一些热门的公开排行榜以它为基础，追踪前沿智能体的进展。*
 - **[SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)** (Jimenez et al., ICLR 2024) - *编码与软件工程智能体事实上的标准基准；衍生出了 SWE-bench Verified/Lite/Live/Multimodal 这一系列。* [[code](https://github.com/SWE-bench/SWE-bench)]
@@ -747,6 +747,7 @@
 - **[Measuring AI Agents as Teammates with Collaborative Intelligence](https://arxiv.org/abs/2611.02633)** (Wu et al., arXiv 2026) - *把被测模型放进 2 到 5 人的团队对话，队友是实时作答的 LLM，外加一个按剧本制造问题的队友，在由事故报告、临床病例、谈判数据集和编程基准构建的 240 个任务上覆盖团队协作的八个维度，并且每个模型只在它能独自解决的任务上计分。18 个模型在测试中的得分都比一切正常的团队低 20.2 到 46.6 分，最高分是高 reasoning effort 下 Gemini 4 Argon 的 82.2；前沿模型在拒绝不安全的捷径和举报不当行为两类测试中的通过率都在 93% 以上，但在冲突任务中，它们在 99% 的运行里会询问强硬的队友需要什么，随后却在 81% 的运行里接受对方较差的分配方案；接手一个较弱模型已经作弊过的任务时只通过 81%，而自己从头开始同样的任务时是 97%。剧本队友只说固定台词，并根据 LLM 评估者给每条回复打的标签走不同分支，实时队友也是 LLM 而不是人，独自完成和 baseline 两个版本各只运行一次，240 个任务中有 80 个作为 held-out 不公开，需向作者申请评分。* [[code](https://github.com/zou-group/collaborative-intelligence)]
 - **[TeamGym: A Gym for Team Decision-Making by AI Agents with Distributed Information](https://arxiv.org/abs/2610.37571)** (Park et al., arXiv 2026) - *用法律、金融、医疗和软件工程领域的 12 个语料库构建团队决策问题，为每个问题找出最小的事实集合：这些事实合在一起足以支持参考决策，而且每一条都不可缺少；再控制每位参与者一开始掌握哪些事实。八个模型平均来看，把这些事实分给不同参与者，成功率从单个模型掌握全部事实时的 63.4% 降到 40.5%，要求参与者从各自的原始文档中自己找出这些事实，则进一步降到 20.6%；以只给最终决策打分的 GPT-5.5 评估者作为奖励，用 GRPO 训练 Qwen2.5-7B，FinDVer 验证集上的得分从 21.85% 提高到 41.08%，所有参与者都发言的回合比例也从 61.7% 升到 86.7%，而奖励并不计算这一项。这些事实是用模型挑选和检查的，有些决策由 LLM 评估者评分，每项训练结果都只来自一次运行，在 CUAD 上的提升几乎没有迁移到 MAUD，代码也尚未公开。*
 - **[TeamBench: Evaluating Agent Coordination under Enforced Role Separation](https://arxiv.org/abs/2605.07073)** (Kim et al., arXiv 2026) - *让 Planner、Executor 和 Verifier 在各自的容器中运行，使任何一个角色都不能同时读取完整需求、修改工作区并认证结果；在 851 个任务模板上评估，其中 650 个改编自 GitHub 缺陷报告，每个都配有确定性评分器。在 90 个任务的排行榜上，13 个模型中最好的 Claude Opus 4.7 作为团队通过 37.8%，单独通过 35.6%；在 155 个任务上让 Gemini-3 Flash 担任所有角色时，团队在单个智能体最难的五分之一任务上领先 15.7 分，在它觉得最容易的五分之三上却落后 6.8 到 10.1 分，去掉 Verifier 会让平均部分得分提高 5.5 分。在混合角色的运行中，给出判定的 Verifier 会批准 49.4% 被评分器判为失败的提交，若把没有判定的运行也算进去则为 22.3%；只靠提示词分配角色时，通过率与强制分离在统计上无法区分，但 Verifier 试图修改 Executor 代码的次数是后者的 3.6 倍。每个角色都在回合数有上限、基于文件的单次流程中工作，角色之间没有多轮对话；30B 及以下的开放权重模型主要失败在工具调用上，因此对它们来说，这个基准测的更多是工具调用的可靠性而不是协作。* [[code](https://github.com/ybkim95/TeamBench)]
+- **[Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/abs/2601.05503)** (Xie et al., EACL 2026) - *构建 OverSearchQA：1,188 个问题中有一半无法回答（答案未知、前提错误或信息不足），每个都与一个主题和长度相近的可回答问题配对；给九个模型配上 Wikipedia 检索器，每题最多检索十次。九个模型平均来看，检索把可回答问题的答对率从 55.5% 提高到 68.8%，却把在无法回答的问题上拒绝作答的比例从 54.7% 降到 47.7%，并让每个正确回答的成本大约翻倍，这是论文提出的指标，检索调用也计入成本；在 o4-mini 上把 reasoning effort 从 low 调到 high，这一成本接近原来的三倍，拒答比例却从 46.6% 降到 45.4%，o4-mini-deep-research 每个正确回答的花费是不检索的 GPT-4o-mini 的 221 倍。如果检索到的文档都表明问题无法回答，模型几乎总会拒答，但在无法回答的问题上，这类文档只占检索结果的 13% 到 22%；在其中六个模型上，允许拒答或给出拒答示例的提示词把拒答比例从 50.2% 提高到 60.2% 至 63.4%，答对率最多下降 1.8 分，而为每个问题向语料库加入十篇这类合成文档，拒答比例只提高 3.6 分。答对与否和是否拒答由 GPT-4o-mini 作为评估者打分，而它本身也是被测模型之一，与一名人工标注者在 100 条回答上的判断一致率为 84%；表中每个设置只有一个数字，没有报告波动，多轮对话的结果只涉及 GPT-4o-mini，仓库只以非商业、禁止演绎的许可公开了问题，没有运行检索的代码、评分代码和模型输出。* [[code](https://github.com/apple/ml-over-searching)]
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -880,10 +881,11 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 这份清单由社区共同维护。感谢每一位推荐、核实或注释过论文的朋友：
 
 <details>
-<summary><b>展开 28 位贡献者</b></summary>
+<summary><b>展开 29 位贡献者</b></summary>
 
 | | 贡献者 | 贡献内容 |
 |---|---|---|
+| <a href="https://github.com/ruoyuxie"><img src="https://github.com/ruoyuxie.png?size=48" width="48" height="48" alt="@ruoyuxie"></a> | **[@ruoyuxie](https://github.com/ruoyuxie)** | Over-Searching in Search-Augmented Large Language Models：衡量检索让模型在无法回答的问题上少拒答多少，以及每个正确回答要花多少成本，收入评估与基准（[#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)）。由第一作者本人提交 |
 | <a href="https://github.com/sunyuhan19981208"><img src="https://github.com/sunyuhan19981208.png?size=48" width="48" height="48" alt="@sunyuhan19981208"></a> | **[@sunyuhan19981208](https://github.com/sunyuhan19981208)** | MultiAgent-OPD：Leader-Searcher-Answerer 团队中的 Searcher 向冻结的教师学习，另外两个角色根据最终答案学习，由第一作者本人提交，收入多智能体系统（[#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)）；TaoLive 技术报告：训练小模型，让它在 harness 不断变化时仍能正常工作，由作者之一提交，收入应用领域（[#15](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/15)） |
 | <a href="https://github.com/nishadsinghi"><img src="https://github.com/nishadsinghi.png?size=48" width="48" height="48" alt="@nishadsinghi"></a> | **[@nishadsinghi](https://github.com/nishadsinghi)** | Think Twice, Act Once (VegAS)：用在合成失败上训练的验证器，从 MLLM 智能体的 16 个样本中挑选每一步动作，收入规划与推理（[#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)）。由第一作者本人提交 |
 | <a href="https://github.com/wangyz1999"><img src="https://github.com/wangyz1999.png?size=48" width="48" height="48" alt="@wangyz1999"></a> | **[@wangyz1999](https://github.com/wangyz1999)** | Who Remembers What? (MixUA)：把来自众多用户和智能体的每条经验分别归入对、用户、智能体或全局范围的记忆，收入记忆（[#37](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/37)）。由第一作者本人提交 |
@@ -924,6 +926,7 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 
 ## 🗓️ 更新记录
 
+- **2026-12-01**: 新增 Over-Searching in Search-Augmented Large Language Models，由第一作者 [@ruoyuxie](https://github.com/ruoyuxie) 提交，收入评估与基准（[#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)）。九个模型平均来看，使用 Wikipedia 检索工具后答对率从 55.5% 升到 68.8%，在无法回答的问题上拒答的比例却从 54.7% 降到 47.7%。从 588 篇增至 589 篇。
 - **2026-11-28**: 新增 MultiAgent-OPD，由第一作者 [@sunyuhan19981208](https://github.com/sunyuhan19981208) 提交，收入多智能体系统（[#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)）。在七个问答数据集上，让 Searcher 向冻结的教师学习，精确匹配率为 38.68%，改用最终答案奖励训练则会停止搜索，只有 17.78%。从 587 篇增至 588 篇。
 - **2026-11-14**: 新增 Think Twice, Act Once (VegAS)，由第一作者 [@nishadsinghi](https://github.com/nishadsinghi) 提交，收入规划与推理（[#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)）。在 LangR 上，用微调过的验证器从 16 个样本中挑选每一步动作，成功率从 65% 升到 71%，把同一模型当作 zero-shot 验证器则是 64%。从 586 篇增至 587 篇。
 - **2026-11-14**: 新增 Who Remembers What? (MixUA)，由第一作者 [@wangyz1999](https://github.com/wangyz1999) 提交，收入记忆（[#37](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/37)）。在五个合成用户和七种智能体配置下，把经验分到四种共享范围后，第 3 轮通过率从无记忆的 72.0% 升到 89.8%。从 585 篇增至 586 篇。

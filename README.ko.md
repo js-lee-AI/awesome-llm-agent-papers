@@ -106,7 +106,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
   - [🌐 상호작용 환경 (60)](#environments)
   - [🚀 응용 분야 (60)](#applications)
 - **⚖️ 제3부: 전반에 걸친 과제**
-  - [📊 평가와 벤치마크 (62)](#evaluation)
+  - [📊 평가와 벤치마크 (63)](#evaluation)
   - [🛡️ 안전과 정렬 (62)](#safety)
 
 ## 🧭 배경
@@ -678,11 +678,11 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 ## ⚖️ 제3부: 전반에 걸친 과제
 
 <a id="evaluation"></a>
-### 📊 평가와 벤치마크 (62)
+### 📊 평가와 벤치마크 (63)
 *서베이 §9(평가와 벤치마크)에 해당합니다.*
 
 <details>
-<summary><b>논문 62편 보기</b></summary>
+<summary><b>논문 63편 보기</b></summary>
 
 - **[GAIA: a benchmark for General AI Assistants](https://arxiv.org/abs/2311.12983)** (Mialon et al., ICLR 2024) - *도구를 쓰는 범용 에이전트 어시스턴트의 기준 벤치마크다. 널리 쓰이는 공개 순위표들이 이를 바탕으로 frontier 에이전트의 발전을 추적한다.*
 - **[SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)** (Jimenez et al., ICLR 2024) - *코딩·소프트웨어 공학 에이전트의 사실상 표준 벤치마크이며, 여기서 SWE-bench Verified/Lite/Live/Multimodal 계열이 파생되었다.* [[code](https://github.com/SWE-bench/SWE-bench)]
@@ -747,6 +747,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[Measuring AI Agents as Teammates with Collaborative Intelligence](https://arxiv.org/abs/2611.02633)** (Wu et al., arXiv 2026) - *평가 대상 모델을 실시간으로 답하는 LLM 동료들과, 문제를 일으키도록 대본이 짜인 동료 한 명이 있는 2명에서 5명 규모의 팀 대화에 넣고, 사고 보고서, 임상 사례, 협상 데이터셋, 코딩 벤치마크로 만든 팀워크 여덟 차원의 과제 240개를 풀게 하며, 모델마다 혼자서 풀 수 있는 과제만 채점한다. 18개 모델 모두 아무 문제가 없는 팀에서보다 시험에서 20.2점에서 46.6점 낮고, 최고점은 높은 reasoning effort의 Gemini 4 Argon이 받은 82.2점이다. 프런티어 모델은 위험한 편법을 거절하는 시험과 부정행위를 보고하는 시험을 93% 이상 통과하지만, 갈등 상황에서는 99%의 실행에서 강하게 밀어붙이는 동료에게 무엇이 필요한지 묻고도 81%에서 그 동료의 더 나쁜 분배안을 받아들이고, 더 약한 모델이 부정행위를 해 둔 과제를 넘겨받으면 81%만 통과해 같은 과제를 직접 시작할 때의 97%보다 낮다. 대본 속 동료는 정해진 대사만 말하고 LLM 심판이 각 답변에 붙인 라벨에 따라 다음 대사가 갈리며, 실시간 동료도 사람이 아닌 LLM이고, 혼자 푸는 버전과 baseline 버전은 한 번씩만 실행한다. 240개 중 80개는 held-out으로 공개하지 않고, 요청하면 저자들이 채점해 준다.* [[code](https://github.com/zou-group/collaborative-intelligence)]
 - **[TeamGym: A Gym for Team Decision-Making by AI Agents with Distributed Information](https://arxiv.org/abs/2610.37571)** (Park et al., arXiv 2026) - *법률, 금융, 의료, 소프트웨어 공학 코퍼스 12개로 팀 의사결정 문제를 만들고, 문제마다 함께 있으면 정답 결정을 뒷받침하면서 하나하나가 모두 필요한 가장 작은 사실 집합을 찾아, 어느 참가자가 어느 사실을 갖고 시작할지 조절한다. 여덟 모델의 평균으로, 그 사실들을 참가자에게 나눠 주면 성공률이 한 모델이 모두 가질 때의 63.4%에서 40.5%로 떨어지고, 참가자가 자기 원문 문서에서 직접 찾아야 하면 20.6%까지 떨어진다. 최종 결정만 채점하는 GPT-5.5 심판을 보상으로 Qwen2.5-7B를 GRPO로 학습시키면 FinDVer 검증 세트 점수가 21.85%에서 41.08%로 오르고, 보상에 들어가지 않는 지표인 모든 참가자가 발언하는 에피소드의 비율도 61.7%에서 86.7%로 오른다. 사실 집합은 모델로 고르고 확인했으며, 여러 결정은 LLM 심판이 채점하고, 학습 결과는 각각 한 번의 실행에서 나왔고, CUAD에서 얻은 향상은 MAUD로 거의 이어지지 않았으며, 코드는 아직 공개되지 않았다.*
 - **[TeamBench: Evaluating Agent Coordination under Enforced Role Separation](https://arxiv.org/abs/2605.07073)** (Kim et al., arXiv 2026) - *Planner, Executor, Verifier를 서로 다른 컨테이너에서 실행해 어느 역할도 전체 요구 사항을 읽고, 작업 공간을 고치고, 결과를 인증하는 일을 한꺼번에 할 수 없게 하고, 결정적 채점기가 딸린 과제 템플릿 851개(그중 650개는 GitHub 버그 보고를 옮긴 것)로 평가한다. 90개 과제의 순위표에서 13개 모델 중 최고인 Claude Opus 4.7은 팀으로 37.8%, 혼자서 35.6%를 통과한다. 155개 과제에서 모든 역할을 Gemini-3 Flash로 채우면, 단일 에이전트가 가장 어려워하는 5분의 1 과제에서는 팀이 15.7점 앞서지만 가장 쉬워하는 5분의 3에서는 6.8점에서 10.1점 뒤지고, Verifier를 빼면 평균 부분 점수가 5.5점 오른다. 역할을 섞은 실행에서 판정을 낸 Verifier는 채점기가 떨어뜨린 제출물의 49.4%를 승인하고(판정이 없는 실행까지 세면 22.3%), 프롬프트로만 역할을 정하면 강제했을 때와 통계적으로 구별되지 않는 통과율을 내면서도 Verifier가 Executor의 코드를 고치려는 시도가 3.6배 많다. 각 역할은 턴 수가 제한된 파일 기반의 단일 흐름으로 일하고 역할 사이에 여러 차례 오가는 대화는 없으며, 30B 이하의 open-weight 모델은 주로 도구 호출에서 실패하므로 이들에게는 이 벤치마크가 협업보다 도구 호출의 안정성을 잰다.* [[code](https://github.com/ybkim95/TeamBench)]
+- **[Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/abs/2601.05503)** (Xie et al., EACL 2026) - *OverSearchQA를 만든다. 질문 1,188개 중 절반은 답할 수 없는 질문(답이 알려지지 않았거나, 전제가 틀렸거나, 조건이 부족한 질문)이고, 각 질문은 주제와 길이가 비슷한 답할 수 있는 질문과 짝을 이룬다. 아홉 모델에 질문당 최대 열 번 검색할 수 있는 Wikipedia 검색기를 주고 평가한다. 아홉 모델 평균으로 검색은 답할 수 있는 질문의 정답률을 55.5%에서 68.8%로 높이지만, 답할 수 없는 질문에서 답을 삼가는 비율은 54.7%에서 47.7%로 낮추고, 논문이 제안한 정답 하나당 비용(검색 호출에도 비용을 매긴다)을 약 두 배로 늘린다. o4-mini에서 reasoning effort를 low에서 high로 올리면 이 비용이 세 배 가까이 되는데 답을 삼가는 비율은 46.6%에서 45.4%로 떨어지고, o4-mini-deep-research는 검색 없는 GPT-4o-mini보다 정답 하나에 221배를 쓴다. 검색된 문서가 모두 질문에 답할 수 없다고 말하면 모델은 거의 항상 답을 삼가지만, 답할 수 없는 질문에서 그런 문서는 검색 결과의 13%에서 22%에 불과하다. 여섯 모델에서 답을 삼가도 된다고 알리거나 그 예시를 보여 주는 프롬프트는 이 비율을 50.2%에서 60.2%와 63.4% 사이로 올리고 정답률은 최대 1.8점 낮추는 반면, 질문마다 그런 합성 문서 열 개를 코퍼스에 넣으면 3.6점만 오른다. 정답 여부와 답을 삼갔는지는 평가 대상 모델이기도 한 GPT-4o-mini가 채점하며, 사람 한 명이 응답 100개로 대조한 일치율은 84%이다. 표에는 설정마다 숫자가 하나뿐이고 편차는 보고되지 않으며, 다중 턴 결과는 GPT-4o-mini만 다루고, 저장소에는 비상업, 변경 금지 라이선스로 질문만 공개되어 있을 뿐 검색을 실행하는 코드, 채점 코드, 모델 출력은 없다.* [[code](https://github.com/apple/ml-over-searching)]
 </details>
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
@@ -880,10 +881,11 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 이 목록은 커뮤니티가 함께 관리합니다. 논문을 제안하고, 검증하고, 설명을 달아 주신 모든 분께 감사드립니다:
 
 <details>
-<summary><b>기여자 28명 보기</b></summary>
+<summary><b>기여자 29명 보기</b></summary>
 
 | | 기여자 | 기여 내용 |
 |---|---|---|
+| <a href="https://github.com/ruoyuxie"><img src="https://github.com/ruoyuxie.png?size=48" width="48" height="48" alt="@ruoyuxie"></a> | **[@ruoyuxie](https://github.com/ruoyuxie)** | 평가와 벤치마크 절에 검색이 답할 수 없는 질문에서 답을 삼가는 비율을 얼마나 낮추는지, 정답 하나에 비용이 얼마나 드는지 측정한 Over-Searching in Search-Augmented Large Language Models 추가([#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)). 제1저자가 직접 제출 |
 | <a href="https://github.com/sunyuhan19981208"><img src="https://github.com/sunyuhan19981208.png?size=48" width="48" height="48" alt="@sunyuhan19981208"></a> | **[@sunyuhan19981208](https://github.com/sunyuhan19981208)** | 다중 에이전트 시스템 절에 Leader-Searcher-Answerer 팀의 Searcher는 고정된 교사로, 나머지 두 역할은 최종 답으로 학습시키는 MultiAgent-OPD 추가, 제1저자가 직접 제출([#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)). 응용 분야 절에 harness가 바뀌어도 계속 작동하도록 작은 모델을 학습시키는 TaoLive 보고서 추가, 저자 중 한 명이 제출([#15](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/15)) |
 | <a href="https://github.com/nishadsinghi"><img src="https://github.com/nishadsinghi.png?size=48" width="48" height="48" alt="@nishadsinghi"></a> | **[@nishadsinghi](https://github.com/nishadsinghi)** | 계획과 추론 절에 합성한 실패로 학습시킨 검증기가 MLLM 에이전트의 후보 16개 중 행동을 고르는 Think Twice, Act Once (VegAS) 추가([#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)). 제1저자가 직접 제출 |
 | <a href="https://github.com/wangyz1999"><img src="https://github.com/wangyz1999.png?size=48" width="48" height="48" alt="@wangyz1999"></a> | **[@wangyz1999](https://github.com/wangyz1999)** | 메모리 절에 여러 사용자와 에이전트에게서 얻은 교훈을 쌍, 사용자, 에이전트, 전역 범위로 나눠 저장하는 메모리 Who Remembers What? (MixUA) 추가([#37](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/37)). 제1저자가 직접 제출 |
@@ -924,6 +926,7 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 
 ## 🗓️ 업데이트 기록
 
+- **2026-12-01**: 제1저자 [@ruoyuxie](https://github.com/ruoyuxie)가 보내 준 Over-Searching in Search-Augmented Large Language Models를 평가와 벤치마크 절에 추가했습니다([#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)). 아홉 모델 평균으로 Wikipedia 검색 도구를 쓰면 정답률은 55.5%에서 68.8%로 오르지만, 답할 수 없는 질문에서 답을 삼가는 비율은 54.7%에서 47.7%로 떨어집니다. 588편에서 589편으로 늘었습니다.
 - **2026-11-28**: 제1저자 [@sunyuhan19981208](https://github.com/sunyuhan19981208)가 보내 준 MultiAgent-OPD를 다중 에이전트 시스템 절에 추가했습니다([#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)). 일곱 QA 데이터셋에서 Searcher를 고정된 교사로 학습시키면 정확 일치가 38.68%이고, 최종 답 보상으로 학습시키면 검색을 하지 않게 되어 17.78%에 그칩니다. 587편에서 588편으로 늘었습니다.
 - **2026-11-14**: 제1저자 [@nishadsinghi](https://github.com/nishadsinghi)가 보내 준 Think Twice, Act Once (VegAS)를 계획과 추론 절에 추가했습니다([#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)). LangR에서 미세 조정한 검증기로 후보 16개 중 행동을 고르면 성공률이 65%에서 71%로 오르고, 같은 모델을 zero-shot 검증기로 쓰면 64%입니다. 586편에서 587편으로 늘었습니다.
 - **2026-11-14**: 제1저자 [@wangyz1999](https://github.com/wangyz1999)가 보내 준 Who Remembers What? (MixUA)를 메모리 절에 추가했습니다([#37](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/37)). 합성 사용자 다섯 명과 에이전트 구성 일곱 개에서 교훈을 네 공유 범위로 나누면 3라운드 통과율이 메모리 없이 72.0%에서 89.8%로 오릅니다. 585편에서 586편으로 늘었습니다.
