@@ -103,7 +103,7 @@ Fresh 2026 work that is already drawing attention.
   - [🔧 Tool Use (51)](#tools)
   - [🤝 Multi-Agent Systems (60)](#multi-agent)
 - **🌍 Part II: Agents in Context**
-  - [🌐 Interactive Environments (60)](#environments)
+  - [🌐 Interactive Environments (61)](#environments)
   - [🚀 Applications (60)](#applications)
 - **⚖️ Part III: Cross-Cutting Concerns**
   - [📊 Evaluation & Benchmarks (63)](#evaluation)
@@ -532,11 +532,11 @@ Fresh 2026 work that is already drawing attention.
 ## 🌍 Part II: Agents in Context
 
 <a id="environments"></a>
-### 🌐 Interactive Environments (60)
+### 🌐 Interactive Environments (61)
 *Corresponds to §8 (Agents in Interactive Environments).*
 
 <details>
-<summary><b>Show 60 papers</b></summary>
+<summary><b>Show 61 papers</b></summary>
 
 - **[Do As I Can, Not As I Say: Grounding Language in Robotic Affordances](https://arxiv.org/abs/2204.01691)** (Ahn et al., CoRL 2022) - *Foundational demonstration of LLM-as-planner grounded by real-world affordances for embodied robotic agents.* [[code](https://github.com/google-research/google-research/tree/master/saycan)]
 - **[Inner Monologue: Embodied Reasoning through Planning with Language Models](https://arxiv.org/abs/2207.05608)** (Huang et al., CoRL 2022) - *Established the closed-loop, feedback-grounded planning pattern underlying subsequent embodied/GUI agent architectures.*
@@ -599,6 +599,7 @@ Fresh 2026 work that is already drawing attention.
 - **[AutoEnvScaling: Automating the Data Flywheel with Terminal Agents](https://arxiv.org/abs/2610.14163)** (Yu et al., arXiv 2026) - *Treats building RL environments as a terminal task for an agent: a proposer reads the solver's rollouts, then builds and tests complete tasks in a sandbox and calibrates them against the solver, so new environments aim at what the solver still fails; Qwen3.5-35B-A3B trained on environments from a GPT-5.6-sol proposer reaches 38.9 on Terminal-Bench 2.1 against 34.6 for the matched Tmax baseline, and with Qwen3.6-35B-A3B as both proposer and solver the score rises from 41.1 to 53.3, but Terminal-Bench 4.0 only moves from 1.6 to 3.2, and without the solver's rollouts in the proposer's workspace the trained solver loses 3.6 and 6.7 points with the two frontier proposers.* [[code](https://github.com/MSR-Orchard/AutoEnvScaling)]
 - **[SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire](https://arxiv.org/abs/2610.12596)** (Lowe and Keemink, arXiv 2026) - *Has 20 LLMs play complete runs of the deck-builder Slay the Spire at its hardest difficulty, through tool calls, on ten held-out seeds and under a reskin that hides the game's names, and compares them with 206,082 runs from the game's telemetry and four expert streamers: Claude Fable 5.1 clears 1.60 acts per run against 0.73 for the average human run and 2.5 to 3.1 for the streamers, with the gap opening after the first act, and no method of carrying memory between runs improves play, since 17% of the stored memories are false; ten seeds are too few to order neighbouring models.*
 - **[Same Tasks, Different Apps: Why Mobile GUI Agents Fail to Generalize?](https://arxiv.org/abs/2609.34139)** (Tran et al., EMNLP Findings 2026) - *Keeps the user's goal fixed and changes the Android app that serves it, over 520 task and app pairs on 52 apps: 11 instruction-only agents succeed on 38.7% of tasks in the original AndroidWorld apps and on 27.3% in new ones, Gemini-3.1-Pro falls from 81.1 to 52.1 on the inherited templates, and app-independent sub-goals raise success from 37.8% to 40.9% in five categories while widening the gap there from 14.9 to 18.8 points, and lower it from 18.3% to 14.8% in the other five.*
+- **[The PokeAgent Challenge: Competitive and Long-Context Learning at Scale](https://arxiv.org/abs/2603.15563)** (Karten et al., NeurIPS 2025) - *Pokémon benchmark with a competitive Battling track (partial observability, game-theoretic play, 20M+ battle trajectories) and an RPG Speedrunning track (long-horizon planning), run as a NeurIPS 2025 competition with 100+ teams and a live leaderboard.*
 </details>
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
