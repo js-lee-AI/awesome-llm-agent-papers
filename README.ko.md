@@ -103,7 +103,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
   - [🔧 도구 사용 (51)](#tools)
   - [🤝 다중 에이전트 시스템 (60)](#multi-agent)
 - **🌍 제2부: 환경과 응용 속의 에이전트**
-  - [🌐 상호작용 환경 (60)](#environments)
+  - [🌐 상호작용 환경 (61)](#environments)
   - [🚀 응용 분야 (60)](#applications)
 - **⚖️ 제3부: 전반에 걸친 과제**
   - [📊 평가와 벤치마크 (63)](#evaluation)
@@ -532,11 +532,11 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 ## 🌍 제2부: 환경과 응용 속의 에이전트
 
 <a id="environments"></a>
-### 🌐 상호작용 환경 (60)
+### 🌐 상호작용 환경 (61)
 *서베이 §8(상호작용 환경의 에이전트)에 해당합니다.*
 
 <details>
-<summary><b>논문 60편 보기</b></summary>
+<summary><b>논문 61편 보기</b></summary>
 
 - **[Do As I Can, Not As I Say: Grounding Language in Robotic Affordances](https://arxiv.org/abs/2204.01691)** (Ahn et al., CoRL 2022) - *Embodied 로봇 에이전트에서 LLM을 planner로 쓰고 실제 세계의 affordance로 grounding한, 토대가 된 시연이다.* [[code](https://github.com/google-research/google-research/tree/master/saycan)]
 - **[Inner Monologue: Embodied Reasoning through Planning with Language Models](https://arxiv.org/abs/2207.05608)** (Huang et al., CoRL 2022) - *피드백에 grounding된 폐루프 계획 패턴을 확립해, 이후 embodied·GUI 에이전트 아키텍처의 바탕이 되었다.*
@@ -599,6 +599,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[AutoEnvScaling: Automating the Data Flywheel with Terminal Agents](https://arxiv.org/abs/2610.14163)** (Yu et al., arXiv 2026) - *RL 환경을 만드는 일을 에이전트가 터미널에서 하는 과제로 다룬다. 제안 에이전트는 풀이 모델의 rollout을 읽은 뒤 sandbox에서 완결된 과제를 만들고 시험하며, 풀이 모델의 수준에 맞춰 난이도를 조정한다. 그래서 새 환경은 풀이 모델이 아직 실패하는 지점을 겨냥한다. GPT-5.6-sol이 만든 환경으로 학습한 Qwen3.5-35B-A3B는 Terminal-Bench 2.1에서 38.9로, 조건을 맞춘 Tmax baseline의 34.6을 앞섰다. Qwen3.6-35B-A3B가 제안과 풀이를 모두 맡으면 점수가 41.1에서 53.3으로 올랐지만, Terminal-Bench 4.0에서는 1.6에서 3.2로 움직이는 데 그쳤다. 제안 에이전트의 작업 공간에서 풀이 모델의 rollout을 빼면, 두 프런티어 제안 모델에서 학습된 풀이 모델의 점수가 각각 3.6포인트와 6.7포인트 떨어졌다.* [[code](https://github.com/MSR-Orchard/AutoEnvScaling)]
 - **[SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire](https://arxiv.org/abs/2610.12596)** (Lowe and Keemink, arXiv 2026) - *LLM 20개가 덱 빌딩 게임 Slay the Spire의 한 판 전체를 가장 높은 난이도에서 도구 호출로 플레이하게 한다. held-out 시드 열 개를 쓰고, 게임 속 이름을 가린 리스킨 버전에서도 시험한다. 결과는 게임 원격 측정 데이터에 남은 206,082판, 그리고 전문 스트리머 네 명과 비교한다. Claude Fable 5.1은 한 판에 평균 1.60막을 깨서 사람의 평균 0.73막보다 높았지만 스트리머의 2.5막에서 3.1막에는 못 미쳤고, 그 격차는 첫 막 이후에 벌어졌다. 판과 판 사이에 메모리를 넘기는 방법은 어느 것도 플레이를 개선하지 못했는데, 저장된 메모리의 17%가 사실과 달랐다. 시드 열 개로는 비슷한 모델끼리 순위를 매기기에 부족하다.*
 - **[Same Tasks, Different Apps: Why Mobile GUI Agents Fail to Generalize?](https://arxiv.org/abs/2609.34139)** (Tran et al., EMNLP Findings 2026) - *사용자의 목표는 그대로 두고 그 목표를 처리하는 Android 앱만 바꿔, 앱 52개에서 과제와 앱 쌍 520개를 만든다. 지시문만 받는 에이전트 11개는 원래 AndroidWorld 앱에서는 과제의 38.7%를 성공했지만 새 앱에서는 27.3%였다. Gemini-3.1-Pro는 원래 템플릿을 이어받은 과제에서 81.1에서 52.1로 떨어졌다. 앱과 무관한 하위 목표를 주면 다섯 범주에서는 성공률이 37.8%에서 40.9%로 올랐지만 그 범주의 격차는 14.9포인트에서 18.8포인트로 커졌고, 나머지 다섯 범주에서는 성공률이 18.3%에서 14.8%로 떨어졌다.*
+- **[The PokeAgent Challenge: Competitive and Long-Context Learning at Scale](https://arxiv.org/abs/2603.15563)** (Karten et al., NeurIPS Competition Track 2025) - *전용 Pokémon Showdown 서버에서 벌이는 경쟁 배틀과 첫 체육관 관장까지 가는 Pokémon Emerald 실시간 스피드런을 함께 다룬다. 배틀은 휴리스틱, RL, LLM baseline과 겨뤄 실력을 매기며, 사람의 리플레이를 각 플레이어 시점으로 재구성한 배틀 400만 개, 합성 배틀 1,800만 개, 팀 20만 개 이상을 함께 공개했다. 스피드런은 마일스톤 15개와 wall-clock 시간으로 채점한다. NeurIPS 2025 대회에서 배틀 상위권 참가작은 모두 RL이나 탐색을 썼고, 토너먼트 자리 16개 중 13개는 주최 측의 공개 RL baseline을 바탕으로 한 팀이 차지했다. 스피드런은 22팀 중 6팀이 완주했는데, LLM이 작성한 스크립트 정책을 distillation으로 신경망에 옮기고 RL로 다듬은 우승 팀이 40분, 가장 빠른 순수 LLM harness가 1시간 29분, 최상위 사람 스피드러너가 18분 걸렸다. 주최 측 harness에서 Gemini 3 Flash는 평균 약 2시간 24분이 걸려 일반 플레이어 평균인 1시간 22분보다 느리고, harness가 없는 프런티어 모델은 거의 진행하지 못하며, 같은 게임 도구를 받은 Claude Code, Codex CLI, Gemini CLI는 게임에서 어디까지 왔는지를 놓친다. BenchPress 행렬에도 있는 모델 16개에서 배틀 실력과의 Spearman ρ가 0.77을 넘는 기존 벤치마크는 없다. 주요 baseline은 주최 측이 만들었고, 스피드런은 게임 초반만 다루며, 모델마다 몇 번 돌렸는지와 평균에 들어간 사람이 몇 명인지는 밝히지 않았다. 대회의 LLM 참가작은 턴 제한 시간 때문에 대체 수로 넘어가거나 시간 초과로 지기도 했다.*
 </details>
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
@@ -881,10 +882,11 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 이 목록은 커뮤니티가 함께 관리합니다. 논문을 제안하고, 검증하고, 설명을 달아 주신 모든 분께 감사드립니다:
 
 <details>
-<summary><b>기여자 29명 보기</b></summary>
+<summary><b>기여자 30명 보기</b></summary>
 
 | | 기여자 | 기여 내용 |
 |---|---|---|
+| <a href="https://github.com/stephmilani"><img src="https://github.com/stephmilani.png?size=48" width="48" height="48" alt="@stephmilani"></a> | **[@stephmilani](https://github.com/stephmilani)** | 상호작용 환경 절에 경쟁 배틀 트랙과 실시간 스피드런 트랙으로 이루어진 Pokémon 벤치마크 The PokeAgent Challenge 추가([#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)). 저자 중 한 명이 제출 |
 | <a href="https://github.com/ruoyuxie"><img src="https://github.com/ruoyuxie.png?size=48" width="48" height="48" alt="@ruoyuxie"></a> | **[@ruoyuxie](https://github.com/ruoyuxie)** | 평가와 벤치마크 절에 검색이 답할 수 없는 질문에서 답을 삼가는 비율을 얼마나 낮추는지, 정답 하나에 비용이 얼마나 드는지 측정한 Over-Searching in Search-Augmented Large Language Models 추가([#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)). 제1저자가 직접 제출 |
 | <a href="https://github.com/sunyuhan19981208"><img src="https://github.com/sunyuhan19981208.png?size=48" width="48" height="48" alt="@sunyuhan19981208"></a> | **[@sunyuhan19981208](https://github.com/sunyuhan19981208)** | 다중 에이전트 시스템 절에 Leader-Searcher-Answerer 팀의 Searcher는 고정된 교사로, 나머지 두 역할은 최종 답으로 학습시키는 MultiAgent-OPD 추가, 제1저자가 직접 제출([#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)). 응용 분야 절에 harness가 바뀌어도 계속 작동하도록 작은 모델을 학습시키는 TaoLive 보고서 추가, 저자 중 한 명이 제출([#15](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/15)) |
 | <a href="https://github.com/nishadsinghi"><img src="https://github.com/nishadsinghi.png?size=48" width="48" height="48" alt="@nishadsinghi"></a> | **[@nishadsinghi](https://github.com/nishadsinghi)** | 계획과 추론 절에 합성한 실패로 학습시킨 검증기가 MLLM 에이전트의 후보 16개 중 행동을 고르는 Think Twice, Act Once (VegAS) 추가([#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)). 제1저자가 직접 제출 |
@@ -926,6 +928,7 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 
 ## 🗓️ 업데이트 기록
 
+- **2026-12-04**: 저자 중 한 명인 [@stephmilani](https://github.com/stephmilani)가 보내 준 The PokeAgent Challenge를 상호작용 환경 절에 추가했습니다([#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)). NeurIPS 2025 대회에서 배틀 상위권 참가작은 모두 RL이나 탐색을 썼고, 첫 체육관까지 가는 스피드런의 최고 기록은 40분으로 최상위 사람 스피드러너의 18분보다 느렸습니다. 589편에서 590편으로 늘었습니다.
 - **2026-12-01**: 제1저자 [@ruoyuxie](https://github.com/ruoyuxie)가 보내 준 Over-Searching in Search-Augmented Large Language Models를 평가와 벤치마크 절에 추가했습니다([#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)). 아홉 모델 평균으로 Wikipedia 검색 도구를 쓰면 정답률은 55.5%에서 68.8%로 오르지만, 답할 수 없는 질문에서 답을 삼가는 비율은 54.7%에서 47.7%로 떨어집니다. 588편에서 589편으로 늘었습니다.
 - **2026-11-28**: 제1저자 [@sunyuhan19981208](https://github.com/sunyuhan19981208)가 보내 준 MultiAgent-OPD를 다중 에이전트 시스템 절에 추가했습니다([#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)). 일곱 QA 데이터셋에서 Searcher를 고정된 교사로 학습시키면 정확 일치가 38.68%이고, 최종 답 보상으로 학습시키면 검색을 하지 않게 되어 17.78%에 그칩니다. 587편에서 588편으로 늘었습니다.
 - **2026-11-14**: 제1저자 [@nishadsinghi](https://github.com/nishadsinghi)가 보내 준 Think Twice, Act Once (VegAS)를 계획과 추론 절에 추가했습니다([#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)). LangR에서 미세 조정한 검증기로 후보 16개 중 행동을 고르면 성공률이 65%에서 71%로 오르고, 같은 모델을 zero-shot 검증기로 쓰면 64%입니다. 586편에서 587편으로 늘었습니다.

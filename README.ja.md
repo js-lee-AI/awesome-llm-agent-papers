@@ -103,7 +103,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
   - [🔧 ツール利用 (51)](#tools)
   - [🤝 マルチエージェントシステム (60)](#multi-agent)
 - **🌍 第2部：環境と応用のなかのエージェント**
-  - [🌐 インタラクティブ環境 (60)](#environments)
+  - [🌐 インタラクティブ環境 (61)](#environments)
   - [🚀 応用分野 (60)](#applications)
 - **⚖️ 第3部：横断的な課題**
   - [📊 評価とベンチマーク (63)](#evaluation)
@@ -532,11 +532,11 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 ## 🌍 第2部：環境と応用のなかのエージェント
 
 <a id="environments"></a>
-### 🌐 インタラクティブ環境 (60)
+### 🌐 インタラクティブ環境 (61)
 *サーベイの§8（インタラクティブ環境のエージェント）に対応します。*
 
 <details>
-<summary><b>60本の論文を表示</b></summary>
+<summary><b>61本の論文を表示</b></summary>
 
 - **[Do As I Can, Not As I Say: Grounding Language in Robotic Affordances](https://arxiv.org/abs/2204.01691)** (Ahn et al., CoRL 2022) - *Embodiedなロボットエージェントにおいて、実世界のaffordanceでgroundingしたLLMをplannerとして使えることを示した、基礎となる実証である。* [[code](https://github.com/google-research/google-research/tree/master/saycan)]
 - **[Inner Monologue: Embodied Reasoning through Planning with Language Models](https://arxiv.org/abs/2207.05608)** (Huang et al., CoRL 2022) - *フィードバックにgroundingした閉ループの計画パターンを確立し、その後のembodiedエージェントやGUIエージェントのアーキテクチャの土台となった。*
@@ -599,6 +599,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[AutoEnvScaling: Automating the Data Flywheel with Terminal Agents](https://arxiv.org/abs/2610.14163)** (Yu et al., arXiv 2026) - *RL環境を作る作業を、エージェントが端末で行うタスクとして扱う。提案側のエージェントは解く側のモデルのrolloutを読み、sandboxで完結したタスクを作ってテストし、解く側の実力に合わせて難しさを調整する。そのため新しい環境は、解く側がまだ失敗するところを狙う。GPT-5.6-solが提案した環境で学習したQwen3.5-35B-A3Bは、Terminal-Bench 2.1で 38.9 に達し、条件をそろえたTmaxのbaselineの 34.6 を上回った。Qwen3.6-35B-A3Bが提案と解答の両方を担うと、得点は 41.1 から 53.3 に上がったが、Terminal-Bench 4.0では 1.6 から 3.2 に動いただけだった。提案側の作業スペースに解く側のrolloutを入れないと、二つの最先端の提案モデルで、学習後の解く側の得点はそれぞれ 3.6 ポイントと 6.7 ポイント下がった。* [[code](https://github.com/MSR-Orchard/AutoEnvScaling)]
 - **[SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire](https://arxiv.org/abs/2610.12596)** (Lowe and Keemink, arXiv 2026) - *20 のLLMに、デッキ構築ゲームSlay the Spireのランを、最高難度で、ツール呼び出しを通じて最後まで遊ばせる。held-outのシード十個を使い、ゲーム内の名前を隠したリスキン版でも試す。これを、ゲームのテレメトリから得た 206,082 回のランと、四人の熟練ストリーマーと比べる。Claude Fable 5.1は一回のランで平均 1.60 幕を突破し、人間の平均の 0.73 幕を上回ったが、ストリーマーの 2.5 から 3.1 幕には及ばず、差は第一幕の後に開いた。ランの間で記憶を引き継ぐ方法はどれもプレイを改善せず、保存された記憶の 17% は誤りだった。シード十個では、性能の近いモデルの順位はつけられない。*
 - **[Same Tasks, Different Apps: Why Mobile GUI Agents Fail to Generalize?](https://arxiv.org/abs/2609.34139)** (Tran et al., EMNLP Findings 2026) - *ユーザーの目標はそのままにして、それを処理するAndroidアプリだけを替え、52 のアプリで 520 のタスクとアプリの組を作る。指示文だけを受け取る 11 のエージェントは、元のAndroidWorldのアプリではタスクの 38.7% に成功したが、新しいアプリでは 27.3% だった。Gemini-3.1-Proは、元のテンプレートを引き継いだタスクで 81.1 から 52.1 に下がった。アプリに依存しないサブゴールを与えると、五つのカテゴリーでは成功率が 37.8% から 40.9% に上がったものの、そこでの差は 14.9 ポイントから 18.8 ポイントに広がり、残り五つのカテゴリーでは成功率が 18.3% から 14.8% に下がった。*
+- **[The PokeAgent Challenge: Competitive and Long-Context Learning at Scale](https://arxiv.org/abs/2603.15563)** (Karten et al., NeurIPS Competition Track 2025) - *専用のPokémon Showdownサーバーで行う競技対戦と、最初のジムリーダーまでのPokémon Emeraldのリアルタイムのスピードランを組み合わせる。対戦はヒューリスティック、RL、LLMのbaselineと戦って実力を測り、人間のリプレイを各プレイヤーの視点から再構成した 400 万戦、合成対戦 1,800 万戦、20 万以上のチームを公開している。スピードランは 15 個のマイルストーンとwall-clock時間で採点する。NeurIPS 2025 のコンペティションでは、対戦の上位参加作はすべてRLか探索を使い、トーナメント枠 16 のうち 13 は主催者の公開RL baselineを土台にしたチームが占めた。スピードランでは 22 チーム中 6 チームが完走し、LLMが書いたスクリプト方策をdistillationでニューラルネットワークに移してRLで磨いた優勝チームが 40 分、最速の純粋なLLM harnessが 1 時間 29 分、トップの人間スピードランナーが 18 分だった。主催者自身のharnessでGemini 3 Flashは平均約 2 時間 24 分かかり、一般プレイヤーの平均 1 時間 22 分より遅い。harnessのないフロンティアモデルはほとんど進めず、同じゲーム用ツールを与えたClaude Code、Codex CLI、Gemini CLIはゲームのどこまで進んだかを見失う。BenchPressの行列にも含まれる 16 モデルでは、対戦の実力とのSpearman ρが 0.77 を超える既存のベンチマークはない。主要なbaselineは主催者が作ったものであり、スピードランはゲームの序盤だけを扱い、モデルごとの実行回数や平均の元になった人間の人数は示されておらず、コンペティションのLLM参加作はターンの制限時間のために代わりの手に切り替えたり時間切れで負けたりした。*
 </details>
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
@@ -881,10 +882,11 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 このリストはコミュニティの手で保守されています。論文の提案、確認、説明文の執筆に協力してくださったすべての方に感謝します。
 
 <details>
-<summary><b>29人のコントリビューターを表示</b></summary>
+<summary><b>30人のコントリビューターを表示</b></summary>
 
 | | コントリビューター | 貢献内容 |
 |---|---|---|
+| <a href="https://github.com/stephmilani"><img src="https://github.com/stephmilani.png?size=48" width="48" height="48" alt="@stephmilani"></a> | **[@stephmilani](https://github.com/stephmilani)** | 「インタラクティブ環境」に、競技対戦のトラックとリアルタイムのスピードランのトラックからなるPokémonのベンチマークThe PokeAgent Challenge（[#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)）。著者の一人による投稿 |
 | <a href="https://github.com/ruoyuxie"><img src="https://github.com/ruoyuxie.png?size=48" width="48" height="48" alt="@ruoyuxie"></a> | **[@ruoyuxie](https://github.com/ruoyuxie)** | 「評価とベンチマーク」に、答えられない質問で検索が回答の控えをどれだけ減らし、正解一つにどれだけのコストがかかるかを測るOver-Searching in Search-Augmented Large Language Models（[#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)）。第一著者本人による投稿 |
 | <a href="https://github.com/sunyuhan19981208"><img src="https://github.com/sunyuhan19981208.png?size=48" width="48" height="48" alt="@sunyuhan19981208"></a> | **[@sunyuhan19981208](https://github.com/sunyuhan19981208)** | 「マルチエージェントシステム」に、Leader-Searcher-AnswererのチームのうちSearcherを凍結した教師から、残る二つの役割を最終回答から学習させるMultiAgent-OPD。第一著者本人による投稿（[#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)）。「応用分野」に、harnessが変わっても動き続けるよう小さなモデルを学習させるTaoLiveのレポート。著者の一人による投稿（[#15](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/15)） |
 | <a href="https://github.com/nishadsinghi"><img src="https://github.com/nishadsinghi.png?size=48" width="48" height="48" alt="@nishadsinghi"></a> | **[@nishadsinghi](https://github.com/nishadsinghi)** | 「計画と推論」に、合成した失敗で学習させた検証器がMLLMエージェントの 16 個の候補から行動を選ぶThink Twice, Act Once (VegAS)（[#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)）。第一著者本人による投稿 |
@@ -926,6 +928,7 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 
 ## 🗓️ 更新履歴
 
+- **2026-12-04**: 著者の一人の[@stephmilani](https://github.com/stephmilani)が送ってくれたThe PokeAgent Challengeを「インタラクティブ環境」に追加しました（[#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)）。NeurIPS 2025 のコンペティションでは、対戦の上位参加作はすべてRLか探索を使い、最初のジムまでのスピードランの最速記録は 40 分で、トップの人間スピードランナーの 18 分には届きませんでした。589 本から 590 本になりました。
 - **2026-12-01**: 第一著者の[@ruoyuxie](https://github.com/ruoyuxie)が送ってくれたOver-Searching in Search-Augmented Large Language Modelsを「評価とベンチマーク」に追加しました（[#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)）。九つのモデルの平均で、Wikipediaの検索ツールを使うと正答率は 55.5% から 68.8% に上がりますが、答えられない質問で回答を控える割合は 54.7% から 47.7% に下がります。588 本から 589 本になりました。
 - **2026-11-28**: 第一著者の[@sunyuhan19981208](https://github.com/sunyuhan19981208)が送ってくれたMultiAgent-OPDを「マルチエージェントシステム」に追加しました（[#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)）。七つのQAデータセットで、Searcherを凍結した教師から学習させると完全一致は 38.68% になり、最終回答の報酬で学習させると検索をしなくなって 17.78% にとどまります。587 本から 588 本になりました。
 - **2026-11-14**: 第一著者の[@nishadsinghi](https://github.com/nishadsinghi)が送ってくれたThink Twice, Act Once (VegAS)を「計画と推論」に追加しました（[#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)）。LangRでは、微調整した検証器で 16 個の候補から行動を選ぶと成功率が 65% から 71% に上がり、同じモデルをzero-shotの検証器にすると 64% です。586 本から 587 本になりました。

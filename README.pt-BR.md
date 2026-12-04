@@ -103,7 +103,7 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
   - [🔧 Uso de ferramentas (51)](#tools)
   - [🤝 Sistemas multiagente (60)](#multi-agent)
 - **🌍 Parte II: Agentes em ambientes e aplicações**
-  - [🌐 Ambientes interativos (60)](#environments)
+  - [🌐 Ambientes interativos (61)](#environments)
   - [🚀 Aplicações (60)](#applications)
 - **⚖️ Parte III: Questões transversais**
   - [📊 Avaliação e benchmarks (63)](#evaluation)
@@ -532,11 +532,11 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
 ## 🌍 Parte II: Agentes em ambientes e aplicações
 
 <a id="environments"></a>
-### 🌐 Ambientes interativos (60)
+### 🌐 Ambientes interativos (61)
 *No survey: §8 (Agentes em ambientes interativos).*
 
 <details>
-<summary><b>Mostrar 60 artigos</b></summary>
+<summary><b>Mostrar 61 artigos</b></summary>
 
 - **[Do As I Can, Not As I Say: Grounding Language in Robotic Affordances](https://arxiv.org/abs/2204.01691)** (Ahn et al., CoRL 2022) - *Demonstração fundamental de um LLM usado como planner, com grounding nas affordances do mundo real, para agentes robóticos embodied.* [[code](https://github.com/google-research/google-research/tree/master/saycan)]
 - **[Inner Monologue: Embodied Reasoning through Planning with Language Models](https://arxiv.org/abs/2207.05608)** (Huang et al., CoRL 2022) - *Estabeleceu o padrão de planejamento em malha fechada, com grounding no feedback, que está por trás das arquiteturas posteriores de agentes embodied e de GUI.*
@@ -599,6 +599,7 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
 - **[AutoEnvScaling: Automating the Data Flywheel with Terminal Agents](https://arxiv.org/abs/2610.14163)** (Yu et al., arXiv 2026) - *Trata a construção de ambientes de RL como uma tarefa de terminal para um agente: um proponente lê os rollouts do resolvedor, depois constrói e testa tarefas completas num sandbox e as calibra contra o resolvedor, de modo que os novos ambientes visem o que o resolvedor ainda erra; o Qwen3.5-35B-A3B treinado com ambientes de um proponente GPT-5.6-sol chega a 38,9 no Terminal-Bench 2.1, contra 34,6 da baseline Tmax equivalente, e com o Qwen3.6-35B-A3B como proponente e resolvedor a pontuação sobe de 41,1 para 53,3, mas no Terminal-Bench 4.0 só vai de 1,6 para 3,2, e, sem os rollouts do resolvedor no espaço de trabalho do proponente, o resolvedor treinado perde 3,6 e 6,7 pontos com os dois proponentes de ponta.* [[code](https://github.com/MSR-Orchard/AutoEnvScaling)]
 - **[SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire](https://arxiv.org/abs/2610.12596)** (Lowe and Keemink, arXiv 2026) - *Põe 20 LLMs para jogar partidas completas do jogo de construção de baralho Slay the Spire na dificuldade máxima, por chamadas de ferramenta, em dez sementes held-out e numa versão com outra aparência que esconde os nomes do jogo, e os compara com 206.082 partidas da telemetria do jogo e com quatro streamers experientes: o Claude Fable 5.1 vence 1,60 atos por partida, contra 0,73 da partida humana média e de 2,5 a 3,1 dos streamers, com a diferença surgindo depois do primeiro ato, e nenhum método de levar memória de uma partida a outra melhora o jogo, já que 17% das memórias guardadas são falsas; dez sementes são poucas para ordenar modelos próximos.*
 - **[Same Tasks, Different Apps: Why Mobile GUI Agents Fail to Generalize?](https://arxiv.org/abs/2609.34139)** (Tran et al., EMNLP Findings 2026) - *Mantém fixo o objetivo do usuário e troca o app Android que o atende, em 520 pares de tarefa e app sobre 52 apps: 11 agentes que recebem só a instrução têm sucesso em 38,7% das tarefas nos apps originais do AndroidWorld e em 27,3% nos novos, o Gemini-3.1-Pro cai de 81,1 para 52,1 nos templates herdados, e submetas independentes do app aumentam o sucesso de 37,8% para 40,9% em cinco categorias, ao mesmo tempo que ampliam ali a diferença de 14,9 para 18,8 pontos, e o reduzem de 18,3% para 14,8% nas outras cinco.*
+- **[The PokeAgent Challenge: Competitive and Long-Context Learning at Scale](https://arxiv.org/abs/2603.15563)** (Karten et al., NeurIPS Competition Track 2025) - *Combina batalhas competitivas num servidor próprio do Pokémon Showdown, avaliadas contra baselines heurísticas, de RL e de LLM e publicadas com 4 milhões de batalhas reconstruídas a partir de replays humanos do ponto de vista de cada jogador, 18 milhões de batalhas sintéticas e mais de 200 mil times, com um speedrun em tempo real de Pokémon Emerald até o primeiro líder de ginásio, pontuado por 15 marcos e pelo tempo wall-clock. Na competição do NeurIPS 2025, todas as melhores entradas de batalha usaram RL ou busca, e 13 das 16 vagas do torneio ficaram com equipes que partiram das baselines públicas de RL dos organizadores; 6 de 22 equipes de speedrun terminaram o percurso, a vencedora, que faz a distillation de políticas em script escritas por um LLM para redes neurais e as refina com RL, em 40 minutos, contra 1 hora e 29 minutos do melhor harness só com LLM e 18 minutos do melhor speedrunner humano. No harness dos próprios organizadores, o Gemini 3 Flash leva em média cerca de 2 horas e 24 minutos, contra 1 hora e 22 minutos de um jogador humano médio, modelos de fronteira sem harness quase não avançam, e Claude Code, Codex CLI e Gemini CLI com as mesmas ferramentas do jogo perdem a noção de onde estão no jogo; nos 16 modelos que também estão na matriz BenchPress, nenhum benchmark padrão tem correlação de Spearman ρ acima de 0,77 com a habilidade em batalha. Os organizadores escreveram as principais baselines, o speedrun cobre só o começo do jogo, o artigo não diz quantas execuções houve por modelo nem quantos jogadores humanos estão por trás dessas médias, e as entradas de LLM na competição jogaram com limite de tempo por turno, que as levava a jogadas de reserva ou a derrotas por tempo.*
 </details>
 
 <sub><a href="#contents">↑ Voltar ao sumário</a></sub>
@@ -881,10 +882,11 @@ A maioria dos idiomas para os quais esta lista foi traduzida não é minha líng
 Esta lista é mantida pela comunidade. Um agradecimento a todos que sugeriram, conferiram ou anotaram um artigo:
 
 <details>
-<summary><b>Mostrar 29 colaboradores</b></summary>
+<summary><b>Mostrar 30 colaboradores</b></summary>
 
 | | Colaborador | Contribuição |
 |---|---|---|
+| <a href="https://github.com/stephmilani"><img src="https://github.com/stephmilani.png?size=48" width="48" height="48" alt="@stephmilani"></a> | **[@stephmilani](https://github.com/stephmilani)** | The PokeAgent Challenge, um benchmark de Pokémon com uma trilha de batalhas competitivas e uma trilha de speedrun em tempo real, enviado por um dos autores, em Ambientes interativos ([#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)) |
 | <a href="https://github.com/ruoyuxie"><img src="https://github.com/ruoyuxie.png?size=48" width="48" height="48" alt="@ruoyuxie"></a> | **[@ruoyuxie](https://github.com/ruoyuxie)** | Over-Searching in Search-Augmented Large Language Models, que mede quanto a busca reduz a abstenção em perguntas sem resposta e quanto custa cada resposta correta, enviado pelo primeiro autor, em Avaliação e benchmarks ([#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)) |
 | <a href="https://github.com/sunyuhan19981208"><img src="https://github.com/sunyuhan19981208.png?size=48" width="48" height="48" alt="@sunyuhan19981208"></a> | **[@sunyuhan19981208](https://github.com/sunyuhan19981208)** | MultiAgent-OPD, que treina os Searchers de uma equipe Leader-Searcher-Answerer com um professor congelado e os outros dois papéis com a resposta final, enviado pelo primeiro autor, em Sistemas multiagente ([#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)); o relatório do TaoLive sobre como treinar um modelo compacto para que continue funcionando quando o harness muda, enviado por um dos autores, em Aplicações ([#15](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/15)) |
 | <a href="https://github.com/nishadsinghi"><img src="https://github.com/nishadsinghi.png?size=48" width="48" height="48" alt="@nishadsinghi"></a> | **[@nishadsinghi](https://github.com/nishadsinghi)** | Think Twice, Act Once (VegAS), que escolhe cada ação de um agente MLLM entre 16 amostras com um verificador treinado em falhas sintetizadas, enviado pelo primeiro autor, em Planejamento e raciocínio ([#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)) |
@@ -926,6 +928,7 @@ Distribuído sob a [licença MIT](LICENSE).
 
 ## 🗓️ Atualizações
 
+- **2026-12-04**: The PokeAgent Challenge entrou em Ambientes interativos, enviado por um de seus autores ([@stephmilani](https://github.com/stephmilani), [#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)). Na competição do NeurIPS 2025, todas as melhores entradas de batalha usaram RL ou busca, e o speedrun mais rápido até o primeiro ginásio levou 40 minutos, contra 18 minutos do melhor speedrunner humano. De 589 para 590.
 - **2026-12-01**: Over-Searching in Search-Augmented Large Language Models entrou em Avaliação e benchmarks, enviado pelo primeiro autor ([@ruoyuxie](https://github.com/ruoyuxie), [#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)). Na média de nove modelos, uma ferramenta de busca na Wikipedia eleva a acurácia de 55,5% para 68,8% e reduz a abstenção em perguntas sem resposta de 54,7% para 47,7%. De 588 para 589.
 - **2026-11-28**: MultiAgent-OPD entrou em Sistemas multiagente, enviado pelo primeiro autor ([@sunyuhan19981208](https://github.com/sunyuhan19981208), [#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)). Em sete conjuntos de QA, treinar os Searchers com um professor congelado dá 38,68% de correspondência exata, enquanto treiná-los com a recompensa da resposta final faz com que parem de buscar e dá 17,78%. De 587 para 588.
 - **2026-11-14**: Think Twice, Act Once (VegAS) entrou em Planejamento e raciocínio, enviado pelo primeiro autor ([@nishadsinghi](https://github.com/nishadsinghi), [#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)). No LangR, escolher cada ação entre 16 amostras com um verificador ajustado eleva o sucesso de 65% para 71%, enquanto o mesmo modelo como verificador zero-shot faz 64%. De 586 para 587.

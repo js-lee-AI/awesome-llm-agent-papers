@@ -103,7 +103,7 @@
   - [🔧 工具使用 (51)](#tools)
   - [🤝 多智能体系统 (60)](#multi-agent)
 - **🌍 第二部分：环境与应用中的智能体**
-  - [🌐 交互环境 (60)](#environments)
+  - [🌐 交互环境 (61)](#environments)
   - [🚀 应用领域 (60)](#applications)
 - **⚖️ 第三部分：贯穿全局的问题**
   - [📊 评估与基准 (63)](#evaluation)
@@ -532,11 +532,11 @@
 ## 🌍 第二部分：环境与应用中的智能体
 
 <a id="environments"></a>
-### 🌐 交互环境 (60)
+### 🌐 交互环境 (61)
 *对应综述 §8（交互环境中的智能体）。*
 
 <details>
-<summary><b>展开 60 篇论文</b></summary>
+<summary><b>展开 61 篇论文</b></summary>
 
 - **[Do As I Can, Not As I Say: Grounding Language in Robotic Affordances](https://arxiv.org/abs/2204.01691)** (Ahn et al., CoRL 2022) - *奠基性的示范：让 LLM 充当 planner，并借助真实世界的 affordance 做 grounding，用于 embodied 机器人智能体。* [[code](https://github.com/google-research/google-research/tree/master/saycan)]
 - **[Inner Monologue: Embodied Reasoning through Planning with Language Models](https://arxiv.org/abs/2207.05608)** (Huang et al., CoRL 2022) - *确立了以反馈为依据的闭环规划模式，后来的 embodied 智能体和 GUI 智能体架构都建立在这一模式之上。*
@@ -599,6 +599,7 @@
 - **[AutoEnvScaling: Automating the Data Flywheel with Terminal Agents](https://arxiv.org/abs/2610.14163)** (Yu et al., arXiv 2026) - *把构建 RL 环境当作智能体在终端里完成的任务：提议者读取求解模型的 rollout，然后在 sandbox 中构建并测试完整的任务，再按求解模型的水平调整难度，使新环境瞄准求解模型仍会失败的地方。用 GPT-5.6-sol 作提议者生成的环境训练出的 Qwen3.5-35B-A3B 在 Terminal-Bench 2.1 上达到 38.9，条件匹配的 Tmax baseline 为 34.6；由 Qwen3.6-35B-A3B 同时担任提议者和求解模型时，分数从 41.1 升到 53.3，但在 Terminal-Bench 4.0 上只从 1.6 变到 3.2；如果提议者的工作区里没有求解模型的 rollout，在两个前沿提议者下训练出的求解模型分别少 3.6 和 6.7 个点。* [[code](https://github.com/MSR-Orchard/AutoEnvScaling)]
 - **[SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire](https://arxiv.org/abs/2610.12596)** (Lowe and Keemink, arXiv 2026) - *让 20 个 LLM 通过工具调用，在最高难度下完整地玩卡牌构筑游戏 Slay the Spire，使用十个 held-out 种子，并在一个隐藏游戏内名称的换皮版本下测试，再与游戏遥测数据中的 206,082 局和四位专业主播比较：Claude Fable 5.1 平均每局通过 1.60 幕，人类平均为 0.73 幕，主播为 2.5 到 3.1 幕，差距在第一幕之后拉开；在各局之间传递记忆的方法都没有改善表现，因为存下的记忆有 17% 是错误的。十个种子不足以给相近的模型排序。*
 - **[Same Tasks, Different Apps: Why Mobile GUI Agents Fail to Generalize?](https://arxiv.org/abs/2609.34139)** (Tran et al., EMNLP Findings 2026) - *保持用户目标不变，只更换实现该目标的 Android 应用，在 52 个应用上构造 520 个任务与应用的组合：11 个只接收指令的智能体在原有 AndroidWorld 应用中完成 38.7% 的任务，在新应用中只有 27.3%；Gemini-3.1-Pro 在沿用原模板的任务上从 81.1 降到 52.1；与应用无关的子目标在五个类别中把成功率从 37.8% 提高到 40.9%，却把那里的差距从 14.9 个点拉大到 18.8 个点，在另外五个类别中则把成功率从 18.3% 拉低到 14.8%。*
+- **[The PokeAgent Challenge: Competitive and Long-Context Learning at Scale](https://arxiv.org/abs/2603.15563)** (Karten et al., NeurIPS Competition Track 2025) - *把在专用 Pokémon Showdown 服务器上进行的竞技对战，与打到第一位道馆馆主为止的 Pokémon Emerald 实时速通结合在一起。对战通过与启发式、RL 和 LLM baseline 交手来评定水平，并公开了从每位玩家视角重建自人类回放的 400 万场对战、1,800 万场合成对战和 20 万以上的队伍；速通按 15 个里程碑和 wall-clock 时间评分。在 NeurIPS 2025 比赛中，对战的前列参赛作品全部使用 RL 或搜索，锦标赛的 16 个席位中有 13 个由基于主办方公开 RL baseline 的队伍获得；速通赛 22 支队伍中有 6 支跑完全程，冠军先让 LLM 编写脚本策略，再通过 distillation 转成神经网络并用 RL 改进，用时 40 分钟，最快的纯 LLM harness 用时 1 小时 29 分钟，最快的人类速通玩家用时 18 分钟。在主办方自己的 harness 中，Gemini 3 Flash 平均约需 2 小时 24 分钟，比普通人类玩家平均的 1 小时 22 分钟更慢；没有 harness 的前沿模型几乎没有进展，拿到同样游戏工具的 Claude Code、Codex CLI 和 Gemini CLI 会弄不清自己在游戏中进行到了哪里。在同样收录于 BenchPress 矩阵的 16 个模型上，没有哪个现有基准与对战水平的 Spearman ρ 超过 0.77。主要 baseline 由主办方编写，速通只覆盖游戏开头，论文没有说明每个模型运行了几次、这些平均值来自多少名人类玩家，比赛中的 LLM 参赛作品受回合计时限制，会改用后备招式或超时落败。*
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -881,10 +882,11 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 这份清单由社区共同维护。感谢每一位推荐、核实或注释过论文的朋友：
 
 <details>
-<summary><b>展开 29 位贡献者</b></summary>
+<summary><b>展开 30 位贡献者</b></summary>
 
 | | 贡献者 | 贡献内容 |
 |---|---|---|
+| <a href="https://github.com/stephmilani"><img src="https://github.com/stephmilani.png?size=48" width="48" height="48" alt="@stephmilani"></a> | **[@stephmilani](https://github.com/stephmilani)** | The PokeAgent Challenge：由竞技对战赛道和实时速通赛道组成的 Pokémon 基准，收入交互环境（[#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)）。由作者之一提交 |
 | <a href="https://github.com/ruoyuxie"><img src="https://github.com/ruoyuxie.png?size=48" width="48" height="48" alt="@ruoyuxie"></a> | **[@ruoyuxie](https://github.com/ruoyuxie)** | Over-Searching in Search-Augmented Large Language Models：衡量检索让模型在无法回答的问题上少拒答多少，以及每个正确回答要花多少成本，收入评估与基准（[#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)）。由第一作者本人提交 |
 | <a href="https://github.com/sunyuhan19981208"><img src="https://github.com/sunyuhan19981208.png?size=48" width="48" height="48" alt="@sunyuhan19981208"></a> | **[@sunyuhan19981208](https://github.com/sunyuhan19981208)** | MultiAgent-OPD：Leader-Searcher-Answerer 团队中的 Searcher 向冻结的教师学习，另外两个角色根据最终答案学习，由第一作者本人提交，收入多智能体系统（[#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)）；TaoLive 技术报告：训练小模型，让它在 harness 不断变化时仍能正常工作，由作者之一提交，收入应用领域（[#15](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/15)） |
 | <a href="https://github.com/nishadsinghi"><img src="https://github.com/nishadsinghi.png?size=48" width="48" height="48" alt="@nishadsinghi"></a> | **[@nishadsinghi](https://github.com/nishadsinghi)** | Think Twice, Act Once (VegAS)：用在合成失败上训练的验证器，从 MLLM 智能体的 16 个样本中挑选每一步动作，收入规划与推理（[#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)）。由第一作者本人提交 |
@@ -926,6 +928,7 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 
 ## 🗓️ 更新记录
 
+- **2026-12-04**: 新增 The PokeAgent Challenge，由作者之一 [@stephmilani](https://github.com/stephmilani) 提交，收入交互环境（[#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)）。在其 NeurIPS 2025 比赛中，对战的前列参赛作品全部使用 RL 或搜索，打到第一个道馆的最快速通用时 40 分钟，最快的人类速通玩家为 18 分钟。从 589 篇增至 590 篇。
 - **2026-12-01**: 新增 Over-Searching in Search-Augmented Large Language Models，由第一作者 [@ruoyuxie](https://github.com/ruoyuxie) 提交，收入评估与基准（[#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)）。九个模型平均来看，使用 Wikipedia 检索工具后答对率从 55.5% 升到 68.8%，在无法回答的问题上拒答的比例却从 54.7% 降到 47.7%。从 588 篇增至 589 篇。
 - **2026-11-28**: 新增 MultiAgent-OPD，由第一作者 [@sunyuhan19981208](https://github.com/sunyuhan19981208) 提交，收入多智能体系统（[#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)）。在七个问答数据集上，让 Searcher 向冻结的教师学习，精确匹配率为 38.68%，改用最终答案奖励训练则会停止搜索，只有 17.78%。从 587 篇增至 588 篇。
 - **2026-11-14**: 新增 Think Twice, Act Once (VegAS)，由第一作者 [@nishadsinghi](https://github.com/nishadsinghi) 提交，收入规划与推理（[#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)）。在 LangR 上，用微调过的验证器从 16 个样本中挑选每一步动作，成功率从 65% 升到 71%，把同一模型当作 zero-shot 验证器则是 64%。从 586 篇增至 587 篇。
