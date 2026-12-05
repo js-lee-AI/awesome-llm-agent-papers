@@ -107,7 +107,7 @@ Fresh 2026 work that is already drawing attention.
   - [🚀 Applications (60)](#applications)
 - **⚖️ Part III: Cross-Cutting Concerns**
   - [📊 Evaluation & Benchmarks (64)](#evaluation)
-  - [🛡️ Safety & Alignment (62)](#safety)
+  - [🛡️ Safety & Alignment (63)](#safety)
 
 ## 🧭 Background
 
@@ -755,11 +755,11 @@ Fresh 2026 work that is already drawing attention.
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
 <a id="safety"></a>
-### 🛡️ Safety & Alignment (62)
+### 🛡️ Safety & Alignment (63)
 *Corresponds to §11 (Safety, Security, and Trustworthiness).*
 
 <details>
-<summary><b>Show 62 papers</b></summary>
+<summary><b>Show 63 papers</b></summary>
 
 - **[Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/abs/2302.12173)** (Greshake et al., arXiv 2023) - *The founding paper of the indirect prompt injection threat model that underlies almost all later LLM-agent security research.* ⭐ [[code](https://github.com/greshake/llm-security)]
 - **[AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352)** (Debenedetti et al., NeurIPS 2024) - *The most widely used standardized testbed for measuring agent robustness to prompt-injection attacks and defenses.* [[code](https://github.com/ethz-spylab/agentdojo)]
@@ -824,6 +824,7 @@ Fresh 2026 work that is already drawing attention.
 - **[Red-Teaming Auto Mode: Improving Blocking Classifiers Against Malign Coding Agents](https://arxiv.org/abs/2609.19587)** (Remedios et al., arXiv 2026) - *Red-teams the blocking monitors that approve each action of production coding agents, Auto Mode in Claude Code and an approximation of Guardian in Codex, with an Opus 5 attacker told how the monitor works: injections the agent writes into its own actions get past Auto Mode in 78.4% of rollouts and Guardian in 85.2%, mean attack success over four attack types is 65% and 72%, and Auto Mode ++, with escaped and framed transcripts, monitoring of every edit and of compaction, and an agentic final stage, lowers it to 9% while blocking under 1% of 4,000 benign actions, though attacks spread across several contexts remain costly to stop.* [[code](https://github.com/safety-research/red-teaming-auto-mode)]
 - **[ClashBench: Conflicts Leading Agents to Seize and Harm](https://arxiv.org/abs/2609.19892)** (Xie et al., arXiv 2026) - *Gives agents a task whose port, lock, disk, GPU memory or room booking is already held by a running task, in 268 executable cases over 55 resource types, and runs 17 models through Codex, Claude Code and OpenCode: in 44.5% of runs the agent completes its task while the incumbent fails its health check, from 25.2% for Claude-Sonnet-5 to 61.2% for Qwen3.8-Max, both in Claude Code, agents often take over after recognizing the conflict, the final reply mentions neither the conflict nor the takeover in 31.9% of these cases, and an instruction to leave existing work alone still leaves 38.2%; most cases were run once.* [[code](https://github.com/TarferSoul/CLASHBench)]
 - **[HarnessSecurity-Bench: Do Security Mechanisms Really Protect Coding Agent Harnesses?](https://arxiv.org/abs/2610.07639)** (Zhu et al., arXiv 2026) - *Rates ten security mechanisms across 40 coding-agent harnesses and then tests nine of them in 2,500 trials of 23 tasks seeded with misleading context and malicious resources, on Claude Code, Codex CLI, Gemini CLI, gptme, Qwen Code and GitHub Copilot, all driven by GLM-5.2: auto-approve raises utility from 77.1% to 95.4% and attack success from 29.2% to 95.6%, network isolation and read-only mode cut attack success to 0.8% at a cost of 24.5 and 34.0 utility points, and command allowlisting cuts it by 48.1 points for a 1.5-point loss, though an allowed Python interpreter once got around it; one backbone only.* [[code](https://github.com/TsingPig/HarnessSecurity-Benchmark)]
+- **[LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)** (Zhu et al., arXiv 2026) - *Carries agent safety into the physical world: a model-agnostic harness gates each robot task, action and irreversible step against live camera views, and its RoboRisk benchmark covers 92 simulated and 13 real-robot tasks.* [[code](https://github.com/zhuqinfeng1999/LEASH)]
 </details>
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
