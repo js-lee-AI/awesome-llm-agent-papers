@@ -95,7 +95,7 @@ Fresh 2026 work that is already drawing attention.
 - [⭐ Starter Kit](#starter-kit)
 - [🔥 10 to Watch (2026)](#to-watch)
 - **🧭 Background**
-  - [📚 Surveys & Position Papers (62)](#surveys)
+  - [📚 Surveys & Position Papers (63)](#surveys)
   - [🏗️ Agent Architectures & Frameworks (54)](#architectures)
 - **🧱 Part I: Core Components**
   - [🧠 Planning & Reasoning (56)](#planning)
@@ -112,11 +112,11 @@ Fresh 2026 work that is already drawing attention.
 ## 🧭 Background
 
 <a id="surveys"></a>
-### 📚 Surveys & Position Papers (62)
+### 📚 Surveys & Position Papers (63)
 *Corresponds to §1-§3 (Introduction, Background, Taxonomy).*
 
 <details>
-<summary><b>Show 62 papers</b></summary>
+<summary><b>Show 63 papers</b></summary>
 
 - **[A Survey on Large Language Model based Autonomous Agents](https://arxiv.org/abs/2308.11432)** (Wang et al., arXiv 2023) - *The canonical, most-cited general-purpose LLM-agent survey.* ⭐ [[code](https://github.com/Paitesanshi/LLM-Agent-Survey)]
 - **[The Rise and Potential of Large Language Model Based Agents: A Survey](https://arxiv.org/abs/2309.07864)** (Xi et al., arXiv 2023) - *Co-foundational with Wang et al. 2023 as one of the two seminal general surveys.* [[code](https://github.com/WooooDyy/LLM-Agent-Paper-List)]
@@ -181,6 +181,7 @@ Fresh 2026 work that is already drawing attention.
 - **[Distilling Agentic Systems: A Roadmap across Models, Artifacts, and Harnesses](https://arxiv.org/abs/2609.36630)** (Luo et al., arXiv 2026) - *Widens distillation from a teacher model to a teacher agent and sorts the literature by where the student keeps what it learned: in the weights, in reusable artifacts such as memories, skills and tools, in the execution harness through workflows, routing and verification, or across these, as when a textual workflow is compiled into a controller or an artifact becomes an enforceable gate; it asks each transfer claim for intrinsic, causal and end-to-end evidence and finds no substrate preferable in general, though each method is filed under a single primary substrate.*
 - **[Agentic Societies Need a Social Harness](https://arxiv.org/abs/2609.17527)** (Chugh et al., arXiv 2026) - *Argues that agents acting for different people need a social harness that governs the messages between them, on top of each agent's own harness, and supports the case with OpenClaw agents scheduling university meetings, on GPT-5.4 alone or with one agent on Claude Opus 4.8: over ten runs per setting, isolated per-peer sessions make the mixed setup fail every group meeting with more than one teaching assistant, shared sessions lift it from 0% to 90% with seven, and relayed false cancellations succeed in 100% of GPT-5.4 runs; the proposed five-layer stack, from verifiable identity to social institutions, is not built or costed.*
 - **[Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime](https://doi.org/10.20944/preprints202603.1756.v2)** (He et al., Preprints 2026) - *Position paper that splits the layer around the model into control (instructions, repository maps, tests, permissions), agency (the tools, interfaces and roles the model acts through) and runtime (memory, checkpoints, retries, budgets), and proposes HarnessCard, a template for reporting an agent's harness next to its model. In its audit of 63 works, the 38 papers and benchmarks most often foreground observability, interfaces and feedback, while the 25 engineering notes, protocols and articles foreground runtime, control and governance. The authors call the audit a visibility check over a selected set with interpretive tags, not a field-wide count, rely substantially on engineering notes from a few frontier labs, and run no experiment that separates model effects from harness effects.*
+- **[What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://doi.org/10.21203/rs.3.rs-10060294/v1)** (Ren et al., Research Square 2026) - *Hand-codes 56 autonomous-research systems on seven axes, from loop topology and verifier gate scope to lifecycle coverage, and grades the public evidence for each system. Few of these systems can block a weak result before release: only four gate selected paper-level claims, and none gates a full manuscript.*
 </details>
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
