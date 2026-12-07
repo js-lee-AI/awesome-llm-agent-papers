@@ -95,7 +95,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - [⭐ スターターキット](#starter-kit)
 - [🔥 注目の10本 (2026)](#to-watch)
 - **🧭 背景**
-  - [📚 サーベイとポジションペーパー (62)](#surveys)
+  - [📚 サーベイとポジションペーパー (63)](#surveys)
   - [🏗️ エージェントのアーキテクチャとフレームワーク (54)](#architectures)
 - **🧱 第1部：中核となる構成要素**
   - [🧠 計画と推論 (56)](#planning)
@@ -112,11 +112,11 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 ## 🧭 背景
 
 <a id="surveys"></a>
-### 📚 サーベイとポジションペーパー (62)
+### 📚 サーベイとポジションペーパー (63)
 *サーベイの§1-§3（序論、背景、分類体系）に対応します。*
 
 <details>
-<summary><b>62本の論文を表示</b></summary>
+<summary><b>63本の論文を表示</b></summary>
 
 - **[A Survey on Large Language Model based Autonomous Agents](https://arxiv.org/abs/2308.11432)** (Wang et al., arXiv 2023) - *LLMエージェントの総合サーベイの定番で、引用数も最も多い。* ⭐ [[code](https://github.com/Paitesanshi/LLM-Agent-Survey)]
 - **[The Rise and Potential of Large Language Model Based Agents: A Survey](https://arxiv.org/abs/2309.07864)** (Xi et al., arXiv 2023) - *Wang et al. 2023と並んで分野の土台を築いた、二大総合サーベイの一つ。* [[code](https://github.com/WooooDyy/LLM-Agent-Paper-List)]
@@ -181,6 +181,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[Distilling Agentic Systems: A Roadmap across Models, Artifacts, and Harnesses](https://arxiv.org/abs/2609.36630)** (Luo et al., arXiv 2026) - *distillationの範囲を教師モデルから教師エージェントへ広げ、学生が学んだことをどこに保持するかで文献を整理する。重み、メモリやskillやツールのような再利用できる成果物、workflowやルーティングや検証を通じた実行harness、そしてそれらをまたぐ場合であり、最後の場合には、テキストのworkflowを制御器にコンパイルする、成果物を強制されるルールに変える、といった経路が含まれる。転移したという主張それぞれに内在的、因果的、end-to-endの三種類の証拠を求め、どの保持先も一般に優れているわけではないと結論づける。ただし各手法は、主な保持先一つだけに分類されている。*
 - **[Agentic Societies Need a Social Harness](https://arxiv.org/abs/2609.17527)** (Chugh et al., arXiv 2026) - *異なる人の代理として動くエージェントには、各自のharnessの上に、エージェント同士のメッセージを扱う社会的なharnessが必要だと主張する。根拠として、大学の会議日程を調整するOpenClawエージェントを使い、全員がGPT-5.4の構成と、一体だけClaude Opus 4.8の構成を比べる。設定ごとに十回実行すると、相手ごとにセッションを分けた場合、混合構成はTAが二人以上いるグループ会議をすべて失敗し、セッションを共有するとTAが七人のときの成功率が 0% から 90% に上がった。エージェントがそのまま伝えた虚偽のキャンセルの主張は、GPT-5.4の実行の 100% で通った。検証可能な身元から社会制度まで五層の構造を提案しているが、実装もコストの測定もしていない。*
 - **[Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime](https://doi.org/10.20944/preprints202603.1756.v2)** (He et al., Preprints 2026) - *モデルを取り巻く層をcontrol（指示文、リポジトリマップ、テスト、権限）、agency（モデルが行動するときに通るツール、インターフェース、役割）、runtime（メモリ、チェックポイント、リトライ、予算）に分け、エージェントのharnessをモデルと並べて報告するためのテンプレートHarnessCardを提案するポジションペーパーである。63 本の文献を調べたところ、論文とベンチマーク 38 本は可観測性、インターフェース、フィードバックを最も多く前面に出し、エンジニアリングノート、プロトコル、記事 25 本はruntime、control、ガバナンスを前面に出していた。著者らは、この調査は選んだ資料に解釈を含むタグを付けてどの部分が見えているかを確かめたもので、分野全体を数えたものではないと述べており、少数のフロンティア企業のエンジニアリングノートに大きく依拠し、モデルの効果とharnessの効果を切り分ける実験は行っていない。*
+- **[What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://doi.org/10.21203/rs.3.rs-10060294/v1)** (Ren et al., Research Square 2026) - *自律的な研究システム 56 個を、ループの構造、検証器のゲートの範囲、orchestrationの方式、研究ライフサイクルの範囲など七つの軸で人手で分類し、各システムを支える公開の根拠に等級を付ける。論文レベルの主張の一部をゲートで止められるシステムは四つだけで、原稿全体を止められるものはなく、15 個が分野横断を掲げるが分野横断の検証を示したものはなく、結果を止められる検査（実行、非公開の採点器、形式的な契約など）は一回の実行、一つのパッチ、一つの数値といった狭い対象しか扱わない。分類は 2026 年 6 月までの公開文書に基づき、二人で独立に分類して一致度を測ることはしておらず、残した 368 本は完全なPRISMA検索ではなく中心的な論文から広げていく探索で集めたもので、著者らは隣り合う根拠の等級は区別できないとしている。*
 </details>
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
@@ -888,6 +889,7 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 
 | | コントリビューター | 貢献内容 |
 |---|---|---|
+| <a href="https://github.com/WhymustIhaveaname"><img src="https://github.com/WhymustIhaveaname.png?size=48" width="48" height="48" alt="@WhymustIhaveaname"></a> | **[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)** | 「サーベイとポジションペーパー」に、自律的な研究システム 56 個を七つの軸で分類し、各システムの公開の根拠に等級を付けたサーベイ（What's Missing in Autonomous Research?）。著者の一人による投稿（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）。「応用分野」に、レビュー役が候補を再実行して却下できるアルファ探索システムAgonAlphaと、記号回帰を研究状態の探索として行うAutoSR。共同第一著者の一人による投稿（[#32](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/32)）。「評価とベンチマーク」に、上級研究者がLLMエージェントの研究上の判断を正した記録から作ったベンチマーク、SciΠvot。第一著者本人による投稿（[#29](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/29)）。研究エージェントとorchestrationの論文 3 本：AutoNumerics、OptimAI、PerspectiveGap（[#1](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/1)）。Agonのコードリンクと、途中で切れていた九本の説明文を書き直すきっかけになった報告（[#5](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/5)） |
 | <a href="https://github.com/zhuqinfeng1999"><img src="https://github.com/zhuqinfeng1999.png?size=48" width="48" height="48" alt="@zhuqinfeng1999"></a> | **[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)** | 「安全性とアライメント」に、ロボットのplannerのタスク、行動、物を放す動作を現在のカメラ画像に照らしてゲートで確かめるharnessのLEASHと、RoboRiskベンチマーク（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。第一著者本人による投稿 |
 | <a href="https://github.com/ADu2021"><img src="https://github.com/ADu2021.png?size=48" width="48" height="48" alt="@ADu2021"></a> | **[@ADu2021](https://github.com/ADu2021)** | 「評価とベンチマーク」に、フロンティアエージェントのロボット操作を一つずつ、エージェントがその行動とともに述べた意図に照らして判定するAgentRoboCritic（[#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)）。第一著者本人による投稿 |
 | <a href="https://github.com/stephmilani"><img src="https://github.com/stephmilani.png?size=48" width="48" height="48" alt="@stephmilani"></a> | **[@stephmilani](https://github.com/stephmilani)** | 「インタラクティブ環境」に、競技対戦のトラックとリアルタイムのスピードランのトラックからなるPokémonのベンチマークThe PokeAgent Challenge（[#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)）。著者の一人による投稿 |
@@ -900,7 +902,6 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 | <a href="https://github.com/ybkim95"><img src="https://github.com/ybkim95.png?size=48" width="48" height="48" alt="@ybkim95"></a> | **[@ybkim95](https://github.com/ybkim95)** | 「評価とベンチマーク」に、一人で解けるタスクだけでモデルをチームの仲間として採点するCollaborative Intelligence Benchmark、決定に必要な事実を参加者に分けたチーム意思決定の環境TeamGym、Planner、Executor、Verifierをコンテナの権限で分けたTeamBench（[#34](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/34)）。著者の一人で、TeamBenchの第一著者による投稿 |
 | <a href="https://github.com/passionate11"><img src="https://github.com/passionate11.png?size=48" width="48" height="48" alt="@passionate11"></a> | **[@passionate11](https://github.com/passionate11)** | 「評価とベンチマーク」に、エッジとクラウドの協働を完了度、クラウドの費用、プライバシーの露出で採点するワークスペースタスク 128 件、EC2-Bench。第一著者本人による投稿（[#33](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/33)）。「ツール利用」に、ツールに頼る前にまず試すようモデルを学習させるToolMaster。二人の共同第一著者の一人による投稿（[#28](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/28)） |
 | <a href="https://github.com/ChaoYue0307"><img src="https://github.com/ChaoYue0307.png?size=48" width="48" height="48" alt="@ChaoYue0307"></a> | **[@ChaoYue0307](https://github.com/ChaoYue0307)** | 「サーベイとポジションペーパー」に、harnessをcontrol、agency、runtimeに分け、それを報告するためのHarnessCardを提案するポジションペーパーHarness Engineering for Language Agents（[#27](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/27)）。第一著者本人による投稿 |
-| <a href="https://github.com/WhymustIhaveaname"><img src="https://github.com/WhymustIhaveaname.png?size=48" width="48" height="48" alt="@WhymustIhaveaname"></a> | **[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)** | 「応用分野」に、レビュー役が候補を再実行して却下できるアルファ探索システムAgonAlphaと、記号回帰を研究状態の探索として行うAutoSR。共同第一著者の一人による投稿（[#32](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/32)）。「評価とベンチマーク」に、上級研究者がLLMエージェントの研究上の判断を正した記録から作ったベンチマーク、SciΠvot。第一著者本人による投稿（[#29](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/29)）。研究エージェントとorchestrationの論文 3 本：AutoNumerics、OptimAI、PerspectiveGap（[#1](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/1)）。Agonのコードリンクと、途中で切れていた九本の説明文を書き直すきっかけになった報告（[#5](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/5)） |
 | <a href="https://github.com/dolev31"><img src="https://github.com/dolev31.png?size=48" width="48" height="48" alt="@dolev31"></a> | **[@dolev31](https://github.com/dolev31)** | 「ツール利用」に、エージェントが繰り返すツール絞り込みの呼び出しを、自身の実行記録で学習した小さな分類器に置き換えるTabAgent（[#30](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/30)）。第一著者本人による投稿 |
 | <a href="https://github.com/segevshlomovIBM"><img src="https://github.com/segevshlomovIBM.png?size=48" width="48" height="48" alt="@segevshlomovIBM"></a> | **[@segevshlomovIBM](https://github.com/segevshlomovIBM)** | 「応用分野」に、IBMのCUGAエージェントを採用業務で試験導入した報告From Benchmarks to Business Impact（[#25](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/25)）。第一著者本人による投稿 |
 | <a href="https://github.com/KhanCold"><img src="https://github.com/KhanCold.png?size=48" width="48" height="48" alt="@KhanCold"></a> | **[@KhanCold](https://github.com/KhanCold)** | 「評価とベンチマーク」に、シミュレーション上の 365 日間エージェントにオンラインストアを運営させるベンチマークMerchantBench（[#24](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/24)）。第一著者本人による投稿 |
@@ -932,6 +933,7 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 
 ## 🗓️ 更新履歴
 
+- **2026-12-07**: 著者の一人の[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)が送ってくれたWhat's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verificationを「サーベイとポジションペーパー」に追加しました（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）。このサーベイが分類した自律的な研究システム 56 個のうち、論文レベルの主張の一部を公開前に止められるものは四つで、原稿全体を止められるものはありません。592 本から 593 本になりました。
 - **2026-12-07**: 第一著者の[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)が送ってくれたLEASH: Stay Safe in Agentic Roboticsを「安全性とアライメント」に追加しました（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。実ロボットの 13 タスクで、実行の 15% から 38% で危害を起こしていたplanner四つが、LEASHの共有の安全ポリシーとゲートを使うと一度も危害を起こしませんでした。591 本から 592 本になりました。
 - **2026-12-04**: 第一著者の[@ADu2021](https://github.com/ADu2021)が送ってくれたAgentRoboCriticを「評価とベンチマーク」に追加しました（[#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)）。12 の操作ベンチマークで、GPT-6 Astraが失敗した行動の 54% は把持の失敗で、失敗の 57.7% は同じエピソードの後の行動で立て直されました。590 本から 591 本になりました。
 - **2026-12-04**: 著者の一人の[@stephmilani](https://github.com/stephmilani)が送ってくれたThe PokeAgent Challengeを「インタラクティブ環境」に追加しました（[#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)）。NeurIPS 2025 のコンペティションでは、対戦の上位参加作はすべてRLか探索を使い、最初のジムまでのスピードランの最速記録は 40 分で、トップの人間スピードランナーの 18 分には届きませんでした。589 本から 590 本になりました。
