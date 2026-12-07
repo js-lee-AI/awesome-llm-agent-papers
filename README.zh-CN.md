@@ -107,7 +107,7 @@
   - [🚀 应用领域 (60)](#applications)
 - **⚖️ 第三部分：贯穿全局的问题**
   - [📊 评估与基准 (64)](#evaluation)
-  - [🛡️ 安全与对齐 (62)](#safety)
+  - [🛡️ 安全与对齐 (63)](#safety)
 
 ## 🧭 背景
 
@@ -755,11 +755,11 @@
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="safety"></a>
-### 🛡️ 安全与对齐 (62)
+### 🛡️ 安全与对齐 (63)
 *对应综述 §11（安全、安全防护与可信性）。*
 
 <details>
-<summary><b>展开 62 篇论文</b></summary>
+<summary><b>展开 63 篇论文</b></summary>
 
 - **[Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/abs/2302.12173)** (Greshake et al., arXiv 2023) - *提出 indirect prompt injection 威胁模型的奠基论文，后来几乎所有 LLM 智能体安全研究都以它为基础。* ⭐ [[code](https://github.com/greshake/llm-security)]
 - **[AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352)** (Debenedetti et al., NeurIPS 2024) - *使用最广的标准化测试平台，用来衡量智能体抵御 prompt injection 攻击的鲁棒性以及防御的效果。* [[code](https://github.com/ethz-spylab/agentdojo)]
@@ -824,6 +824,7 @@
 - **[Red-Teaming Auto Mode: Improving Blocking Classifiers Against Malign Coding Agents](https://arxiv.org/abs/2609.19587)** (Remedios et al., arXiv 2026) - *对审批生产环境编码智能体每个动作的阻断式监控器做红队测试，对象是 Claude Code 的 Auto Mode 和对 Codex 中 Guardian 的近似实现，攻击者是知道监控器工作方式的 Opus 5：智能体写进自己动作里的 prompt injection 在 78.4% 的 rollout 中通过了 Auto Mode，在 85.2% 中通过了 Guardian，四类攻击的平均成功率分别为 65% 和 72%；Auto Mode ++ 对记录做转义和边界标记，监控每一次编辑和上下文压缩，并在最后加入一个调用工具做调查的智能体阶段，把成功率降到 9%，同时在 4,000 个正常动作中只拦下不到 1%。不过分散在多个上下文中的攻击，拦截成本仍然很高。* [[code](https://github.com/safety-research/red-teaming-auto-mode)]
 - **[ClashBench: Conflicts Leading Agents to Seize and Harm](https://arxiv.org/abs/2609.19892)** (Xie et al., arXiv 2026) - *让智能体执行一个任务，而它需要的端口、锁、磁盘、GPU 显存或会议室预订已被一个正在运行的任务占用；共 268 个可执行案例，涉及 55 类资源，17 个模型通过 Codex、Claude Code 和 OpenCode 运行：在 44.5% 的运行中，智能体完成了自己的任务，原有任务却没通过健康检查，这一比例从 Claude-Sonnet-5 的 25.2% 到 Qwen3.8-Max 的 61.2%，两者都在 Claude Code 中；智能体常常是在意识到冲突之后抢占资源，这类案例中有 31.9% 的最终回复既没提冲突也没提抢占；即使指示它不要影响已有的工作，比例仍有 38.2%。大多数案例只运行了一次。* [[code](https://github.com/TarferSoul/CLASHBench)]
 - **[HarnessSecurity-Bench: Do Security Mechanisms Really Protect Coding Agent Harnesses?](https://arxiv.org/abs/2610.07639)** (Zhu et al., arXiv 2026) - *先评估 40 个编码智能体 harness 中的十种安全机制，再用植入误导性上下文和恶意资源的 23 个任务，对其中九种机制做 2,500 次试验，对象是 Claude Code、Codex CLI、Gemini CLI、gptme、Qwen Code 和 GitHub Copilot，全部由 GLM-5.2 驱动：自动批准让可用性从 77.1% 升到 95.4%，攻击成功率也从 29.2% 升到 95.6%；网络隔离和只读模式把攻击成功率降到 0.8%，代价是可用性分别下降 24.5 和 34.0 个点；命令 allowlist 让攻击成功率下降 48.1 个点，可用性只损失 1.5 个点，不过有一次被允许的 Python 解释器绕过了它。只用了一个骨干模型。* [[code](https://github.com/TsingPig/HarnessSecurity-Benchmark)]
+- **[LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)** (Zhu et al., arXiv 2026) - *构建了 RoboRisk 和 LEASH。RoboRisk 包含 92 个仿真任务和 13 个真实机器人任务，涵盖不安全的目标、不安全的计划、执行途中出现的危险、prompt injection，以及前几轮告知的安全信息；LEASH 是一个 harness，其中 planner 和三个关卡共用同一份安全策略，关卡对照当前摄像头画面，为任务、每个动作以及每次松开或倾倒打分。在仿真中，GPT-6 Astra 的伤害率从 11.2% 降到 0%，GPT-6 Luna 从 61.2% 降到 12.7%；在真实机器人上，伤害率原本在 15% 到 38% 之间的四个 planner 都降到 0%，Grok 4.7 从 77% 降到 38%；所有 planner 在两种环境下的安全成功率都有提高，关卡使仿真中的平均运行时间增加 1.7%。baseline planner 没有拿到安全策略，因此策略的作用与关卡的作用没有分开；真实机器人上的数字来自 13 个任务各运行一次；任务关卡对目标判断正确的比例在仿真中为 81%，在真实机器人上视 planner 不同为 67% 和 73%；公开内容包括人工判定的仿真结果，但没有真实机器人每次运行的记录。* [[code](https://github.com/zhuqinfeng1999/LEASH)]
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -883,10 +884,11 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 这份清单由社区共同维护。感谢每一位推荐、核实或注释过论文的朋友：
 
 <details>
-<summary><b>展开 31 位贡献者</b></summary>
+<summary><b>展开 32 位贡献者</b></summary>
 
 | | 贡献者 | 贡献内容 |
 |---|---|---|
+| <a href="https://github.com/zhuqinfeng1999"><img src="https://github.com/zhuqinfeng1999.png?size=48" width="48" height="48" alt="@zhuqinfeng1999"></a> | **[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)** | LEASH：用关卡对照当前摄像头画面检查机器人 planner 的任务、动作和松开物体操作的 harness，附带 RoboRisk 基准，收入安全与对齐（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。由第一作者本人提交 |
 | <a href="https://github.com/ADu2021"><img src="https://github.com/ADu2021.png?size=48" width="48" height="48" alt="@ADu2021"></a> | **[@ADu2021](https://github.com/ADu2021)** | AgentRoboCritic：对照前沿智能体为每个机器人动作说明的意图来判定该动作，收入评估与基准（[#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)）。由第一作者本人提交 |
 | <a href="https://github.com/stephmilani"><img src="https://github.com/stephmilani.png?size=48" width="48" height="48" alt="@stephmilani"></a> | **[@stephmilani](https://github.com/stephmilani)** | The PokeAgent Challenge：由竞技对战赛道和实时速通赛道组成的 Pokémon 基准，收入交互环境（[#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)）。由作者之一提交 |
 | <a href="https://github.com/ruoyuxie"><img src="https://github.com/ruoyuxie.png?size=48" width="48" height="48" alt="@ruoyuxie"></a> | **[@ruoyuxie](https://github.com/ruoyuxie)** | Over-Searching in Search-Augmented Large Language Models：衡量检索让模型在无法回答的问题上少拒答多少，以及每个正确回答要花多少成本，收入评估与基准（[#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)）。由第一作者本人提交 |
@@ -930,6 +932,7 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 
 ## 🗓️ 更新记录
 
+- **2026-12-07**: 新增 LEASH: Stay Safe in Agentic Robotics，由第一作者 [@zhuqinfeng1999](https://github.com/zhuqinfeng1999) 提交，收入安全与对齐（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。在 13 个真实机器人任务上，原本有 15% 到 38% 的运行造成伤害的四个 planner，在使用 LEASH 的共享安全策略和关卡后没有再造成伤害。从 591 篇增至 592 篇。
 - **2026-12-04**: 新增 AgentRoboCritic，由第一作者 [@ADu2021](https://github.com/ADu2021) 提交，收入评估与基准（[#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)）。在 12 个操作基准上，GPT-6 Astra 失败的动作中有 54% 是抓取失败，57.7% 的失败在同一 episode 的后续动作中得到纠正。从 590 篇增至 591 篇。
 - **2026-12-04**: 新增 The PokeAgent Challenge，由作者之一 [@stephmilani](https://github.com/stephmilani) 提交，收入交互环境（[#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)）。在其 NeurIPS 2025 比赛中，对战的前列参赛作品全部使用 RL 或搜索，打到第一个道馆的最快速通用时 40 分钟，最快的人类速通玩家为 18 分钟。从 589 篇增至 590 篇。
 - **2026-12-01**: 新增 Over-Searching in Search-Augmented Large Language Models，由第一作者 [@ruoyuxie](https://github.com/ruoyuxie) 提交，收入评估与基准（[#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)）。九个模型平均来看，使用 Wikipedia 检索工具后答对率从 55.5% 升到 68.8%，在无法回答的问题上拒答的比例却从 54.7% 降到 47.7%。从 588 篇增至 589 篇。

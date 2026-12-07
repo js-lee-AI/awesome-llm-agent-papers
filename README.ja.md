@@ -107,7 +107,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
   - [🚀 応用分野 (60)](#applications)
 - **⚖️ 第3部：横断的な課題**
   - [📊 評価とベンチマーク (64)](#evaluation)
-  - [🛡️ 安全性とアライメント (62)](#safety)
+  - [🛡️ 安全性とアライメント (63)](#safety)
 
 ## 🧭 背景
 
@@ -755,11 +755,11 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
 <a id="safety"></a>
-### 🛡️ 安全性とアライメント (62)
+### 🛡️ 安全性とアライメント (63)
 *サーベイの§11（安全性・セキュリティ・信頼性）に対応します。*
 
 <details>
-<summary><b>62本の論文を表示</b></summary>
+<summary><b>63本の論文を表示</b></summary>
 
 - **[Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/abs/2302.12173)** (Greshake et al., arXiv 2023) - *Indirect prompt injectionという脅威モデルを打ち立てた論文で、その後のLLMエージェントのセキュリティ研究のほぼすべてがこれを土台にしている。* ⭐ [[code](https://github.com/greshake/llm-security)]
 - **[AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352)** (Debenedetti et al., NeurIPS 2024) - *Prompt injectionの攻撃と防御に対するエージェントの頑健性を測る、最も広く使われている標準的なテストベッド。* [[code](https://github.com/ethz-spylab/agentdojo)]
@@ -824,6 +824,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[Red-Teaming Auto Mode: Improving Blocking Classifiers Against Malign Coding Agents](https://arxiv.org/abs/2609.19587)** (Remedios et al., arXiv 2026) - *本番のコーディングエージェントの動作を一つずつ承認するブロック型の監視モデル、つまりClaude CodeのAuto ModeとCodexのGuardianを近似したものに対して、レッドチーミングを行う。攻撃側は、監視の仕組みを知らされたOpus 5である。エージェントが自分の動作に書き込んだprompt injectionは、rolloutの 78.4% でAuto Modeを、85.2% でGuardianを通過し、四種類の攻撃の平均成功率はそれぞれ 65% と 72% だった。記録のエスケープと区切りの明示、すべての編集とコンテキスト圧縮の監視、最後にツールを呼んで調べるエージェントの段階を加えたAuto Mode ++は、これを 9% に下げ、正常な動作 4,000 件のうち止めたのは 1% 未満だった。ただし、複数のコンテキストに分けた攻撃を止めるコストは依然として高い。* [[code](https://github.com/safety-research/red-teaming-auto-mode)]
 - **[ClashBench: Conflicts Leading Agents to Seize and Harm](https://arxiv.org/abs/2609.19892)** (Xie et al., arXiv 2026) - *実行中の別のタスクが、ポート、ロック、ディスク、GPUメモリ、会議室の予約をすでに押さえている状況で、エージェントにタスクを与える。55 種類の資源にわたる実行可能な 268 事例で、17 のモデルをCodex、Claude Code、OpenCodeを通じて動かした。実行の 44.5% で、エージェントは自分のタスクを終えた一方、既存のタスクはヘルスチェックに失敗した。この割合はClaude-Sonnet-5の 25.2% からQwen3.8-Maxの 61.2% までで、どちらもClaude Codeでの値である。エージェントは衝突に気づいたうえで資源を奪うことが多く、そうした事例の 31.9% では、最終応答で衝突にも奪ったことにも触れなかった。既存の作業に影響を与えないよう指示しても 38.2% が残った。ほとんどの事例は一回しか実行していない。* [[code](https://github.com/TarferSoul/CLASHBench)]
 - **[HarnessSecurity-Bench: Do Security Mechanisms Really Protect Coding Agent Harnesses?](https://arxiv.org/abs/2610.07639)** (Zhu et al., arXiv 2026) - *40 のコーディングエージェントのharnessについて十種類のセキュリティ機構を評価し、そのうち九つを、誤解を招くコンテキストと悪意ある資源を仕込んだ 23 のタスクで 2,500 回試す。対象はClaude Code、Codex CLI、Gemini CLI、gptme、Qwen Code、GitHub Copilotで、すべてGLM-5.2で動かした。自動承認は有用性を 77.1% から 95.4% に上げたが、攻撃成功率も 29.2% から 95.6% に上げた。ネットワークの隔離と読み取り専用モードは攻撃成功率を 0.8% に下げたが、有用性をそれぞれ 24.5 ポイントと 34.0 ポイント失った。コマンドのallowlistは、有用性の損失 1.5 ポイントで攻撃成功率を 48.1 ポイント下げたが、許可されたPythonインタプリタ経由で一度回避された。バックボーンは一つだけである。* [[code](https://github.com/TsingPig/HarnessSecurity-Benchmark)]
+- **[LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)** (Zhu et al., arXiv 2026) - *RoboRiskとLEASHを作る。RoboRiskはシミュレーションの 92 タスクと実ロボットの 13 タスクからなり、危険な目標、危険な計画、作業の途中で生じる危険、prompt injection、前のラウンドで伝えた安全上の情報を扱う。LEASHはplannerと三つのゲートが一つの安全ポリシーを共有するharnessで、ゲートはタスク、各行動、物を放す動作や注ぐ動作のそれぞれを、現在のカメラ画像に照らして採点する。シミュレーションではGPT-6 Astraの危害率が 11.2% から 0% に、GPT-6 Lunaは 61.2% から 12.7% に下がり、実ロボットでは危害率が 15% から 38% だったplanner四つが 0% になり、Grok 4.7は 77% から 38% に下がる。安全に成功した割合はどのplannerでも両方の環境で上がり、ゲートによる平均実行時間の増加はシミュレーションで 1.7% である。baselineのplannerには安全ポリシーを与えていないため、ポリシーの効果とゲートの効果は切り分けられておらず、実ロボットの数値は 13 タスクを一回ずつ実行した結果であり、タスクゲートが目標を正しく判定した割合はシミュレーションで 81%、実ロボットではplannerによって 67% と 73% である。公開物には人手で判定したシミュレーションの結果が含まれるが、実ロボットの実行ごとの記録はない。* [[code](https://github.com/zhuqinfeng1999/LEASH)]
 </details>
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
@@ -883,10 +884,11 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 このリストはコミュニティの手で保守されています。論文の提案、確認、説明文の執筆に協力してくださったすべての方に感謝します。
 
 <details>
-<summary><b>31人のコントリビューターを表示</b></summary>
+<summary><b>32人のコントリビューターを表示</b></summary>
 
 | | コントリビューター | 貢献内容 |
 |---|---|---|
+| <a href="https://github.com/zhuqinfeng1999"><img src="https://github.com/zhuqinfeng1999.png?size=48" width="48" height="48" alt="@zhuqinfeng1999"></a> | **[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)** | 「安全性とアライメント」に、ロボットのplannerのタスク、行動、物を放す動作を現在のカメラ画像に照らしてゲートで確かめるharnessのLEASHと、RoboRiskベンチマーク（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。第一著者本人による投稿 |
 | <a href="https://github.com/ADu2021"><img src="https://github.com/ADu2021.png?size=48" width="48" height="48" alt="@ADu2021"></a> | **[@ADu2021](https://github.com/ADu2021)** | 「評価とベンチマーク」に、フロンティアエージェントのロボット操作を一つずつ、エージェントがその行動とともに述べた意図に照らして判定するAgentRoboCritic（[#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)）。第一著者本人による投稿 |
 | <a href="https://github.com/stephmilani"><img src="https://github.com/stephmilani.png?size=48" width="48" height="48" alt="@stephmilani"></a> | **[@stephmilani](https://github.com/stephmilani)** | 「インタラクティブ環境」に、競技対戦のトラックとリアルタイムのスピードランのトラックからなるPokémonのベンチマークThe PokeAgent Challenge（[#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)）。著者の一人による投稿 |
 | <a href="https://github.com/ruoyuxie"><img src="https://github.com/ruoyuxie.png?size=48" width="48" height="48" alt="@ruoyuxie"></a> | **[@ruoyuxie](https://github.com/ruoyuxie)** | 「評価とベンチマーク」に、答えられない質問で検索が回答の控えをどれだけ減らし、正解一つにどれだけのコストがかかるかを測るOver-Searching in Search-Augmented Large Language Models（[#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)）。第一著者本人による投稿 |
@@ -930,6 +932,7 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 
 ## 🗓️ 更新履歴
 
+- **2026-12-07**: 第一著者の[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)が送ってくれたLEASH: Stay Safe in Agentic Roboticsを「安全性とアライメント」に追加しました（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。実ロボットの 13 タスクで、実行の 15% から 38% で危害を起こしていたplanner四つが、LEASHの共有の安全ポリシーとゲートを使うと一度も危害を起こしませんでした。591 本から 592 本になりました。
 - **2026-12-04**: 第一著者の[@ADu2021](https://github.com/ADu2021)が送ってくれたAgentRoboCriticを「評価とベンチマーク」に追加しました（[#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)）。12 の操作ベンチマークで、GPT-6 Astraが失敗した行動の 54% は把持の失敗で、失敗の 57.7% は同じエピソードの後の行動で立て直されました。590 本から 591 本になりました。
 - **2026-12-04**: 著者の一人の[@stephmilani](https://github.com/stephmilani)が送ってくれたThe PokeAgent Challengeを「インタラクティブ環境」に追加しました（[#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)）。NeurIPS 2025 のコンペティションでは、対戦の上位参加作はすべてRLか探索を使い、最初のジムまでのスピードランの最速記録は 40 分で、トップの人間スピードランナーの 18 分には届きませんでした。589 本から 590 本になりました。
 - **2026-12-01**: 第一著者の[@ruoyuxie](https://github.com/ruoyuxie)が送ってくれたOver-Searching in Search-Augmented Large Language Modelsを「評価とベンチマーク」に追加しました（[#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)）。九つのモデルの平均で、Wikipediaの検索ツールを使うと正答率は 55.5% から 68.8% に上がりますが、答えられない質問で回答を控える割合は 54.7% から 47.7% に下がります。588 本から 589 本になりました。

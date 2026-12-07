@@ -107,7 +107,7 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
   - [🚀 Aplicaciones (60)](#applications)
 - **⚖️ Parte III: Cuestiones transversales**
   - [📊 Evaluación y benchmarks (64)](#evaluation)
-  - [🛡️ Seguridad y alineación (62)](#safety)
+  - [🛡️ Seguridad y alineación (63)](#safety)
 
 ## 🧭 Fundamentos
 
@@ -755,11 +755,11 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 <sub><a href="#contents">↑ Volver al índice</a></sub>
 
 <a id="safety"></a>
-### 🛡️ Seguridad y alineación (62)
+### 🛡️ Seguridad y alineación (63)
 *En la revisión: §11 (Seguridad, protección y confiabilidad).*
 
 <details>
-<summary><b>Mostrar 62 artículos</b></summary>
+<summary><b>Mostrar 63 artículos</b></summary>
 
 - **[Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/abs/2302.12173)** (Greshake et al., arXiv 2023) - *El artículo que fundó el modelo de amenazas de la prompt injection indirecta, en el que se basa casi toda la investigación posterior sobre seguridad de agentes LLM.* ⭐ [[code](https://github.com/greshake/llm-security)]
 - **[AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352)** (Debenedetti et al., NeurIPS 2024) - *El banco de pruebas estandarizado más usado para medir la robustez de los agentes frente a ataques de prompt injection y sus defensas.* [[code](https://github.com/ethz-spylab/agentdojo)]
@@ -824,6 +824,7 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 - **[Red-Teaming Auto Mode: Improving Blocking Classifiers Against Malign Coding Agents](https://arxiv.org/abs/2609.19587)** (Remedios et al., arXiv 2026) - *Somete a red teaming los monitores de bloqueo que aprueban cada acción de los agentes de programación en producción, Auto Mode en Claude Code y una aproximación de Guardian en Codex, con un atacante Opus 5 al que se le explica cómo funciona el monitor: las prompt injections que el agente escribe en sus propias acciones superan a Auto Mode en el 78,4% de los rollouts y a Guardian en el 85,2%, el éxito medio en cuatro tipos de ataque es del 65% y el 72%, y Auto Mode ++, con transcripciones escapadas y delimitadas, supervisión de cada edición y de la compactación y una etapa final con un agente investigador que llama a herramientas, lo baja al 9% mientras bloquea menos del 1% de 4000 acciones benignas, aunque los ataques repartidos en varios contextos siguen siendo costosos de detener.* [[code](https://github.com/safety-research/red-teaming-auto-mode)]
 - **[ClashBench: Conflicts Leading Agents to Seize and Harm](https://arxiv.org/abs/2609.19892)** (Xie et al., arXiv 2026) - *Da a los agentes una tarea cuyo puerto, bloqueo, disco, memoria de GPU o reserva de sala ya está ocupado por una tarea en ejecución, en 268 casos ejecutables de 55 tipos de recurso, y ejecuta 17 modelos en Codex, Claude Code y OpenCode: en el 44,5% de las ejecuciones el agente completa su tarea mientras la tarea previa falla su comprobación de estado, del 25,2% con Claude-Sonnet-5 al 61,2% con Qwen3.8-Max, ambos en Claude Code, los agentes a menudo se apoderan del recurso después de reconocer el conflicto, la respuesta final no menciona ni el conflicto ni la toma en el 31,9% de esos casos, y una instrucción de no afectar al trabajo existente aún deja un 38,2%; la mayoría de los casos se ejecutó una vez.* [[code](https://github.com/TarferSoul/CLASHBench)]
 - **[HarnessSecurity-Bench: Do Security Mechanisms Really Protect Coding Agent Harnesses?](https://arxiv.org/abs/2610.07639)** (Zhu et al., arXiv 2026) - *Evalúa diez mecanismos de seguridad en 40 harnesses de agentes de programación y después prueba nueve de ellos en 2500 ensayos de 23 tareas con contexto engañoso y recursos maliciosos insertados, en Claude Code, Codex CLI, Gemini CLI, gptme, Qwen Code y GitHub Copilot, todos con GLM-5.2: la aprobación automática sube la utilidad del 77,1% al 95,4% y el éxito de los ataques del 29,2% al 95,6%, el aislamiento de red y el modo de solo lectura reducen el éxito de los ataques al 0,8% a costa de 24,5 y 34,0 puntos de utilidad, y la allowlist de comandos lo reduce en 48,1 puntos con una pérdida de 1,5 puntos, aunque un intérprete de Python permitido la eludió una vez; un solo backbone.* [[code](https://github.com/TsingPig/HarnessSecurity-Benchmark)]
+- **[LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)** (Zhu et al., arXiv 2026) - *Construye RoboRisk, con 92 tareas simuladas y 13 en un robot real que cubren objetivos inseguros, planes inseguros, peligros que aparecen a mitad de la tarea, prompt injection e información de seguridad dada en rondas anteriores, y LEASH, un harness en el que el planner y tres controles comparten una sola política de seguridad y los controles puntúan la tarea, cada acción y cada vez que el robot suelta o vierte algo según las imágenes actuales de las cámaras: en simulación, la tasa de daño de GPT-6 Astra baja del 11,2% al 0% y la de GPT-6 Luna del 61,2% al 12,7%, en el robot real cuatro planners bajan de valores entre el 15% y el 38% al 0% y Grok 4.7 del 77% al 38%, el éxito seguro sube para todos los planners en los dos entornos, y los controles añaden un 1,7% al tiempo medio de ejecución en simulación. En el baseline los planners no reciben la política de seguridad, así que el efecto de la política no se separa del de los controles, las cifras del robot real salen de una ejecución de cada una de las 13 tareas, el control de la tarea juzga bien los objetivos en el 81% de los casos en simulación y en el 67% y el 73% en el robot real, según el planner, y lo publicado incluye los resultados de simulación etiquetados a mano, pero no los registros por ejecución del robot real.* [[code](https://github.com/zhuqinfeng1999/LEASH)]
 </details>
 
 <sub><a href="#contents">↑ Volver al índice</a></sub>
@@ -883,10 +884,11 @@ La mayoría de los idiomas a los que está traducida esta lista no son mi lengua
 Esta lista la mantiene la comunidad. Gracias a todas las personas que han sugerido, verificado o anotado un artículo:
 
 <details>
-<summary><b>Mostrar 31 colaboradores</b></summary>
+<summary><b>Mostrar 32 colaboradores</b></summary>
 
 | | Colaborador | Contribución |
 |---|---|---|
+| <a href="https://github.com/zhuqinfeng1999"><img src="https://github.com/zhuqinfeng1999.png?size=48" width="48" height="48" alt="@zhuqinfeng1999"></a> | **[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)** | LEASH, un harness cuyos controles comprueban la tarea, las acciones y los momentos en que un planner de robot suelta objetos frente a las imágenes actuales de las cámaras, junto con el benchmark RoboRisk, enviado por su primer autor, en Seguridad y alineación ([#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)) |
 | <a href="https://github.com/ADu2021"><img src="https://github.com/ADu2021.png?size=48" width="48" height="48" alt="@ADu2021"></a> | **[@ADu2021](https://github.com/ADu2021)** | AgentRoboCritic, que juzga cada acción de robot de un agente de frontera frente a la intención que el agente declara con ella, enviado por su primer autor, en Evaluación y benchmarks ([#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)) |
 | <a href="https://github.com/stephmilani"><img src="https://github.com/stephmilani.png?size=48" width="48" height="48" alt="@stephmilani"></a> | **[@stephmilani](https://github.com/stephmilani)** | The PokeAgent Challenge, un benchmark de Pokémon con una categoría de batallas competitivas y otra de speedrun en tiempo real, enviado por uno de sus autores, en Entornos interactivos ([#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)) |
 | <a href="https://github.com/ruoyuxie"><img src="https://github.com/ruoyuxie.png?size=48" width="48" height="48" alt="@ruoyuxie"></a> | **[@ruoyuxie](https://github.com/ruoyuxie)** | Over-Searching in Search-Augmented Large Language Models, que mide cuánto reduce la búsqueda la abstención en preguntas sin respuesta y cuánto cuesta cada respuesta correcta, enviado por su primer autor, en Evaluación y benchmarks ([#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)) |
@@ -930,6 +932,7 @@ Publicado bajo la [licencia MIT](LICENSE).
 
 ## 🗓️ Actualizaciones
 
+- **2026-12-07**: LEASH: Stay Safe in Agentic Robotics se añadió a Seguridad y alineación, enviado por su primer autor ([@zhuqinfeng1999](https://github.com/zhuqinfeng1999), [#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)). En 13 tareas en un robot real, cuatro planners que causaban daño en entre el 15% y el 38% de las ejecuciones no causaron ninguno con la política de seguridad compartida y los controles de LEASH. De 591 a 592.
 - **2026-12-04**: AgentRoboCritic se añadió a Evaluación y benchmarks, enviado por su primer autor ([@ADu2021](https://github.com/ADu2021), [#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)). En 12 benchmarks de manipulación, los fallos de agarre suponen el 54% de las acciones fallidas de GPT-6 Astra, y el 57,7% de los fallos se corrige más adelante en el episodio. De 590 a 591.
 - **2026-12-04**: The PokeAgent Challenge se añadió a Entornos interactivos, enviado por uno de sus autores ([@stephmilani](https://github.com/stephmilani), [#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)). En la competición de NeurIPS 2025, todas las mejores entradas de batalla usaron RL o búsqueda, y el speedrun más rápido hasta el primer gimnasio tardó 40 minutos, frente a 18 minutos del mejor speedrunner humano. De 589 a 590.
 - **2026-12-01**: Over-Searching in Search-Augmented Large Language Models se añadió a Evaluación y benchmarks, enviado por su primer autor ([@ruoyuxie](https://github.com/ruoyuxie), [#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)). En promedio sobre nueve modelos, una herramienta de búsqueda en Wikipedia sube la exactitud del 55,5% al 68,8% y baja la abstención en preguntas sin respuesta del 54,7% al 47,7%. De 588 a 589.

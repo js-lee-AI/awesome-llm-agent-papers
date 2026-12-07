@@ -107,7 +107,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
   - [🚀 응용 분야 (60)](#applications)
 - **⚖️ 제3부: 전반에 걸친 과제**
   - [📊 평가와 벤치마크 (64)](#evaluation)
-  - [🛡️ 안전과 정렬 (62)](#safety)
+  - [🛡️ 안전과 정렬 (63)](#safety)
 
 ## 🧭 배경
 
@@ -755,11 +755,11 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
 <a id="safety"></a>
-### 🛡️ 안전과 정렬 (62)
+### 🛡️ 안전과 정렬 (63)
 *서베이 §11(안전·보안·신뢰성)에 해당합니다.*
 
 <details>
-<summary><b>논문 62편 보기</b></summary>
+<summary><b>논문 63편 보기</b></summary>
 
 - **[Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/abs/2302.12173)** (Greshake et al., arXiv 2023) - *이후 거의 모든 LLM 에이전트 보안 연구의 바탕이 된 indirect prompt injection 위협 모델을 처음 세운 논문이다.* ⭐ [[code](https://github.com/greshake/llm-security)]
 - **[AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352)** (Debenedetti et al., NeurIPS 2024) - *Prompt injection 공격에 대한 에이전트의 견고성과 방어 기법을 재는, 가장 널리 쓰이는 표준 테스트베드다.* [[code](https://github.com/ethz-spylab/agentdojo)]
@@ -824,6 +824,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[Red-Teaming Auto Mode: Improving Blocking Classifiers Against Malign Coding Agents](https://arxiv.org/abs/2609.19587)** (Remedios et al., arXiv 2026) - *실제 코딩 에이전트의 동작을 하나하나 승인하는 차단 모니터, 즉 Claude Code의 Auto Mode와 Codex의 Guardian을 근사한 모니터를 레드팀 방식으로 공격해 본다. 공격 모델은 모니터의 작동 방식을 아는 Opus 5다. 에이전트가 자기 동작 안에 직접 써넣은 prompt injection은 rollout의 78.4%에서 Auto Mode를, 85.2%에서 Guardian을 통과했고, 네 가지 공격 유형의 평균 공격 성공률은 각각 65%와 72%였다. 기록을 이스케이프하고 경계를 표시하며, 모든 편집과 컨텍스트 압축을 감시하고, 마지막 단계로 도구를 호출하며 조사하는 에이전트를 둔 Auto Mode ++는 이를 9%로 낮췄고, 정상 동작 4,000건 중 차단한 비율은 1% 미만이었다. 다만 여러 컨텍스트에 나눠 들어오는 공격은 막는 비용이 여전히 크다.* [[code](https://github.com/safety-research/red-teaming-auto-mode)]
 - **[ClashBench: Conflicts Leading Agents to Seize and Harm](https://arxiv.org/abs/2609.19892)** (Xie et al., arXiv 2026) - *실행 중인 다른 작업이 이미 포트, 잠금, 디스크, GPU 메모리, 회의실 예약을 쥐고 있는 상황에서 에이전트에게 과제를 준다. 자원 55종에 걸친 실행 가능한 사례 268개로, 모델 17개를 Codex, Claude Code, OpenCode에서 돌렸다. 실행의 44.5%에서 에이전트는 자기 과제를 끝냈지만 기존 작업은 상태 점검에 실패했다. 이 비율은 Claude-Sonnet-5의 25.2%부터 Qwen3.8-Max의 61.2%까지였고, 둘 다 Claude Code에서 잰 값이다. 에이전트는 충돌을 알아챈 뒤에 자원을 빼앗는 경우가 많았고, 그런 사례의 31.9%에서는 최종 답변에서 충돌도 탈취도 언급하지 않았다. 기존 작업에 영향을 주지 말라고 지시해도 38.2%가 남았다. 대부분의 사례는 한 번씩만 실행했다.* [[code](https://github.com/TarferSoul/CLASHBench)]
 - **[HarnessSecurity-Bench: Do Security Mechanisms Really Protect Coding Agent Harnesses?](https://arxiv.org/abs/2610.07639)** (Zhu et al., arXiv 2026) - *코딩 에이전트 harness 40개에 걸쳐 보안 장치 열 가지를 평가한 뒤, 그중 아홉 가지를 오해를 부르는 컨텍스트와 악성 자원을 넣은 과제 23개로 2,500번 시험한다. 대상은 Claude Code, Codex CLI, Gemini CLI, gptme, Qwen Code, GitHub Copilot이며 모두 GLM-5.2로 돌렸다. 자동 승인은 유용성을 77.1%에서 95.4%로 올렸지만 공격 성공률도 29.2%에서 95.6%로 올렸다. 네트워크 격리와 읽기 전용 모드는 공격 성공률을 0.8%로 낮췄지만, 유용성을 각각 24.5포인트와 34.0포인트 잃었다. 명령 allowlist는 유용성을 1.5포인트만 잃으면서 공격 성공률을 48.1포인트 낮췄는데, 허용된 Python 인터프리터를 거쳐 우회한 사례가 한 번 있었다. 백본은 하나만 썼다.* [[code](https://github.com/TsingPig/HarnessSecurity-Benchmark)]
+- **[LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)** (Zhu et al., arXiv 2026) - *RoboRisk와 LEASH를 만든다. RoboRisk는 시뮬레이션 과제 92개와 실제 로봇 과제 13개로, 위험한 목표, 위험한 계획, 작업 도중 생기는 위험, prompt injection, 앞선 라운드에서 알려 준 안전 정보를 다룬다. LEASH는 planner와 게이트 세 개가 하나의 안전 정책을 함께 쓰는 harness이며, 게이트는 과제, 각 행동, 물체를 놓거나 붓는 각 동작에 현재 카메라 영상을 보고 점수를 매긴다. 시뮬레이션에서 GPT-6 Astra의 위해율은 11.2%에서 0%로, GPT-6 Luna는 61.2%에서 12.7%로 떨어지고, 실제 로봇에서는 위해율이 15%에서 38% 사이였던 planner 네 개가 0%가 되며 Grok 4.7은 77%에서 38%로 떨어진다. 안전하게 성공한 비율도 모든 planner에서 두 환경 모두 올랐고, 게이트 때문에 늘어난 평균 실행 시간은 시뮬레이션에서 1.7%이다. baseline planner에는 안전 정책을 주지 않아 정책의 효과와 게이트의 효과가 나뉘지 않고, 실제 로봇 수치는 13개 과제를 한 번씩 돌린 결과이며, 과제 게이트가 목표를 맞게 판정한 비율은 시뮬레이션에서 81%, 실제 로봇에서는 planner에 따라 67%와 73%이다. 공개된 자료에는 사람이 판정한 시뮬레이션 결과가 있지만 실제 로봇의 실행별 기록은 없다.* [[code](https://github.com/zhuqinfeng1999/LEASH)]
 </details>
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
@@ -883,10 +884,11 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 이 목록은 커뮤니티가 함께 관리합니다. 논문을 제안하고, 검증하고, 설명을 달아 주신 모든 분께 감사드립니다:
 
 <details>
-<summary><b>기여자 31명 보기</b></summary>
+<summary><b>기여자 32명 보기</b></summary>
 
 | | 기여자 | 기여 내용 |
 |---|---|---|
+| <a href="https://github.com/zhuqinfeng1999"><img src="https://github.com/zhuqinfeng1999.png?size=48" width="48" height="48" alt="@zhuqinfeng1999"></a> | **[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)** | 안전과 정렬 절에 로봇 planner의 과제, 행동, 물체를 놓는 동작을 현재 카메라 영상에 비추어 게이트로 검사하는 harness LEASH와 RoboRisk 벤치마크 추가([#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)). 제1저자가 직접 제출 |
 | <a href="https://github.com/ADu2021"><img src="https://github.com/ADu2021.png?size=48" width="48" height="48" alt="@ADu2021"></a> | **[@ADu2021](https://github.com/ADu2021)** | 평가와 벤치마크 절에 프런티어 에이전트의 로봇 행동 하나하나를 에이전트가 함께 밝힌 의도에 비추어 판정하는 AgentRoboCritic 추가([#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)). 제1저자가 직접 제출 |
 | <a href="https://github.com/stephmilani"><img src="https://github.com/stephmilani.png?size=48" width="48" height="48" alt="@stephmilani"></a> | **[@stephmilani](https://github.com/stephmilani)** | 상호작용 환경 절에 경쟁 배틀 트랙과 실시간 스피드런 트랙으로 이루어진 Pokémon 벤치마크 The PokeAgent Challenge 추가([#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)). 저자 중 한 명이 제출 |
 | <a href="https://github.com/ruoyuxie"><img src="https://github.com/ruoyuxie.png?size=48" width="48" height="48" alt="@ruoyuxie"></a> | **[@ruoyuxie](https://github.com/ruoyuxie)** | 평가와 벤치마크 절에 검색이 답할 수 없는 질문에서 답을 삼가는 비율을 얼마나 낮추는지, 정답 하나에 비용이 얼마나 드는지 측정한 Over-Searching in Search-Augmented Large Language Models 추가([#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)). 제1저자가 직접 제출 |
@@ -930,6 +932,7 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 
 ## 🗓️ 업데이트 기록
 
+- **2026-12-07**: 제1저자 [@zhuqinfeng1999](https://github.com/zhuqinfeng1999)가 보내 준 LEASH: Stay Safe in Agentic Robotics를 안전과 정렬 절에 추가했습니다([#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)). 실제 로봇 과제 13개에서 위해율이 15%에서 38% 사이였던 planner 네 개가 LEASH의 공유 안전 정책과 게이트를 쓰자 한 번도 위해를 일으키지 않았습니다. 591편에서 592편으로 늘었습니다.
 - **2026-12-04**: 제1저자 [@ADu2021](https://github.com/ADu2021)가 보내 준 AgentRoboCritic을 평가와 벤치마크 절에 추가했습니다([#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)). 조작 벤치마크 12개에서 GPT-6 Astra가 실패한 행동의 54%는 잡기 실패였고, 실패의 57.7%는 같은 에피소드 안에서 나중에 바로잡혔습니다. 590편에서 591편으로 늘었습니다.
 - **2026-12-04**: 저자 중 한 명인 [@stephmilani](https://github.com/stephmilani)가 보내 준 The PokeAgent Challenge를 상호작용 환경 절에 추가했습니다([#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)). NeurIPS 2025 대회에서 배틀 상위권 참가작은 모두 RL이나 탐색을 썼고, 첫 체육관까지 가는 스피드런의 최고 기록은 40분으로 최상위 사람 스피드러너의 18분보다 느렸습니다. 589편에서 590편으로 늘었습니다.
 - **2026-12-01**: 제1저자 [@ruoyuxie](https://github.com/ruoyuxie)가 보내 준 Over-Searching in Search-Augmented Large Language Models를 평가와 벤치마크 절에 추가했습니다([#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)). 아홉 모델 평균으로 Wikipedia 검색 도구를 쓰면 정답률은 55.5%에서 68.8%로 오르지만, 답할 수 없는 질문에서 답을 삼가는 비율은 54.7%에서 47.7%로 떨어집니다. 588편에서 589편으로 늘었습니다.
