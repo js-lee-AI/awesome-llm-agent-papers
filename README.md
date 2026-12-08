@@ -104,7 +104,7 @@ Fresh 2026 work that is already drawing attention.
   - [🤝 Multi-Agent Systems (60)](#multi-agent)
 - **🌍 Part II: Agents in Context**
   - [🌐 Interactive Environments (61)](#environments)
-  - [🚀 Applications (60)](#applications)
+  - [🚀 Applications (61)](#applications)
 - **⚖️ Part III: Cross-Cutting Concerns**
   - [📊 Evaluation & Benchmarks (64)](#evaluation)
   - [🛡️ Safety & Alignment (63)](#safety)
@@ -606,11 +606,11 @@ Fresh 2026 work that is already drawing attention.
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
 <a id="applications"></a>
-### 🚀 Applications (60)
+### 🚀 Applications (61)
 *Corresponds to §10 (Applications).*
 
 <details>
-<summary><b>Show 60 papers</b></summary>
+<summary><b>Show 61 papers</b></summary>
 
 - **[AutoCodeRover: Autonomous Program Improvement](https://arxiv.org/abs/2404.05427)** (Zhang et al., arXiv 2024) - *One of the first cost-efficient autonomous program-repair agents grounded in structured code search.* [[code](https://github.com/nus-apr/auto-code-rover)]
 - **[Agentless: Demystifying LLM-based Software Engineering Agents](https://arxiv.org/abs/2407.01489)** (Xia et al., arXiv 2024) - *Influential counter-narrative showing simpler non-agentic pipelines can rival complex agents.* [[code](https://github.com/OpenAutoCoder/Agentless)]
@@ -622,6 +622,7 @@ Fresh 2026 work that is already drawing attention.
 - **[The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search](https://arxiv.org/abs/2504.08066)** (Yamada et al., arXiv 2025) - *Marks a concrete, verifiable milestone for autonomous scientific discovery agents.* [[code](https://github.com/SakanaAI/AI-Scientist-v2)]
 - **[Towards an AI co-scientist](https://arxiv.org/abs/2502.18864)** (Gottweis et al., arXiv 2025) - *A major industry (Google) applied-agent system for hypothesis generation in science.*
 - **[AlphaEvolve: A coding agent for scientific and algorithmic discovery](https://arxiv.org/abs/2506.13131)** (Novikov et al., arXiv 2025) - *A landmark demonstration of an LLM agent making a genuine, verifiable new mathematical/algorithmic discovery.*
+- **[Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/abs/2612.07814)** (Li et al., arXiv 2026) - *An agentic model for science trained with RL on physicist-written physics research tasks and rewarded only by programmatic tests; trained on physics alone, it scores above its base model, GLM-5.3-Flash, on all five benchmarks the authors ran.*
 - **[Kosmos: An AI Scientist for Autonomous Discovery](https://arxiv.org/abs/2511.02824)** (Mitchener et al., arXiv 2025) - *One of the most capable and rigorously evaluated 'AI scientist' agents to date.*
 - **[ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery](https://arxiv.org/abs/2410.05080)** (Chen et al., ICLR 2025) - *A rigorous, expert-validated benchmark quantifying the gap between current LLM agents and end-to-end scientific-discovery automation.* [[code](https://github.com/OSU-NLP-Group/ScienceAgentBench)]
 - **[Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents](https://arxiv.org/abs/2503.24047)** (Ren et al., arXiv 2025) - *The dedicated sub-topic survey for grounding the scientific-discovery-agent literature.*
