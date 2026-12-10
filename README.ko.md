@@ -104,7 +104,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
   - [🤝 다중 에이전트 시스템 (60)](#multi-agent)
 - **🌍 제2부: 환경과 응용 속의 에이전트**
   - [🌐 상호작용 환경 (61)](#environments)
-  - [🚀 응용 분야 (60)](#applications)
+  - [🚀 응용 분야 (61)](#applications)
 - **⚖️ 제3부: 전반에 걸친 과제**
   - [📊 평가와 벤치마크 (64)](#evaluation)
   - [🛡️ 안전과 정렬 (63)](#safety)
@@ -606,11 +606,11 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
 <a id="applications"></a>
-### 🚀 응용 분야 (60)
+### 🚀 응용 분야 (61)
 *서베이 §10(응용 분야)에 해당합니다.*
 
 <details>
-<summary><b>논문 60편 보기</b></summary>
+<summary><b>논문 61편 보기</b></summary>
 
 - **[AutoCodeRover: Autonomous Program Improvement](https://arxiv.org/abs/2404.05427)** (Zhang et al., arXiv 2024) - *구조화된 코드 검색에 기반해 비용 효율적으로 프로그램을 자율 수정하는 초기 에이전트 중 하나다.* [[code](https://github.com/nus-apr/auto-code-rover)]
 - **[Agentless: Demystifying LLM-based Software Engineering Agents](https://arxiv.org/abs/2407.01489)** (Xia et al., arXiv 2024) - *에이전트 구조 없이 짠 단순한 파이프라인도 복잡한 에이전트에 견줄 수 있음을 보인, 영향력 있는 반론이다.* [[code](https://github.com/OpenAutoCoder/Agentless)]
@@ -673,6 +673,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[From Benchmarks to Business Impact: Deploying IBM Generalist Agent in Enterprise Production](https://arxiv.org/abs/2510.23856)** (Shlomov et al., IAAI 2026) - *IBM이 공개한 CUGA 에이전트를 인재 채용 아웃소싱 사업에 시범 투입한 보고다. CUGA는 WebArena 61.7%, AppWorld 챌린지 분할 시나리오 완료율 48.2%를 기록한 planner-executor 구조의 시스템으로, 이번 시범에서는 웹 브라우징을 끈 채 읽기 전용 분석 API 13개로 채용 담당자의 질문에 답한다. 새로 만든 BPO-TA의 과제 26개에서 정확도 87%를 냈고, 첫 시도에 유효한 답을 낸 비율을 일반 ReAct 에이전트의 62%에서 79%로 올렸으며, reflection 기반 재시도를 빼면 11포인트 떨어졌다. 다만 아직 정식 운영 단계는 아니고, 보고된 절감 효과(답변 시간 약 20분에서 2~5분으로, 개발 기간 최대 90% 단축)는 통제된 시험과 제한된 분석가 피드백에서 나온 추정치이며 유의성 검정도 하지 않았다. 논문에는 BPO-TA의 과제 26개가 실려 있지만, 그 뒤의 API와 데이터는 코드 공개본에 없다.* [[code](https://github.com/cuga-project/cuga-agent)]
 - **[AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250)** (Ye et al., arXiv 2026) - *WorldQuant BRAIN에서 수식 형태의 트레이딩 알파를 두 역할로 찾는다. 제안자는 후보마다 가설, 수식, 플랫폼 근거를 담은 보고서를 고정해 남기고, 새 컨텍스트에서 돌아가는 검토자는 평가를 다시 돌려 볼 수 있고 후보의 점수를 영점 처리할 수 있다. 스케줄러는 아직 돌고 있는 작업까지 세어 예산을 계보별로 나눈다. 저자 다섯 명이 각자 다른 계정에서 모델 백엔드 여섯 개로 돌린 결과, 제출 60건 중 17건이 BRAIN 최고 등급을 받았고, 가장 좋은 알파는 Fitness 9.50, Sharpe 3.48이었으며, 검토자는 살펴본 보고서 24건 중 2건을 영점 처리했다. 모든 수치는 수식을 고를 때도 쓴 2019~2023년 구간의 BRAIN 점수이고, 표본 외 결과는 보고되지 않았으며, baseline도 ablation도 없다. 코드 저장소에는 프롬프트와 스케줄러만 있고 실행 기록은 없다.* [[code](https://github.com/AutoResearch-Factory/AgonAlpha)]
 - **[AutoSR: Automatic Symbolic Regression by Searching Research States](https://arxiv.org/abs/2608.16876)** (Zhang et al., arXiv 2026) - *기호 회귀를 연구 상태에 대한 탐색으로 푼다. 연구 상태 하나에는 후보 수식과 함께 그 동기, 수치 실험, 실패한 시도, 독립 검토가 담기고, 제안자와 검토자 두 에이전트가 Monte Carlo tree search로 연구 상태를 넓혀 가며, 이와 별도로 PySR, SISSO, FEX를 돌리는 루프가 함께 돈다. 난도를 보고 고른 아홉 문제에서 매번 정답과 대수적으로 같은 수식을 찾았고, 여기에는 발표된 시스템 12개가 모두 풀지 못한 cp3-bench 문제 세 개와, 과제별로 비교할 baseline이 없는 LSR-Transform 과제 여섯 개가 들어 있다. 사례마다 성공한 실행 하나만 보고하며 반복 실행도 ablation도 없다. 사례별로 적힌 6~33분은 답을 찾은 제안자 세션만 잰 시간이고, 에이전트에 어떤 언어 모델을 썼는지는 논문에 나오지 않으며, 공개 벤치마크라서 모델이 외운 과학 지식의 영향을 배제할 수 없다. 저장소에는 프롬프트와 스케줄러가 있지만 아홉 번의 실행 기록은 없다.* [[code](https://github.com/AutoResearch-Factory/AutoSR)]
+- **[Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/abs/2612.07814)** (Li et al., arXiv 2026) - *320B mixture-of-experts 모델인 GLM-5.3-Flash에 rank 32 LoRA adapter를 붙여, mini-swe-agent에서 GRPO 방식의 RL로 학습시킨다. 학습 과제는 물리학자들이 자신의 연구를 바탕으로 만든 컨테이너 기반 연구 과제 195개로, 기반 모델이 어떤 시도에서는 풀고 어떤 시도에서는 못 풀도록 난이도를 맞췄다. 보상은 프로그램으로 된 테스트에서만 나오며, 모든 테스트는 참조 풀이에 만점을 주고 빈 제출에는 점수를 주지 않아야 했다. 학습에 쓰지 않은 harness인 Claude Code에서 돌리면 FrontierPhysics는 1.5%에서 7.1%(56개 과제 중 4개)로, Terminal-Bench-Science는 4.8%에서 10.0%로, Terminal-Bench 4.0은 35.8%에서 37.9%로, SciCode는 51.6%에서 56.1%로, GPQA Diamond는 89.5%에서 89.8%로 오른다. Terminal-Bench-Science에서 이 모델만 점수를 얻은 과제 여섯 개 중 다섯 개는 물리학 밖의 과제이고, 반대로 기반 모델만 점수를 얻은 과제는 두 개이며, 에이전트 평가 실행을 감사한 결과 reward hacking은 없었다. 모델은 RL 12 스텝짜리 학습 한 번에서 나왔고 ablation은 없으며, Terminal-Bench 4.0의 95% 구간(25.8%에서 50.0%)에는 기반 모델의 점수가 들어가고, GPQA Diamond에서 오른 폭의 구간에는 오르지 않은 경우까지 들어간다. baseline 다섯 개 중 네 개는 다른 설정에서 나온 공개 점수다. Terminal-Bench-Science에서 기반 모델은 mini-swe-agent에서 8시간 제한으로 돌았지만 Feynman-0 Flash는 Claude Code에서 24시간을 썼고, 저자들이 Feynman-0 Flash와 같은 설정에서 기반 모델을 직접 돌린 점수는 5.8%이다. FrontierPhysics는 저자들이 직접 만든 벤치마크이고, 가중치는 접근 요청을 심사받은 뒤에야 받을 수 있으며, 학습 과제와 코드는 요청해야만 받을 수 있다.*
 </details>
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
@@ -885,10 +886,11 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 이 목록은 커뮤니티가 함께 관리합니다. 논문을 제안하고, 검증하고, 설명을 달아 주신 모든 분께 감사드립니다:
 
 <details>
-<summary><b>기여자 32명 보기</b></summary>
+<summary><b>기여자 33명 보기</b></summary>
 
 | | 기여자 | 기여 내용 |
 |---|---|---|
+| <a href="https://github.com/xdotli"><img src="https://github.com/xdotli.png?size=48" width="48" height="48" alt="@xdotli"></a> | **[@xdotli](https://github.com/xdotli)** | 응용 분야 절에 물리학자들이 만든 연구 과제로 GLM-5.3-Flash를 RL 학습시킨 Feynman-0 Flash 추가([#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)). 제1저자가 직접 제출 |
 | <a href="https://github.com/WhymustIhaveaname"><img src="https://github.com/WhymustIhaveaname.png?size=48" width="48" height="48" alt="@WhymustIhaveaname"></a> | **[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)** | 서베이와 포지션 페이퍼 절에 자율 연구 시스템 56개를 일곱 축으로 분류하고 각 시스템의 공개 근거에 등급을 매긴 서베이 What's Missing in Autonomous Research? 추가, 저자 중 한 명이 직접 제출([#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)). 응용 분야 절에 검토자가 후보를 다시 돌려 보고 거부할 수 있는 알파 탐색 시스템 AgonAlpha와 기호 회귀를 연구 상태 탐색으로 푸는 AutoSR 추가, 공동 제1저자 중 한 명이 직접 제출([#32](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/32)). 평가와 벤치마크 절에 선임 연구자가 LLM 에이전트의 연구 결정을 바로잡은 기록으로 만든 벤치마크 SciΠvot 추가, 제1저자가 직접 제출([#29](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/29)). 연구 에이전트·orchestration 논문 3편: AutoNumerics, OptimAI, PerspectiveGap([#1](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/1)). Agon 코드 링크, 그리고 잘려 있던 설명 아홉 개를 다시 쓰게 된 제보([#5](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/5)) |
 | <a href="https://github.com/zhuqinfeng1999"><img src="https://github.com/zhuqinfeng1999.png?size=48" width="48" height="48" alt="@zhuqinfeng1999"></a> | **[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)** | 안전과 정렬 절에 로봇 planner의 과제, 행동, 물체를 놓는 동작을 현재 카메라 영상에 비추어 게이트로 검사하는 harness LEASH와 RoboRisk 벤치마크 추가([#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)). 제1저자가 직접 제출 |
 | <a href="https://github.com/ADu2021"><img src="https://github.com/ADu2021.png?size=48" width="48" height="48" alt="@ADu2021"></a> | **[@ADu2021](https://github.com/ADu2021)** | 평가와 벤치마크 절에 프런티어 에이전트의 로봇 행동 하나하나를 에이전트가 함께 밝힌 의도에 비추어 판정하는 AgentRoboCritic 추가([#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)). 제1저자가 직접 제출 |
@@ -933,6 +935,7 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 
 ## 🗓️ 업데이트 기록
 
+- **2026-12-10**: 제1저자 [@xdotli](https://github.com/xdotli)가 보내 준 Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks를 응용 분야 절에 추가했습니다([#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)). 물리학 과제로만 RL 학습을 한 이 모델은 여러 과학 분야를 다루는 Terminal-Bench-Science에서 과제의 10.0%를 통과해, 같은 방식으로 돌린 기반 모델의 5.8%보다 높았습니다. 593편에서 594편으로 늘었습니다.
 - **2026-12-07**: 저자 중 한 명인 [@WhymustIhaveaname](https://github.com/WhymustIhaveaname)가 보내 준 What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification을 서베이와 포지션 페이퍼 절에 추가했습니다([#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)). 이 서베이가 분류한 자율 연구 시스템 56개 가운데 논문 수준 주장의 일부를 공개 전에 막을 수 있는 시스템은 네 개이고, 원고 전체를 막을 수 있는 시스템은 없습니다. 592편에서 593편으로 늘었습니다.
 - **2026-12-07**: 제1저자 [@zhuqinfeng1999](https://github.com/zhuqinfeng1999)가 보내 준 LEASH: Stay Safe in Agentic Robotics를 안전과 정렬 절에 추가했습니다([#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)). 실제 로봇 과제 13개에서 위해율이 15%에서 38% 사이였던 planner 네 개가 LEASH의 공유 안전 정책과 게이트를 쓰자 한 번도 위해를 일으키지 않았습니다. 591편에서 592편으로 늘었습니다.
 - **2026-12-04**: 제1저자 [@ADu2021](https://github.com/ADu2021)가 보내 준 AgentRoboCritic을 평가와 벤치마크 절에 추가했습니다([#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)). 조작 벤치마크 12개에서 GPT-6 Astra가 실패한 행동의 54%는 잡기 실패였고, 실패의 57.7%는 같은 에피소드 안에서 나중에 바로잡혔습니다. 590편에서 591편으로 늘었습니다.

@@ -104,7 +104,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
   - [🤝 マルチエージェントシステム (60)](#multi-agent)
 - **🌍 第2部：環境と応用のなかのエージェント**
   - [🌐 インタラクティブ環境 (61)](#environments)
-  - [🚀 応用分野 (60)](#applications)
+  - [🚀 応用分野 (61)](#applications)
 - **⚖️ 第3部：横断的な課題**
   - [📊 評価とベンチマーク (64)](#evaluation)
   - [🛡️ 安全性とアライメント (63)](#safety)
@@ -606,11 +606,11 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
 <a id="applications"></a>
-### 🚀 応用分野 (60)
+### 🚀 応用分野 (61)
 *サーベイの§10（応用分野）に対応します。*
 
 <details>
-<summary><b>60本の論文を表示</b></summary>
+<summary><b>61本の論文を表示</b></summary>
 
 - **[AutoCodeRover: Autonomous Program Improvement](https://arxiv.org/abs/2404.05427)** (Zhang et al., arXiv 2024) - *構造化されたコード検索に基づく、低コストな自律型プログラム修復エージェントの最初期の一つ。* [[code](https://github.com/nus-apr/auto-code-rover)]
 - **[Agentless: Demystifying LLM-based Software Engineering Agents](https://arxiv.org/abs/2407.01489)** (Xia et al., arXiv 2024) - *エージェントを使わない単純なパイプラインでも複雑なエージェントに匹敵しうることを示した、主流の見方に対する影響力のある反論。* [[code](https://github.com/OpenAutoCoder/Agentless)]
@@ -673,6 +673,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[From Benchmarks to Business Impact: Deploying IBM Generalist Agent in Enterprise Production](https://arxiv.org/abs/2510.23856)** (Shlomov et al., IAAI 2026) - *IBMが公開したCUGAエージェントを、人材採用のアウトソーシング事業で試験導入した報告である。CUGAはWebArenaで 61.7%、AppWorldのチャレンジ分割でシナリオ完了率 48.2% を記録したplanner-executor型のシステムで、この試験ではウェブ閲覧を切り、読み取り専用の分析API 13 本を通じて採用担当者の質問に答える。新たに作ったBPO-TAの 26 タスクで正解率 87% を出し、最初の試行で有効な結果を出す割合を素のReActエージェントの 62% から 79% に上げ、reflectionによる再試行を外すと 11 ポイント下がった。ただし本番運用にはまだ至っておらず、報告された削減効果（回答時間が約 20 分から 2 から 5 分に、開発期間が最大 90% 短縮）は管理された試験と限られたアナリストの意見に基づく推定で、有意性の検定もしていない。論文にはBPO-TAの 26 タスクが載っているが、その裏にあるAPIとデータはコード公開物に含まれていない。* [[code](https://github.com/cuga-project/cuga-agent)]
 - **[AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250)** (Ye et al., arXiv 2026) - *WorldQuant BRAIN上で、二つの役割を使って数式型のトレーディングアルファを探す。提案役は候補ごとに仮説、式、プラットフォーム上の根拠をまとめた報告を凍結して残し、新しいコンテキストで動くレビュー役は評価をやり直すことができ、候補のスコアをゼロにすることもできる。スケジューラは実行中のジョブも数に入れて、系統ごとに予算を配分する。著者五人がそれぞれ別のアカウントで六つのモデルバックエンドを使って動かしたところ、60 件の提出のうち 17 件がBRAINの最高評価を受け、最良のアルファはFitness 9.50、Sharpe 3.48 で、レビュー役は確認した 24 件の報告のうち 2 件のスコアをゼロにした。数値はすべて、式の選定にも使った 2019〜2023 年の区間でのBRAINのスコアであり、サンプル外の結果は報告されておらず、baselineもablationもない。コードリポジトリにはプロンプトとスケジューラだけがあり、実行記録はない。* [[code](https://github.com/AutoResearch-Factory/AgonAlpha)]
 - **[AutoSR: Automatic Symbolic Regression by Searching Research States](https://arxiv.org/abs/2608.16876)** (Zhang et al., arXiv 2026) - *記号回帰を研究状態の探索として行う。研究状態は候補となる式に、その動機、数値による検証、失敗した試み、独立したレビューをまとめたもので、提案役とレビュー役の二つのエージェントがMonte Carlo tree searchのもとでこれを広げていき、別にPySR、SISSO、FEXを走らせるループも並行して動く。難しさで選んだ九つの問題すべてで正解と代数的に等価な式を見つけ、その中には発表済みの 12 のシステムがどれも解けなかったcp3-benchの三問と、問題ごとに比べられるbaselineのないLSR-Transformの六つの課題が含まれる。各事例で報告されているのは成功した実行一回だけで、繰り返し実行もablationもない。事例ごとに示された 6〜33 分は答えを見つけた提案役のセッションだけを測った時間であり、エージェントにどの言語モデルを使ったかは論文に書かれておらず、公開ベンチマークなので記憶された科学知識の影響も排除できない。リポジトリにはプロンプトとスケジューラはあるが、九回の実行記録はない。* [[code](https://github.com/AutoResearch-Factory/AutoSR)]
+- **[Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/abs/2612.07814)** (Li et al., arXiv 2026) - *320Bのmixture-of-expertsモデルであるGLM-5.3-Flashにrank 32 のLoRA adapterを付け、mini-swe-agent上でGRPO型のRLで学習させる。学習タスクは、物理学者が自分の研究をもとに作ったコンテナ化された研究タスク 195 件で、ベースモデルが解ける試行と解けない試行の両方が出るよう難易度を合わせてある。報酬はプログラムによるテストだけから与えられ、どのテストも参照解には満点を、空の提出には零点を与えることが求められた。学習に使っていないharnessであるClaude Codeで動かすと、FrontierPhysicsで 1.5% から 7.1%（56 タスク中 4 タスク）に、Terminal-Bench-Scienceで 4.8% から 10.0% に、Terminal-Bench 4.0で 35.8% から 37.9% に、SciCodeで 51.6% から 56.1% に、GPQA Diamondで 89.5% から 89.8% に上がる。Terminal-Bench-Scienceでこのモデルだけが得点したタスク六件のうち五件は物理学以外のもので、逆にベースモデルだけが得点したタスクは二件あり、エージェント評価の実行を監査した結果、reward hackingは見つからなかった。モデルはRL 12 ステップの学習一回から得たものでablationはなく、Terminal-Bench 4.0の 95% 区間（25.8% から 50.0%）はベースモデルのスコアを含み、GPQA Diamondでの上昇幅の区間はゼロを含む。五つのbaselineのうち四つは別の設定での公開スコアで、Terminal-Bench-Scienceではベースモデルがmini-swe-agentで 8 時間の制限のもとで動いたのに対し、Feynman-0 FlashはClaude Codeで 24 時間を使っており、著者らがFeynman-0 Flashと同じ設定でベースモデルを動かした結果は 5.8% である。FrontierPhysicsは著者ら自身のベンチマークで、重みは申請が審査を通った人だけが入手でき、学習タスクとコードは申請した場合にのみ提供される。*
 </details>
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
@@ -885,10 +886,11 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 このリストはコミュニティの手で保守されています。論文の提案、確認、説明文の執筆に協力してくださったすべての方に感謝します。
 
 <details>
-<summary><b>32人のコントリビューターを表示</b></summary>
+<summary><b>33人のコントリビューターを表示</b></summary>
 
 | | コントリビューター | 貢献内容 |
 |---|---|---|
+| <a href="https://github.com/xdotli"><img src="https://github.com/xdotli.png?size=48" width="48" height="48" alt="@xdotli"></a> | **[@xdotli](https://github.com/xdotli)** | 「応用分野」に、物理学者が作った研究タスクでGLM-5.3-FlashをRLで学習させたFeynman-0 Flash（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。第一著者本人による投稿 |
 | <a href="https://github.com/WhymustIhaveaname"><img src="https://github.com/WhymustIhaveaname.png?size=48" width="48" height="48" alt="@WhymustIhaveaname"></a> | **[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)** | 「サーベイとポジションペーパー」に、自律的な研究システム 56 個を七つの軸で分類し、各システムの公開の根拠に等級を付けたサーベイ（What's Missing in Autonomous Research?）。著者の一人による投稿（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）。「応用分野」に、レビュー役が候補を再実行して却下できるアルファ探索システムAgonAlphaと、記号回帰を研究状態の探索として行うAutoSR。共同第一著者の一人による投稿（[#32](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/32)）。「評価とベンチマーク」に、上級研究者がLLMエージェントの研究上の判断を正した記録から作ったベンチマーク、SciΠvot。第一著者本人による投稿（[#29](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/29)）。研究エージェントとorchestrationの論文 3 本：AutoNumerics、OptimAI、PerspectiveGap（[#1](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/1)）。Agonのコードリンクと、途中で切れていた九本の説明文を書き直すきっかけになった報告（[#5](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/5)） |
 | <a href="https://github.com/zhuqinfeng1999"><img src="https://github.com/zhuqinfeng1999.png?size=48" width="48" height="48" alt="@zhuqinfeng1999"></a> | **[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)** | 「安全性とアライメント」に、ロボットのplannerのタスク、行動、物を放す動作を現在のカメラ画像に照らしてゲートで確かめるharnessのLEASHと、RoboRiskベンチマーク（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。第一著者本人による投稿 |
 | <a href="https://github.com/ADu2021"><img src="https://github.com/ADu2021.png?size=48" width="48" height="48" alt="@ADu2021"></a> | **[@ADu2021](https://github.com/ADu2021)** | 「評価とベンチマーク」に、フロンティアエージェントのロボット操作を一つずつ、エージェントがその行動とともに述べた意図に照らして判定するAgentRoboCritic（[#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)）。第一著者本人による投稿 |
@@ -933,6 +935,7 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 
 ## 🗓️ 更新履歴
 
+- **2026-12-10**: 第一著者の[@xdotli](https://github.com/xdotli)が送ってくれたFeynman-0 Flash: First Steps Toward Scalable RL on Science Tasksを「応用分野」に追加しました（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。物理のタスクだけでRLを行ったこのモデルは、複数の科学分野にまたがるTerminal-Bench-Scienceでタスクの 10.0% に合格し、同じ方法で動かしたベースモデルの 5.8% を上回りました。593 本から 594 本になりました。
 - **2026-12-07**: 著者の一人の[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)が送ってくれたWhat's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verificationを「サーベイとポジションペーパー」に追加しました（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）。このサーベイが分類した自律的な研究システム 56 個のうち、論文レベルの主張の一部を公開前に止められるものは四つで、原稿全体を止められるものはありません。592 本から 593 本になりました。
 - **2026-12-07**: 第一著者の[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)が送ってくれたLEASH: Stay Safe in Agentic Roboticsを「安全性とアライメント」に追加しました（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。実ロボットの 13 タスクで、実行の 15% から 38% で危害を起こしていたplanner四つが、LEASHの共有の安全ポリシーとゲートを使うと一度も危害を起こしませんでした。591 本から 592 本になりました。
 - **2026-12-04**: 第一著者の[@ADu2021](https://github.com/ADu2021)が送ってくれたAgentRoboCriticを「評価とベンチマーク」に追加しました（[#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)）。12 の操作ベンチマークで、GPT-6 Astraが失敗した行動の 54% は把持の失敗で、失敗の 57.7% は同じエピソードの後の行動で立て直されました。590 本から 591 本になりました。

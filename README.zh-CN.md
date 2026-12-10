@@ -104,7 +104,7 @@
   - [🤝 多智能体系统 (60)](#multi-agent)
 - **🌍 第二部分：环境与应用中的智能体**
   - [🌐 交互环境 (61)](#environments)
-  - [🚀 应用领域 (60)](#applications)
+  - [🚀 应用领域 (61)](#applications)
 - **⚖️ 第三部分：贯穿全局的问题**
   - [📊 评估与基准 (64)](#evaluation)
   - [🛡️ 安全与对齐 (63)](#safety)
@@ -606,11 +606,11 @@
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="applications"></a>
-### 🚀 应用领域 (60)
+### 🚀 应用领域 (61)
 *对应综述 §10（应用领域）。*
 
 <details>
-<summary><b>展开 60 篇论文</b></summary>
+<summary><b>展开 61 篇论文</b></summary>
 
 - **[AutoCodeRover: Autonomous Program Improvement](https://arxiv.org/abs/2404.05427)** (Zhang et al., arXiv 2024) - *最早一批低成本的自主程序修复智能体之一，建立在结构化的代码搜索之上。* [[code](https://github.com/nus-apr/auto-code-rover)]
 - **[Agentless: Demystifying LLM-based Software Engineering Agents](https://arxiv.org/abs/2407.01489)** (Xia et al., arXiv 2024) - *很有影响力的反向论证：更简单、不走智能体路线的流水线，也能和复杂的智能体比肩。* [[code](https://github.com/OpenAutoCoder/Agentless)]
@@ -673,6 +673,7 @@
 - **[From Benchmarks to Business Impact: Deploying IBM Generalist Agent in Enterprise Production](https://arxiv.org/abs/2510.23856)** (Shlomov et al., IAAI 2026) - *报告 IBM 把开源的 CUGA 智能体试点用于招聘外包业务。CUGA 是planner-executor 结构的系统，在 WebArena 上达到 61.7%，在 AppWorld 挑战集上的场景完成率为 48.2%；试点中它关闭了网页浏览，只通过 13 个只读分析 API 回答招聘人员的问题：在新建的 BPO-TA 的 26 个任务上准确率为 87%，首次尝试即有效的比例从普通 ReAct 智能体的 62% 提高到 79%，去掉基于 reflection 的重试后下降 11 个点。不过它尚未进入正式生产，报告的节省（回答时间从约 20 分钟降到 2 到 5 分钟，开发时间最多减少 90%）是来自受控测试和有限分析师反馈的估计，也没有做显著性检验；论文列出了 BPO-TA 的 26 个任务，但背后的 API 和数据不在代码发布中。* [[code](https://github.com/cuga-project/cuga-agent)]
 - **[AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250)** (Ye et al., arXiv 2026) - *在 WorldQuant BRAIN 上用两个角色挖掘公式化的交易 alpha 因子：提议者把每个候选连同假设、表达式和平台证据存成冻结的报告，在全新上下文中运行的审查者可以重新跑评估，并能把候选的分数清零；调度器把仍在运行的任务也算在内，在各条谱系之间分配预算。五位作者在各自的账户上用六种模型后端运行，60 次提交中有 17 次获得 BRAIN 的最高评级，最好的 alpha 因子 Fitness 为 9.50、Sharpe 为 3.48，审查者在审核过的 24 份报告中把 2 份清零。所有数字都是 BRAIN 在 2019 至 2023 年区间上的评分，而公式也是在同一区间上选出的；论文没有报告样本外结果，也没有 baseline 或消融实验，代码仓库只有提示词和调度器，没有运行记录。* [[code](https://github.com/AutoResearch-Factory/AgonAlpha)]
 - **[AutoSR: Automatic Symbolic Regression by Searching Research States](https://arxiv.org/abs/2608.16876)** (Zhang et al., arXiv 2026) - *把符号回归做成对研究状态的搜索：每个研究状态保存一个候选方程及其动机、数值探查、失败的尝试和独立审查，由提议者和审查者两个智能体在 Monte Carlo tree search 下扩展，另有一个运行 PySR、SISSO 和 FEX 的循环同时进行。在按难度挑选的九个问题上，它每次都找到与真实方程代数等价的方程，其中包括 12 个已发表系统都没能解出的三个 cp3-bench 问题，以及六个没有逐题 baseline 可比的 LSR-Transform 任务。每个案例只报告一次成功的运行，没有重复运行，也没有消融实验；每个案例给出的 6 到 33 分钟只计入找到答案的那次提议者会话，论文没有说明智能体用的是哪个语言模型，在这些公开基准上也无法排除模型记住的科学知识的影响；仓库里有提示词和调度器，但没有这九次运行的记录。* [[code](https://github.com/AutoResearch-Factory/AutoSR)]
+- **[Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/abs/2612.07814)** (Li et al., arXiv 2026) - *以 320B 的 mixture-of-experts 模型 GLM-5.3-Flash 为基础，训练一个 rank 32 的 LoRA adapter，在 mini-swe-agent 中使用 GRPO 式的 RL。训练任务是物理学家根据自己的研究编写的 195 个容器化研究任务，难度调到基础模型有时能解出、有时解不出；奖励只来自程序化测试，而且每个测试都必须给参考解满分、给空提交零分。在训练时没有用过的 harness Claude Code 中，它在 FrontierPhysics 上从 1.5% 升到 7.1%（56 个任务中解出 4 个），在 Terminal-Bench-Science 上从 4.8% 升到 10.0%，在 Terminal-Bench 4.0 上从 35.8% 升到 37.9%，在 SciCode 上从 51.6% 升到 56.1%，在 GPQA Diamond 上从 89.5% 升到 89.8%；在 Terminal-Bench-Science 上只有它得分的六个任务中有五个不属于物理学，反过来只有基础模型得分的任务有两个；对智能体评估运行的审计没有发现 reward hacking。该模型来自一次训练（12 步 RL），没有做消融实验；Terminal-Bench 4.0 的 95% 区间（25.8% 到 50.0%）包含基础模型的分数，GPQA Diamond 提升幅度的区间包含零。五个 baseline 中有四个是其他设置下的公开分数：在 Terminal-Bench-Science 上，基础模型是在 mini-swe-agent 中以 8 小时上限运行的，而 Feynman-0 Flash 在 Claude Code 中有 24 小时；作者在与 Feynman-0 Flash 相同的设置下自己运行基础模型，得分为 5.8%。FrontierPhysics 是作者自己的基准；权重需要提交访问申请并通过审核才能获取，训练任务和代码也只能申请获取。*
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -885,10 +886,11 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 这份清单由社区共同维护。感谢每一位推荐、核实或注释过论文的朋友：
 
 <details>
-<summary><b>展开 32 位贡献者</b></summary>
+<summary><b>展开 33 位贡献者</b></summary>
 
 | | 贡献者 | 贡献内容 |
 |---|---|---|
+| <a href="https://github.com/xdotli"><img src="https://github.com/xdotli.png?size=48" width="48" height="48" alt="@xdotli"></a> | **[@xdotli](https://github.com/xdotli)** | Feynman-0 Flash：用物理学家编写的研究任务对 GLM-5.3-Flash 做 RL 训练得到的模型，收入应用领域（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。由第一作者本人提交 |
 | <a href="https://github.com/WhymustIhaveaname"><img src="https://github.com/WhymustIhaveaname.png?size=48" width="48" height="48" alt="@WhymustIhaveaname"></a> | **[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)** | 一篇按七个维度编码 56 个自主科研系统、并为每个系统的公开证据评级的综述（What's Missing in Autonomous Research?），由作者之一提交，收入综述与立场论文（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）；AgonAlpha：审查者会重跑每个候选并可否决的 alpha 因子挖掘系统；AutoSR：把符号回归做成对研究状态的搜索。均由共同第一作者之一提交，收入应用领域（[#32](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/32)）；SciΠvot：用资深研究者纠正 LLM 智能体研究决策的记录构建的基准，由第一作者本人提交，收入评估与基准（[#29](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/29)）；3 篇研究智能体与编排方向的论文：AutoNumerics、OptimAI、PerspectiveGap（[#1](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/1)）；Agon 的代码链接，以及那份让九条截断注释得以重写的报告（[#5](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/5)） |
 | <a href="https://github.com/zhuqinfeng1999"><img src="https://github.com/zhuqinfeng1999.png?size=48" width="48" height="48" alt="@zhuqinfeng1999"></a> | **[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)** | LEASH：用关卡对照当前摄像头画面检查机器人 planner 的任务、动作和松开物体操作的 harness，附带 RoboRisk 基准，收入安全与对齐（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。由第一作者本人提交 |
 | <a href="https://github.com/ADu2021"><img src="https://github.com/ADu2021.png?size=48" width="48" height="48" alt="@ADu2021"></a> | **[@ADu2021](https://github.com/ADu2021)** | AgentRoboCritic：对照前沿智能体为每个机器人动作说明的意图来判定该动作，收入评估与基准（[#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)）。由第一作者本人提交 |
@@ -933,6 +935,7 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 
 ## 🗓️ 更新记录
 
+- **2026-12-10**: 新增 Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks，由第一作者 [@xdotli](https://github.com/xdotli) 提交，收入应用领域（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。只用物理任务做 RL 训练后，该模型在涵盖多个学科的 Terminal-Bench-Science 上通过 10.0% 的任务，以同样方式运行的基础模型为 5.8%。从 593 篇增至 594 篇。
 - **2026-12-07**: 新增 What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification，由作者之一 [@WhymustIhaveaname](https://github.com/WhymustIhaveaname) 提交，收入综述与立场论文（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）。在它编码的 56 个自主科研系统中，有四个能在发布前拦下部分论文级主张，没有一个能拦下整篇稿件。从 592 篇增至 593 篇。
 - **2026-12-07**: 新增 LEASH: Stay Safe in Agentic Robotics，由第一作者 [@zhuqinfeng1999](https://github.com/zhuqinfeng1999) 提交，收入安全与对齐（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。在 13 个真实机器人任务上，原本有 15% 到 38% 的运行造成伤害的四个 planner，在使用 LEASH 的共享安全策略和关卡后没有再造成伤害。从 591 篇增至 592 篇。
 - **2026-12-04**: 新增 AgentRoboCritic，由第一作者 [@ADu2021](https://github.com/ADu2021) 提交，收入评估与基准（[#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)）。在 12 个操作基准上，GPT-6 Astra 失败的动作中有 54% 是抓取失败，57.7% 的失败在同一 episode 的后续动作中得到纠正。从 590 篇增至 591 篇。
