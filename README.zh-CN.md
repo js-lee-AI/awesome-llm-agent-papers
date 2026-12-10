@@ -106,7 +106,7 @@
   - [🌐 交互环境 (61)](#environments)
   - [🚀 应用领域 (61)](#applications)
 - **⚖️ 第三部分：贯穿全局的问题**
-  - [📊 评估与基准 (64)](#evaluation)
+  - [📊 评估与基准 (65)](#evaluation)
   - [🛡️ 安全与对齐 (63)](#safety)
 
 ## 🧭 背景
@@ -681,11 +681,11 @@
 ## ⚖️ 第三部分：贯穿全局的问题
 
 <a id="evaluation"></a>
-### 📊 评估与基准 (64)
+### 📊 评估与基准 (65)
 *对应综述 §9（评估与基准）。*
 
 <details>
-<summary><b>展开 64 篇论文</b></summary>
+<summary><b>展开 65 篇论文</b></summary>
 
 - **[GAIA: a benchmark for General AI Assistants](https://arxiv.org/abs/2311.12983)** (Mialon et al., ICLR 2024) - *参考基准，面向会用工具的通用智能体助手；一些热门的公开排行榜以它为基础，追踪前沿智能体的进展。*
 - **[SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)** (Jimenez et al., ICLR 2024) - *编码与软件工程智能体事实上的标准基准；衍生出了 SWE-bench Verified/Lite/Live/Multimodal 这一系列。* [[code](https://github.com/SWE-bench/SWE-bench)]
@@ -752,6 +752,7 @@
 - **[TeamBench: Evaluating Agent Coordination under Enforced Role Separation](https://arxiv.org/abs/2605.07073)** (Kim et al., arXiv 2026) - *让 Planner、Executor 和 Verifier 在各自的容器中运行，使任何一个角色都不能同时读取完整需求、修改工作区并认证结果；在 851 个任务模板上评估，其中 650 个改编自 GitHub 缺陷报告，每个都配有确定性评分器。在 90 个任务的排行榜上，13 个模型中最好的 Claude Opus 4.7 作为团队通过 37.8%，单独通过 35.6%；在 155 个任务上让 Gemini-3 Flash 担任所有角色时，团队在单个智能体最难的五分之一任务上领先 15.7 分，在它觉得最容易的五分之三上却落后 6.8 到 10.1 分，去掉 Verifier 会让平均部分得分提高 5.5 分。在混合角色的运行中，给出判定的 Verifier 会批准 49.4% 被评分器判为失败的提交，若把没有判定的运行也算进去则为 22.3%；只靠提示词分配角色时，通过率与强制分离在统计上无法区分，但 Verifier 试图修改 Executor 代码的次数是后者的 3.6 倍。每个角色都在回合数有上限、基于文件的单次流程中工作，角色之间没有多轮对话；30B 及以下的开放权重模型主要失败在工具调用上，因此对它们来说，这个基准测的更多是工具调用的可靠性而不是协作。* [[code](https://github.com/ybkim95/TeamBench)]
 - **[Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/abs/2601.05503)** (Xie et al., EACL 2026) - *构建 OverSearchQA：1,188 个问题中有一半无法回答（答案未知、前提错误或信息不足），每个都与一个主题和长度相近的可回答问题配对；给九个模型配上 Wikipedia 检索器，每题最多检索十次。九个模型平均来看，检索把可回答问题的答对率从 55.5% 提高到 68.8%，却把在无法回答的问题上拒绝作答的比例从 54.7% 降到 47.7%，并让每个正确回答的成本大约翻倍，这是论文提出的指标，检索调用也计入成本；在 o4-mini 上把 reasoning effort 从 low 调到 high，这一成本接近原来的三倍，拒答比例却从 46.6% 降到 45.4%，o4-mini-deep-research 每个正确回答的花费是不检索的 GPT-4o-mini 的 221 倍。如果检索到的文档都表明问题无法回答，模型几乎总会拒答，但在无法回答的问题上，这类文档只占检索结果的 13% 到 22%；在其中六个模型上，允许拒答或给出拒答示例的提示词把拒答比例从 50.2% 提高到 60.2% 至 63.4%，答对率最多下降 1.8 分，而为每个问题向语料库加入十篇这类合成文档，拒答比例只提高 3.6 分。答对与否和是否拒答由 GPT-4o-mini 作为评估者打分，而它本身也是被测模型之一，与一名人工标注者在 100 条回答上的判断一致率为 84%；表中每个设置只有一个数字，没有报告波动，多轮对话的结果只涉及 GPT-4o-mini，仓库只以非商业、禁止演绎的许可公开了问题，没有运行检索的代码、评分代码和模型输出。* [[code](https://github.com/apple/ml-over-searching)]
 - **[AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](https://arxiv.org/abs/2611.26613)** (Du et al., arXiv 2026) - *让 GPT-6 Astra 通过数值形式的工具调用控制机器人，每个动作都附上当下的意图，再由同一个模型对照该意图判定每个动作，并给失败的动作标上七种失败类型之一；数据覆盖 12 个操作基准中的 2,734 个 episode、约 13 万个动作，其中 2,100 个 episode 来自 RoboDojo。失败动作中 54% 是抓取失败，执行的对象或顺序与所述意图不符的只占 0.2%；57.7% 的失败会在同一 episode 的后续动作中得到纠正，但手中物体没能对准目标、或工具没有产生效果的失败只有约三分之一得到纠正。在 400 个由人标注的动作上，这个 critic 判定结果的准确率为 79.25%（κ 0.497），判定失败类型为 80.68%，去掉意图后两者都降到约 25%；用其中 12,844 条标注微调的 Muse-Glimmer-30B，失败类型准确率从 32.58% 升到 74.24%，成本约为三十分之一。所有 trajectory 都来自同时担任 critic 的同一个模型，论文引用的 90% 以上一致率把标注者复查后接受的 critic 判定也算作正确，zero-shot 优势是相对于没有做通常的任务专门微调的 π0.5 和 InternW0-Δ 而言，每次决策约需 32 秒，而 π0.5 只需 0.11 秒；公开的内容包括 critic 的训练与测试数据和微调后的模型，但不包括恢复分析所用的完整标注 trajectory。* [[code](https://github.com/cxcscmu/AgentRoboCritic)]
+- **[Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093)** (Gao et al., arXiv 2026) - *构建 65 个有缺陷的领域分类器（ResNet-18、DistilBERT 和小型 MLP，覆盖七个领域），其中大多数是通过投毒或删除训练数据植入 backdoor、标签翻转、shortcut、子群体缺失或类别缺失等缺陷；让 LLM 在 sandbox 中最多用 30 轮直接编辑权重来修复模型，并改变带标签样本的数量、工具（以文本形式读取权重、用代码操作权重、运行模型）以及是否告知缺陷。在告知缺陷、可以写代码但没有样本也不能运行模型的条件下，GPT-6.2 astra 和 GPT-6.2 sol 在 23 个任务中各通过 12 个，Opus 5.5 通过 10 个，DeepSeek V4 Pro 通过 2 个，而 384 次规模相同的随机编辑一个也没有通过；backdoor 要么被彻底清除，要么原样保留，标签翻转则很少能修好。在六个任务的 1,244 次运行中，告知缺陷并允许运行模型时通过率为 62%，不告知缺陷且只能以文本读取权重时降到 4%，100 个带标签样本使通过率提高约 15 个点。在修改不超过 100 个权重的运行中，被改动的权重有 36% 是统计离群值，而这些张量的全部权重中只有 1.7% 是离群值；给 GPT-6.2 astra 一个强调缺陷一定存在的提示后，有缺陷的网络每次都被修好，但没有缺陷的孪生网络也每次都被改动。每个条件只运行一次，没有让任何 LLM 处理部署类缺陷模型，领域又与输入模态和网络规模混在一起。产生已发布结果的 sandbox 能读到那 100 个带标签样本和宿主机的文件系统；信息实验中有 43 次运行的代码利用了这些漏洞，但去掉它们后任何 LLM 的通过率变化都不超过 0.7 个点，主评估中被标记的运行也没有一次通过。公开内容包括所有模型、隐藏的测试数据，以及每次运行的对话和权重修改。* [[code](https://github.com/HeartyHaven/Bench-DoReMi)]
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -886,10 +887,11 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 这份清单由社区共同维护。感谢每一位推荐、核实或注释过论文的朋友：
 
 <details>
-<summary><b>展开 33 位贡献者</b></summary>
+<summary><b>展开 34 位贡献者</b></summary>
 
 | | 贡献者 | 贡献内容 |
 |---|---|---|
+| <a href="https://github.com/HeartyHaven"><img src="https://github.com/HeartyHaven.png?size=48" width="48" height="48" alt="@HeartyHaven"></a> | **[@HeartyHaven](https://github.com/HeartyHaven)** | Bench-DoReMi：让 LLM 通过编辑权重修复 65 个有缺陷的领域分类器，收入评估与基准（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。由两位共同第一作者之一提交 |
 | <a href="https://github.com/xdotli"><img src="https://github.com/xdotli.png?size=48" width="48" height="48" alt="@xdotli"></a> | **[@xdotli](https://github.com/xdotli)** | Feynman-0 Flash：用物理学家编写的研究任务对 GLM-5.3-Flash 做 RL 训练得到的模型，收入应用领域（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。由第一作者本人提交 |
 | <a href="https://github.com/WhymustIhaveaname"><img src="https://github.com/WhymustIhaveaname.png?size=48" width="48" height="48" alt="@WhymustIhaveaname"></a> | **[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)** | 一篇按七个维度编码 56 个自主科研系统、并为每个系统的公开证据评级的综述（What's Missing in Autonomous Research?），由作者之一提交，收入综述与立场论文（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）；AgonAlpha：审查者会重跑每个候选并可否决的 alpha 因子挖掘系统；AutoSR：把符号回归做成对研究状态的搜索。均由共同第一作者之一提交，收入应用领域（[#32](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/32)）；SciΠvot：用资深研究者纠正 LLM 智能体研究决策的记录构建的基准，由第一作者本人提交，收入评估与基准（[#29](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/29)）；3 篇研究智能体与编排方向的论文：AutoNumerics、OptimAI、PerspectiveGap（[#1](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/1)）；Agon 的代码链接，以及那份让九条截断注释得以重写的报告（[#5](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/5)） |
 | <a href="https://github.com/zhuqinfeng1999"><img src="https://github.com/zhuqinfeng1999.png?size=48" width="48" height="48" alt="@zhuqinfeng1999"></a> | **[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)** | LEASH：用关卡对照当前摄像头画面检查机器人 planner 的任务、动作和松开物体操作的 harness，附带 RoboRisk 基准，收入安全与对齐（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。由第一作者本人提交 |
@@ -935,6 +937,7 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 
 ## 🗓️ 更新记录
 
+- **2026-12-10**: 新增 Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?，由共同第一作者之一 [@HeartyHaven](https://github.com/HeartyHaven) 提交，收入评估与基准（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。通过编辑权重修复有缺陷分类器的 LLM，在告知缺陷并允许运行模型时有 62% 的运行通过，在不告知缺陷且只能以文本读取权重时只有 4% 通过。从 594 篇增至 595 篇。
 - **2026-12-10**: 新增 Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks，由第一作者 [@xdotli](https://github.com/xdotli) 提交，收入应用领域（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。只用物理任务做 RL 训练后，该模型在涵盖多个学科的 Terminal-Bench-Science 上通过 10.0% 的任务，以同样方式运行的基础模型为 5.8%。从 593 篇增至 594 篇。
 - **2026-12-07**: 新增 What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification，由作者之一 [@WhymustIhaveaname](https://github.com/WhymustIhaveaname) 提交，收入综述与立场论文（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）。在它编码的 56 个自主科研系统中，有四个能在发布前拦下部分论文级主张，没有一个能拦下整篇稿件。从 592 篇增至 593 篇。
 - **2026-12-07**: 新增 LEASH: Stay Safe in Agentic Robotics，由第一作者 [@zhuqinfeng1999](https://github.com/zhuqinfeng1999) 提交，收入安全与对齐（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。在 13 个真实机器人任务上，原本有 15% 到 38% 的运行造成伤害的四个 planner，在使用 LEASH 的共享安全策略和关卡后没有再造成伤害。从 591 篇增至 592 篇。

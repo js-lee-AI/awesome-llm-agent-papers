@@ -106,7 +106,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
   - [🌐 상호작용 환경 (61)](#environments)
   - [🚀 응용 분야 (61)](#applications)
 - **⚖️ 제3부: 전반에 걸친 과제**
-  - [📊 평가와 벤치마크 (64)](#evaluation)
+  - [📊 평가와 벤치마크 (65)](#evaluation)
   - [🛡️ 안전과 정렬 (63)](#safety)
 
 ## 🧭 배경
@@ -681,11 +681,11 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 ## ⚖️ 제3부: 전반에 걸친 과제
 
 <a id="evaluation"></a>
-### 📊 평가와 벤치마크 (64)
+### 📊 평가와 벤치마크 (65)
 *서베이 §9(평가와 벤치마크)에 해당합니다.*
 
 <details>
-<summary><b>논문 64편 보기</b></summary>
+<summary><b>논문 65편 보기</b></summary>
 
 - **[GAIA: a benchmark for General AI Assistants](https://arxiv.org/abs/2311.12983)** (Mialon et al., ICLR 2024) - *도구를 쓰는 범용 에이전트 어시스턴트의 기준 벤치마크다. 널리 쓰이는 공개 순위표들이 이를 바탕으로 frontier 에이전트의 발전을 추적한다.*
 - **[SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)** (Jimenez et al., ICLR 2024) - *코딩·소프트웨어 공학 에이전트의 사실상 표준 벤치마크이며, 여기서 SWE-bench Verified/Lite/Live/Multimodal 계열이 파생되었다.* [[code](https://github.com/SWE-bench/SWE-bench)]
@@ -752,6 +752,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[TeamBench: Evaluating Agent Coordination under Enforced Role Separation](https://arxiv.org/abs/2605.07073)** (Kim et al., arXiv 2026) - *Planner, Executor, Verifier를 서로 다른 컨테이너에서 실행해 어느 역할도 전체 요구 사항을 읽고, 작업 공간을 고치고, 결과를 인증하는 일을 한꺼번에 할 수 없게 하고, 결정적 채점기가 딸린 과제 템플릿 851개(그중 650개는 GitHub 버그 보고를 옮긴 것)로 평가한다. 90개 과제의 순위표에서 13개 모델 중 최고인 Claude Opus 4.7은 팀으로 37.8%, 혼자서 35.6%를 통과한다. 155개 과제에서 모든 역할을 Gemini-3 Flash로 채우면, 단일 에이전트가 가장 어려워하는 5분의 1 과제에서는 팀이 15.7점 앞서지만 가장 쉬워하는 5분의 3에서는 6.8점에서 10.1점 뒤지고, Verifier를 빼면 평균 부분 점수가 5.5점 오른다. 역할을 섞은 실행에서 판정을 낸 Verifier는 채점기가 떨어뜨린 제출물의 49.4%를 승인하고(판정이 없는 실행까지 세면 22.3%), 프롬프트로만 역할을 정하면 강제했을 때와 통계적으로 구별되지 않는 통과율을 내면서도 Verifier가 Executor의 코드를 고치려는 시도가 3.6배 많다. 각 역할은 턴 수가 제한된 파일 기반의 단일 흐름으로 일하고 역할 사이에 여러 차례 오가는 대화는 없으며, 30B 이하의 open-weight 모델은 주로 도구 호출에서 실패하므로 이들에게는 이 벤치마크가 협업보다 도구 호출의 안정성을 잰다.* [[code](https://github.com/ybkim95/TeamBench)]
 - **[Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/abs/2601.05503)** (Xie et al., EACL 2026) - *OverSearchQA를 만든다. 질문 1,188개 중 절반은 답할 수 없는 질문(답이 알려지지 않았거나, 전제가 틀렸거나, 조건이 부족한 질문)이고, 각 질문은 주제와 길이가 비슷한 답할 수 있는 질문과 짝을 이룬다. 아홉 모델에 질문당 최대 열 번 검색할 수 있는 Wikipedia 검색기를 주고 평가한다. 아홉 모델 평균으로 검색은 답할 수 있는 질문의 정답률을 55.5%에서 68.8%로 높이지만, 답할 수 없는 질문에서 답을 삼가는 비율은 54.7%에서 47.7%로 낮추고, 논문이 제안한 정답 하나당 비용(검색 호출에도 비용을 매긴다)을 약 두 배로 늘린다. o4-mini에서 reasoning effort를 low에서 high로 올리면 이 비용이 세 배 가까이 되는데 답을 삼가는 비율은 46.6%에서 45.4%로 떨어지고, o4-mini-deep-research는 검색 없는 GPT-4o-mini보다 정답 하나에 221배를 쓴다. 검색된 문서가 모두 질문에 답할 수 없다고 말하면 모델은 거의 항상 답을 삼가지만, 답할 수 없는 질문에서 그런 문서는 검색 결과의 13%에서 22%에 불과하다. 여섯 모델에서 답을 삼가도 된다고 알리거나 그 예시를 보여 주는 프롬프트는 이 비율을 50.2%에서 60.2%와 63.4% 사이로 올리고 정답률은 최대 1.8점 낮추는 반면, 질문마다 그런 합성 문서 열 개를 코퍼스에 넣으면 3.6점만 오른다. 정답 여부와 답을 삼갔는지는 평가 대상 모델이기도 한 GPT-4o-mini가 채점하며, 사람 한 명이 응답 100개로 대조한 일치율은 84%이다. 표에는 설정마다 숫자가 하나뿐이고 편차는 보고되지 않으며, 다중 턴 결과는 GPT-4o-mini만 다루고, 저장소에는 비상업, 변경 금지 라이선스로 질문만 공개되어 있을 뿐 검색을 실행하는 코드, 채점 코드, 모델 출력은 없다.* [[code](https://github.com/apple/ml-over-searching)]
 - **[AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](https://arxiv.org/abs/2611.26613)** (Du et al., arXiv 2026) - *GPT-6 Astra가 수치로 된 도구 호출로 로봇을 조종하면서 행동마다 그 자리의 의도를 함께 밝히게 하고, 같은 모델이 각 행동을 그 의도에 비추어 판정해 일곱 가지 실패 유형 중 하나를 붙이게 한다. 조작 벤치마크 12개의 에피소드 2,734개, 행동 약 13만 개를 다루며, 그중 2,100개 에피소드는 RoboDojo에서 나왔다. 실패한 행동의 54%는 잡기 실패이고, 밝힌 의도와 다른 물체를 고르거나 순서를 바꾼 경우는 0.2%이다. 실패의 57.7%는 같은 에피소드 안에서 나중에 바로잡히지만, 쥔 물체가 목표에서 어긋나거나 도구가 효과를 내지 못한 실패는 약 3분의 1만 바로잡힌다. 사람이 라벨을 단 행동 400개에서 이 critic은 결과를 79.25%(κ 0.497), 실패 유형을 80.68% 맞히고, 의도를 빼면 둘 다 약 25%로 떨어진다. 그 라벨 12,844개로 fine-tuning한 Muse-Glimmer-30B는 실패 유형 정확도가 32.58%에서 74.24%로 오르고 비용은 약 30분의 1이다. 모든 trajectory는 critic도 맡은 모델 하나에서 나왔고, 논문이 내세우는 90%가 넘는 일치율은 라벨을 단 사람이 다시 보고 받아들인 critic의 판정까지 정답으로 센 것이다. zero-shot 우위는 보통 거치는 과제별 fine-tuning 없이 돌린 π0.5와 InternW0-Δ를 상대로 한 것이고, 결정 하나에 약 32초가 걸려 π0.5의 0.11초와 차이가 크다. 공개된 것은 critic의 학습·테스트 데이터와 fine-tuning한 모델이며, 복구 분석에 쓴 주석 달린 trajectory 전체는 공개되지 않았다.* [[code](https://github.com/cxcscmu/AgentRoboCritic)]
+- **[Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093)** (Gao et al., arXiv 2026) - *일곱 개 분야에 걸쳐 ResNet-18, DistilBERT, 작은 MLP로 된 결함 있는 분류기 65개를 만든다. 대부분은 학습 데이터를 오염시키거나 지워서 backdoor, 뒤바뀐 라벨, shortcut, 빠진 하위 집단, 빠진 클래스 같은 결함을 넣은 것이다. LLM은 sandbox 안에서 최대 30턴 동안 가중치를 직접 고쳐 모델 하나를 수리하며, 라벨이 붙은 예제의 수, 도구(가중치를 텍스트로 읽기, 코드로 가중치 다루기, 모델 실행), 결함을 알려 주는지를 바꿔 가며 시험한다. 결함을 알려 주고 코드는 쓰게 하되 예제와 모델 실행은 주지 않으면 GPT-6.2 astra와 GPT-6.2 sol은 23개 과제 중 각각 12개, Opus 5.5는 10개, DeepSeek V4 Pro는 2개를 통과하고, 같은 크기의 무작위 편집 384개는 하나도 통과하지 못한다. backdoor는 완전히 제거되거나 그대로 남거나 둘 중 하나이고, 뒤바뀐 라벨은 거의 고치지 못한다. 여섯 과제에서 돌린 1,244회의 실행에서 통과율은 결함을 알려 주고 모델 실행을 허용하면 62%이지만, 결함을 알리지 않고 가중치를 텍스트로만 읽게 하면 4%로 떨어지며, 라벨이 붙은 예제 100개는 통과율을 15포인트가량 올린다. 가중치를 100개 이하로 바꾼 실행에서는 바뀐 가중치의 36%가 통계적 이상치인데, 같은 텐서 전체에서 이상치는 1.7%뿐이다. 결함이 반드시 있다고 강조하는 프롬프트를 주면 GPT-6.2 astra는 결함 있는 네트워크를 매번 고쳤지만, 결함이 없는 쌍둥이 네트워크의 가중치도 매번 바꿨다. 조건마다 한 번씩만 돌렸고, 배포 단계의 결함 모델에는 LLM을 한 번도 돌리지 않았으며, 분야는 입력 형식, 네트워크 크기와 겹쳐 있어 따로 떼어 볼 수 없다. 공개된 실행에 쓰인 sandbox에서는 라벨이 붙은 예제 100개와 호스트 파일 시스템을 읽을 수 있었고, 정보를 바꿔 가며 돌린 실행 중 43회에 이 틈을 이용한 코드가 있다. 다만 이들을 빼도 어느 LLM의 통과율도 0.7포인트 넘게 바뀌지 않고, 본 평가에서 이런 표시가 붙은 실행은 하나도 통과하지 않았다. 공개 자료에는 모델, 숨겨 둔 테스트 데이터, 모든 실행의 대화와 가중치 편집이 들어 있다.* [[code](https://github.com/HeartyHaven/Bench-DoReMi)]
 </details>
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
@@ -886,10 +887,11 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 이 목록은 커뮤니티가 함께 관리합니다. 논문을 제안하고, 검증하고, 설명을 달아 주신 모든 분께 감사드립니다:
 
 <details>
-<summary><b>기여자 33명 보기</b></summary>
+<summary><b>기여자 34명 보기</b></summary>
 
 | | 기여자 | 기여 내용 |
 |---|---|---|
+| <a href="https://github.com/HeartyHaven"><img src="https://github.com/HeartyHaven.png?size=48" width="48" height="48" alt="@HeartyHaven"></a> | **[@HeartyHaven](https://github.com/HeartyHaven)** | 평가와 벤치마크 절에 결함이 있는 분야별 분류기 65개를 LLM이 가중치를 고쳐 수리하게 하는 Bench-DoReMi 추가([#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)). 공동 제1저자 중 한 명이 직접 제출 |
 | <a href="https://github.com/xdotli"><img src="https://github.com/xdotli.png?size=48" width="48" height="48" alt="@xdotli"></a> | **[@xdotli](https://github.com/xdotli)** | 응용 분야 절에 물리학자들이 만든 연구 과제로 GLM-5.3-Flash를 RL 학습시킨 Feynman-0 Flash 추가([#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)). 제1저자가 직접 제출 |
 | <a href="https://github.com/WhymustIhaveaname"><img src="https://github.com/WhymustIhaveaname.png?size=48" width="48" height="48" alt="@WhymustIhaveaname"></a> | **[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)** | 서베이와 포지션 페이퍼 절에 자율 연구 시스템 56개를 일곱 축으로 분류하고 각 시스템의 공개 근거에 등급을 매긴 서베이 What's Missing in Autonomous Research? 추가, 저자 중 한 명이 직접 제출([#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)). 응용 분야 절에 검토자가 후보를 다시 돌려 보고 거부할 수 있는 알파 탐색 시스템 AgonAlpha와 기호 회귀를 연구 상태 탐색으로 푸는 AutoSR 추가, 공동 제1저자 중 한 명이 직접 제출([#32](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/32)). 평가와 벤치마크 절에 선임 연구자가 LLM 에이전트의 연구 결정을 바로잡은 기록으로 만든 벤치마크 SciΠvot 추가, 제1저자가 직접 제출([#29](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/29)). 연구 에이전트·orchestration 논문 3편: AutoNumerics, OptimAI, PerspectiveGap([#1](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/1)). Agon 코드 링크, 그리고 잘려 있던 설명 아홉 개를 다시 쓰게 된 제보([#5](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/5)) |
 | <a href="https://github.com/zhuqinfeng1999"><img src="https://github.com/zhuqinfeng1999.png?size=48" width="48" height="48" alt="@zhuqinfeng1999"></a> | **[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)** | 안전과 정렬 절에 로봇 planner의 과제, 행동, 물체를 놓는 동작을 현재 카메라 영상에 비추어 게이트로 검사하는 harness LEASH와 RoboRisk 벤치마크 추가([#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)). 제1저자가 직접 제출 |
@@ -935,6 +937,7 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 
 ## 🗓️ 업데이트 기록
 
+- **2026-12-10**: 공동 제1저자 [@HeartyHaven](https://github.com/HeartyHaven)가 보내 준 Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?을 평가와 벤치마크 절에 추가했습니다([#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)). 결함 있는 분류기의 가중치를 고치는 LLM은 결함을 알려 주고 모델을 실행하게 하면 실행의 62%를 통과했지만, 결함을 알리지 않고 가중치를 텍스트로만 읽게 하면 4%만 통과했습니다. 594편에서 595편으로 늘었습니다.
 - **2026-12-10**: 제1저자 [@xdotli](https://github.com/xdotli)가 보내 준 Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks를 응용 분야 절에 추가했습니다([#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)). 물리학 과제로만 RL 학습을 한 이 모델은 여러 과학 분야를 다루는 Terminal-Bench-Science에서 과제의 10.0%를 통과해, 같은 방식으로 돌린 기반 모델의 5.8%보다 높았습니다. 593편에서 594편으로 늘었습니다.
 - **2026-12-07**: 저자 중 한 명인 [@WhymustIhaveaname](https://github.com/WhymustIhaveaname)가 보내 준 What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification을 서베이와 포지션 페이퍼 절에 추가했습니다([#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)). 이 서베이가 분류한 자율 연구 시스템 56개 가운데 논문 수준 주장의 일부를 공개 전에 막을 수 있는 시스템은 네 개이고, 원고 전체를 막을 수 있는 시스템은 없습니다. 592편에서 593편으로 늘었습니다.
 - **2026-12-07**: 제1저자 [@zhuqinfeng1999](https://github.com/zhuqinfeng1999)가 보내 준 LEASH: Stay Safe in Agentic Robotics를 안전과 정렬 절에 추가했습니다([#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)). 실제 로봇 과제 13개에서 위해율이 15%에서 38% 사이였던 planner 네 개가 LEASH의 공유 안전 정책과 게이트를 쓰자 한 번도 위해를 일으키지 않았습니다. 591편에서 592편으로 늘었습니다.

@@ -106,7 +106,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
   - [🌐 インタラクティブ環境 (61)](#environments)
   - [🚀 応用分野 (61)](#applications)
 - **⚖️ 第3部：横断的な課題**
-  - [📊 評価とベンチマーク (64)](#evaluation)
+  - [📊 評価とベンチマーク (65)](#evaluation)
   - [🛡️ 安全性とアライメント (63)](#safety)
 
 ## 🧭 背景
@@ -681,11 +681,11 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 ## ⚖️ 第3部：横断的な課題
 
 <a id="evaluation"></a>
-### 📊 評価とベンチマーク (64)
+### 📊 評価とベンチマーク (65)
 *サーベイの§9（評価とベンチマーク）に対応します。*
 
 <details>
-<summary><b>64本の論文を表示</b></summary>
+<summary><b>65本の論文を表示</b></summary>
 
 - **[GAIA: a benchmark for General AI Assistants](https://arxiv.org/abs/2311.12983)** (Mialon et al., ICLR 2024) - *ツールを使う汎用エージェントアシスタントの基準となるベンチマーク。フロンティアエージェントの進歩を追う、人気の公開リーダーボードの土台になっている。*
 - **[SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)** (Jimenez et al., ICLR 2024) - *コーディング／ソフトウェア工学エージェントの事実上の標準ベンチマーク。SWE-bench Verified/Lite/Live/Multimodalといった派生版を生んだ。* [[code](https://github.com/SWE-bench/SWE-bench)]
@@ -752,6 +752,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[TeamBench: Evaluating Agent Coordination under Enforced Role Separation](https://arxiv.org/abs/2605.07073)** (Kim et al., arXiv 2026) - *Planner、Executor、Verifierを別々のコンテナで動かし、どの役割も完全な要件を読むこと、ワークスペースを編集すること、結果を認証することを一度にはできないようにして、決定的な採点器付きのタスクテンプレート 851 件（うち 650 件はGitHubのバグ報告を基にしたもの）で評価する。90 タスクのリーダーボードでは 13 個のモデルのうち最良のClaude Opus 4.7がチームで 37.8%、単独で 35.6% に合格する。155 タスクですべての役割をGemini-3 Flashにすると、単一エージェントが最も苦手とする五分の一のタスクではチームが 15.7 点上回るが、最も得意とする五分の三では 6.8 点から 10.1 点下回り、Verifierを外すと平均の部分点が 5.5 点上がる。役割を混ぜた実行では、判定を出したVerifierは採点器が不合格とした提出物の 49.4% を承認し（判定のない実行も数えると 22.3%）、プロンプトだけで役割を決めると強制した場合と統計的に区別できない合格率になる一方、VerifierがExecutorのコードを書き換えようとする回数は 3.6 倍になる。各役割はターン数に上限のあるファイルベースの一回の流れで作業し、役割間で何度もやり取りする対話はない。30B 以下のopen-weightモデルは主にツール呼び出しで失敗するため、それらについてはこのベンチマークは協調よりツール呼び出しの信頼性を測ることになる。* [[code](https://github.com/ybkim95/TeamBench)]
 - **[Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/abs/2601.05503)** (Xie et al., EACL 2026) - *OverSearchQAを構築する。1,188 問のうち半分は答えられない質問（答えが分かっていない、前提が誤っている、情報が足りない）で、それぞれ話題と長さが近い答えられる質問と対になっている。九つのモデルに、一問あたり最大十回検索できるWikipediaの検索器を与えて評価する。九つのモデルの平均では、検索によって答えられる質問の正答率は 55.5% から 68.8% に上がるが、答えられない質問で回答を控える割合は 54.7% から 47.7% に下がり、正解一つあたりのコストはおよそ二倍になる。このコストは論文が提案する指標で、検索の呼び出しにもコストを課す。o4-miniでreasoning effortをlowからhighに上げると、このコストは三倍近くになるのに、回答を控える割合は 46.6% から 45.4% に下がり、o4-mini-deep-researchは検索なしのGPT-4o-miniの 221 倍を正解一つに費やす。検索された文書がすべて答えられないことを示していれば、モデルはほぼ必ず回答を控えるが、答えられない質問でそうした文書は検索結果の 13% から 22% にすぎない。六つのモデルで、回答を控えてよいと伝えるか例を示すプロンプトはこの割合を 50.2% から 60.2% ないし 63.4% に上げ、正答率は最大 1.8 点下がる。一方、質問ごとにそうした合成文書を十件コーパスに加えても 3.6 点しか上がらない。正答かどうかと回答を控えたかどうかは、評価対象のモデルでもあるGPT-4o-miniが評価者として採点し、一人のアノテーターが 100 件の応答で照合した一致率は 84% である。表には設定ごとに数値が一つしかなくばらつきは報告されておらず、複数ターンの結果はGPT-4o-miniだけを扱い、リポジトリには非営利・改変禁止のライセンスで質問だけが公開されていて、検索を動かすコード、採点コード、モデルの出力はない。* [[code](https://github.com/apple/ml-over-searching)]
 - **[AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](https://arxiv.org/abs/2611.26613)** (Du et al., arXiv 2026) - *GPT-6 Astraに数値のツール呼び出しでロボットを操作させ、行動ごとにその場の意図を述べさせたうえで、同じモデルに各行動をその意図に照らして判定させ、失敗した行動には七種類の失敗類型のどれかを付けさせる。対象は 12 の操作ベンチマークの 2,734 エピソード、約 13 万の行動で、そのうち 2,100 エピソードはRoboDojoのものである。失敗した行動の 54% は把持の失敗で、述べた意図と違う物体や順序を選んだものは 0.2% にすぎない。失敗の 57.7% は同じエピソードの後の行動で立て直されるが、持った物体が目標からずれた失敗や、道具が効果を生まなかった失敗は約三分の一しか立て直されない。人がラベルを付けた 400 の行動では、このcriticは結果を 79.25%（κ 0.497）、失敗類型を 80.68% 当て、意図を外すとどちらも約 25% に下がる。そのラベル 12,844 件でファインチューニングしたMuse-Glimmer-30Bは、失敗類型の正解率が 32.58% から 74.24% に上がり、コストは約三十分の一である。すべてのtrajectoryはcriticも兼ねる一つのモデルから得たもので、論文が挙げる 90% 超の一致率は、アノテーターが見直して受け入れたcriticの判定も正解に数えている。zero-shotでの優位は、通常行うタスク別のファインチューニングをしていないπ0.5とInternW0-Δに対するものであり、一回の判断に約 32 秒かかってπ0.5の 0.11 秒とは大きな差がある。公開されているのはcriticの学習・テストデータとファインチューニング済みのモデルで、立て直しの分析に使った注釈付きtrajectoryの全体は含まれていない。* [[code](https://github.com/cxcscmu/AgentRoboCritic)]
+- **[Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093)** (Gao et al., arXiv 2026) - *七つの分野にわたり、ResNet-18、DistilBERT、小さなMLPからなる欠陥のある分類器を 65 個作る。大半は学習データの汚染や削除によって、backdoor、ラベルの反転、shortcut、部分集団の欠落、クラスの欠落といった欠陥を入れたものである。LLMはsandboxの中で最大 30 ターン、重みを直接編集してモデルを修復し、ラベル付きの例の数、ツール（重みをテキストとして読む、重みをコードで扱う、モデルを実行する）、欠陥を知らせるかどうかを変えて試す。欠陥を知らせ、コードは使えるが例もモデルの実行もない条件では、GPT-6.2 astraとGPT-6.2 solが 23 タスク中それぞれ 12 タスク、Opus 5.5が 10 タスク、DeepSeek V4 Proが 2 タスクに合格し、同じ大きさのランダムな編集 384 件は一つも合格しない。backdoorは完全に取り除かれるかそのまま残るかのどちらかで、ラベルの反転はほとんど直らない。六つのタスクでの 1,244 回の実行では、欠陥を知らせてモデルの実行を許すと合格率は 62% だが、欠陥を知らせず重みをテキストとして読ませるだけだと 4% に下がり、ラベル付きの例 100 件は合格率を約 15 ポイント上げる。変更した重みが 100 個以下の実行では、変更された重みの 36% が統計的な外れ値で、同じテンソル全体では外れ値は 1.7% にすぎない。GPT-6.2 astraに欠陥が必ずあると強調するプロンプトを与えると、欠陥のあるネットワークは毎回直ったが、欠陥のない双子のネットワークの重みも毎回書き換えた。各条件は一回ずつしか実行しておらず、デプロイ時の欠陥モデルではLLMを一度も動かしておらず、分野は入力の種類やネットワークの大きさと切り分けられていない。公開された実行で使われたsandboxでは、ラベル付きの例 100 件とホストのファイルシステムを読むことができ、情報を変えて行った実行のうち 43 回にこの穴を使うコードがある。ただし、それらを除いてもどのLLMの合格率も 0.7 ポイントを超えては変わらず、本評価でこの印が付いた実行に合格したものはない。公開物には、モデル、非公開のテストデータ、全実行の対話と重みの編集が含まれる。* [[code](https://github.com/HeartyHaven/Bench-DoReMi)]
 </details>
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
@@ -886,10 +887,11 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 このリストはコミュニティの手で保守されています。論文の提案、確認、説明文の執筆に協力してくださったすべての方に感謝します。
 
 <details>
-<summary><b>33人のコントリビューターを表示</b></summary>
+<summary><b>34人のコントリビューターを表示</b></summary>
 
 | | コントリビューター | 貢献内容 |
 |---|---|---|
+| <a href="https://github.com/HeartyHaven"><img src="https://github.com/HeartyHaven.png?size=48" width="48" height="48" alt="@HeartyHaven"></a> | **[@HeartyHaven](https://github.com/HeartyHaven)** | 「評価とベンチマーク」に、欠陥のある分野別の分類器 65 個をLLMが重みの編集で修復するBench-DoReMi（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。二人の共同第一著者の一人による投稿 |
 | <a href="https://github.com/xdotli"><img src="https://github.com/xdotli.png?size=48" width="48" height="48" alt="@xdotli"></a> | **[@xdotli](https://github.com/xdotli)** | 「応用分野」に、物理学者が作った研究タスクでGLM-5.3-FlashをRLで学習させたFeynman-0 Flash（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。第一著者本人による投稿 |
 | <a href="https://github.com/WhymustIhaveaname"><img src="https://github.com/WhymustIhaveaname.png?size=48" width="48" height="48" alt="@WhymustIhaveaname"></a> | **[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)** | 「サーベイとポジションペーパー」に、自律的な研究システム 56 個を七つの軸で分類し、各システムの公開の根拠に等級を付けたサーベイ（What's Missing in Autonomous Research?）。著者の一人による投稿（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）。「応用分野」に、レビュー役が候補を再実行して却下できるアルファ探索システムAgonAlphaと、記号回帰を研究状態の探索として行うAutoSR。共同第一著者の一人による投稿（[#32](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/32)）。「評価とベンチマーク」に、上級研究者がLLMエージェントの研究上の判断を正した記録から作ったベンチマーク、SciΠvot。第一著者本人による投稿（[#29](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/29)）。研究エージェントとorchestrationの論文 3 本：AutoNumerics、OptimAI、PerspectiveGap（[#1](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/1)）。Agonのコードリンクと、途中で切れていた九本の説明文を書き直すきっかけになった報告（[#5](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/5)） |
 | <a href="https://github.com/zhuqinfeng1999"><img src="https://github.com/zhuqinfeng1999.png?size=48" width="48" height="48" alt="@zhuqinfeng1999"></a> | **[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)** | 「安全性とアライメント」に、ロボットのplannerのタスク、行動、物を放す動作を現在のカメラ画像に照らしてゲートで確かめるharnessのLEASHと、RoboRiskベンチマーク（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。第一著者本人による投稿 |
@@ -935,6 +937,7 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 
 ## 🗓️ 更新履歴
 
+- **2026-12-10**: 共同第一著者の[@HeartyHaven](https://github.com/HeartyHaven)が送ってくれたBench-DoReMi: Can LLMs Repair Domain Models with Missing Information?を「評価とベンチマーク」に追加しました（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。重みを編集して欠陥のある分類器を直すLLMは、欠陥を知らされモデルを実行できる場合は実行の 62% で合格しましたが、知らされず重みをテキストとして読むだけの場合は 4% でした。594 本から 595 本になりました。
 - **2026-12-10**: 第一著者の[@xdotli](https://github.com/xdotli)が送ってくれたFeynman-0 Flash: First Steps Toward Scalable RL on Science Tasksを「応用分野」に追加しました（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。物理のタスクだけでRLを行ったこのモデルは、複数の科学分野にまたがるTerminal-Bench-Scienceでタスクの 10.0% に合格し、同じ方法で動かしたベースモデルの 5.8% を上回りました。593 本から 594 本になりました。
 - **2026-12-07**: 著者の一人の[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)が送ってくれたWhat's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verificationを「サーベイとポジションペーパー」に追加しました（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）。このサーベイが分類した自律的な研究システム 56 個のうち、論文レベルの主張の一部を公開前に止められるものは四つで、原稿全体を止められるものはありません。592 本から 593 本になりました。
 - **2026-12-07**: 第一著者の[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)が送ってくれたLEASH: Stay Safe in Agentic Roboticsを「安全性とアライメント」に追加しました（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。実ロボットの 13 タスクで、実行の 15% から 38% で危害を起こしていたplanner四つが、LEASHの共有の安全ポリシーとゲートを使うと一度も危害を起こしませんでした。591 本から 592 本になりました。
