@@ -106,7 +106,7 @@ Fresh 2026 work that is already drawing attention.
   - [🌐 Interactive Environments (61)](#environments)
   - [🚀 Applications (61)](#applications)
 - **⚖️ Part III: Cross-Cutting Concerns**
-  - [📊 Evaluation & Benchmarks (65)](#evaluation)
+  - [📊 Evaluation & Benchmarks (66)](#evaluation)
   - [🛡️ Safety & Alignment (63)](#safety)
 
 ## 🧭 Background
@@ -681,11 +681,11 @@ Fresh 2026 work that is already drawing attention.
 ## ⚖️ Part III: Cross-Cutting Concerns
 
 <a id="evaluation"></a>
-### 📊 Evaluation & Benchmarks (65)
+### 📊 Evaluation & Benchmarks (66)
 *Corresponds to §9 (Evaluation and Benchmarks).*
 
 <details>
-<summary><b>Show 65 papers</b></summary>
+<summary><b>Show 66 papers</b></summary>
 
 - **[GAIA: a benchmark for General AI Assistants](https://arxiv.org/abs/2311.12983)** (Mialon et al., ICLR 2024) - *Reference benchmark for generalist, tool-using agent assistants; underlies popular public leaderboards tracking frontier agent progress.*
 - **[SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)** (Jimenez et al., ICLR 2024) - *De facto standard benchmark for coding/software-engineering agents; spawned the SWE-bench Verified/Lite/Live/Multimodal family.* [[code](https://github.com/SWE-bench/SWE-bench)]
@@ -740,6 +740,7 @@ Fresh 2026 work that is already drawing attention.
 - **[Autonomous Evaluation and Refinement of Digital Agents](https://arxiv.org/abs/2404.06474)** (Pan et al., COLM 2024) - *Builds agent evaluators at several cost points that agree with oracle metrics 74.4 to 92.9% of the time, then uses them as rewards to improve the state of the art on WebArena by 29% without extra supervision.* [[code](https://github.com/Berkeley-NLP/Agent-Eval-Refine)]
 - **[JEV-as-a-Judge: Accept When Confident, Escalate When Unsure](https://arxiv.org/abs/2609.26550)** (Li et al., arXiv 2026) - *A judge that returns a decision rather than text comes within three points of the strongest LLM judge on ordinary preference and factuality at 0.36% of its fee, falls further behind when a derivation must be checked or a wrong answer is well written, and an accept-or-escalate cascade keeps 99% of the stronger judge's accuracy.*
 - **[TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent Deployment Traces](https://arxiv.org/abs/2609.33295)** (Min et al., arXiv 2026) - *Builds 107 benchmarks from 252,557 Claude Code and OpenClaw deployment sessions by cutting each trace where the original agent showed an unwanted behavior and grading a model's next turn against a behavior-specific rubric, with no environment replay: nine frontier LLMs pass 26.7% on average, 67.9% when the rubric asks only for a well-formed tool call but 8.1% when it asks for a required check before continuing, and responses that open with a TodoWrite planning call pass 4.6% against 30.8% for other responses on the same instances, which the authors report as an association; the traces are not released, so the benchmarks cannot be rebuilt from public data.*
+- **[Precise Records, Unstable Meanings: Measurement Validity and Unsupported Claims Derived from AI Agent Telemetry](https://doi.org/10.5281/zenodo.21652317)** (Bosch, Zenodo preprint 2026) - *Audits 41,495 coding-agent transcript files from one deployment. Of 87 files spanning over eight hours, 46 fell below that threshold after subtracting each file’s longest gap between events.*
 - **[TestJack: Should you trust the results in coding benchmarks? Agentic Coding Benchmarks Auditing via Evaluator Evolution](https://arxiv.org/abs/2610.10619)** (Yao et al., arXiv 2026) - *Audits coding-benchmark trials that pass the official tests: a GPT-5.5 auditor writes tests for each trial aimed at requirements in the prompt that the patch may break, and keeps only tests the reference patch passes, so every refutation comes with a test that can be replayed; across 6 model backends and 5 benchmarks it refutes 34.4% of the trials judged correct, lowering the resolution rate from 50.6% to 33.2%, with refutation rates from 7.6% on SWE-bench Verified to 53.6% on SWE-Marathon, though the auditor and its reviewer are LLMs, so a refutation is only as good as their reading of the prompt.*
 - **[AgentHorizon: Evaluating Agentic Judges for Long-Horizon Computer-Use Tasks](https://arxiv.org/abs/2610.11050)** (Lù et al., arXiv 2026) - *Tests LLM judges of long computer-use tasks on 1,373 instruction and trajectory pairs from 166 hours of human recordings on three operating systems, where each negative pairs a recording with the instruction written for a closely related task, and runs eleven judges both on the full trajectory and as coding agents in five harnesses: GPT-5.5 in Codex is best at 80.9% balanced accuracy against 68.6% when prompted directly, while Qwen 3.6 27B scores 7.2 points lower inside OpenCode than without it and, given no instruction, calls 98.9% of trajectories successful; the negatives are near-miss swaps rather than real agent failures.* [[code](https://github.com/ServiceNow/agenthorizon)]
 - **[Finding the Right Fit: Model-Harness Interactions across Agent Tasks](https://arxiv.org/abs/2610.00917)** (Li et al., arXiv 2026) - *Pairs five models with four configurable harnesses, OpenHands, DeepSeek Harness, PI and openJiuwen, on TUA-Bench, ALE-CLI and Terminal-Bench 4, and adds the native Codex and Claude Code pairings, for 66 configurations: model rankings reverse across harnesses, with Claude 7.94 points ahead of GPT in OpenHands on Terminal-Bench 4 but 30.16 points behind in PI, the best harness changes between benchmarks for four of the five models, a model's own vendor harness is not reliably its best, and GPT-6 Astra scores 60.32% in PI at $4.66 per task against 52.38% in DeepSeek Harness at $19.94; each task counts once, from its last run.* [[code](https://github.com/liyix/finding-the-right-fit)]
