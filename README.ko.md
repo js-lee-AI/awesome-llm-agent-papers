@@ -101,7 +101,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
   - [🧠 계획과 추론 (56)](#planning)
   - [💾 메모리 (61)](#memory)
   - [🔧 도구 사용 (51)](#tools)
-  - [🤝 다중 에이전트 시스템 (60)](#multi-agent)
+  - [🤝 다중 에이전트 시스템 (61)](#multi-agent)
 - **🌍 제2부: 환경과 응용 속의 에이전트**
   - [🌐 상호작용 환경 (61)](#environments)
   - [🚀 응용 분야 (61)](#applications)
@@ -459,11 +459,11 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
 <a id="multi-agent"></a>
-### 🤝 다중 에이전트 시스템 (60)
+### 🤝 다중 에이전트 시스템 (61)
 *서베이 §7(다중 에이전트 시스템)에 해당합니다.*
 
 <details>
-<summary><b>논문 60편 보기</b></summary>
+<summary><b>논문 61편 보기</b></summary>
 
 - **[CAMEL: Communicative Agents for "Mind" Exploration of Large Language Model Society](https://arxiv.org/abs/2303.17760)** (Li et al., NeurIPS 2023) - *역할극으로 에이전트끼리 자율적으로 협력하는 방식을 확립한, 가장 이르고 많이 인용된 프레임워크 가운데 하나이다.* [[code](https://github.com/camel-ai/camel)]
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://arxiv.org/abs/2305.14325)** (Du et al., ICML 2024) - *'society of minds' 방식의 토론을 테스트 시점 기법으로 널리 알린, 다중 에이전트 토론의 효시 격 논문이다.* [[code](https://github.com/composable-models/llm_multiagent_debate)]
@@ -526,6 +526,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://arxiv.org/abs/2605.16757)** (Lu et al., STAI-X 2026) - *다중 에이전트 시스템을 텍스트가 오가는 층 구조의 네트워크로 다룬다. 노드에는 역할을 주지 않고 토폴로지 안의 위치만 알려 주며, 노드마다 하나의 고정된 백본 위에 자기 LoRA 어댑터를 두고, 모든 노드를 최종 답의 보상으로 REINFORCE를 써서 함께 학습시키며, 더 큰 시스템은 학습을 마친 작은 시스템을 키워서 만든다. Qwen3-0.6B에서 노드 세 개짜리 버전은 학습 파라미터가 6.9M으로 같은 단일 모델 REINFORCE를 여섯 과제 모두에서 앞서며, 예를 들어 ARC-Challenge에서 56.5% 대 46.0%, HumanEval에서 30.5% 대 17.7%이다. MMLU abstract algebra에서는 호출 세 번, 다섯 번, 일곱 번의 NeuroMAS가 39%에서 42%를 받는 반면, 단일 모델에서 같은 횟수만큼 뽑아 투표, 신뢰도, 심판으로 고른 답은 27%에서 37%에 그친다. BBH Navigate에서 노드 다섯 개와 일곱 개짜리 시스템을 처음부터 학습시키면 정확도가 45.5%에서 41.0%와 40.5%로 떨어지지만, 학습된 작은 시스템에서 키우면 48.0%와 51.0%로 오른다. 결과 대부분은 0.6B와 1B 백본에서 나왔고 테스트 문항 100개에서 200개에 대해 방법마다 숫자 하나만 보고하는데, 시드를 바꿔 다시 돌리면 ARC에서 노드 일곱 개짜리 시스템이 최대 5점 움직인다. HMMT Feb 2026에서 7B 모델이 9.1%에서 15.2%로 오른 것은 33문제 중 두 문제 차이이고, Gemma-3-1B에서는 노드 일곱 개짜리 시스템이 세 개짜리보다 낮으며, 저장소에는 Qwen3-0.6B용 최소 구현만 있고 전체 실험 코드와 학습된 어댑터는 아직 공개되지 않았다.* [[code](https://github.com/haoranlustat/NeuroMAS)]
 - **[MultiAgent-OPD: End-to-End Training of Hierarchical Multi-Agent Systems with On-Policy Distillation](https://arxiv.org/abs/2610.23234)** (Sun et al., arXiv 2026) - *Qwen3-4B-Instruct 모델 하나가 오픈 도메인 질문에서 세 역할을 맡도록 학습시킨다. Leader는 질문을 나눠 하위 질문을 여러 차례에 걸쳐 Searcher들에게 보내고, Searcher는 검색기에 질의해 보고서를 쓰며, Answerer가 답한다. Searcher는 고정된 교사 모델에게서 토큰 단위로 배우는데, 이 교사는 같은 모델을 미리 단순한 Searcher-Answerer 파이프라인에서 정답 여부로 학습시킨 것이고, Leader와 Answerer는 최종 답이 맞았는지로 배운다. 일곱 QA 데이터셋의 5,000문항에서 문항마다 네 번 시도하면 정확 일치 평균이 38.68%로, 같은 계층 구조를 Searcher 보고서를 채점하는 프롬프트 심판으로 학습시킨 경우의 34.62%, 교사가 자기 파이프라인에서 내는 36.07%, 같은 백본의 RL 검색 에이전트 다섯 개 중 가장 높은 Tree-GRPO의 37.37%보다 높다. Searcher를 최종 답 보상으로 학습시키면 검색을 아예 하지 않게 되어 점수가 17.78%로 떨어지고, 학습하지 않은 기본 모델을 교사로 쓰면 29.50%이다. 구간은 고정된 체크포인트마다 네 번 시도한 결과만 반영하고 학습을 반복한 결과는 아니며, 모든 실험이 백본 하나를 쓰고, 시스템마다 자기 단계 한도로 돌아 MultiAgent-OPD는 시도당 검색 5.39회와 입력 토큰 9,172개를 쓰는데 교사의 파이프라인은 2.86회와 3,886개를 쓴다. 다섯 검색 에이전트와는 집계 점수로만 비교하며, 심판으로 학습시킨 계층 구조에서 형식이 틀린 답을 모두 정답으로 치면 그에 대한 우위가 0.33점으로 줄고 그 구간은 우위가 없는 경우까지 포함하며, 코드는 공개되지 않았다.*
 - **[SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization](https://arxiv.org/abs/2611.08483)** (Jiang et al., arXiv 2026) - *GPU 한 장에서 라운드마다 에이전트 45개로 이루어진 스웜 10개를 돌려 진화적 프로그램 탐색을 한다. 각 에이전트는 부모 프로그램 하나와 초점 프롬프트를 읽고 텍스트를 쓰는 대신 잠재 공간에서 40단계 추론하며, 필터가 스웜마다 은닉 상태가 가장 다른 30개를 남기고, 요약 에이전트가 이들의 KV cache를 합쳐 읽고 새 프로그램 하나를 쓴다. AlphaEvolve 부록에서 가져온 16개와 저자들이 설계한 과학 계산 문제 다섯 개를 합친 21개 문제에서 실행마다 한 시간, 시드 세 개로 평가하면, Qwen3 8B로 평균 0.804를 받아 OpenEvolve, ShinkaEvolve, CodeEvolve의 0.642에서 0.700보다 높고, Qwen3 32B-FP8로는 0.869로 이들의 최고치 0.774보다 높다. 한 시간에 프로그램 734개를 평가해 다른 프레임워크의 81개에서 158개보다 많고, 8B에서는 baseline들이 60분에 낸 점수에 중앙값 4분에서 8분 만에 이르며, Qwen3 8B로 세 문제에서 AlphaEvolve가 발표한 구성을 넘어선다(baseline은 각각 한 문제). 저자들의 절제 실험에서 스웜의 잠재 에이전트를 0개, 15개, 45개, 75개로 바꿔도 한 시간 뒤 점수는 비슷하고, 잠재 에이전트 없이 요약 에이전트만 있어도 세 baseline보다 높게 끝나며, 40단계의 잠재 추론을 최대 40토큰의 텍스트로 바꿔도 평균은 0.804에서 0.796으로만 내려간다. baseline은 기본 설정 그대로 돌렸고, 11차원 kissing number 문제에서는 모든 모델에서 OpenEvolve보다 낮으며, SwarmEvolve 코드 자체는 아직 공개되지 않았고 문제, 평가기, baseline 실행 스크립트만 공개되어 있다.* [[code](https://github.com/Qile-J/SwarmEvolve)]
+- **[AUDITA: certified auditing and causal attribution of adverse outcomes in autonomous multi-agent systems](https://arxiv.org/abs/2608.22160)** (Du and Chen, arXiv 2026) - *각 에이전트가 보내는 명령마다 서명하고 그 명령이 근거로 삼은 메시지를 인용하게 하며, 기록은 구간마다 Merkle 커밋으로 봉인한다. 미리 정해 둔 나쁜 결과가 일어나면 Halpern-Pearl의 실제 인과 정의에 따라 에이전트마다 책임 정도를 매기고, 정해진 의무를 어겼는지와 결과의 원인이 되었는지를 따로 판단하며, 원인으로 보고하는 것은 모두 다시 실행해 확인한다. 결함을 주입한 GSM8K 실행 기록 세 묶음(Qwen2.5-72B planner, 풀이 에이전트 셋, 의무가 정해진 집계 에이전트, 검증기로 이루어지며 묶음마다 실패는 41건에서 57건)에서 책임 오차는 0.170이고, 의무 위반 판정에 정답을 전혀 보여 주지 않으면 0.159다. Who&When의 LLM 심판은 0.589, Shapley 값으로 책임을 나누는 방법은 0.223이다. 저자들이 만든 CulpaBench는 공개된 로봇 사고 보고서 42건을 본떠 여러 로봇이 일하는 공장 시뮬레이션에서 만든 사고 1,000건 이상으로 이루어진다. 여기서는 심어 둔 구조를 모두 정확히 찾아내고, 책임자가 없는 사고 300건에서는 아무도 지목하지 않는 반면 LLM 심판은 매번 누군가를 지목한다. 다만 오차의 기준이 되는 정답은 이 방법이 계산하는 것과 같은, 의무를 반영한 책임 정의로 만들었다. 이 정의에서는 GSM8K 실패의 거의 전부가 풀이 에이전트 하나와 집계 에이전트의 공동 책임이 되는데, 한 에이전트만 지목하는 심판은 이를 나타낼 수 없다. Qwen2.5-7B에서는 Shapley 방법의 오차가 더 낮고(0.041 대 0.111), 다시 실행할 수 없는 Who&When의 정적 기록에서는 책임 에이전트를 맞히는 비율이 심판들과 비슷하다(0.408 대 0.41에서 0.51). 정확한 재실행에는 고정된 가중치와 결정론적 서빙이 필요하고, 후보가 하나 늘 때마다 계산량이 대략 두 배가 되며, 실제 로봇은 쓰지 않았다. 논문은 코드와 CulpaBench를 담은 저장소를 밝히고 있지만, 그 저장소는 아직 공개되지 않았다.*
 </details>
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
@@ -887,10 +888,11 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 이 목록은 커뮤니티가 함께 관리합니다. 논문을 제안하고, 검증하고, 설명을 달아 주신 모든 분께 감사드립니다:
 
 <details>
-<summary><b>기여자 34명 보기</b></summary>
+<summary><b>기여자 35명 보기</b></summary>
 
 | | 기여자 | 기여 내용 |
 |---|---|---|
+| <a href="https://github.com/ZhixuDu"><img src="https://github.com/ZhixuDu.png?size=48" width="48" height="48" alt="@ZhixuDu"></a> | **[@ZhixuDu](https://github.com/ZhixuDu)** | 다중 에이전트 시스템 절에 에이전트 사이에 오가는 명령을 모두 서명해 봉인하고 실패에 대한 에이전트별 책임 정도를 매기는 AUDITA 추가([#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)). 제1저자가 직접 제출 |
 | <a href="https://github.com/HeartyHaven"><img src="https://github.com/HeartyHaven.png?size=48" width="48" height="48" alt="@HeartyHaven"></a> | **[@HeartyHaven](https://github.com/HeartyHaven)** | 평가와 벤치마크 절에 결함이 있는 분야별 분류기 65개를 LLM이 가중치를 고쳐 수리하게 하는 Bench-DoReMi 추가([#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)). 공동 제1저자 중 한 명이 직접 제출 |
 | <a href="https://github.com/xdotli"><img src="https://github.com/xdotli.png?size=48" width="48" height="48" alt="@xdotli"></a> | **[@xdotli](https://github.com/xdotli)** | 응용 분야 절에 물리학자들이 만든 연구 과제로 GLM-5.3-Flash를 RL 학습시킨 Feynman-0 Flash 추가([#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)). 제1저자가 직접 제출 |
 | <a href="https://github.com/WhymustIhaveaname"><img src="https://github.com/WhymustIhaveaname.png?size=48" width="48" height="48" alt="@WhymustIhaveaname"></a> | **[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)** | 서베이와 포지션 페이퍼 절에 자율 연구 시스템 56개를 일곱 축으로 분류하고 각 시스템의 공개 근거에 등급을 매긴 서베이 What's Missing in Autonomous Research? 추가, 저자 중 한 명이 직접 제출([#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)). 응용 분야 절에 검토자가 후보를 다시 돌려 보고 거부할 수 있는 알파 탐색 시스템 AgonAlpha와 기호 회귀를 연구 상태 탐색으로 푸는 AutoSR 추가, 공동 제1저자 중 한 명이 직접 제출([#32](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/32)). 평가와 벤치마크 절에 선임 연구자가 LLM 에이전트의 연구 결정을 바로잡은 기록으로 만든 벤치마크 SciΠvot 추가, 제1저자가 직접 제출([#29](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/29)). 연구 에이전트·orchestration 논문 3편: AutoNumerics, OptimAI, PerspectiveGap([#1](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/1)). Agon 코드 링크, 그리고 잘려 있던 설명 아홉 개를 다시 쓰게 된 제보([#5](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/5)) |
@@ -937,6 +939,7 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 
 ## 🗓️ 업데이트 기록
 
+- **2026-12-22**: 제1저자 [@ZhixuDu](https://github.com/ZhixuDu)가 보내 준 AUDITA를 다중 에이전트 시스템 절에 추가했습니다([#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)). planner, 풀이, 집계, 검증 에이전트로 이루어진 GSM8K 파이프라인에 결함을 주입한 실행에서 에이전트별 책임 오차는 0.170으로, Who&When의 LLM 심판(0.589)보다 낮았습니다. 이 오차는 논문이 직접 정한 책임 정의로 만든 정답을 기준으로 측정한 것입니다. 595편에서 596편으로 늘었습니다.
 - **2026-12-10**: 공동 제1저자 [@HeartyHaven](https://github.com/HeartyHaven)가 보내 준 Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?을 평가와 벤치마크 절에 추가했습니다([#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)). 결함 있는 분류기의 가중치를 고치는 LLM은 결함을 알려 주고 모델을 실행하게 하면 실행의 62%를 통과했지만, 결함을 알리지 않고 가중치를 텍스트로만 읽게 하면 4%만 통과했습니다. 594편에서 595편으로 늘었습니다.
 - **2026-12-10**: 제1저자 [@xdotli](https://github.com/xdotli)가 보내 준 Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks를 응용 분야 절에 추가했습니다([#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)). 물리학 과제로만 RL 학습을 한 이 모델은 여러 과학 분야를 다루는 Terminal-Bench-Science에서 과제의 10.0%를 통과해, 같은 방식으로 돌린 기반 모델의 5.8%보다 높았습니다. 593편에서 594편으로 늘었습니다.
 - **2026-12-07**: 저자 중 한 명인 [@WhymustIhaveaname](https://github.com/WhymustIhaveaname)가 보내 준 What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification을 서베이와 포지션 페이퍼 절에 추가했습니다([#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)). 이 서베이가 분류한 자율 연구 시스템 56개 가운데 논문 수준 주장의 일부를 공개 전에 막을 수 있는 시스템은 네 개이고, 원고 전체를 막을 수 있는 시스템은 없습니다. 592편에서 593편으로 늘었습니다.

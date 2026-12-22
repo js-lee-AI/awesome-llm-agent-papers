@@ -101,7 +101,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
   - [🧠 計画と推論 (56)](#planning)
   - [💾 メモリ (61)](#memory)
   - [🔧 ツール利用 (51)](#tools)
-  - [🤝 マルチエージェントシステム (60)](#multi-agent)
+  - [🤝 マルチエージェントシステム (61)](#multi-agent)
 - **🌍 第2部：環境と応用のなかのエージェント**
   - [🌐 インタラクティブ環境 (61)](#environments)
   - [🚀 応用分野 (61)](#applications)
@@ -459,11 +459,11 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
 <a id="multi-agent"></a>
-### 🤝 マルチエージェントシステム (60)
+### 🤝 マルチエージェントシステム (61)
 *サーベイの§7（マルチエージェントシステム）に対応します。*
 
 <details>
-<summary><b>60本の論文を表示</b></summary>
+<summary><b>61本の論文を表示</b></summary>
 
 - **[CAMEL: Communicative Agents for "Mind" Exploration of Large Language Model Society](https://arxiv.org/abs/2303.17760)** (Li et al., NeurIPS 2023) - *ロールプレイを通じたエージェント同士の自律的な協力を確立した、最も早く、最も引用されているフレームワークの一つである。* [[code](https://github.com/camel-ai/camel)]
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://arxiv.org/abs/2305.14325)** (Du et al., ICML 2024) - *「society of minds」風の討論をテスト時の手法として広めた、マルチエージェント討論の先駆的な論文。* [[code](https://github.com/composable-models/llm_multiagent_debate)]
@@ -526,6 +526,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://arxiv.org/abs/2605.16757)** (Lu et al., STAI-X 2026) - *マルチエージェントシステムを、辺をテキストが流れる層状のネットワークとして扱う。ノードには役割を与えずトポロジー内の位置だけを知らせ、ノードごとに一つの凍結したバックボーンの上に専用のLoRAアダプターを置き、すべてのノードを最終回答の報酬からREINFORCEで同時に学習させ、大きなシステムは学習済みの小さなシステムを広げて作る。Qwen3-0.6Bでは、ノード三つの版が、学習するパラメータが同じ 6.9M の単一モデルのREINFORCEを六つのタスクすべてで上回り、たとえばARC-Challengeで 56.5% 対 46.0%、HumanEvalで 30.5% 対 17.7% である。MMLUのabstract algebraでは、呼び出し三回、五回、七回のNeuroMASが 39% から 42% を取るのに対し、単一モデルから同じ回数だけ回答を出して投票、confidence、評価者で選ぶと 27% から 37% にとどまる。BBH Navigateでは、ノード五つと七つのシステムを最初から学習させると正解率が 45.5% から 41.0% と 40.5% に下がるが、学習済みの小さなシステムから広げると 48.0% と 51.0% に上がる。結果の大半は 0.6B と 1B のバックボーンによるもので、テスト問題 100 問から 200 問について手法ごとに数字を一つだけ報告しているが、シードを変えて再実行するとARCでノード七つのシステムが最大 5 点動く。HMMT Feb 2026での 7B モデルの 9.1% から 15.2% への向上は 33 問中の二問分にすぎず、Gemma-3-1Bではノード七つのシステムが三つの版より低く、リポジトリにあるのはQwen3-0.6B用の最小限の実装だけで、実験コードの全体と学習済みのアダプターはまだ公開されていない。* [[code](https://github.com/haoranlustat/NeuroMAS)]
 - **[MultiAgent-OPD: End-to-End Training of Hierarchical Multi-Agent Systems with On-Policy Distillation](https://arxiv.org/abs/2610.23234)** (Sun et al., arXiv 2026) - *一つのQwen3-4B-Instructモデルに、オープンドメインの質問で三つの役割を担わせるよう学習させる。Leaderは質問を分割して下位質問を何回かに分けてSearcherに送り、Searcherは検索器に問い合わせて報告を書き、Answererが回答する。Searcherは凍結した教師モデルからトークン単位で学ぶ。この教師は同じモデルを事前に単純なSearcher-Answererのパイプラインで正誤によって学習させたものであり、LeaderとAnswererは最終回答が正しいかどうかから学ぶ。七つのQAデータセットの 5,000 問で一問につき四回試すと、完全一致の平均は 38.68% で、同じ階層構造をSearcherの報告を採点するプロンプトの評価者で学習させた場合の 34.62%、教師が自身のパイプラインで出す 36.07%、同じバックボーンのRL検索エージェント五つのうち最も高いTree-GRPOの 37.37% を上回る。Searcherを最終回答の報酬で学習させると検索をまったくしなくなってスコアが 17.78% に下がり、学習していないベースモデルを教師にすると 29.50% である。区間は固定したチェックポイントごとの四回の試行だけを反映し、学習の繰り返しは含まず、すべての実験がバックボーン一つを使い、各システムは自身のステップ上限で動くため、MultiAgent-OPDは試行あたり検索 5.39 回と入力トークン 9,172 個を使うのに対し、教師のパイプラインは 2.86 回と 3,886 個である。五つの検索エージェントとは集計スコアでしか比べておらず、評価者で学習させた階層構造の形式が崩れた回答をすべて正解とみなすと、それに対する優位は 0.33 点まで縮み、その区間はゼロを含み、コードは公開されていない。*
 - **[SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization](https://arxiv.org/abs/2611.08483)** (Jiang et al., arXiv 2026) - *GPU 一枚で、ラウンドごとにエージェント 45 体からなるスウォームを 10 個動かして進化的なプログラム探索を行う。各エージェントは親プログラム一つと焦点のプロンプトを読み、テキストを書く代わりに潜在空間で 40 ステップ推論し、フィルターがスウォームごとに隠れ状態が最も異なる 30 体を残し、要約エージェントがそのKV cacheをまとめて読んで新しいプログラムを一つ書く。AlphaEvolveの付録から取った 16 問と著者が設計した科学計算の五問を合わせた 21 問で、各実行一時間、シード三つで評価すると、Qwen3 8Bで平均 0.804 となってOpenEvolve、ShinkaEvolve、CodeEvolveの 0.642 から 0.700 を上回り、Qwen3 32B-FP8では 0.869 で三者の最高 0.774 を上回る。一時間に評価するプログラムは 734 個で他の枠組みの 81 個から 158 個より多く、8Bでは各baselineが 60 分で出した点数に中央値 4 分から 8 分で達し、Qwen3 8Bで三問においてAlphaEvolveが発表した構成を上回る（各baselineは一問）。著者自身のアブレーションでは、スウォームごとの潜在エージェントを 0、15、45、75 体と変えても一時間後の点数は近く、潜在エージェントなしで要約エージェントだけでも三つのbaselineより高く終わり、40 ステップの潜在推論を最大 40 トークンのテキストに置き換えても平均は 0.804 から 0.796 に下がるだけである。baselineは既定の設定のまま動かしており、11 次元のkissing number問題ではどのモデルでもOpenEvolveより低く、SwarmEvolve自体のコードはまだ公開されておらず、公開されているのは問題、評価器、baselineの実行スクリプトだけである。* [[code](https://github.com/Qile-J/SwarmEvolve)]
+- **[AUDITA: certified auditing and causal attribution of adverse outcomes in autonomous multi-agent systems](https://arxiv.org/abs/2608.22160)** (Du and Chen, arXiv 2026) - *各エージェントに、送るコマンドごとの署名と、そのコマンドが依拠したメッセージの引用を求め、記録は区間ごとにMerkleコミットメントで封印する。あらかじめ定めた悪い結果が起きると、Halpern-Pearlの実際の因果の定義に基づいてエージェントごとに責任の度合いを付け、定められた義務に違反したかどうかと結果の原因になったかどうかを分けて判定し、原因として報告するものはすべて再実行して確かめる。故障を注入したGSM8Kの実行記録三組（Qwen2.5-72Bのplanner、解答役三体、義務が定められた集約役、検証器からなり、一組あたりの失敗は 41 件から 57 件）では、責任の誤差は 0.170 で、違反の判定に正解を一切見せない場合は 0.159 である。Who&WhenのLLM評価者は 0.589、Shapley値による帰属は 0.223 だった。著者らのCulpaBench（公開されたロボット事故報告 42 件をもとに、複数のロボットが働く工場のシミュレーションで作った 1,000 件超の事故）では、仕込んだ構造をすべて正確に復元し、責任者のいない事故 300 件では誰も名指ししないが、LLM評価者は毎回誰かを名指しする。ただし、誤差の基準となる正解は、この手法自身が計算するのと同じ、義務を考慮した責任の定義で作られている。この定義ではGSM8Kでの失敗のほぼすべてが解答役一体と集約役の共同責任となり、一体だけを名指しする評価者にはこれを表せない。Qwen2.5-7BではShapley値による帰属のほうが誤差が小さく（0.111 に対して 0.041）、再実行できないWho&Whenの静的なログでは、責任のあるエージェントを当てる割合が評価者と同程度である（0.41 から 0.51 に対して 0.408）。正確な再実行には重みの固定と決定的なサービングが必要で、候補が一つ増えるごとに計算量はおよそ倍になり、実際のロボットは使っていない。論文はコードとCulpaBenchを置くリポジトリを挙げているが、まだ公開されていない。*
 </details>
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
@@ -887,10 +888,11 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 このリストはコミュニティの手で保守されています。論文の提案、確認、説明文の執筆に協力してくださったすべての方に感謝します。
 
 <details>
-<summary><b>34人のコントリビューターを表示</b></summary>
+<summary><b>35人のコントリビューターを表示</b></summary>
 
 | | コントリビューター | 貢献内容 |
 |---|---|---|
+| <a href="https://github.com/ZhixuDu"><img src="https://github.com/ZhixuDu.png?size=48" width="48" height="48" alt="@ZhixuDu"></a> | **[@ZhixuDu](https://github.com/ZhixuDu)** | 「マルチエージェントシステム」に、エージェント間で受け渡すコマンドをすべて署名して封印し、失敗に対するエージェントごとの責任の度合いを付けるAUDITA（[#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)）。第一著者本人による投稿 |
 | <a href="https://github.com/HeartyHaven"><img src="https://github.com/HeartyHaven.png?size=48" width="48" height="48" alt="@HeartyHaven"></a> | **[@HeartyHaven](https://github.com/HeartyHaven)** | 「評価とベンチマーク」に、欠陥のある分野別の分類器 65 個をLLMが重みの編集で修復するBench-DoReMi（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。二人の共同第一著者の一人による投稿 |
 | <a href="https://github.com/xdotli"><img src="https://github.com/xdotli.png?size=48" width="48" height="48" alt="@xdotli"></a> | **[@xdotli](https://github.com/xdotli)** | 「応用分野」に、物理学者が作った研究タスクでGLM-5.3-FlashをRLで学習させたFeynman-0 Flash（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。第一著者本人による投稿 |
 | <a href="https://github.com/WhymustIhaveaname"><img src="https://github.com/WhymustIhaveaname.png?size=48" width="48" height="48" alt="@WhymustIhaveaname"></a> | **[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)** | 「サーベイとポジションペーパー」に、自律的な研究システム 56 個を七つの軸で分類し、各システムの公開の根拠に等級を付けたサーベイ（What's Missing in Autonomous Research?）。著者の一人による投稿（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）。「応用分野」に、レビュー役が候補を再実行して却下できるアルファ探索システムAgonAlphaと、記号回帰を研究状態の探索として行うAutoSR。共同第一著者の一人による投稿（[#32](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/32)）。「評価とベンチマーク」に、上級研究者がLLMエージェントの研究上の判断を正した記録から作ったベンチマーク、SciΠvot。第一著者本人による投稿（[#29](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/29)）。研究エージェントとorchestrationの論文 3 本：AutoNumerics、OptimAI、PerspectiveGap（[#1](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/1)）。Agonのコードリンクと、途中で切れていた九本の説明文を書き直すきっかけになった報告（[#5](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/5)） |
@@ -937,6 +939,7 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 
 ## 🗓️ 更新履歴
 
+- **2026-12-22**: 第一著者の[@ZhixuDu](https://github.com/ZhixuDu)が送ってくれたAUDITAを「マルチエージェントシステム」に追加しました（[#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)）。planner、解答役、集約役、検証器からなるGSM8Kのパイプラインに故障を注入した実行で、エージェントごとの責任の誤差は 0.170 となり、Who&WhenのLLM評価者の 0.589 を下回りました。この誤差は、論文自身が定めた責任の定義で作った正解を基準に測ったものです。595 本から 596 本になりました。
 - **2026-12-10**: 共同第一著者の[@HeartyHaven](https://github.com/HeartyHaven)が送ってくれたBench-DoReMi: Can LLMs Repair Domain Models with Missing Information?を「評価とベンチマーク」に追加しました（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。重みを編集して欠陥のある分類器を直すLLMは、欠陥を知らされモデルを実行できる場合は実行の 62% で合格しましたが、知らされず重みをテキストとして読むだけの場合は 4% でした。594 本から 595 本になりました。
 - **2026-12-10**: 第一著者の[@xdotli](https://github.com/xdotli)が送ってくれたFeynman-0 Flash: First Steps Toward Scalable RL on Science Tasksを「応用分野」に追加しました（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。物理のタスクだけでRLを行ったこのモデルは、複数の科学分野にまたがるTerminal-Bench-Scienceでタスクの 10.0% に合格し、同じ方法で動かしたベースモデルの 5.8% を上回りました。593 本から 594 本になりました。
 - **2026-12-07**: 著者の一人の[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)が送ってくれたWhat's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verificationを「サーベイとポジションペーパー」に追加しました（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）。このサーベイが分類した自律的な研究システム 56 個のうち、論文レベルの主張の一部を公開前に止められるものは四つで、原稿全体を止められるものはありません。592 本から 593 本になりました。

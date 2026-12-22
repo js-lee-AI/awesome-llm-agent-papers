@@ -101,7 +101,7 @@
   - [🧠 规划与推理 (56)](#planning)
   - [💾 记忆 (61)](#memory)
   - [🔧 工具使用 (51)](#tools)
-  - [🤝 多智能体系统 (60)](#multi-agent)
+  - [🤝 多智能体系统 (61)](#multi-agent)
 - **🌍 第二部分：环境与应用中的智能体**
   - [🌐 交互环境 (61)](#environments)
   - [🚀 应用领域 (61)](#applications)
@@ -459,11 +459,11 @@
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="multi-agent"></a>
-### 🤝 多智能体系统 (60)
+### 🤝 多智能体系统 (61)
 *对应综述 §7（多智能体系统）。*
 
 <details>
-<summary><b>展开 60 篇论文</b></summary>
+<summary><b>展开 61 篇论文</b></summary>
 
 - **[CAMEL: Communicative Agents for "Mind" Exploration of Large Language Model Society](https://arxiv.org/abs/2303.17760)** (Li et al., NeurIPS 2023) - *最早也是引用最多的框架之一，通过角色扮演实现智能体之间的自主协作。* [[code](https://github.com/camel-ai/camel)]
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://arxiv.org/abs/2305.14325)** (Du et al., ICML 2024) - *多智能体辩论的开创性论文，让“society of minds”式的辩论作为一种测试时技术流行起来。* [[code](https://github.com/composable-models/llm_multiagent_debate)]
@@ -526,6 +526,7 @@
 - **[NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://arxiv.org/abs/2605.16757)** (Lu et al., STAI-X 2026) - *把多智能体系统看作一个层状网络，边上传递的是文本：节点不分配角色，只知道自己在拓扑中的位置；每个节点在同一个冻结的骨干模型上有自己的 LoRA 适配器；所有节点用最终答案的奖励通过 REINFORCE 联合训练；更大的系统由训练好的小系统扩展而来。在 Qwen3-0.6B 上，三节点版本在全部六个任务上都超过可训练参数同为 6.9M 的单模型 REINFORCE，例如 ARC-Challenge 上为 56.5% 对 46.0%，HumanEval 上为 30.5% 对 17.7%；在 MMLU abstract algebra 上，三次、五次和七次调用的 NeuroMAS 得分为 39% 到 42%，而从单模型采样同样次数、再按投票、confidence 或评估者挑选答案只有 27% 到 37%；在 BBH Navigate 上，从头训练五节点和七节点系统会让准确率从 45.5% 降到 41.0% 和 40.5%，而从训练好的小系统扩展则升到 48.0% 和 51.0%。大部分结果来自 0.6B 和 1B 的骨干模型，每种方法在 100 到 200 道测试题上只报告一个数字，而换一个随机种子重跑，七节点系统在 ARC 上最多变动 5 分；7B 模型在 HMMT Feb 2026 上从 9.1% 到 15.2% 的提升只相当于 33 道题中的两道，用 Gemma-3-1B 时七节点系统低于三节点系统，代码仓库只有面向 Qwen3-0.6B 的最小实现，完整的实验代码和训练好的适配器尚未发布。* [[code](https://github.com/haoranlustat/NeuroMAS)]
 - **[MultiAgent-OPD: End-to-End Training of Hierarchical Multi-Agent Systems with On-Policy Distillation](https://arxiv.org/abs/2610.23234)** (Sun et al., arXiv 2026) - *训练同一个 Qwen3-4B-Instruct 模型在开放域问答中扮演三个角色：Leader 拆分每个问题，分几轮把子问题派给 Searcher，Searcher 向检索器发出查询并撰写报告，最后由 Answerer 作答。Searcher 逐个 token 地向一个冻结的教师模型学习，这个教师是同一模型事先在简单的 Searcher-Answerer 流水线中按答案对错训练得到的；Leader 和 Answerer 则根据最终答案是否正确来学习。在七个问答数据集的 5,000 道题上，每题尝试四次，平均精确匹配率为 38.68%，而用给 Searcher 报告打分的提示词评估者训练同一层级结构为 34.62%，教师在自己的流水线中为 36.07%，同一骨干模型上五个 RL 搜索智能体中最好的 Tree-GRPO 为 37.37%；改用最终答案奖励训练 Searcher 会让它们完全停止搜索，得分降到 17.78%，用未经训练的基础模型当教师则为 29.50%。区间只反映每个固定检查点的四次尝试，不反映重复训练，所有实验只用一个骨干模型，各系统按各自的步数上限运行，MultiAgent-OPD 每次尝试用 5.39 次搜索和 9,172 个输入 token，教师的流水线则是 2.86 次和 3,886 个；与五个搜索智能体只比较了汇总分数，若把用评估者训练的层级结构中格式错误的答案全部算作正确，对它的领先会缩小到 0.33 分，且区间包含零，代码也尚未发布。*
 - **[SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization](https://arxiv.org/abs/2611.08483)** (Jiang et al., arXiv 2026) - *在一块 GPU 上做进化式程序搜索，每轮运行 10 个由 45 个智能体组成的群体：每个智能体读一个父程序和一条侧重点提示，在潜在空间中推理 40 步而不写出文本，过滤器在每个群体中保留隐藏状态差异最大的 30 个智能体，再由汇总智能体读取它们合并后的 KV cache，写出一个新程序。在 21 个问题上（16 个来自 AlphaEvolve 的附录，五个是作者设计的科学计算问题），每次运行一小时、三个随机种子，Qwen3 8B 下平均得分为 0.804，OpenEvolve、ShinkaEvolve 和 CodeEvolve 为 0.642 到 0.700；Qwen3 32B-FP8 下为 0.869，三者最高为 0.774；它一小时评估 734 个程序，其他框架为 81 到 158 个，用 8B 时达到各 baseline 60 分钟得分的中位时间为 4 到 8 分钟，并且用 Qwen3 8B 在三个问题上超过 AlphaEvolve 发表的构造，每个 baseline 只有一个。在作者自己的消融实验中，每个群体用 0、15、45 和 75 个潜在智能体，一小时后的得分相近，没有潜在智能体、只有汇总智能体时也已高于三个 baseline，把 40 步潜在推理换成最多 40 个 token 的文本，平均分只从 0.804 降到 0.796；各 baseline 使用默认设置，在 11 维 kissing number 问题上每种模型都低于 OpenEvolve，SwarmEvolve 本身的代码尚未发布，公开的只有问题、评估器和 baseline 运行脚本。* [[code](https://github.com/Qile-J/SwarmEvolve)]
+- **[AUDITA: certified auditing and causal attribution of adverse outcomes in autonomous multi-agent systems](https://arxiv.org/abs/2608.22160)** (Du and Chen, arXiv 2026) - *要求每个智能体为自己发出的每条命令签名，并引用该命令所依据的消息，再把日志按时段用 Merkle 承诺封存；一旦发生事先声明的不良结果，就按 Halpern-Pearl 的实际因果定义为每个智能体的责任定级，把是否违反既定义务与是否造成结果分开判断，并把报告的每个原因重新执行一遍加以确认。在三组注入了故障的 GSM8K 运行记录上（由 Qwen2.5-72B planner、三个求解智能体、一个负有既定义务的汇总智能体和一个验证器组成，每组有 41 到 57 次失败），它的责任误差为 0.170，若违规判定完全不看正确答案则为 0.159，而 Who&When 的 LLM 评估者为 0.589，Shapley 值归因为 0.223；在作者构建的 CulpaBench 上（依据 42 份公开的机器人事故报告，在模拟的多机器人工厂中生成 1,000 多起事故），它准确还原了每一种预设结构，在 300 起没有责任方的事故中不指认任何人，而 LLM 评估者每次都会指认某个人。不过，衡量误差所用的标准答案，正是按该方法本身计算的、考虑义务的分级责任定义构建的；按这个定义，GSM8K 上几乎每次失败都由一个求解智能体和汇总智能体共同承担，只指认单一责任方的评估者无法表达这种情况。在 Qwen2.5-7B 上，Shapley 值归因的误差更低（0.041 对 0.111）；在无法重新执行的 Who&When 静态日志上，它找出责任智能体的准确率与评估者相当（0.408 对 0.41 到 0.51）；精确重放需要固定权重和确定性的推理服务，候选每增加一个，计算量大约翻一倍，实验也没有用到真实机器人。论文给出了存放代码和 CulpaBench 的仓库，但该仓库目前尚未公开。*
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -887,10 +888,11 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 这份清单由社区共同维护。感谢每一位推荐、核实或注释过论文的朋友：
 
 <details>
-<summary><b>展开 34 位贡献者</b></summary>
+<summary><b>展开 35 位贡献者</b></summary>
 
 | | 贡献者 | 贡献内容 |
 |---|---|---|
+| <a href="https://github.com/ZhixuDu"><img src="https://github.com/ZhixuDu.png?size=48" width="48" height="48" alt="@ZhixuDu"></a> | **[@ZhixuDu](https://github.com/ZhixuDu)** | AUDITA：为智能体之间传递的每条命令签名并封存，再为每个智能体对失败所负的责任定级，收入多智能体系统（[#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)）。由第一作者本人提交 |
 | <a href="https://github.com/HeartyHaven"><img src="https://github.com/HeartyHaven.png?size=48" width="48" height="48" alt="@HeartyHaven"></a> | **[@HeartyHaven](https://github.com/HeartyHaven)** | Bench-DoReMi：让 LLM 通过编辑权重修复 65 个有缺陷的领域分类器，收入评估与基准（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。由两位共同第一作者之一提交 |
 | <a href="https://github.com/xdotli"><img src="https://github.com/xdotli.png?size=48" width="48" height="48" alt="@xdotli"></a> | **[@xdotli](https://github.com/xdotli)** | Feynman-0 Flash：用物理学家编写的研究任务对 GLM-5.3-Flash 做 RL 训练得到的模型，收入应用领域（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。由第一作者本人提交 |
 | <a href="https://github.com/WhymustIhaveaname"><img src="https://github.com/WhymustIhaveaname.png?size=48" width="48" height="48" alt="@WhymustIhaveaname"></a> | **[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)** | 一篇按七个维度编码 56 个自主科研系统、并为每个系统的公开证据评级的综述（What's Missing in Autonomous Research?），由作者之一提交，收入综述与立场论文（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）；AgonAlpha：审查者会重跑每个候选并可否决的 alpha 因子挖掘系统；AutoSR：把符号回归做成对研究状态的搜索。均由共同第一作者之一提交，收入应用领域（[#32](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/32)）；SciΠvot：用资深研究者纠正 LLM 智能体研究决策的记录构建的基准，由第一作者本人提交，收入评估与基准（[#29](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/29)）；3 篇研究智能体与编排方向的论文：AutoNumerics、OptimAI、PerspectiveGap（[#1](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/1)）；Agon 的代码链接，以及那份让九条截断注释得以重写的报告（[#5](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/5)） |
@@ -937,6 +939,7 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 
 ## 🗓️ 更新记录
 
+- **2026-12-22**: 新增 AUDITA，由第一作者 [@ZhixuDu](https://github.com/ZhixuDu) 提交，收入多智能体系统（[#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)）。在由 planner、求解、汇总、验证智能体组成并注入了故障的 GSM8K 流水线上，它对每个智能体的责任误差为 0.170，Who&When 的 LLM 评估者为 0.589；这一误差是以按论文自己的责任定义构建的标准答案来衡量的。从 595 篇增至 596 篇。
 - **2026-12-10**: 新增 Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?，由共同第一作者之一 [@HeartyHaven](https://github.com/HeartyHaven) 提交，收入评估与基准（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。通过编辑权重修复有缺陷分类器的 LLM，在告知缺陷并允许运行模型时有 62% 的运行通过，在不告知缺陷且只能以文本读取权重时只有 4% 通过。从 594 篇增至 595 篇。
 - **2026-12-10**: 新增 Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks，由第一作者 [@xdotli](https://github.com/xdotli) 提交，收入应用领域（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。只用物理任务做 RL 训练后，该模型在涵盖多个学科的 Terminal-Bench-Science 上通过 10.0% 的任务，以同样方式运行的基础模型为 5.8%。从 593 篇增至 594 篇。
 - **2026-12-07**: 新增 What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification，由作者之一 [@WhymustIhaveaname](https://github.com/WhymustIhaveaname) 提交，收入综述与立场论文（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）。在它编码的 56 个自主科研系统中，有四个能在发布前拦下部分论文级主张，没有一个能拦下整篇稿件。从 592 篇增至 593 篇。
