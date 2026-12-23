@@ -96,7 +96,7 @@ Fresh 2026 work that is already drawing attention.
 - [🔥 10 to Watch (2026)](#to-watch)
 - **🧭 Background**
   - [📚 Surveys & Position Papers (63)](#surveys)
-  - [🏗️ Agent Architectures & Frameworks (54)](#architectures)
+  - [🏗️ Agent Architectures & Frameworks (55)](#architectures)
 - **🧱 Part I: Core Components**
   - [🧠 Planning & Reasoning (56)](#planning)
   - [💾 Memory (61)](#memory)
@@ -187,11 +187,11 @@ Fresh 2026 work that is already drawing attention.
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
 <a id="architectures"></a>
-### 🏗️ Agent Architectures & Frameworks (54)
+### 🏗️ Agent Architectures & Frameworks (55)
 *Corresponds to §2 (Background) and the running examples throughout.*
 
 <details>
-<summary><b>Show 54 papers</b></summary>
+<summary><b>Show 55 papers</b></summary>
 
 - **[Auto-GPT for Online Decision Making: Benchmarks and Additional Opinions](https://arxiv.org/abs/2306.02224)** (Yang et al., arXiv 2023) - *Only peer-reviewed-adjacent empirical study of the widely-influential (but paper-less) AutoGPT autonomous-agent design pattern.* [[code](https://github.com/younghuman/LLMAgent)]
 - **[AgentBench: Evaluating LLMs as Agents](https://arxiv.org/abs/2308.03688)** (Liu et al., ICLR 2024) - *The standard reference benchmark for measuring general single-agent capability across heterogeneous environments.* ⭐ [[code](https://github.com/THUDM/AgentBench)]
@@ -248,6 +248,7 @@ Fresh 2026 work that is already drawing attention.
 - **[What Does a Harness Buy? Tokens, Mostly](https://arxiv.org/abs/2610.04433)** (Liu and Han, arXiv 2026) - *Runs five models through Claude Code, mini-SWE-agent and OpenCode on SWE-bench Verified and reruns each configuration to measure the noise: on 447 tasks Claude Code and mini-SWE-agent come out equivalent within 5 points on both Qwen models run there, on the 45 hardest tasks swapping the harness flips 13% of tasks, the same share as a rerun, and the one effect above the noise is OpenCode trailing by up to 9 points, while cost per task differs up to threefold, set by a fixed preamble of 16k tokens in Claude Code against under a thousand in mini-SWE-agent; one benchmark only.* [[code](https://github.com/YangzeLiu/what-does-a-harness-buy)]
 - **[When Sub-Agents Work in Parallel: The Promises and Pitfalls of Dynamic Concurrency in Long-Horizon Coding Tasks](https://arxiv.org/abs/2610.10263)** (Li et al., arXiv 2026) - *Switches the built-in dynamic concurrency of Codex (GPT-5.4), Claude Code (Claude Opus 5) and Kimi Code (Kimi K3), in which the main agent decides at run time whether to spawn parallel sub-agents, on and off across 354 coding tasks: pass rates move between an 11.9-point drop and a 2.3-point gain while token use grows 1.41 to 3.31 times, Claude Code falls from 83.0% to 59.0% on SWE-bench Verified yet rises from 7.1% to 21.4% on the long-horizon LoopsBench, and 33.2% of 804 annotated failures are shared-state and merge problems; each configuration ran once per task.*
 - **[Ask Your Advisor: Learning When to Consult Stronger Models in Agentic Systems](https://arxiv.org/abs/2610.13870)** (Sowietzki et al., arXiv 2026) - *Learns when a cheap executor should consult a stronger advisor, choosing to stay silent or consult at each workflow contact point from a compact state abstraction, with Monte Carlo control on cost-penalized outcomes: on Magentic-One with gemini-3-flash-preview executing and gemini-3.1-pro-preview advising, it reaches 48.0% on SWE-bench Verified-Mini at $22.09 against 18.0% for the executor alone and 62.0% at $45.90 for the advisor alone, and beats RouteLLM (30.0% at $25.03) and random consultation at a similar volume (28.0%), but only ties a heuristic on Terminal-Bench at 34.7%, with one model pair, one framework and 50-task test sets.* [[code](https://github.com/Pasl4/ARIA)]
+- **[AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation](https://arxiv.org/abs/2609.35530)** (Oshima et al., ICLR 2027) - *Has a coding agent rewrite the harness code around a frozen image generator and reasoning model, keeping the tasks whose feedback it reads apart from the tasks that select candidates: on held-out four-reference MultiBanana tasks the best harness lifts FLUX.2 klein 4B from 5.72 to 7.37 out of 10, and it also improves other generators, reference counts, benchmarks and evaluators without being optimized again.* [[code](https://github.com/KuOnoda/AutoRef)]
 </details>
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
