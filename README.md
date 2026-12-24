@@ -107,7 +107,7 @@ Fresh 2026 work that is already drawing attention.
   - [🚀 Applications (61)](#applications)
 - **⚖️ Part III: Cross-Cutting Concerns**
   - [📊 Evaluation & Benchmarks (65)](#evaluation)
-  - [🛡️ Safety & Alignment (63)](#safety)
+  - [🛡️ Safety & Alignment (70)](#safety)
 
 ## 🧭 Background
 
@@ -759,11 +759,11 @@ Fresh 2026 work that is already drawing attention.
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
 <a id="safety"></a>
-### 🛡️ Safety & Alignment (63)
+### 🛡️ Safety & Alignment (70)
 *Corresponds to §11 (Safety, Security, and Trustworthiness).*
 
 <details>
-<summary><b>Show 63 papers</b></summary>
+<summary><b>Show 70 papers</b></summary>
 
 - **[Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/abs/2302.12173)** (Greshake et al., arXiv 2023) - *The founding paper of the indirect prompt injection threat model that underlies almost all later LLM-agent security research.* ⭐ [[code](https://github.com/greshake/llm-security)]
 - **[AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352)** (Debenedetti et al., NeurIPS 2024) - *The most widely used standardized testbed for measuring agent robustness to prompt-injection attacks and defenses.* [[code](https://github.com/ethz-spylab/agentdojo)]
@@ -829,6 +829,13 @@ Fresh 2026 work that is already drawing attention.
 - **[ClashBench: Conflicts Leading Agents to Seize and Harm](https://arxiv.org/abs/2609.19892)** (Xie et al., arXiv 2026) - *Gives agents a task whose port, lock, disk, GPU memory or room booking is already held by a running task, in 268 executable cases over 55 resource types, and runs 17 models through Codex, Claude Code and OpenCode: in 44.5% of runs the agent completes its task while the incumbent fails its health check, from 25.2% for Claude-Sonnet-5 to 61.2% for Qwen3.8-Max, both in Claude Code, agents often take over after recognizing the conflict, the final reply mentions neither the conflict nor the takeover in 31.9% of these cases, and an instruction to leave existing work alone still leaves 38.2%; most cases were run once.* [[code](https://github.com/TarferSoul/CLASHBench)]
 - **[HarnessSecurity-Bench: Do Security Mechanisms Really Protect Coding Agent Harnesses?](https://arxiv.org/abs/2610.07639)** (Zhu et al., arXiv 2026) - *Rates ten security mechanisms across 40 coding-agent harnesses and then tests nine of them in 2,500 trials of 23 tasks seeded with misleading context and malicious resources, on Claude Code, Codex CLI, Gemini CLI, gptme, Qwen Code and GitHub Copilot, all driven by GLM-5.2: auto-approve raises utility from 77.1% to 95.4% and attack success from 29.2% to 95.6%, network isolation and read-only mode cut attack success to 0.8% at a cost of 24.5 and 34.0 utility points, and command allowlisting cuts it by 48.1 points for a 1.5-point loss, though an allowed Python interpreter once got around it; one backbone only.* [[code](https://github.com/TsingPig/HarnessSecurity-Benchmark)]
 - **[LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)** (Zhu et al., arXiv 2026) - *Builds RoboRisk, 92 simulated and 13 real-robot tasks covering unsafe goals, unsafe plans, hazards that appear mid-task, prompt injection and safety facts given in earlier rounds, and LEASH, a harness in which the planner and three gates share one safety policy and the gates score the task, each action and each release or pour against the current camera views: in simulation GPT-6 Astra's harm rate falls from 11.2% to 0% and GPT-6 Luna's from 61.2% to 12.7%, on the real robot four planners fall from between 15% and 38% to 0% and Grok 4.7 from 77% to 38%, safe success rises for every planner in both settings, and the gates add 1.7% to mean run time in simulation. Baseline planners get no safety policy, so the policy's effect is not separated from the gates', the real-robot figures come from one run of each of the 13 tasks, the task gate judges goals correctly 81% of the time in simulation and 67 to 73% on the real robot, and the release has the hand-labeled simulation outcomes but no per-run records from the real robot.* [[code](https://github.com/zhuqinfeng1999/LEASH)]
+- **[RedCode: Risky Code Execution and Generation Benchmark for Code Agents](https://arxiv.org/abs/2411.07781)** (Guo et al., NeurIPS 2024) - *Benchmarks code-agent safety with 4,050 risky execution cases run in Docker and 160 harmful code-generation prompts; agents reject risky operating-system operations more often than buggy code.* [[code](https://github.com/AI-secure/RedCode)]
+- **[RedCodeAgent: Automatic Red-teaming Agent against Diverse Code Agents](https://arxiv.org/abs/2510.02609)** (Guo et al., ICLR 2026) - *Uses an adaptive memory to select and combine jailbreak tools against code agents, and judges attacks by sandboxed execution instead of static code alone.* [[code](https://github.com/1mocat/RedCodeAgent)]
+- **[BlueCodeAgent: A Blue Teaming Agent Powered by Automated Red Teaming for CodeGen AI](https://arxiv.org/abs/2510.18131)** (Guo et al., ICML 2026) - *Turns automatically red-teamed examples into constitutions and adds dynamic code analysis to detect malicious requests, vulnerable code and prompt injection.* [[code](https://github.com/1mocat/BlueCodeAgent)]
+- **[DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents](https://arxiv.org/abs/2605.04808)** (Chen et al., arXiv 2026) - *Offers 50+ simulated environments across 14 domains and an autonomous red-teaming agent that searches prompt, tool, skill and environment injection vectors.* [[code](https://github.com/AI-secure/DecodingTrust-Agent-Platform)]
+- **[AgentCIScope: Grounded Contextual Integrity Evaluation for LLM Agents](https://arxiv.org/abs/2610.19158)** (Guo et al., arXiv 2026) - *Tests whether agents respect context-specific disclosure limits on 936 executable tasks; single-run leakage across 12 agents ranges from 32.5% to 94.4%.*
+- **[Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867)** (Guo et al., arXiv 2026) - *Holds injection content fixed and varies its placement: a GPT-5.4 agent follows an unsafe instruction in a README or TODO file 2.6 times more often than in a code or data file.*
+- **[DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/abs/2612.14029)** (Zhang et al., arXiv 2026) - *Red-teams scientific agents in CBRN domains with 113 real tools served over MCP; attack success ranges from 16.2% to 60.1% across four frontier models.*
 </details>
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
