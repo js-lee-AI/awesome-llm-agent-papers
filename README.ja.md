@@ -95,7 +95,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - [⭐ スターターキット](#starter-kit)
 - [🔥 注目の10本 (2026)](#to-watch)
 - **🧭 背景**
-  - [📚 サーベイとポジションペーパー (63)](#surveys)
+  - [📚 サーベイとポジションペーパー (64)](#surveys)
   - [🏗️ エージェントのアーキテクチャとフレームワーク (55)](#architectures)
 - **🧱 第1部：中核となる構成要素**
   - [🧠 計画と推論 (56)](#planning)
@@ -112,11 +112,11 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 ## 🧭 背景
 
 <a id="surveys"></a>
-### 📚 サーベイとポジションペーパー (63)
+### 📚 サーベイとポジションペーパー (64)
 *サーベイの§1-§3（序論、背景、分類体系）に対応します。*
 
 <details>
-<summary><b>63本の論文を表示</b></summary>
+<summary><b>64本の論文を表示</b></summary>
 
 - **[A Survey on Large Language Model based Autonomous Agents](https://arxiv.org/abs/2308.11432)** (Wang et al., arXiv 2023) - *LLMエージェントの総合サーベイの定番で、引用数も最も多い。* ⭐ [[code](https://github.com/Paitesanshi/LLM-Agent-Survey)]
 - **[The Rise and Potential of Large Language Model Based Agents: A Survey](https://arxiv.org/abs/2309.07864)** (Xi et al., arXiv 2023) - *Wang et al. 2023と並んで分野の土台を築いた、二大総合サーベイの一つ。* [[code](https://github.com/WooooDyy/LLM-Agent-Paper-List)]
@@ -182,6 +182,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[Agentic Societies Need a Social Harness](https://arxiv.org/abs/2609.17527)** (Chugh et al., arXiv 2026) - *異なる人の代理として動くエージェントには、各自のharnessの上に、エージェント同士のメッセージを扱う社会的なharnessが必要だと主張する。根拠として、大学の会議日程を調整するOpenClawエージェントを使い、全員がGPT-5.4の構成と、一体だけClaude Opus 4.8の構成を比べる。設定ごとに十回実行すると、相手ごとにセッションを分けた場合、混合構成はTAが二人以上いるグループ会議をすべて失敗し、セッションを共有するとTAが七人のときの成功率が 0% から 90% に上がった。エージェントがそのまま伝えた虚偽のキャンセルの主張は、GPT-5.4の実行の 100% で通った。検証可能な身元から社会制度まで五層の構造を提案しているが、実装もコストの測定もしていない。*
 - **[Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime](https://doi.org/10.20944/preprints202603.1756.v2)** (He et al., Preprints 2026) - *モデルを取り巻く層をcontrol（指示文、リポジトリマップ、テスト、権限）、agency（モデルが行動するときに通るツール、インターフェース、役割）、runtime（メモリ、チェックポイント、リトライ、予算）に分け、エージェントのharnessをモデルと並べて報告するためのテンプレートHarnessCardを提案するポジションペーパーである。63 本の文献を調べたところ、論文とベンチマーク 38 本は可観測性、インターフェース、フィードバックを最も多く前面に出し、エンジニアリングノート、プロトコル、記事 25 本はruntime、control、ガバナンスを前面に出していた。著者らは、この調査は選んだ資料に解釈を含むタグを付けてどの部分が見えているかを確かめたもので、分野全体を数えたものではないと述べており、少数のフロンティア企業のエンジニアリングノートに大きく依拠し、モデルの効果とharnessの効果を切り分ける実験は行っていない。*
 - **[What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://doi.org/10.21203/rs.3.rs-10060294/v1)** (Ren et al., Research Square 2026) - *自律的な研究システム 56 個を、ループの構造、検証器のゲートの範囲、orchestrationの方式、研究ライフサイクルの範囲など七つの軸で人手で分類し、各システムを支える公開の根拠に等級を付ける。論文レベルの主張の一部をゲートで止められるシステムは四つだけで、原稿全体を止められるものはなく、15 個が分野横断を掲げるが分野横断の検証を示したものはなく、結果を止められる検査（実行、非公開の採点器、形式的な契約など）は一回の実行、一つのパッチ、一つの数値といった狭い対象しか扱わない。分類は 2026 年 6 月までの公開文書に基づき、二人で独立に分類して一致度を測ることはしておらず、残した 368 本は完全なPRISMA検索ではなく中心的な論文から広げていく探索で集めたもので、著者らは隣り合う根拠の等級は区別できないとしている。*
+- **[Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems](https://doi.org/10.3389/fcomp.2026.1860996)** (Lee, Frontiers in Computer Science 2026) - *マルチエージェントシステムで各エージェントに与えるアイデンティティ（名前、persona、役割）を、人間のオペレーターがそのエージェントにどう向き合い、どう確認するかを決めるインターフェースとして扱う仮説・理論論文である。アイデンティティの信号、行動のプライミング、協調的なガバナンスという三つのメカニズムと、アイデンティティがどれだけ忠実に伝わるかを四段階に分けた尺度を示し、それらを反証可能な予測にする。人はIdeatorエージェントの出力をAuditorエージェントの出力より確認せずに受け入れ、同じエージェントでも周りのエージェントの役割によって確認の仕方を変えると予測し、後者には事前登録の設計を付けている。まだ何も検証されていない。事例は、著者が設計者、オペレーター、観察者を一人で兼ねた著者自身の 38 エージェントのシステムChronicleCoreだけであり、論文自体もマルチエージェントのAI構成で書いたと述べている。*
 </details>
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
@@ -889,10 +890,11 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 このリストはコミュニティの手で保守されています。論文の提案、確認、説明文の執筆に協力してくださったすべての方に感謝します。
 
 <details>
-<summary><b>36人のコントリビューターを表示</b></summary>
+<summary><b>37人のコントリビューターを表示</b></summary>
 
 | | コントリビューター | 貢献内容 |
 |---|---|---|
+| <a href="https://github.com/Zaious"><img src="https://github.com/Zaious.png?size=48" width="48" height="48" alt="@Zaious"></a> | **[@Zaious](https://github.com/Zaious)** | 「サーベイとポジションペーパー」に、各エージェントに与えたアイデンティティが人によるそのエージェントの確認の仕方を変えるという理論ASAF（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。著者本人による投稿 |
 | <a href="https://github.com/shim0114"><img src="https://github.com/shim0114.png?size=48" width="48" height="48" alt="@shim0114"></a> | **[@shim0114](https://github.com/shim0114)** | 「エージェントのアーキテクチャとフレームワーク」に、凍結した画像生成モデルの周りのharnessをコーディングエージェントに書き換えさせるAutoRef（[#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)）。二人の共同第一著者の一人による投稿 |
 | <a href="https://github.com/ZhixuDu"><img src="https://github.com/ZhixuDu.png?size=48" width="48" height="48" alt="@ZhixuDu"></a> | **[@ZhixuDu](https://github.com/ZhixuDu)** | 「マルチエージェントシステム」に、エージェント間で受け渡すコマンドをすべて署名して封印し、失敗に対するエージェントごとの責任の度合いを付けるAUDITA（[#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)）。第一著者本人による投稿 |
 | <a href="https://github.com/HeartyHaven"><img src="https://github.com/HeartyHaven.png?size=48" width="48" height="48" alt="@HeartyHaven"></a> | **[@HeartyHaven](https://github.com/HeartyHaven)** | 「評価とベンチマーク」に、欠陥のある分野別の分類器 65 個をLLMが重みの編集で修復するBench-DoReMi（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。二人の共同第一著者の一人による投稿 |
@@ -941,6 +943,7 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 
 ## 🗓️ 更新履歴
 
+- **2026-12-26**: 著者の[@Zaious](https://github.com/Zaious)が送ってくれたAgentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systemsを「サーベイとポジションペーパー」に追加しました（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。同じエージェントでも周りのエージェントの役割によって人の確認の仕方が変わると予測し、その検証の設計を示していますが、まだ検証はしていません。597 本から 598 本になりました。
 - **2026-12-26**: 二人の共同第一著者の一人である[@shim0114](https://github.com/shim0114)が送ってくれたAutoRef: Harness Optimization for Agentic Multi-Reference Image Generationを「エージェントのアーキテクチャとフレームワーク」に追加しました（[#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)）。凍結したFLUX.2 klein 4Bのためにコーディングエージェントが書いたharnessは、held-outのMultiBananaタスクでスコアを 10 点満点で 5.72 から 7.37 に上げ、Nano Banana Proと同等になります。596 本から 597 本になりました。
 - **2026-12-22**: 第一著者の[@ZhixuDu](https://github.com/ZhixuDu)が送ってくれたAUDITAを「マルチエージェントシステム」に追加しました（[#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)）。planner、解答役、集約役、検証器からなるGSM8Kのパイプラインに故障を注入した実行で、エージェントごとの責任の誤差は 0.170 となり、Who&WhenのLLM評価者の 0.589 を下回りました。この誤差は、論文自身が定めた責任の定義で作った正解を基準に測ったものです。595 本から 596 本になりました。
 - **2026-12-10**: 共同第一著者の[@HeartyHaven](https://github.com/HeartyHaven)が送ってくれたBench-DoReMi: Can LLMs Repair Domain Models with Missing Information?を「評価とベンチマーク」に追加しました（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。重みを編集して欠陥のある分類器を直すLLMは、欠陥を知らされモデルを実行できる場合は実行の 62% で合格しましたが、知らされず重みをテキストとして読むだけの場合は 4% でした。594 本から 595 本になりました。

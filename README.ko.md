@@ -95,7 +95,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - [⭐ 스타터 키트](#starter-kit)
 - [🔥 주목할 10편 (2026)](#to-watch)
 - **🧭 배경**
-  - [📚 서베이와 포지션 페이퍼 (63)](#surveys)
+  - [📚 서베이와 포지션 페이퍼 (64)](#surveys)
   - [🏗️ 에이전트 아키텍처와 프레임워크 (55)](#architectures)
 - **🧱 제1부: 핵심 구성 요소**
   - [🧠 계획과 추론 (56)](#planning)
@@ -112,11 +112,11 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 ## 🧭 배경
 
 <a id="surveys"></a>
-### 📚 서베이와 포지션 페이퍼 (63)
+### 📚 서베이와 포지션 페이퍼 (64)
 *서베이 §1-§3(서론, 배경, 분류 체계)에 해당합니다.*
 
 <details>
-<summary><b>논문 63편 보기</b></summary>
+<summary><b>논문 64편 보기</b></summary>
 
 - **[A Survey on Large Language Model based Autonomous Agents](https://arxiv.org/abs/2308.11432)** (Wang et al., arXiv 2023) - *가장 많이 인용되는 범용 LLM 에이전트 서베이이자 이 분야의 표준 문헌이다.* ⭐ [[code](https://github.com/Paitesanshi/LLM-Agent-Survey)]
 - **[The Rise and Potential of Large Language Model Based Agents: A Survey](https://arxiv.org/abs/2309.07864)** (Xi et al., arXiv 2023) - *Wang et al. 2023과 함께 이 분야의 기틀을 놓은 두 종합 서베이 중 하나다.* [[code](https://github.com/WooooDyy/LLM-Agent-Paper-List)]
@@ -182,6 +182,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[Agentic Societies Need a Social Harness](https://arxiv.org/abs/2609.17527)** (Chugh et al., arXiv 2026) - *서로 다른 사람을 대신하는 에이전트에게는 각자의 harness 위에, 에이전트 사이에 오가는 메시지를 다루는 사회적 harness가 필요하다고 주장한다. 근거로는 대학의 회의 일정을 잡는 OpenClaw 에이전트를 쓰는데, 모두 GPT-5.4인 구성과 한 에이전트만 Claude Opus 4.8인 구성이다. 설정마다 열 번씩 돌렸을 때, 상대마다 세션을 따로 두면 혼합 구성은 조교가 두 명 이상인 그룹 회의를 모두 실패했고, 세션을 공유하면 조교가 일곱 명일 때 성공률이 0%에서 90%로 올랐다. 에이전트가 그대로 전달한 거짓 취소 주장은 GPT-5.4 실행의 100%에서 통했다. 검증 가능한 신원부터 사회 제도까지 다섯 층으로 된 구조를 제안하지만, 직접 만들지도 비용을 재지도 않았다.*
 - **[Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime](https://doi.org/10.20944/preprints202603.1756.v2)** (He et al., Preprints 2026) - *모델을 둘러싼 층을 control(지시문, 저장소 지도, 테스트, 권한), agency(모델이 행동할 때 거치는 도구, 인터페이스, 역할), runtime(메모리, 체크포인트, 재시도, 예산)으로 나누고, 에이전트의 harness를 모델과 함께 보고하는 양식인 HarnessCard를 제안하는 포지션 페이퍼다. 63편을 살펴본 결과, 논문과 벤치마크 38편은 관측 가능성, 인터페이스, 피드백을 가장 자주 앞세웠고, 엔지니어링 노트, 프로토콜, 기사 25편은 runtime, control, 거버넌스를 앞세웠다. 저자들은 이 조사가 골라 낸 자료에 해석이 들어간 태그를 붙여 어떤 부분이 드러나 있는지 본 것이지 분야 전체를 센 것은 아니라고 밝히며, 소수 프런티어 기업의 엔지니어링 노트에 크게 기대고, 모델의 효과와 harness의 효과를 가르는 실험은 하지 않았다.*
 - **[What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://doi.org/10.21203/rs.3.rs-10060294/v1)** (Ren et al., Research Square 2026) - *자율 연구 시스템 56개를 루프 구조, 검증기 게이트의 범위, orchestration 방식, 연구 생애 주기 범위 등 일곱 축으로 직접 분류하고, 각 시스템을 뒷받침하는 공개 근거에 등급을 매긴다. 논문 수준 주장의 일부를 게이트로 거르는 시스템은 네 개뿐이고 원고 전체를 거르는 시스템은 없으며, 15개는 여러 분야에 걸친다고 내세우지만 여러 분야에서 검증한 시스템은 없고, 결과를 막을 수 있는 검사(실행, 숨겨진 채점기, 형식 계약 등)는 실행 한 번, 패치 하나, 수치 하나 같은 좁은 대상만 다룬다. 분류는 2026년 6월까지의 공개 문서에 근거하고, 두 사람이 따로 분류해 일치도를 재는 과정 없이 이루어졌으며, 남긴 368편은 전체 PRISMA 검색이 아니라 핵심 논문에서 출발해 검색을 넓혀 가는 방식으로 모았고, 저자들은 인접한 근거 등급끼리는 구별되지 않는다고 본다.*
+- **[Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems](https://doi.org/10.3389/fcomp.2026.1860996)** (Lee, Frontiers in Computer Science 2026) - *다중 에이전트 시스템에서 각 에이전트에 주는 정체성(이름, persona, 역할)을, 사람 운영자가 그 에이전트를 어떻게 대하고 검사하는지를 정하는 인터페이스로 보는 가설·이론 논문이다. 정체성 신호, 행동 점화, 협업 거버넌스라는 세 가지 메커니즘과 정체성이 얼마나 충실하게 드러나는지를 나눈 네 단계 척도를 제시하고, 이를 반증 가능한 예측으로 바꾼다. 사람은 Ideator 에이전트의 출력을 Auditor 에이전트의 출력보다 덜 검사하고 받아들이며, 같은 에이전트라도 주변 에이전트의 역할에 따라 다르게 검사한다고 예측하고, 뒤의 예측에는 사전 등록 설계를 붙였다. 아직 검증된 것은 없다. 사례는 저자가 설계자, 운영자, 관찰자를 함께 맡은 저자 본인의 에이전트 38개짜리 시스템 ChronicleCore 하나뿐이고, 논문은 자신도 다중 에이전트 AI 구성으로 썼다고 밝힌다.*
 </details>
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
@@ -889,10 +890,11 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 이 목록은 커뮤니티가 함께 관리합니다. 논문을 제안하고, 검증하고, 설명을 달아 주신 모든 분께 감사드립니다:
 
 <details>
-<summary><b>기여자 36명 보기</b></summary>
+<summary><b>기여자 37명 보기</b></summary>
 
 | | 기여자 | 기여 내용 |
 |---|---|---|
+| <a href="https://github.com/Zaious"><img src="https://github.com/Zaious.png?size=48" width="48" height="48" alt="@Zaious"></a> | **[@Zaious](https://github.com/Zaious)** | 서베이와 포지션 페이퍼 절에 각 에이전트에 준 정체성이 사람이 그 에이전트를 검사하는 방식을 바꾼다는 이론 ASAF 추가([#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)). 저자가 직접 제출 |
 | <a href="https://github.com/shim0114"><img src="https://github.com/shim0114.png?size=48" width="48" height="48" alt="@shim0114"></a> | **[@shim0114](https://github.com/shim0114)** | 에이전트 아키텍처와 프레임워크 절에 동결된 이미지 생성 모델을 둘러싼 harness를 코딩 에이전트가 고쳐 쓰게 하는 AutoRef 추가([#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)). 공동 제1저자 중 한 명이 직접 제출 |
 | <a href="https://github.com/ZhixuDu"><img src="https://github.com/ZhixuDu.png?size=48" width="48" height="48" alt="@ZhixuDu"></a> | **[@ZhixuDu](https://github.com/ZhixuDu)** | 다중 에이전트 시스템 절에 에이전트 사이에 오가는 명령을 모두 서명해 봉인하고 실패에 대한 에이전트별 책임 정도를 매기는 AUDITA 추가([#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)). 제1저자가 직접 제출 |
 | <a href="https://github.com/HeartyHaven"><img src="https://github.com/HeartyHaven.png?size=48" width="48" height="48" alt="@HeartyHaven"></a> | **[@HeartyHaven](https://github.com/HeartyHaven)** | 평가와 벤치마크 절에 결함이 있는 분야별 분류기 65개를 LLM이 가중치를 고쳐 수리하게 하는 Bench-DoReMi 추가([#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)). 공동 제1저자 중 한 명이 직접 제출 |
@@ -941,6 +943,7 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 
 ## 🗓️ 업데이트 기록
 
+- **2026-12-26**: 저자 [@Zaious](https://github.com/Zaious)가 보내 준 Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems를 서베이와 포지션 페이퍼 절에 추가했습니다([#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)). 같은 에이전트라도 주변 에이전트의 역할에 따라 사람이 다르게 검사한다고 예측하고, 이 예측을 검증할 설계를 내놓았지만 아직 검증하지는 않았습니다. 597편에서 598편으로 늘었습니다.
 - **2026-12-26**: 공동 제1저자 중 한 명인 [@shim0114](https://github.com/shim0114)가 보내 준 AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation을 에이전트 아키텍처와 프레임워크 절에 추가했습니다([#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)). 코딩 에이전트가 동결된 FLUX.2 klein 4B에 맞춰 쓴 harness는 held-out MultiBanana 과제에서 점수를 10점 만점에 5.72에서 7.37로 올려 Nano Banana Pro와 비슷한 수준이 됩니다. 596편에서 597편으로 늘었습니다.
 - **2026-12-22**: 제1저자 [@ZhixuDu](https://github.com/ZhixuDu)가 보내 준 AUDITA를 다중 에이전트 시스템 절에 추가했습니다([#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)). planner, 풀이, 집계, 검증 에이전트로 이루어진 GSM8K 파이프라인에 결함을 주입한 실행에서 에이전트별 책임 오차는 0.170으로, Who&When의 LLM 심판(0.589)보다 낮았습니다. 이 오차는 논문이 직접 정한 책임 정의로 만든 정답을 기준으로 측정한 것입니다. 595편에서 596편으로 늘었습니다.
 - **2026-12-10**: 공동 제1저자 [@HeartyHaven](https://github.com/HeartyHaven)가 보내 준 Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?을 평가와 벤치마크 절에 추가했습니다([#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)). 결함 있는 분류기의 가중치를 고치는 LLM은 결함을 알려 주고 모델을 실행하게 하면 실행의 62%를 통과했지만, 결함을 알리지 않고 가중치를 텍스트로만 읽게 하면 4%만 통과했습니다. 594편에서 595편으로 늘었습니다.

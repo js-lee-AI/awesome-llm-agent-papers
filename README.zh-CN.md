@@ -95,7 +95,7 @@
 - [⭐ 入门必读](#starter-kit)
 - [🔥 值得关注的 10 篇 (2026)](#to-watch)
 - **🧭 背景**
-  - [📚 综述与立场论文 (63)](#surveys)
+  - [📚 综述与立场论文 (64)](#surveys)
   - [🏗️ 智能体架构与框架 (55)](#architectures)
 - **🧱 第一部分：核心组成**
   - [🧠 规划与推理 (56)](#planning)
@@ -112,11 +112,11 @@
 ## 🧭 背景
 
 <a id="surveys"></a>
-### 📚 综述与立场论文 (63)
+### 📚 综述与立场论文 (64)
 *对应综述 §1-§3（引言、背景、分类体系）。*
 
 <details>
-<summary><b>展开 63 篇论文</b></summary>
+<summary><b>展开 64 篇论文</b></summary>
 
 - **[A Survey on Large Language Model based Autonomous Agents](https://arxiv.org/abs/2308.11432)** (Wang et al., arXiv 2023) - *最经典、引用量最高的通用 LLM 智能体综述。* ⭐ [[code](https://github.com/Paitesanshi/LLM-Agent-Survey)]
 - **[The Rise and Potential of Large Language Model Based Agents: A Survey](https://arxiv.org/abs/2309.07864)** (Xi et al., arXiv 2023) - *与 Wang et al. 2023 并称两篇开创性的通用综述。* [[code](https://github.com/WooooDyy/LLM-Agent-Paper-List)]
@@ -182,6 +182,7 @@
 - **[Agentic Societies Need a Social Harness](https://arxiv.org/abs/2609.17527)** (Chugh et al., arXiv 2026) - *主张代表不同的人行事的智能体，在各自的 harness 之上还需要一个管理智能体之间消息的社会 harness，并用为大学安排会议的 OpenClaw 智能体来支持这一主张，智能体全部使用 GPT-5.4，或其中一个改用 Claude Opus 4.8。每种设置运行十次：若对每个对方各用一个隔离会话，混合配置在助教多于一人的小组会议上全部失败，共享会话则在七名助教时把成功率从 0% 提高到 90%；智能体转达的虚假取消声明在 GPT-5.4 的运行中 100% 得逞。文中提出的五层结构从可验证的身份到社会制度，既没有实现，也没有评估成本。*
 - **[Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime](https://doi.org/10.20944/preprints202603.1756.v2)** (He et al., Preprints 2026) - *立场论文，把模型周围的这一层分成 control（指令、仓库地图、测试、权限）、agency（模型行动时经由的工具、接口和角色）和 runtime（记忆、检查点、重试、预算），并提出 HarnessCard，一种把智能体的 harness 与模型一起报告的模板。在对 63 篇工作的梳理中，38 篇论文和基准最常突出可观测性、接口和反馈，25 篇工程笔记、协议和文章则更常突出 runtime、control 和治理。作者说明，这项梳理是在挑选出的材料上用带有解读成分的标签查看哪些部分更显眼，而不是对整个领域的统计；论文在很大程度上依赖少数前沿机构的工程笔记，也没有做区分模型效应与 harness 效应的实验。*
 - **[What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://doi.org/10.21203/rs.3.rs-10060294/v1)** (Ren et al., Research Square 2026) - *按七个维度手工编码 56 个自主科研系统，包括循环拓扑、验证关卡的范围、编排方式和研究生命周期覆盖，并为每个系统背后的公开证据评级：只有四个系统对部分论文级主张设置关卡，没有一个对整篇稿件设置关卡；15 个声称跨学科，但没有一个展示跨学科验证；能拦下结果的检查，如执行检查、隐藏评分器和形式化契约，只覆盖一次运行、一个补丁或一个数字这类狭窄对象。编码只依据截至 2026 年 6 月的公开文献，没有做双人编码，也没有报告编码者间一致性；保留的 368 篇是从核心论文出发逐步扩展检索得到的，而不是完整的 PRISMA 检索；作者也认为相邻的证据等级之间并无明确区别。*
+- **[Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems](https://doi.org/10.3389/fcomp.2026.1860996)** (Lee, Frontiers in Computer Science 2026) - *假设与理论论文，把多智能体系统中赋予每个智能体的身份（名称、persona、角色）看作一种界面，它决定人类操作者如何对待和检查这个智能体；提出身份信号、行为启动、协作治理三种机制，以及衡量身份传达得有多忠实的四级量表，并把它们写成可证伪的预测：人们接受 Ideator 智能体的输出时会比接受 Auditor 智能体的输出检查得更少，同一个智能体也会因周围智能体的角色不同而受到不同的检查，后一项附有预注册设计。这些都还没有检验：唯一的案例是作者自己的 38 个智能体的系统 ChronicleCore，作者同时担任设计者、操作者和观察者；论文还说明它本身是借助多智能体 AI 配置写成的。*
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -889,10 +890,11 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 这份清单由社区共同维护。感谢每一位推荐、核实或注释过论文的朋友：
 
 <details>
-<summary><b>展开 36 位贡献者</b></summary>
+<summary><b>展开 37 位贡献者</b></summary>
 
 | | 贡献者 | 贡献内容 |
 |---|---|---|
+| <a href="https://github.com/Zaious"><img src="https://github.com/Zaious.png?size=48" width="48" height="48" alt="@Zaious"></a> | **[@Zaious](https://github.com/Zaious)** | ASAF：关于赋予每个智能体的身份如何改变人们检查它的方式的理论，收入综述与立场论文（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。由作者本人提交 |
 | <a href="https://github.com/shim0114"><img src="https://github.com/shim0114.png?size=48" width="48" height="48" alt="@shim0114"></a> | **[@shim0114](https://github.com/shim0114)** | AutoRef：让编码智能体改写冻结图像生成模型外围的 harness，收入智能体架构与框架（[#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)）。由两位共同第一作者之一提交 |
 | <a href="https://github.com/ZhixuDu"><img src="https://github.com/ZhixuDu.png?size=48" width="48" height="48" alt="@ZhixuDu"></a> | **[@ZhixuDu](https://github.com/ZhixuDu)** | AUDITA：为智能体之间传递的每条命令签名并封存，再为每个智能体对失败所负的责任定级，收入多智能体系统（[#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)）。由第一作者本人提交 |
 | <a href="https://github.com/HeartyHaven"><img src="https://github.com/HeartyHaven.png?size=48" width="48" height="48" alt="@HeartyHaven"></a> | **[@HeartyHaven](https://github.com/HeartyHaven)** | Bench-DoReMi：让 LLM 通过编辑权重修复 65 个有缺陷的领域分类器，收入评估与基准（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。由两位共同第一作者之一提交 |
@@ -941,6 +943,7 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 
 ## 🗓️ 更新记录
 
+- **2026-12-26**: 新增 Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems，由作者本人 [@Zaious](https://github.com/Zaious) 提交，收入综述与立场论文（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。它预测同一个智能体会因周围智能体的角色不同而受到人们不同的检查，并为这一预测给出了检验设计，但尚未检验。从 597 篇增至 598 篇。
 - **2026-12-26**: 新增 AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation，由两位共同第一作者之一 [@shim0114](https://github.com/shim0114) 提交，收入智能体架构与框架（[#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)）。编码智能体为冻结的 FLUX.2 klein 4B 写出的 harness 在 held-out MultiBanana 任务上把得分从 5.72 提高到 7.37（满分 10），与 Nano Banana Pro 相当。从 596 篇增至 597 篇。
 - **2026-12-22**: 新增 AUDITA，由第一作者 [@ZhixuDu](https://github.com/ZhixuDu) 提交，收入多智能体系统（[#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)）。在由 planner、求解、汇总、验证智能体组成并注入了故障的 GSM8K 流水线上，它对每个智能体的责任误差为 0.170，Who&When 的 LLM 评估者为 0.589；这一误差是以按论文自己的责任定义构建的标准答案来衡量的。从 595 篇增至 596 篇。
 - **2026-12-10**: 新增 Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?，由共同第一作者之一 [@HeartyHaven](https://github.com/HeartyHaven) 提交，收入评估与基准（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。通过编辑权重修复有缺陷分类器的 LLM，在告知缺陷并允许运行模型时有 62% 的运行通过，在不告知缺陷且只能以文本读取权重时只有 4% 通过。从 594 篇增至 595 篇。

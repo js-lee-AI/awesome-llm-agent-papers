@@ -95,7 +95,7 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 - [⭐ Kit de inicio](#starter-kit)
 - [🔥 10 artículos para seguir (2026)](#to-watch)
 - **🧭 Fundamentos**
-  - [📚 Revisiones y artículos de posición (63)](#surveys)
+  - [📚 Revisiones y artículos de posición (64)](#surveys)
   - [🏗️ Arquitecturas y frameworks de agentes (55)](#architectures)
 - **🧱 Parte I: Componentes principales**
   - [🧠 Planificación y razonamiento (56)](#planning)
@@ -112,11 +112,11 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 ## 🧭 Fundamentos
 
 <a id="surveys"></a>
-### 📚 Revisiones y artículos de posición (63)
+### 📚 Revisiones y artículos de posición (64)
 *En la revisión: §1-§3 (Introducción, Fundamentos, Taxonomía).*
 
 <details>
-<summary><b>Mostrar 63 artículos</b></summary>
+<summary><b>Mostrar 64 artículos</b></summary>
 
 - **[A Survey on Large Language Model based Autonomous Agents](https://arxiv.org/abs/2308.11432)** (Wang et al., arXiv 2023) - *La revisión general de referencia sobre agentes LLM y la más citada.* ⭐ [[code](https://github.com/Paitesanshi/LLM-Agent-Survey)]
 - **[The Rise and Potential of Large Language Model Based Agents: A Survey](https://arxiv.org/abs/2309.07864)** (Xi et al., arXiv 2023) - *Junto con Wang et al. 2023, es una de las dos revisiones generales que fundaron el área.* [[code](https://github.com/WooooDyy/LLM-Agent-Paper-List)]
@@ -182,6 +182,7 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 - **[Agentic Societies Need a Social Harness](https://arxiv.org/abs/2609.17527)** (Chugh et al., arXiv 2026) - *Sostiene que los agentes que actúan en nombre de personas distintas necesitan un harness social que gobierne los mensajes entre ellos, por encima del harness de cada agente, y respalda la tesis con agentes OpenClaw que programan reuniones en una universidad, todos con GPT-5.4 o con uno de ellos en Claude Opus 4.8: en diez ejecuciones por configuración, las sesiones aisladas por interlocutor hacen que la configuración mixta falle en todas las reuniones de grupo con más de un profesor asistente, las sesiones compartidas elevan el éxito del 0% al 90% con siete, y las cancelaciones falsas transmitidas entre agentes funcionan en el 100% de las ejecuciones con GPT-5.4; la pila de cinco capas propuesta, de la identidad verificable a las instituciones sociales, no se construyó ni se midió su coste.*
 - **[Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime](https://doi.org/10.20944/preprints202603.1756.v2)** (He et al., Preprints 2026) - *Artículo de posición que divide la capa que rodea al modelo en control (instrucciones, mapas del repositorio, pruebas, permisos), agency (las herramientas, interfaces y roles a través de los que actúa el modelo) y runtime (memoria, checkpoints, reintentos, presupuestos), y propone HarnessCard, una plantilla para informar del harness de un agente junto con el modelo. En su revisión de 63 trabajos, los 38 artículos y benchmarks destacan sobre todo la observabilidad, las interfaces y el feedback, mientras que las 25 notas de ingeniería, protocolos y artículos técnicos destacan runtime, control y gobernanza. Los autores aclaran que la revisión comprueba qué aparece en un conjunto seleccionado con etiquetas interpretativas y no cuenta el campo entero, se apoyan en buena medida en notas de ingeniería de unos pocos laboratorios de frontera y no hacen ningún experimento que separe los efectos del modelo de los del harness.*
 - **[What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://doi.org/10.21203/rs.3.rs-10060294/v1)** (Ren et al., Research Square 2026) - *Clasifica a mano 56 sistemas de investigación autónoma en siete ejes, entre ellos la topología del bucle, lo que el verificador puede bloquear, la orquestación y la cobertura del ciclo de vida de la investigación, y califica la evidencia pública que respalda a cada uno: solo cuatro pueden bloquear algunas afirmaciones del artículo y ninguno un manuscrito completo, 15 dicen abarcar varias disciplinas pero ninguno muestra validación entre disciplinas, y las comprobaciones que pueden frenar un resultado, como la ejecución, los evaluadores ocultos y los contratos formales, cubren objetos estrechos como una ejecución, un parche o un número. La clasificación se basa en documentos públicos hasta junio de 2026 y se hizo sin doble codificación ni medida de acuerdo entre codificadores, los 368 trabajos conservados se reunieron ampliando la búsqueda desde trabajos centrales y no con una búsqueda PRISMA completa, y los autores consideran indistinguibles los grados de evidencia contiguos.*
+- **[Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems](https://doi.org/10.3389/fcomp.2026.1860996)** (Lee, Frontiers in Computer Science 2026) - *Artículo de hipótesis y teoría que trata la identidad dada a cada agente de un sistema multiagente (nombre, personaje, rol) como una interfaz que moldea cómo el operador humano aborda y revisa a ese agente, mediante tres mecanismos (señalización de identidad, priming conductual, gobernanza colaborativa) y una escala de cuatro niveles sobre lo fielmente que se señala la identidad, y lo convierte en predicciones falsables: las personas aceptarían la salida de un agente Ideator con menos revisión que la de un agente Auditor, y revisarían al mismo agente de forma distinta según los roles de los agentes de alrededor, esta última con un diseño de prerregistro. Nada de esto se ha probado todavía: el único caso es ChronicleCore, el sistema de 38 agentes del propio autor, en el que el autor fue a la vez diseñador, operador y observador, y el artículo indica que se escribió con una configuración multiagente de IA.*
 </details>
 
 <sub><a href="#contents">↑ Volver al índice</a></sub>
@@ -889,10 +890,11 @@ La mayoría de los idiomas a los que está traducida esta lista no son mi lengua
 Esta lista la mantiene la comunidad. Gracias a todas las personas que han sugerido, verificado o anotado un artículo:
 
 <details>
-<summary><b>Mostrar 36 colaboradores</b></summary>
+<summary><b>Mostrar 37 colaboradores</b></summary>
 
 | | Colaborador | Contribución |
 |---|---|---|
+| <a href="https://github.com/Zaious"><img src="https://github.com/Zaious.png?size=48" width="48" height="48" alt="@Zaious"></a> | **[@Zaious](https://github.com/Zaious)** | ASAF, una teoría de cómo la identidad dada a cada agente cambia la forma en que las personas lo revisan, enviado por su autor, en Revisiones y artículos de posición ([#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)) |
 | <a href="https://github.com/shim0114"><img src="https://github.com/shim0114.png?size=48" width="48" height="48" alt="@shim0114"></a> | **[@shim0114](https://github.com/shim0114)** | AutoRef, que pone a un agente de programación a reescribir el harness en torno a un generador de imágenes congelado, enviado por uno de sus dos primeros autores, en Arquitecturas y frameworks de agentes ([#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)) |
 | <a href="https://github.com/ZhixuDu"><img src="https://github.com/ZhixuDu.png?size=48" width="48" height="48" alt="@ZhixuDu"></a> | **[@ZhixuDu](https://github.com/ZhixuDu)** | AUDITA, que firma y sella cada comando que se intercambian los agentes y gradúa la responsabilidad de cada agente en un fallo, enviado por su primer autor, en Sistemas multiagente ([#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)) |
 | <a href="https://github.com/HeartyHaven"><img src="https://github.com/HeartyHaven.png?size=48" width="48" height="48" alt="@HeartyHaven"></a> | **[@HeartyHaven](https://github.com/HeartyHaven)** | Bench-DoReMi, 65 clasificadores de dominio defectuosos que un LLM debe reparar editando sus pesos, enviado por uno de sus dos primeros autores, en Evaluación y benchmarks ([#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)) |
@@ -941,6 +943,7 @@ Publicado bajo la [licencia MIT](LICENSE).
 
 ## 🗓️ Actualizaciones
 
+- **2026-12-26**: Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems se añadió a Revisiones y artículos de posición, enviado por su autor ([@Zaious](https://github.com/Zaious), [#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)). Predice que las personas revisan al mismo agente de forma distinta según los roles de los agentes de alrededor y propone cómo probarlo, sin probarlo todavía. De 597 a 598.
 - **2026-12-26**: AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation se añadió a Arquitecturas y frameworks de agentes, enviado por uno de sus dos primeros autores ([@shim0114](https://github.com/shim0114), [#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)). El harness que un agente de programación escribió para el FLUX.2 klein 4B congelado lo sube de 5,72 a 7,37 sobre 10 en las tareas held-out de MultiBanana, al nivel de Nano Banana Pro. De 596 a 597.
 - **2026-12-22**: AUDITA se añadió a Sistemas multiagente, enviado por su primer autor ([@ZhixuDu](https://github.com/ZhixuDu), [#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)). En ejecuciones de GSM8K de un pipeline con planner, resolutores, agregador y verificador, con fallos inyectados, su error de responsabilidad por agente es 0,170, frente a 0,589 del juez LLM de Who&When, medido frente a una referencia construida con la definición de responsabilidad del propio artículo. De 595 a 596.
 - **2026-12-10**: Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? se añadió a Evaluación y benchmarks, enviado por uno de sus dos primeros autores ([@HeartyHaven](https://github.com/HeartyHaven), [#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)). Los LLM que reparan clasificadores defectuosos editando sus pesos aprueban el 62% de las ejecuciones cuando saben cuál es el defecto y pueden ejecutar el modelo, y el 4% cuando no lo saben y solo leen los pesos como texto. De 594 a 595.
