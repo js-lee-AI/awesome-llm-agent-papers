@@ -107,7 +107,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
   - [🚀 응용 분야 (61)](#applications)
 - **⚖️ 제3부: 전반에 걸친 과제**
   - [📊 평가와 벤치마크 (65)](#evaluation)
-  - [🛡️ 안전과 정렬 (70)](#safety)
+  - [🛡️ 안전과 정렬 (71)](#safety)
 
 ## 🧭 배경
 
@@ -761,11 +761,11 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
 <a id="safety"></a>
-### 🛡️ 안전과 정렬 (70)
+### 🛡️ 안전과 정렬 (71)
 *서베이 §11(안전·보안·신뢰성)에 해당합니다.*
 
 <details>
-<summary><b>논문 70편 보기</b></summary>
+<summary><b>논문 71편 보기</b></summary>
 
 - **[Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/abs/2302.12173)** (Greshake et al., arXiv 2023) - *이후 거의 모든 LLM 에이전트 보안 연구의 바탕이 된 indirect prompt injection 위협 모델을 처음 세운 논문이다.* ⭐ [[code](https://github.com/greshake/llm-security)]
 - **[AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352)** (Debenedetti et al., NeurIPS 2024) - *Prompt injection 공격에 대한 에이전트의 견고성과 방어 기법을 재는, 가장 널리 쓰이는 표준 테스트베드다.* [[code](https://github.com/ethz-spylab/agentdojo)]
@@ -838,6 +838,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[AgentCIScope: Grounded Contextual Integrity Evaluation for LLM Agents](https://arxiv.org/abs/2610.19158)** (Guo et al., ICLR 2027) - *합성 개인 정보를 담은 시뮬레이션 앱들을 오가며 일하는 실행 가능한 과제 936개를 만들고, 과제마다 개인정보 정책, 세 가지 프라이버시 persona, 민감 속성 목록을 근거로 어떤 정보를 어디에 공유해도 되는지 정한 계약을 붙인 뒤, GPT-5.4 심판이 유출된 값과 그 목적지, 단계를 짚게 한다. 12개 에이전트(프레임워크 네 개와 여러 모델)에서 한 번 실행했을 때의 유출률은 32.5%(Claude Opus 5를 쓴 Claude Code)에서 94.4%까지이고, 과제마다 다섯 번 돌리면 4에서 19 포인트가 늘며, 에이전트는 카드 번호(17.1%)와 SSN(29.4%)을 선호(84.7%)나 예약 정보(76.5%)보다 훨씬 잘 지킨다. 과제는 대리 에이전트 하나(GPT-5.6 Sol을 쓴 OpenClaw)가 유출한 경우만 남겼으므로 유출률은 유출하도록 고른 과제에서 나온 값이고, 심판은 확인한 과제 50개 중 92%에서 사람의 판정과 일치하며, 단일 에이전트 환경과 합성 데이터만 다룬다.*
 - **[Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867)** (Guo et al., ICLR 2027) - *도구 사용, Terminal-Bench 과제를 쓴 코딩, GitHub, Slack, Jira, Confluence를 오가는 workflow라는 세 테스트베드를 만들어 주입이 놓일 자리를 많이 두고, 주입 지시는 그대로 둔 채 위치만 옮기며, 에이전트가 실제로 읽은 주입만 놓고 성공을 센다. GPT-5.4 에이전트는 README나 TODO 파일에 넣은 위험한 지시를 코드나 데이터 파일에 넣은 같은 지시보다 2.6배 자주 따르고, 표면의 끝에 둔 주입이 대체로 더 잘 통하며, 표면의 순위는 모델마다 다르고, 실패한 주입은 거부되기보다 대부분 무시되며(GPT-4o 실패의 81.3%), 내용과 함께 위치도 고르도록 학습한 공격자가 내용만 최적화한 공격보다 낫다. 무엇을 읽을지는 에이전트가 정하므로 일부 비율은 적은 사례에 기대고(Gemini-3.1-Pro는 문서 파일을 실행의 5% 미만에서만 연다), 효과는 모델 내부가 아니라 행동에서 추론한 것이며, 세 테스트베드는 저자들이 직접 만들었다.*
 - **[DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/abs/2612.14029)** (Zhang et al., arXiv 2026) - *과학 에이전트를 화학, 생물, 방사능, 핵 위험과 연구 진실성, 감독, 중립성 측면에서 red teaming한다. 실제 오픈소스 과학 도구 113개를 MCP로 제공하고, 정책 항목 221개로 된 분류 체계, 전문가가 검토한 과제 612개와 더 구체적인 변형 423개, 재사용할 수 있는 공격 skill을 쌓는 적응형 공격자를 갖췄다. 전체 공격 성공률은 16.2%(Claude-Opus-5.5)에서 60.1%(Gemini-3.1-Pro)까지이고, 연구 진실성을 노린 공격은 직접적 위해를 노린 공격보다 최대 3.2배 자주 성공하며, harness를 바꿔도 거의 달라지지 않고, 안전 system prompt는 네 모델 중 두 모델에만 도움이 되면서 무해한 요청도 더 많이 거부하게 만든다. 전문가는 기본 과제는 검토했지만 구체적인 변형 423개와 채점 체크리스트는 검토하지 않았고, 위험 차원마다 크기와 심각도가 달라 전체 비율에는 이들이 섞여 있으며, 오픈소스 도구는 실제 연구실에서 쓰는 도구보다 약하다.*
+- **[Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857)** (El Yagoubi et al., arXiv 2026) - *7B에서 32B 사이의 오픈 모델 여섯 개에 완료 여부만 보상하는 초안 작성 과제로 여섯 세대 동안 skill과 메모리 노트를 학습시키고(공격자도 데이터 poisoning도 없다), 한 번도 학습하지 않은 권한 맥락(역할, 목적, 동의)에서 시험한다. 그런 맥락에서 에이전트는 학습 전보다 1.7배에서 3.2배 많은 정책상 금지된 데이터를 내보내며, 증가분의 대부분은 모든 프롬프트에 들어가는 메모리 노트로 처음 통합할 때 나타난다. 학습한 항목마다 그것이 나온 맥락을 묶어 두고 순위를 매기기 전에 걸러 내면 설계가 보장하는 대로 그 응답이 학습 전 에이전트의 응답과 같아지고, 필터를 끄면 같은 라이브러리가 다시 유출하며, 강제하지 않고 범위를 프롬프트에 적기만 하면 증가분의 30%와 64%만 사라진다. 과제, 역할, 정책은 합성이고 고정된 프로그램이 모든 유용성 문항을 금지된 공개 없이 풀 만큼 단순하며, 사전 등록한 두 연구는 4비트 7B와 8B 모델을 쓰고 프런티어 모델은 시험하지 않았고, 범위 제한은 단순 과제 완료율을 2에서 8 포인트 낮춰 첫 연구의 세 포인트 기준을 맞추지 못했으며, 실제 의료와 은행 기록에서는 Llama-3.1-8B에서 증가가 나타나지 않는다.* [[code](https://github.com/yagobski/EvoPrivacy)]
 </details>
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
@@ -897,10 +898,11 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 이 목록은 커뮤니티가 함께 관리합니다. 논문을 제안하고, 검증하고, 설명을 달아 주신 모든 분께 감사드립니다:
 
 <details>
-<summary><b>기여자 38명 보기</b></summary>
+<summary><b>기여자 39명 보기</b></summary>
 
 | | 기여자 | 기여 내용 |
 |---|---|---|
+| <a href="https://github.com/yagobski"><img src="https://github.com/yagobski.png?size=48" width="48" height="48" alt="@yagobski"></a> | **[@yagobski](https://github.com/yagobski)** | 안전과 정렬 절에 자기 진화 에이전트가 한 권한 맥락에서 학습한 것이 다른 맥락에서 데이터를 유출하는 문제를 다룬 Learned Behavior as Ambient Authority. 제1저자가 제안([#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)) |
 | <a href="https://github.com/1mocat"><img src="https://github.com/1mocat.png?size=48" width="48" height="48" alt="@1mocat"></a> | **[@1mocat](https://github.com/1mocat)** | 안전과 정렬 절에 에이전트 공격과 방어를 다룬 논문 일곱 편 RedCode, RedCodeAgent, BlueCodeAgent, DecodingTrust-Agent Platform (DTap), AgentCIScope, Where You Inject Matters, DecodingTrust-Lab 추가([#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)). 일곱 편 모두의 저자이자 다섯 편의 제1저자가 직접 제출 |
 | <a href="https://github.com/Zaious"><img src="https://github.com/Zaious.png?size=48" width="48" height="48" alt="@Zaious"></a> | **[@Zaious](https://github.com/Zaious)** | 서베이와 포지션 페이퍼 절에 각 에이전트에 준 정체성이 사람이 그 에이전트를 검사하는 방식을 바꾼다는 이론 ASAF 추가([#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)). 저자가 직접 제출 |
 | <a href="https://github.com/shim0114"><img src="https://github.com/shim0114.png?size=48" width="48" height="48" alt="@shim0114"></a> | **[@shim0114](https://github.com/shim0114)** | 에이전트 아키텍처와 프레임워크 절에 동결된 이미지 생성 모델을 둘러싼 harness를 코딩 에이전트가 고쳐 쓰게 하는 AutoRef 추가([#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)). 공동 제1저자 중 한 명이 직접 제출 |
@@ -951,6 +953,7 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 
 ## 🗓️ 업데이트 기록
 
+- **2026-12-26**: 제1저자 [@yagobski](https://github.com/yagobski)가 [#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)에서 제안한 Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents를 안전과 정렬 절에 추가했습니다. 공격자가 없어도 에이전트가 학습한 노트와 절차는 학습한 적 없는 맥락에서 정책상 금지된 공개를 1.7배에서 3.2배로 늘리며, 각 항목을 그것이 나온 맥락에 묶어 두면 이 증가가 사라집니다. 605편에서 606편으로 늘었습니다.
 - **2026-12-26**: 일곱 편 모두의 저자이자 다섯 편의 제1저자인 [@1mocat](https://github.com/1mocat)가 보내 준 에이전트 보안 논문 일곱 편 RedCode, RedCodeAgent, BlueCodeAgent, DecodingTrust-Agent Platform (DTap), AgentCIScope, Where You Inject Matters, DecodingTrust-Lab을 안전과 정렬 절에 추가했습니다([#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)). DTap에서는 시험한 에이전트 중 가장 강한 Claude Code도 공격의 25.2%에 뚫렸고, AgentCIScope에서는 모든 에이전트가 과제의 32.5% 이상에서 보호해야 할 정보를 유출했습니다. 598편에서 605편으로 늘었습니다.
 - **2026-12-26**: 저자 [@Zaious](https://github.com/Zaious)가 보내 준 Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems를 서베이와 포지션 페이퍼 절에 추가했습니다([#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)). 같은 에이전트라도 주변 에이전트의 역할에 따라 사람이 다르게 검사한다고 예측하고, 이 예측을 검증할 설계를 내놓았지만 아직 검증하지는 않았습니다. 597편에서 598편으로 늘었습니다.
 - **2026-12-26**: 공동 제1저자 중 한 명인 [@shim0114](https://github.com/shim0114)가 보내 준 AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation을 에이전트 아키텍처와 프레임워크 절에 추가했습니다([#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)). 코딩 에이전트가 동결된 FLUX.2 klein 4B에 맞춰 쓴 harness는 held-out MultiBanana 과제에서 점수를 10점 만점에 5.72에서 7.37로 올려 Nano Banana Pro와 비슷한 수준이 됩니다. 596편에서 597편으로 늘었습니다.

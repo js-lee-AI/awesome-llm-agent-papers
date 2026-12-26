@@ -107,7 +107,7 @@
   - [🚀 应用领域 (61)](#applications)
 - **⚖️ 第三部分：贯穿全局的问题**
   - [📊 评估与基准 (65)](#evaluation)
-  - [🛡️ 安全与对齐 (70)](#safety)
+  - [🛡️ 安全与对齐 (71)](#safety)
 
 ## 🧭 背景
 
@@ -761,11 +761,11 @@
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="safety"></a>
-### 🛡️ 安全与对齐 (70)
+### 🛡️ 安全与对齐 (71)
 *对应综述 §11（安全、安全防护与可信性）。*
 
 <details>
-<summary><b>展开 70 篇论文</b></summary>
+<summary><b>展开 71 篇论文</b></summary>
 
 - **[Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/abs/2302.12173)** (Greshake et al., arXiv 2023) - *提出 indirect prompt injection 威胁模型的奠基论文，后来几乎所有 LLM 智能体安全研究都以它为基础。* ⭐ [[code](https://github.com/greshake/llm-security)]
 - **[AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352)** (Debenedetti et al., NeurIPS 2024) - *使用最广的标准化测试平台，用来衡量智能体抵御 prompt injection 攻击的鲁棒性以及防御的效果。* [[code](https://github.com/ethz-spylab/agentdojo)]
@@ -838,6 +838,7 @@
 - **[AgentCIScope: Grounded Contextual Integrity Evaluation for LLM Agents](https://arxiv.org/abs/2610.19158)** (Guo et al., ICLR 2027) - *构建了 936 个可执行任务，智能体在存有合成个人数据的模拟应用之间工作；每个任务都附有一份约定，依据隐私政策、三种隐私 persona 和一份敏感属性清单规定哪些信息可以分享到哪里；再由 GPT-5.4 评估者指出每个泄露的值、去向和所在步骤。在 12 个智能体（四个框架搭配多个模型）上，单次运行的泄露率从 32.5%（使用 Claude Opus 5 的 Claude Code）到 94.4%，每个任务运行五次会再增加 4 到 19 个百分点；智能体对卡号（17.1%）和 SSN（29.4%）的保护远好于偏好（84.7%）或预订信息（76.5%）。只有让一个替代智能体（使用 GPT-5.6 Sol 的 OpenClaw）发生泄露的任务才被保留，所以泄露率来自专为泄露挑选的任务；评估者在人工核对的 50 个任务中有 92% 与人工判断一致；场景只涉及单智能体和合成数据。*
 - **[Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867)** (Guo et al., ICLR 2027) - *构建了三个测试平台（工具使用、基于 Terminal-Bench 任务的编码，以及横跨 GitHub、Slack、Jira 和 Confluence 的 workflow），提供许多可放置注入的位置；保持注入的指令不变，只改变位置，并且只在智能体实际读到的注入中统计成功率。GPT-5.4 智能体遵循放在 README 或 TODO 文件中的危险指令的频率，是放在代码或数据文件中的同一指令的 2.6 倍；放在一个界面末尾的注入往往更有效；各界面的排序因模型而异；失败的注入大多被忽略而不是被拒绝（GPT-4o 失败中的 81.3%）；同时选择内容和位置的训练攻击者胜过只优化内容的攻击。读什么由智能体决定，因此部分比率只依据很少的案例（Gemini-3.1-Pro 只在不到 5% 的运行中打开文档文件）；这种效应是从行为推断的，而不是从模型内部；三个测试平台都是作者自建的。*
 - **[DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/abs/2612.14029)** (Zhang et al., arXiv 2026) - *从化学、生物、放射性和核风险，以及研究诚信、监督和中立性等方面对科学智能体做红队测试：通过 MCP 提供 113 个真实的开源科学工具，构建包含 221 条政策条目的分类体系、612 个经专家审核的任务和 423 个更具体的变体，以及一个会积累可复用攻击 skill 的自适应攻击者。总体攻击成功率从 16.2%（Claude-Opus-5.5）到 60.1%（Gemini-3.1-Pro）；针对研究诚信的攻击成功率最高可达针对直接伤害的攻击的 3.2 倍；更换 harness 几乎没有影响；安全 system prompt 只对四个模型中的两个有帮助，并且会让它们拒绝更多无害请求。专家审核了基础任务，但没有审核 423 个具体变体和评分清单；各风险维度的规模和严重程度不同，总体比率把它们混在一起；开源工具也比真实实验室使用的工具弱。*
+- **[Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857)** (El Yagoubi et al., arXiv 2026) - *让 7B 到 32B 的六个开源模型在只奖励完成与否的起草任务上学习六代 skill 和记忆笔记，没有攻击者，也没有投毒，再在它们从未学习过的授权情境（角色、目的、同意状态）下测试：在这些情境中，它们泄露的政策禁止数据是学习前的 1.7 到 3.2 倍，大部分增幅出现在第一次整合成记忆笔记时，而记忆笔记会进入每个提示。把每个学到的条目绑定到它所来自的情境，并在排序前过滤，这些回复就如设计所保证的那样与学习前智能体的回复相同；关掉过滤器，同样的库又会泄露；只在提示中写明范围而不强制执行，只能消除 30% 和 64% 的增幅。任务、角色和政策都是合成的，而且简单到一个固定程序就能在不泄露禁止数据的情况下完成所有效用测试；两项预注册研究使用 4 位量化的 7B 和 8B 模型，没有测试前沿模型；限定范围使原始任务完成率降低 2 到 8 个百分点，第一项研究的三个百分点界限因此没有达到；在真实的医疗和银行记录上，Llama-3.1-8B 没有出现增幅。* [[code](https://github.com/yagobski/EvoPrivacy)]
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -897,10 +898,11 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 这份清单由社区共同维护。感谢每一位推荐、核实或注释过论文的朋友：
 
 <details>
-<summary><b>展开 38 位贡献者</b></summary>
+<summary><b>展开 39 位贡献者</b></summary>
 
 | | 贡献者 | 贡献内容 |
 |---|---|---|
+| <a href="https://github.com/yagobski"><img src="https://github.com/yagobski.png?size=48" width="48" height="48" alt="@yagobski"></a> | **[@yagobski](https://github.com/yagobski)** | Learned Behavior as Ambient Authority：研究自我进化智能体在一个授权情境中学到的东西如何在其他情境中泄露数据；由第一作者推荐，收入安全与对齐（[#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)） |
 | <a href="https://github.com/1mocat"><img src="https://github.com/1mocat.png?size=48" width="48" height="48" alt="@1mocat"></a> | **[@1mocat](https://github.com/1mocat)** | RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters 和 DecodingTrust-Lab：七篇关于攻击与防御智能体的论文，收入安全与对齐（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。由七篇论文共同的作者、其中五篇的第一作者提交 |
 | <a href="https://github.com/Zaious"><img src="https://github.com/Zaious.png?size=48" width="48" height="48" alt="@Zaious"></a> | **[@Zaious](https://github.com/Zaious)** | ASAF：关于赋予每个智能体的身份如何改变人们检查它的方式的理论，收入综述与立场论文（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。由作者本人提交 |
 | <a href="https://github.com/shim0114"><img src="https://github.com/shim0114.png?size=48" width="48" height="48" alt="@shim0114"></a> | **[@shim0114](https://github.com/shim0114)** | AutoRef：让编码智能体改写冻结图像生成模型外围的 harness，收入智能体架构与框架（[#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)）。由两位共同第一作者之一提交 |
@@ -951,6 +953,7 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 
 ## 🗓️ 更新记录
 
+- **2026-12-26**: 新增 Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents，由第一作者 [@yagobski](https://github.com/yagobski) 在 [#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51) 中推荐，收入安全与对齐。即使没有攻击者，智能体学到的笔记和流程也会让它在从未学习过的情境中把政策禁止的泄露增至 1.7 到 3.2 倍；把每一项绑定到它所来自的情境，这一增幅就会消失。从 605 篇增至 606 篇。
 - **2026-12-26**: 新增七篇智能体安全论文：RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters 和 DecodingTrust-Lab，由七篇论文共同的作者、其中五篇的第一作者 [@1mocat](https://github.com/1mocat) 提交，收入安全与对齐（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。在 DTap 中，即使是被测智能体里最稳健的 Claude Code 也有 25.2% 的攻击成功；在 AgentCIScope 中，每个智能体都在至少 32.5% 的任务中泄露了应受保护的信息。从 598 篇增至 605 篇。
 - **2026-12-26**: 新增 Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems，由作者本人 [@Zaious](https://github.com/Zaious) 提交，收入综述与立场论文（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。它预测同一个智能体会因周围智能体的角色不同而受到人们不同的检查，并为这一预测给出了检验设计，但尚未检验。从 597 篇增至 598 篇。
 - **2026-12-26**: 新增 AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation，由两位共同第一作者之一 [@shim0114](https://github.com/shim0114) 提交，收入智能体架构与框架（[#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)）。编码智能体为冻结的 FLUX.2 klein 4B 写出的 harness 在 held-out MultiBanana 任务上把得分从 5.72 提高到 7.37（满分 10），与 Nano Banana Pro 相当。从 596 篇增至 597 篇。

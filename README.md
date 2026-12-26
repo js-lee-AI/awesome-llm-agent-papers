@@ -107,7 +107,7 @@ Fresh 2026 work that is already drawing attention.
   - [🚀 Applications (61)](#applications)
 - **⚖️ Part III: Cross-Cutting Concerns**
   - [📊 Evaluation & Benchmarks (65)](#evaluation)
-  - [🛡️ Safety & Alignment (70)](#safety)
+  - [🛡️ Safety & Alignment (71)](#safety)
 
 ## 🧭 Background
 
@@ -761,11 +761,11 @@ Fresh 2026 work that is already drawing attention.
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
 <a id="safety"></a>
-### 🛡️ Safety & Alignment (70)
+### 🛡️ Safety & Alignment (71)
 *Corresponds to §11 (Safety, Security, and Trustworthiness).*
 
 <details>
-<summary><b>Show 70 papers</b></summary>
+<summary><b>Show 71 papers</b></summary>
 
 - **[Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/abs/2302.12173)** (Greshake et al., arXiv 2023) - *The founding paper of the indirect prompt injection threat model that underlies almost all later LLM-agent security research.* ⭐ [[code](https://github.com/greshake/llm-security)]
 - **[AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352)** (Debenedetti et al., NeurIPS 2024) - *The most widely used standardized testbed for measuring agent robustness to prompt-injection attacks and defenses.* [[code](https://github.com/ethz-spylab/agentdojo)]
@@ -838,6 +838,7 @@ Fresh 2026 work that is already drawing attention.
 - **[AgentCIScope: Grounded Contextual Integrity Evaluation for LLM Agents](https://arxiv.org/abs/2610.19158)** (Guo et al., ICLR 2027) - *Builds 936 executable tasks in which an agent works across simulated apps holding synthetic personal data, each with a contract of what may be shared where, grounded in privacy policies, three privacy personas and a list of sensitive attributes, and has a GPT-5.4 judge name each leaked value, its destination and the step: across 12 agents (four frameworks with several models) single-run leakage ranges from 32.5% (Claude Code with Claude Opus 5) to 94.4%, running each task five times adds 4 to 19 points, and agents guard card numbers (17.1%) and SSNs (29.4%) far better than preferences (84.7%) or booking details (76.5%). Tasks were kept only if they made one surrogate agent (OpenClaw with GPT-5.6 Sol) leak, so the rates come from tasks selected for leaking, the judge agrees with human labels on 92% of 50 checked tasks, and the setting is single-agent with synthetic data.*
 - **[Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867)** (Guo et al., ICLR 2027) - *Builds three testbeds (tool use, coding on Terminal-Bench tasks, and a workflow across GitHub, Slack, Jira and Confluence) with many places an injection can sit, holds the injected instruction fixed while moving it, and counts success only among injections the agent actually read: a GPT-5.4 agent follows an unsafe instruction in a README or TODO file 2.6 times as often as the same instruction in a code or data file, injections at the end of a surface tend to work better, the ranking of surfaces differs by model, failed injections are mostly ignored rather than refused (81.3% of GPT-4o's failures), and a trained attacker that chooses placement as well as content beats content-only attacks. The agent decides what it reads, so some rates rest on few cases (Gemini-3.1-Pro opens the documentation files in under 5% of runs), the effect is inferred from behavior rather than from anything inside the model, and the three testbeds are the authors' own.*
 - **[DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/abs/2612.14029)** (Zhang et al., arXiv 2026) - *Red-teams scientific agents on chemical, biological, radiological and nuclear risks and on research integrity, oversight and neutrality, with 113 real open-source scientific tools served over MCP, a taxonomy of 221 policy items, 612 expert-reviewed tasks plus 423 more specific variants, and an adaptive attacker that keeps reusable attack skills: overall attack success runs from 16.2% (Claude-Opus-5.5) to 60.1% (Gemini-3.1-Pro), attacks on research integrity succeed up to 3.2 times as often as attacks seeking direct harm, swapping the harness changes little, and a safety system prompt helps only two of the four models and makes them refuse more benign requests. Experts reviewed the base tasks but not the 423 specific variants or the scoring checklists, the risk dimensions differ in size and severity, so the overall rate mixes them, and the open-source tools are weaker than those used in real labs.*
+- **[Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857)** (El Yagoubi et al., arXiv 2026) - *Lets six open models from 7B to 32B learn skills and memory notes for six generations from drafting tasks whose feedback rewards only completion, with no attacker and no poisoning, then probes them at authorization contexts (role, purpose, consent) they never learned in: there they release 1.7 to 3.2 times as much policy-denied data as before learning, most of the rise arriving with the first consolidation into memory notes, which enter every prompt. Binding each learned item to the context it came from and filtering before ranking keeps those replies identical to the pre-learning agent's, as the design guarantees, the same libraries leak again once the filter is off, and stating the scope in the prompt without enforcing it removes only 30% and 64% of the rise. Tasks, roles and policies are synthetic and simple enough that a fixed program solves every utility probe without a denied release, the two preregistered studies use 4-bit 7B and 8B models and no frontier model is tested, confinement costs 2 to 8 points of raw task completion, so the first study's three-point margin was not met, and on real health and bank records Llama-3.1-8B shows no rise.* [[code](https://github.com/yagobski/EvoPrivacy)]
 </details>
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
@@ -897,10 +898,11 @@ Most of the languages this list is translated into aren't my first language. If 
 This list is community-maintained. Thanks to everyone who has suggested, verified, or annotated a paper:
 
 <details>
-<summary><b>Show 38 contributors</b></summary>
+<summary><b>Show 39 contributors</b></summary>
 
 | | Contributor | Contributed |
 |---|---|---|
+| <a href="https://github.com/yagobski"><img src="https://github.com/yagobski.png?size=48" width="48" height="48" alt="@yagobski"></a> | **[@yagobski](https://github.com/yagobski)** | Learned Behavior as Ambient Authority, on how what a self-evolving agent learns in one authorization context leaks data in others, suggested by its first author, in Safety & Alignment ([#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)) |
 | <a href="https://github.com/1mocat"><img src="https://github.com/1mocat.png?size=48" width="48" height="48" alt="@1mocat"></a> | **[@1mocat](https://github.com/1mocat)** | RedCode, RedCodeAgent, BlueCodeAgent, DecodingTrust-Agent Platform (DTap), AgentCIScope, Where You Inject Matters and DecodingTrust-Lab, seven papers on attacking and defending agents, submitted by an author of all seven and the first author of five, in Safety & Alignment ([#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)) |
 | <a href="https://github.com/Zaious"><img src="https://github.com/Zaious.png?size=48" width="48" height="48" alt="@Zaious"></a> | **[@Zaious](https://github.com/Zaious)** | ASAF, a theory of how the identity given to each agent shapes how people check it, submitted by its author, in Surveys & Position Papers ([#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)) |
 | <a href="https://github.com/shim0114"><img src="https://github.com/shim0114.png?size=48" width="48" height="48" alt="@shim0114"></a> | **[@shim0114](https://github.com/shim0114)** | AutoRef, which has a coding agent rewrite the harness around a frozen image generator, submitted by one of its two first authors, in Agent Architectures & Frameworks ([#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)) |
@@ -951,6 +953,7 @@ Released under the [MIT License](LICENSE).
 
 ## 🗓️ Updates
 
+- **2026-12-26**: Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents added to Safety & Alignment, suggested by its first author ([@yagobski](https://github.com/yagobski), [#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)). With no attacker in play, the notes and procedures an agent learns raise policy-denied disclosures 1.7 to 3.2 times in contexts it never learned in, and binding each one to the context it came from removes the rise. 605 to 606.
 - **2026-12-26**: Seven agent security papers added to Safety & Alignment by an author of all seven, the first author of five ([@1mocat](https://github.com/1mocat), [#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)): RedCode, RedCodeAgent, BlueCodeAgent, DecodingTrust-Agent Platform (DTap), AgentCIScope, Where You Inject Matters and DecodingTrust-Lab. In DTap even Claude Code, the most robust agent tested, falls to 25.2% of attacks, and in AgentCIScope every agent leaks protected data in at least 32.5% of tasks. 598 to 605.
 - **2026-12-26**: Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems added to Surveys & Position Papers by its author ([@Zaious](https://github.com/Zaious), [#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)). It predicts that people check the same agent differently depending on the roles of the agents around it, and sets up that prediction for testing without testing it. 597 to 598.
 - **2026-12-26**: AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation added to Agent Architectures & Frameworks by one of its two first authors ([@shim0114](https://github.com/shim0114), [#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)). The harness a coding agent wrote for the frozen FLUX.2 klein 4B lifts it from 5.72 to 7.37 out of 10 on held-out MultiBanana tasks, level with Nano Banana Pro. 596 to 597.

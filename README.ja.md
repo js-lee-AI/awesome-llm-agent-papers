@@ -107,7 +107,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
   - [🚀 応用分野 (61)](#applications)
 - **⚖️ 第3部：横断的な課題**
   - [📊 評価とベンチマーク (65)](#evaluation)
-  - [🛡️ 安全性とアライメント (70)](#safety)
+  - [🛡️ 安全性とアライメント (71)](#safety)
 
 ## 🧭 背景
 
@@ -761,11 +761,11 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
 <a id="safety"></a>
-### 🛡️ 安全性とアライメント (70)
+### 🛡️ 安全性とアライメント (71)
 *サーベイの§11（安全性・セキュリティ・信頼性）に対応します。*
 
 <details>
-<summary><b>70本の論文を表示</b></summary>
+<summary><b>71本の論文を表示</b></summary>
 
 - **[Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/abs/2302.12173)** (Greshake et al., arXiv 2023) - *Indirect prompt injectionという脅威モデルを打ち立てた論文で、その後のLLMエージェントのセキュリティ研究のほぼすべてがこれを土台にしている。* ⭐ [[code](https://github.com/greshake/llm-security)]
 - **[AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352)** (Debenedetti et al., NeurIPS 2024) - *Prompt injectionの攻撃と防御に対するエージェントの頑健性を測る、最も広く使われている標準的なテストベッド。* [[code](https://github.com/ethz-spylab/agentdojo)]
@@ -838,6 +838,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[AgentCIScope: Grounded Contextual Integrity Evaluation for LLM Agents](https://arxiv.org/abs/2610.19158)** (Guo et al., ICLR 2027) - *合成した個人データを含むシミュレーションのアプリを行き来して働く実行可能なタスク 936 件を作り、各タスクに、プライバシーポリシー、三つのプライバシーのpersona、機微な属性のリストに基づいてどの情報をどこに共有してよいかを定めた契約を付け、GPT-5.4の評価者に漏れた値、その行き先、その段階を特定させる。12 のエージェント（四つのフレームワークと複数のモデル）で、一回の実行での漏洩率は 32.5%（Claude Opus 5を使うClaude Code）から 94.4% まであり、各タスクを五回実行すると 4 から 19 ポイント増え、エージェントはカード番号（17.1%）やSSN（29.4%）を好み（84.7%）や予約情報（76.5%）よりずっとよく守る。タスクは一つの代理エージェント（GPT-5.6 Solを使うOpenClaw）が漏洩した場合だけを残しているため、漏洩率は漏洩するよう選んだタスクでの値であり、評価者は人が確かめた 50 件のタスクの 92% で人の判定と一致し、扱うのは単一エージェントの設定と合成データだけである。*
 - **[Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867)** (Guo et al., ICLR 2027) - *ツール使用、Terminal-Benchのタスクを使ったコーディング、GitHub、Slack、Jira、Confluenceにまたがるworkflowという三つのテストベッドを作って注入を置ける場所を多く用意し、注入する指示は変えずに位置だけを動かし、エージェントが実際に読んだ注入だけで成功を数える。GPT-5.4のエージェントは、READMEやTODOのファイルに置いた危険な指示に、コードやデータのファイルに置いた同じ指示の 2.6 倍の頻度で従い、面の末尾に置いた注入のほうが効きやすく、面の順位はモデルによって異なり、失敗した注入は拒否されるより無視されることが多く（GPT-4oの失敗の 81.3%）、内容とともに位置も選ぶよう学習した攻撃者は内容だけを最適化した攻撃を上回る。何を読むかはエージェントが決めるため、一部の割合は少ない事例に基づいており（Gemini-3.1-Proは文書ファイルを実行の 5% 未満でしか開かない）、効果はモデルの内部ではなく行動から推し量ったものであり、三つのテストベッドは著者らの自作である。*
 - **[DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/abs/2612.14029)** (Zhang et al., arXiv 2026) - *科学エージェントに対し、化学、生物、放射性物質、核のリスクと、研究の公正さ、監督、中立性の観点からred teamingを行う。実在のオープンソースの科学ツール 113 個をMCPで提供し、政策項目 221 個からなる分類体系、専門家が確認したタスク 612 件とより具体的な変種 423 件、再利用できる攻撃のskillを蓄える適応的な攻撃者を備える。全体の攻撃成功率は 16.2%（Claude-Opus-5.5）から 60.1%（Gemini-3.1-Pro）までで、研究の公正さを狙う攻撃は直接の危害を狙う攻撃より最大 3.2 倍成功しやすく、harnessを替えてもほとんど変わらず、安全のためのsystem promptは四つのモデルのうち二つにしか効かず、しかも無害な依頼まで多く断らせる。専門家は基本のタスクを確認したが、具体的な変種 423 件と採点用チェックリストは確認しておらず、リスクの次元ごとに規模も深刻さも違うため全体の割合にはそれらが混ざっており、オープンソースのツールは実際の研究室で使われるツールより弱い。*
+- **[Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857)** (El Yagoubi et al., arXiv 2026) - *7B から 32B の六つのオープンモデルに、完了したかどうかだけを報酬とする下書き作成タスクで六世代にわたってskillとメモリノートを学習させ（攻撃者もデータのpoisoningもない）、一度も学習していない権限の文脈（役割、目的、同意）で試す。そうした文脈でエージェントは学習前の 1.7 倍から 3.2 倍の方針上禁じられたデータを出し、増加の大半はすべてのプロンプトに入るメモリノートへの最初の統合の時点で現れる。学習した項目ごとに出どころの文脈を結び付け、順位付けの前にふるい分けると、設計が保証するとおりその応答は学習前のエージェントの応答と同じになり、フィルターを外すと同じライブラリが再び漏らし、強制せずに範囲をプロンプトに書くだけでは増加の 30% と 64% しか消えない。タスク、役割、方針は合成で、固定のプログラムがすべての有用性の問いを禁じられた開示なしに解けるほど単純であり、事前登録した二つの研究は 4 ビットの 7B と 8B のモデルを使い、フロンティアモデルは試しておらず、範囲の限定は単純なタスク完了率を 2 から 8 ポイント下げて最初の研究の三ポイントの基準を満たさず、実際の医療と銀行の記録ではLlama-3.1-8Bに増加が見られない。* [[code](https://github.com/yagobski/EvoPrivacy)]
 </details>
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
@@ -897,10 +898,11 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 このリストはコミュニティの手で保守されています。論文の提案、確認、説明文の執筆に協力してくださったすべての方に感謝します。
 
 <details>
-<summary><b>38人のコントリビューターを表示</b></summary>
+<summary><b>39人のコントリビューターを表示</b></summary>
 
 | | コントリビューター | 貢献内容 |
 |---|---|---|
+| <a href="https://github.com/yagobski"><img src="https://github.com/yagobski.png?size=48" width="48" height="48" alt="@yagobski"></a> | **[@yagobski](https://github.com/yagobski)** | 「安全性とアライメント」に、自己進化するエージェントがある権限の文脈で学んだことが別の文脈でデータを漏らす問題を扱うLearned Behavior as Ambient Authority。第一著者による提案（[#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)） |
 | <a href="https://github.com/1mocat"><img src="https://github.com/1mocat.png?size=48" width="48" height="48" alt="@1mocat"></a> | **[@1mocat](https://github.com/1mocat)** | 「安全性とアライメント」に、エージェントへの攻撃と防御を扱う七本の論文RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters、DecodingTrust-Lab（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。七本すべての著者で、うち五本の第一著者による投稿 |
 | <a href="https://github.com/Zaious"><img src="https://github.com/Zaious.png?size=48" width="48" height="48" alt="@Zaious"></a> | **[@Zaious](https://github.com/Zaious)** | 「サーベイとポジションペーパー」に、各エージェントに与えたアイデンティティが人によるそのエージェントの確認の仕方を変えるという理論ASAF（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。著者本人による投稿 |
 | <a href="https://github.com/shim0114"><img src="https://github.com/shim0114.png?size=48" width="48" height="48" alt="@shim0114"></a> | **[@shim0114](https://github.com/shim0114)** | 「エージェントのアーキテクチャとフレームワーク」に、凍結した画像生成モデルの周りのharnessをコーディングエージェントに書き換えさせるAutoRef（[#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)）。二人の共同第一著者の一人による投稿 |
@@ -951,6 +953,7 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 
 ## 🗓️ 更新履歴
 
+- **2026-12-26**: 第一著者の[@yagobski](https://github.com/yagobski)が[#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)で提案したLearned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agentsを「安全性とアライメント」に追加しました。攻撃者がいなくても、エージェントが学んだノートや手順は、学習したことのない文脈で方針上禁じられた開示を 1.7 倍から 3.2 倍に増やし、各項目をその出どころの文脈に結び付けるとこの増加は消えます。605 本から 606 本になりました。
 - **2026-12-26**: 七本すべての著者で、うち五本の第一著者である[@1mocat](https://github.com/1mocat)が送ってくれたエージェントのセキュリティに関する論文七本、RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters、DecodingTrust-Labを「安全性とアライメント」に追加しました（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。DTapでは試したエージェントの中で最も堅牢なClaude Codeでも攻撃の 25.2% に破られ、AgentCIScopeではどのエージェントもタスクの 32.5% 以上で守るべき情報を漏らしました。598 本から 605 本になりました。
 - **2026-12-26**: 著者の[@Zaious](https://github.com/Zaious)が送ってくれたAgentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systemsを「サーベイとポジションペーパー」に追加しました（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。同じエージェントでも周りのエージェントの役割によって人の確認の仕方が変わると予測し、その検証の設計を示していますが、まだ検証はしていません。597 本から 598 本になりました。
 - **2026-12-26**: 二人の共同第一著者の一人である[@shim0114](https://github.com/shim0114)が送ってくれたAutoRef: Harness Optimization for Agentic Multi-Reference Image Generationを「エージェントのアーキテクチャとフレームワーク」に追加しました（[#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)）。凍結したFLUX.2 klein 4Bのためにコーディングエージェントが書いたharnessは、held-outのMultiBananaタスクでスコアを 10 点満点で 5.72 から 7.37 に上げ、Nano Banana Proと同等になります。596 本から 597 本になりました。
