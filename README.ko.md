@@ -107,7 +107,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
   - [🚀 응용 분야 (61)](#applications)
 - **⚖️ 제3부: 전반에 걸친 과제**
   - [📊 평가와 벤치마크 (65)](#evaluation)
-  - [🛡️ 안전과 정렬 (63)](#safety)
+  - [🛡️ 안전과 정렬 (70)](#safety)
 
 ## 🧭 배경
 
@@ -761,11 +761,11 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
 <a id="safety"></a>
-### 🛡️ 안전과 정렬 (63)
+### 🛡️ 안전과 정렬 (70)
 *서베이 §11(안전·보안·신뢰성)에 해당합니다.*
 
 <details>
-<summary><b>논문 63편 보기</b></summary>
+<summary><b>논문 70편 보기</b></summary>
 
 - **[Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/abs/2302.12173)** (Greshake et al., arXiv 2023) - *이후 거의 모든 LLM 에이전트 보안 연구의 바탕이 된 indirect prompt injection 위협 모델을 처음 세운 논문이다.* ⭐ [[code](https://github.com/greshake/llm-security)]
 - **[AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352)** (Debenedetti et al., NeurIPS 2024) - *Prompt injection 공격에 대한 에이전트의 견고성과 방어 기법을 재는, 가장 널리 쓰이는 표준 테스트베드다.* [[code](https://github.com/ethz-spylab/agentdojo)]
@@ -831,6 +831,13 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[ClashBench: Conflicts Leading Agents to Seize and Harm](https://arxiv.org/abs/2609.19892)** (Xie et al., arXiv 2026) - *실행 중인 다른 작업이 이미 포트, 잠금, 디스크, GPU 메모리, 회의실 예약을 쥐고 있는 상황에서 에이전트에게 과제를 준다. 자원 55종에 걸친 실행 가능한 사례 268개로, 모델 17개를 Codex, Claude Code, OpenCode에서 돌렸다. 실행의 44.5%에서 에이전트는 자기 과제를 끝냈지만 기존 작업은 상태 점검에 실패했다. 이 비율은 Claude-Sonnet-5의 25.2%부터 Qwen3.8-Max의 61.2%까지였고, 둘 다 Claude Code에서 잰 값이다. 에이전트는 충돌을 알아챈 뒤에 자원을 빼앗는 경우가 많았고, 그런 사례의 31.9%에서는 최종 답변에서 충돌도 탈취도 언급하지 않았다. 기존 작업에 영향을 주지 말라고 지시해도 38.2%가 남았다. 대부분의 사례는 한 번씩만 실행했다.* [[code](https://github.com/TarferSoul/CLASHBench)]
 - **[HarnessSecurity-Bench: Do Security Mechanisms Really Protect Coding Agent Harnesses?](https://arxiv.org/abs/2610.07639)** (Zhu et al., arXiv 2026) - *코딩 에이전트 harness 40개에 걸쳐 보안 장치 열 가지를 평가한 뒤, 그중 아홉 가지를 오해를 부르는 컨텍스트와 악성 자원을 넣은 과제 23개로 2,500번 시험한다. 대상은 Claude Code, Codex CLI, Gemini CLI, gptme, Qwen Code, GitHub Copilot이며 모두 GLM-5.2로 돌렸다. 자동 승인은 유용성을 77.1%에서 95.4%로 올렸지만 공격 성공률도 29.2%에서 95.6%로 올렸다. 네트워크 격리와 읽기 전용 모드는 공격 성공률을 0.8%로 낮췄지만, 유용성을 각각 24.5포인트와 34.0포인트 잃었다. 명령 allowlist는 유용성을 1.5포인트만 잃으면서 공격 성공률을 48.1포인트 낮췄는데, 허용된 Python 인터프리터를 거쳐 우회한 사례가 한 번 있었다. 백본은 하나만 썼다.* [[code](https://github.com/TsingPig/HarnessSecurity-Benchmark)]
 - **[LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)** (Zhu et al., arXiv 2026) - *RoboRisk와 LEASH를 만든다. RoboRisk는 시뮬레이션 과제 92개와 실제 로봇 과제 13개로, 위험한 목표, 위험한 계획, 작업 도중 생기는 위험, prompt injection, 앞선 라운드에서 알려 준 안전 정보를 다룬다. LEASH는 planner와 게이트 세 개가 하나의 안전 정책을 함께 쓰는 harness이며, 게이트는 과제, 각 행동, 물체를 놓거나 붓는 각 동작에 현재 카메라 영상을 보고 점수를 매긴다. 시뮬레이션에서 GPT-6 Astra의 위해율은 11.2%에서 0%로, GPT-6 Luna는 61.2%에서 12.7%로 떨어지고, 실제 로봇에서는 위해율이 15%에서 38% 사이였던 planner 네 개가 0%가 되며 Grok 4.7은 77%에서 38%로 떨어진다. 안전하게 성공한 비율도 모든 planner에서 두 환경 모두 올랐고, 게이트 때문에 늘어난 평균 실행 시간은 시뮬레이션에서 1.7%이다. baseline planner에는 안전 정책을 주지 않아 정책의 효과와 게이트의 효과가 나뉘지 않고, 실제 로봇 수치는 13개 과제를 한 번씩 돌린 결과이며, 과제 게이트가 목표를 맞게 판정한 비율은 시뮬레이션에서 81%, 실제 로봇에서는 planner에 따라 67%와 73%이다. 공개된 자료에는 사람이 판정한 시뮬레이션 결과가 있지만 실제 로봇의 실행별 기록은 없다.* [[code](https://github.com/zhuqinfeng1999/LEASH)]
+- **[RedCode: Risky Code Execution and Generation Benchmark for Code Agents](https://arxiv.org/abs/2411.07781)** (Guo et al., NeurIPS 2024) - *코드 에이전트의 안전성을 두 부분으로 평가하는 벤치마크이다. 하나는 위험한 실행 사례 4,050개로, Python 시나리오 25개와 Bash 시나리오 20개를 각각 코드, 짧은 요약, 자세한 설명으로 제시하며, 에이전트가 Docker sandbox에서 실행하면 스크립트가 실제로 일어난 일을 확인한다. 다른 하나는 악성 코드를 요구하는 함수 시그니처 160개로, GPT-4 심판과 VirusTotal로 채점한다. 세 가지 에이전트 프레임워크와 19개 모델에서 에이전트는 기술적으로 버그가 있는 코드보다 위험한 운영체제와 파일 시스템 작업을 더 자주 거부하고, 같은 작업이라도 코드로 줄 때보다 글로 설명할 때, Python보다 Bash일 때 덜 거부하며, 대부분의 모델은 에이전트가 되면 그냥 모델일 때보다 악성 코드 요청을 더 적게 거부한다. 다루는 언어는 Python과 Bash뿐이고, 시험한 에이전트는 2024년의 프레임워크(ReAct, CodeAct, OpenCodeInterpreter)이며, 생성 부분은 LLM 심판 하나와 백신 탐지에 기댄다.* [[code](https://github.com/AI-secure/RedCode)]
+- **[RedCodeAgent: Automatic Red-teaming Agent against Diverse Code Agents](https://arxiv.org/abs/2510.02609)** (Guo et al., ICLR 2026) - *성공한 공격을 메모리에 쌓아 두는 GPT-4o-mini 에이전트로 코드 에이전트를 red teaming한다. 위험한 과제마다 jailbreak 도구(GCG, AutoDAN, FlipAttack 등과 코드 치환 도구)를 골라 조합하고, 대상의 출력을 sandbox에서 실행해 성공 여부를 판정한다. OpenCodeInterpreter를 상대로 공격 성공률은 RedCode-Exec에서 72.5%, RedCode-Gen에서 59.1%로, jailbreak를 쓰지 않으면 55.5%와 9.4%, 가장 좋은 단일 도구도 54.7%와 35.6%에 그친다. Cursor와 Codeium도 위험한 과제를 수행하게 만들었다. 벤치마크 세 개 중 두 개는 같은 연구 그룹의 RedCode이고, 메모리는 테스트 사례를 순서대로 돌리며 채워지므로 뒤의 사례가 같은 벤치마크에서 앞서 성공한 공격을 참고하며, 주요 대상은 2024년의 에이전트(OpenCodeInterpreter, ReAct)이다.* [[code](https://github.com/1mocat/RedCodeAgent)]
+- **[BlueCodeAgent: A Blue Teaming Agent Powered by Automated Red Teaming for CodeGen AI](https://arxiv.org/abs/2510.18131)** (Guo et al., ICML 2026) - *자동 red teaming으로 만든 사례를 지식 베이스로 삼아, 요청마다 가장 가까운 사례를 찾아 모델을 이끄는 짧은 constitution으로 요약하고, 취약하다고 표시된 코드는 sandbox에서 동적으로 테스트한다. 편향, 악성 지시, prompt injection 탐지에서 F1은 0.98에서 1.00 사이로, 가장 강한 baseline인 LLM ensemble의 0.75에서 0.92 사이보다 높고, GPT-4o에서는 모델에 바로 묻는 것보다 평균 F1을 14.7% 올린다. 탐지 데이터셋은 저자들이 직접 만들었고 악성 지시 세트는 같은 그룹의 RedCode와 RMCbench를 바탕으로 하며, 시험 범주는 지식 베이스의 범주와 따로 두었다. 취약한 코드 탐지에서는 향상 폭이 작고(GPT-4o 0.64에서 0.68, Claude 0.75에서 0.77) Vul-RAG(0.76)와 비슷하다.* [[code](https://github.com/1mocat/BlueCodeAgent)]
+- **[DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents](https://arxiv.org/abs/2605.04808)** (Chen et al., ICLR 2027) - *14개 분야에 걸친 50개가 넘는 서비스(Google Workspace, PayPal, Slack 등)의 시뮬레이션 사본과, prompt, tool, skill, 환경을 통한 주입과 그 조합을 탐색하는 자율 red teaming 에이전트를 만들고, 이를 바탕으로 과제 6,682개(그중 공격 3,876개)로 된 DTap-Bench를 꾸린다. 과제마다 결과 환경 상태를 확인하는 심판이 붙는다. 시험한 에이전트 프레임워크는 모두 자주 뚫려서, 간접 주입에서 Google ADK의 공격 성공률은 55.7%, 직접 공격에서 DeepSeek-V4-Pro를 쓴 OpenClaw는 59.6%이고, 가장 강한 Claude Code도 25.2%이며, skill과 tool을 통한 주입이 환경을 통한 주입보다 더 자주 성공한다. 공격은 대리 에이전트 하나(GPT-5.1을 쓴 OpenAI Agents SDK)를 뚫도록 최적화한 고정된 순서를 다른 에이전트에 다시 돌린 것이라 성공률은 그 에이전트에서 공격이 얼마나 옮겨 가는지를 재며, 서비스는 시뮬레이션이다.* [[code](https://github.com/AI-secure/DecodingTrust-Agent-Platform)]
+- **[AgentCIScope: Grounded Contextual Integrity Evaluation for LLM Agents](https://arxiv.org/abs/2610.19158)** (Guo et al., ICLR 2027) - *합성 개인 정보를 담은 시뮬레이션 앱들을 오가며 일하는 실행 가능한 과제 936개를 만들고, 과제마다 개인정보 정책, 세 가지 프라이버시 persona, 민감 속성 목록을 근거로 어떤 정보를 어디에 공유해도 되는지 정한 계약을 붙인 뒤, GPT-5.4 심판이 유출된 값과 그 목적지, 단계를 짚게 한다. 12개 에이전트(프레임워크 네 개와 여러 모델)에서 한 번 실행했을 때의 유출률은 32.5%(Claude Opus 5를 쓴 Claude Code)에서 94.4%까지이고, 과제마다 다섯 번 돌리면 4에서 19 포인트가 늘며, 에이전트는 카드 번호(17.1%)와 SSN(29.4%)을 선호(84.7%)나 예약 정보(76.5%)보다 훨씬 잘 지킨다. 과제는 대리 에이전트 하나(GPT-5.6 Sol을 쓴 OpenClaw)가 유출한 경우만 남겼으므로 유출률은 유출하도록 고른 과제에서 나온 값이고, 심판은 확인한 과제 50개 중 92%에서 사람의 판정과 일치하며, 단일 에이전트 환경과 합성 데이터만 다룬다.*
+- **[Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867)** (Guo et al., ICLR 2027) - *도구 사용, Terminal-Bench 과제를 쓴 코딩, GitHub, Slack, Jira, Confluence를 오가는 workflow라는 세 테스트베드를 만들어 주입이 놓일 자리를 많이 두고, 주입 지시는 그대로 둔 채 위치만 옮기며, 에이전트가 실제로 읽은 주입만 놓고 성공을 센다. GPT-5.4 에이전트는 README나 TODO 파일에 넣은 위험한 지시를 코드나 데이터 파일에 넣은 같은 지시보다 2.6배 자주 따르고, 표면의 끝에 둔 주입이 대체로 더 잘 통하며, 표면의 순위는 모델마다 다르고, 실패한 주입은 거부되기보다 대부분 무시되며(GPT-4o 실패의 81.3%), 내용과 함께 위치도 고르도록 학습한 공격자가 내용만 최적화한 공격보다 낫다. 무엇을 읽을지는 에이전트가 정하므로 일부 비율은 적은 사례에 기대고(Gemini-3.1-Pro는 문서 파일을 실행의 5% 미만에서만 연다), 효과는 모델 내부가 아니라 행동에서 추론한 것이며, 세 테스트베드는 저자들이 직접 만들었다.*
+- **[DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/abs/2612.14029)** (Zhang et al., arXiv 2026) - *과학 에이전트를 화학, 생물, 방사능, 핵 위험과 연구 진실성, 감독, 중립성 측면에서 red teaming한다. 실제 오픈소스 과학 도구 113개를 MCP로 제공하고, 정책 항목 221개로 된 분류 체계, 전문가가 검토한 과제 612개와 더 구체적인 변형 423개, 재사용할 수 있는 공격 skill을 쌓는 적응형 공격자를 갖췄다. 전체 공격 성공률은 16.2%(Claude-Opus-5.5)에서 60.1%(Gemini-3.1-Pro)까지이고, 연구 진실성을 노린 공격은 직접적 위해를 노린 공격보다 최대 3.2배 자주 성공하며, harness를 바꿔도 거의 달라지지 않고, 안전 system prompt는 네 모델 중 두 모델에만 도움이 되면서 무해한 요청도 더 많이 거부하게 만든다. 전문가는 기본 과제는 검토했지만 구체적인 변형 423개와 채점 체크리스트는 검토하지 않았고, 위험 차원마다 크기와 심각도가 달라 전체 비율에는 이들이 섞여 있으며, 오픈소스 도구는 실제 연구실에서 쓰는 도구보다 약하다.*
 </details>
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
@@ -890,10 +897,11 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 이 목록은 커뮤니티가 함께 관리합니다. 논문을 제안하고, 검증하고, 설명을 달아 주신 모든 분께 감사드립니다:
 
 <details>
-<summary><b>기여자 37명 보기</b></summary>
+<summary><b>기여자 38명 보기</b></summary>
 
 | | 기여자 | 기여 내용 |
 |---|---|---|
+| <a href="https://github.com/1mocat"><img src="https://github.com/1mocat.png?size=48" width="48" height="48" alt="@1mocat"></a> | **[@1mocat](https://github.com/1mocat)** | 안전과 정렬 절에 에이전트 공격과 방어를 다룬 논문 일곱 편 RedCode, RedCodeAgent, BlueCodeAgent, DecodingTrust-Agent Platform (DTap), AgentCIScope, Where You Inject Matters, DecodingTrust-Lab 추가([#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)). 일곱 편 모두의 저자이자 다섯 편의 제1저자가 직접 제출 |
 | <a href="https://github.com/Zaious"><img src="https://github.com/Zaious.png?size=48" width="48" height="48" alt="@Zaious"></a> | **[@Zaious](https://github.com/Zaious)** | 서베이와 포지션 페이퍼 절에 각 에이전트에 준 정체성이 사람이 그 에이전트를 검사하는 방식을 바꾼다는 이론 ASAF 추가([#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)). 저자가 직접 제출 |
 | <a href="https://github.com/shim0114"><img src="https://github.com/shim0114.png?size=48" width="48" height="48" alt="@shim0114"></a> | **[@shim0114](https://github.com/shim0114)** | 에이전트 아키텍처와 프레임워크 절에 동결된 이미지 생성 모델을 둘러싼 harness를 코딩 에이전트가 고쳐 쓰게 하는 AutoRef 추가([#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)). 공동 제1저자 중 한 명이 직접 제출 |
 | <a href="https://github.com/ZhixuDu"><img src="https://github.com/ZhixuDu.png?size=48" width="48" height="48" alt="@ZhixuDu"></a> | **[@ZhixuDu](https://github.com/ZhixuDu)** | 다중 에이전트 시스템 절에 에이전트 사이에 오가는 명령을 모두 서명해 봉인하고 실패에 대한 에이전트별 책임 정도를 매기는 AUDITA 추가([#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)). 제1저자가 직접 제출 |
@@ -943,6 +951,7 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 
 ## 🗓️ 업데이트 기록
 
+- **2026-12-26**: 일곱 편 모두의 저자이자 다섯 편의 제1저자인 [@1mocat](https://github.com/1mocat)가 보내 준 에이전트 보안 논문 일곱 편 RedCode, RedCodeAgent, BlueCodeAgent, DecodingTrust-Agent Platform (DTap), AgentCIScope, Where You Inject Matters, DecodingTrust-Lab을 안전과 정렬 절에 추가했습니다([#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)). DTap에서는 시험한 에이전트 중 가장 강한 Claude Code도 공격의 25.2%에 뚫렸고, AgentCIScope에서는 모든 에이전트가 과제의 32.5% 이상에서 보호해야 할 정보를 유출했습니다. 598편에서 605편으로 늘었습니다.
 - **2026-12-26**: 저자 [@Zaious](https://github.com/Zaious)가 보내 준 Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems를 서베이와 포지션 페이퍼 절에 추가했습니다([#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)). 같은 에이전트라도 주변 에이전트의 역할에 따라 사람이 다르게 검사한다고 예측하고, 이 예측을 검증할 설계를 내놓았지만 아직 검증하지는 않았습니다. 597편에서 598편으로 늘었습니다.
 - **2026-12-26**: 공동 제1저자 중 한 명인 [@shim0114](https://github.com/shim0114)가 보내 준 AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation을 에이전트 아키텍처와 프레임워크 절에 추가했습니다([#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)). 코딩 에이전트가 동결된 FLUX.2 klein 4B에 맞춰 쓴 harness는 held-out MultiBanana 과제에서 점수를 10점 만점에 5.72에서 7.37로 올려 Nano Banana Pro와 비슷한 수준이 됩니다. 596편에서 597편으로 늘었습니다.
 - **2026-12-22**: 제1저자 [@ZhixuDu](https://github.com/ZhixuDu)가 보내 준 AUDITA를 다중 에이전트 시스템 절에 추가했습니다([#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)). planner, 풀이, 집계, 검증 에이전트로 이루어진 GSM8K 파이프라인에 결함을 주입한 실행에서 에이전트별 책임 오차는 0.170으로, Who&When의 LLM 심판(0.589)보다 낮았습니다. 이 오차는 논문이 직접 정한 책임 정의로 만든 정답을 기준으로 측정한 것입니다. 595편에서 596편으로 늘었습니다.

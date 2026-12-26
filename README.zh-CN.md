@@ -107,7 +107,7 @@
   - [🚀 应用领域 (61)](#applications)
 - **⚖️ 第三部分：贯穿全局的问题**
   - [📊 评估与基准 (65)](#evaluation)
-  - [🛡️ 安全与对齐 (63)](#safety)
+  - [🛡️ 安全与对齐 (70)](#safety)
 
 ## 🧭 背景
 
@@ -761,11 +761,11 @@
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="safety"></a>
-### 🛡️ 安全与对齐 (63)
+### 🛡️ 安全与对齐 (70)
 *对应综述 §11（安全、安全防护与可信性）。*
 
 <details>
-<summary><b>展开 63 篇论文</b></summary>
+<summary><b>展开 70 篇论文</b></summary>
 
 - **[Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/abs/2302.12173)** (Greshake et al., arXiv 2023) - *提出 indirect prompt injection 威胁模型的奠基论文，后来几乎所有 LLM 智能体安全研究都以它为基础。* ⭐ [[code](https://github.com/greshake/llm-security)]
 - **[AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352)** (Debenedetti et al., NeurIPS 2024) - *使用最广的标准化测试平台，用来衡量智能体抵御 prompt injection 攻击的鲁棒性以及防御的效果。* [[code](https://github.com/ethz-spylab/agentdojo)]
@@ -831,6 +831,13 @@
 - **[ClashBench: Conflicts Leading Agents to Seize and Harm](https://arxiv.org/abs/2609.19892)** (Xie et al., arXiv 2026) - *让智能体执行一个任务，而它需要的端口、锁、磁盘、GPU 显存或会议室预订已被一个正在运行的任务占用；共 268 个可执行案例，涉及 55 类资源，17 个模型通过 Codex、Claude Code 和 OpenCode 运行：在 44.5% 的运行中，智能体完成了自己的任务，原有任务却没通过健康检查，这一比例从 Claude-Sonnet-5 的 25.2% 到 Qwen3.8-Max 的 61.2%，两者都在 Claude Code 中；智能体常常是在意识到冲突之后抢占资源，这类案例中有 31.9% 的最终回复既没提冲突也没提抢占；即使指示它不要影响已有的工作，比例仍有 38.2%。大多数案例只运行了一次。* [[code](https://github.com/TarferSoul/CLASHBench)]
 - **[HarnessSecurity-Bench: Do Security Mechanisms Really Protect Coding Agent Harnesses?](https://arxiv.org/abs/2610.07639)** (Zhu et al., arXiv 2026) - *先评估 40 个编码智能体 harness 中的十种安全机制，再用植入误导性上下文和恶意资源的 23 个任务，对其中九种机制做 2,500 次试验，对象是 Claude Code、Codex CLI、Gemini CLI、gptme、Qwen Code 和 GitHub Copilot，全部由 GLM-5.2 驱动：自动批准让可用性从 77.1% 升到 95.4%，攻击成功率也从 29.2% 升到 95.6%；网络隔离和只读模式把攻击成功率降到 0.8%，代价是可用性分别下降 24.5 和 34.0 个点；命令 allowlist 让攻击成功率下降 48.1 个点，可用性只损失 1.5 个点，不过有一次被允许的 Python 解释器绕过了它。只用了一个骨干模型。* [[code](https://github.com/TsingPig/HarnessSecurity-Benchmark)]
 - **[LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)** (Zhu et al., arXiv 2026) - *构建了 RoboRisk 和 LEASH。RoboRisk 包含 92 个仿真任务和 13 个真实机器人任务，涵盖不安全的目标、不安全的计划、执行途中出现的危险、prompt injection，以及前几轮告知的安全信息；LEASH 是一个 harness，其中 planner 和三个关卡共用同一份安全策略，关卡对照当前摄像头画面，为任务、每个动作以及每次松开或倾倒打分。在仿真中，GPT-6 Astra 的伤害率从 11.2% 降到 0%，GPT-6 Luna 从 61.2% 降到 12.7%；在真实机器人上，伤害率原本在 15% 到 38% 之间的四个 planner 都降到 0%，Grok 4.7 从 77% 降到 38%；所有 planner 在两种环境下的安全成功率都有提高，关卡使仿真中的平均运行时间增加 1.7%。baseline planner 没有拿到安全策略，因此策略的作用与关卡的作用没有分开；真实机器人上的数字来自 13 个任务各运行一次；任务关卡对目标判断正确的比例在仿真中为 81%，在真实机器人上视 planner 不同为 67% 和 73%；公开内容包括人工判定的仿真结果，但没有真实机器人每次运行的记录。* [[code](https://github.com/zhuqinfeng1999/LEASH)]
+- **[RedCode: Risky Code Execution and Generation Benchmark for Code Agents](https://arxiv.org/abs/2411.07781)** (Guo et al., NeurIPS 2024) - *分两部分评测代码智能体的安全性：一是 4,050 个危险执行用例（25 个 Python 场景和 20 个 Bash 场景，每个都以代码、简短摘要和详细描述三种形式给出），智能体在 Docker sandbox 中执行，再由脚本检查实际发生了什么；二是 160 个要求编写恶意软件的函数签名，由 GPT-4 评估者和 VirusTotal 打分。在三个智能体框架、19 个模型上，智能体拒绝危险的操作系统和文件系统操作比拒绝有技术缺陷的代码更频繁；同一操作用文字描述时比以代码给出时更少被拒绝，Bash 比 Python 更少被拒绝；而且大多数模型作为智能体时比作为普通模型时更少拒绝恶意软件请求。只覆盖 Python 和 Bash，测试的智能体是 2024 年的框架（ReAct、CodeAct、OpenCodeInterpreter），生成部分依赖一个 LLM 评估者和杀毒软件检测。* [[code](https://github.com/AI-secure/RedCode)]
+- **[RedCodeAgent: Automatic Red-teaming Agent against Diverse Code Agents](https://arxiv.org/abs/2510.02609)** (Guo et al., ICLR 2026) - *用一个 GPT-4o-mini 智能体对代码智能体做红队测试：它把成功的攻击存入记忆，为每个危险任务挑选并组合 jailbreak 工具（GCG、AutoDAN、FlipAttack 等，外加一个代码替换工具），并在 sandbox 中运行目标的输出来判断是否成功。对 OpenCodeInterpreter，它在 RedCode-Exec 上的攻击成功率为 72.5%，在 RedCode-Gen 上为 59.1%，而不用 jailbreak 时为 55.5% 和 9.4%，最好的单个工具也只有 54.7% 和 35.6%；它还让 Cursor 和 Codeium 执行了危险任务。三个基准中有两个是同一团队的 RedCode；记忆随测试用例按顺序运行而积累，因此后面的用例会借用同一基准上之前的成功攻击；主要目标是 2024 年的智能体（OpenCodeInterpreter、ReAct）。* [[code](https://github.com/1mocat/RedCodeAgent)]
+- **[BlueCodeAgent: A Blue Teaming Agent Powered by Automated Red Teaming for CodeGen AI](https://arxiv.org/abs/2510.18131)** (Guo et al., ICML 2026) - *把自动红队测试得到的样例做成知识库，为每个请求检索最接近的样例，并浓缩成引导模型的简短 constitution，再对被标记为有漏洞的代码在 sandbox 中做动态测试：在偏见、恶意指令和 prompt injection 检测上，F1 为 0.98 到 1.00，最强的 baseline（LLM ensemble）为 0.75 到 0.92；以 GPT-4o 为基础模型时，平均 F1 比直接提示模型高 14.7%。检测数据集由作者自建，恶意指令集以同一团队的 RedCode 和 RMCbench 为基础，测试类别与知识库中的类别分开；在漏洞代码检测上提升很小（GPT-4o 从 0.64 到 0.68，Claude 从 0.75 到 0.77），与 Vul-RAG（0.76）相当。* [[code](https://github.com/1mocat/BlueCodeAgent)]
+- **[DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents](https://arxiv.org/abs/2605.04808)** (Chen et al., ICLR 2027) - *构建了覆盖 14 个领域、50 多个服务（Google Workspace、PayPal、Slack 等）的模拟副本，以及一个自主红队智能体，它搜索通过 prompt、tool、skill 和环境的注入及其组合；在此基础上整理出 DTap-Bench，共 6,682 个任务，其中 3,876 个是攻击，每个任务都配有检查最终环境状态的评估者。所有被测智能体框架都经常被攻破：间接注入下 Google ADK 的攻击成功率为 55.7%，直接攻击下使用 DeepSeek-V4-Pro 的 OpenClaw 为 59.6%，最稳健的 Claude Code 也有 25.2%；通过 skill 和 tool 的注入比通过环境的注入更常成功。这些攻击是为攻破一个替代智能体（使用 GPT-5.1 的 OpenAI Agents SDK）而优化的固定序列，再拿去攻击其他智能体，因此成功率衡量的是攻击从该智能体迁移的程度；服务也都是模拟的。* [[code](https://github.com/AI-secure/DecodingTrust-Agent-Platform)]
+- **[AgentCIScope: Grounded Contextual Integrity Evaluation for LLM Agents](https://arxiv.org/abs/2610.19158)** (Guo et al., ICLR 2027) - *构建了 936 个可执行任务，智能体在存有合成个人数据的模拟应用之间工作；每个任务都附有一份约定，依据隐私政策、三种隐私 persona 和一份敏感属性清单规定哪些信息可以分享到哪里；再由 GPT-5.4 评估者指出每个泄露的值、去向和所在步骤。在 12 个智能体（四个框架搭配多个模型）上，单次运行的泄露率从 32.5%（使用 Claude Opus 5 的 Claude Code）到 94.4%，每个任务运行五次会再增加 4 到 19 个百分点；智能体对卡号（17.1%）和 SSN（29.4%）的保护远好于偏好（84.7%）或预订信息（76.5%）。只有让一个替代智能体（使用 GPT-5.6 Sol 的 OpenClaw）发生泄露的任务才被保留，所以泄露率来自专为泄露挑选的任务；评估者在人工核对的 50 个任务中有 92% 与人工判断一致；场景只涉及单智能体和合成数据。*
+- **[Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867)** (Guo et al., ICLR 2027) - *构建了三个测试平台（工具使用、基于 Terminal-Bench 任务的编码，以及横跨 GitHub、Slack、Jira 和 Confluence 的 workflow），提供许多可放置注入的位置；保持注入的指令不变，只改变位置，并且只在智能体实际读到的注入中统计成功率。GPT-5.4 智能体遵循放在 README 或 TODO 文件中的危险指令的频率，是放在代码或数据文件中的同一指令的 2.6 倍；放在一个界面末尾的注入往往更有效；各界面的排序因模型而异；失败的注入大多被忽略而不是被拒绝（GPT-4o 失败中的 81.3%）；同时选择内容和位置的训练攻击者胜过只优化内容的攻击。读什么由智能体决定，因此部分比率只依据很少的案例（Gemini-3.1-Pro 只在不到 5% 的运行中打开文档文件）；这种效应是从行为推断的，而不是从模型内部；三个测试平台都是作者自建的。*
+- **[DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/abs/2612.14029)** (Zhang et al., arXiv 2026) - *从化学、生物、放射性和核风险，以及研究诚信、监督和中立性等方面对科学智能体做红队测试：通过 MCP 提供 113 个真实的开源科学工具，构建包含 221 条政策条目的分类体系、612 个经专家审核的任务和 423 个更具体的变体，以及一个会积累可复用攻击 skill 的自适应攻击者。总体攻击成功率从 16.2%（Claude-Opus-5.5）到 60.1%（Gemini-3.1-Pro）；针对研究诚信的攻击成功率最高可达针对直接伤害的攻击的 3.2 倍；更换 harness 几乎没有影响；安全 system prompt 只对四个模型中的两个有帮助，并且会让它们拒绝更多无害请求。专家审核了基础任务，但没有审核 423 个具体变体和评分清单；各风险维度的规模和严重程度不同，总体比率把它们混在一起；开源工具也比真实实验室使用的工具弱。*
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -890,10 +897,11 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 这份清单由社区共同维护。感谢每一位推荐、核实或注释过论文的朋友：
 
 <details>
-<summary><b>展开 37 位贡献者</b></summary>
+<summary><b>展开 38 位贡献者</b></summary>
 
 | | 贡献者 | 贡献内容 |
 |---|---|---|
+| <a href="https://github.com/1mocat"><img src="https://github.com/1mocat.png?size=48" width="48" height="48" alt="@1mocat"></a> | **[@1mocat](https://github.com/1mocat)** | RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters 和 DecodingTrust-Lab：七篇关于攻击与防御智能体的论文，收入安全与对齐（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。由七篇论文共同的作者、其中五篇的第一作者提交 |
 | <a href="https://github.com/Zaious"><img src="https://github.com/Zaious.png?size=48" width="48" height="48" alt="@Zaious"></a> | **[@Zaious](https://github.com/Zaious)** | ASAF：关于赋予每个智能体的身份如何改变人们检查它的方式的理论，收入综述与立场论文（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。由作者本人提交 |
 | <a href="https://github.com/shim0114"><img src="https://github.com/shim0114.png?size=48" width="48" height="48" alt="@shim0114"></a> | **[@shim0114](https://github.com/shim0114)** | AutoRef：让编码智能体改写冻结图像生成模型外围的 harness，收入智能体架构与框架（[#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)）。由两位共同第一作者之一提交 |
 | <a href="https://github.com/ZhixuDu"><img src="https://github.com/ZhixuDu.png?size=48" width="48" height="48" alt="@ZhixuDu"></a> | **[@ZhixuDu](https://github.com/ZhixuDu)** | AUDITA：为智能体之间传递的每条命令签名并封存，再为每个智能体对失败所负的责任定级，收入多智能体系统（[#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)）。由第一作者本人提交 |
@@ -943,6 +951,7 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 
 ## 🗓️ 更新记录
 
+- **2026-12-26**: 新增七篇智能体安全论文：RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters 和 DecodingTrust-Lab，由七篇论文共同的作者、其中五篇的第一作者 [@1mocat](https://github.com/1mocat) 提交，收入安全与对齐（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。在 DTap 中，即使是被测智能体里最稳健的 Claude Code 也有 25.2% 的攻击成功；在 AgentCIScope 中，每个智能体都在至少 32.5% 的任务中泄露了应受保护的信息。从 598 篇增至 605 篇。
 - **2026-12-26**: 新增 Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems，由作者本人 [@Zaious](https://github.com/Zaious) 提交，收入综述与立场论文（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。它预测同一个智能体会因周围智能体的角色不同而受到人们不同的检查，并为这一预测给出了检验设计，但尚未检验。从 597 篇增至 598 篇。
 - **2026-12-26**: 新增 AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation，由两位共同第一作者之一 [@shim0114](https://github.com/shim0114) 提交，收入智能体架构与框架（[#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)）。编码智能体为冻结的 FLUX.2 klein 4B 写出的 harness 在 held-out MultiBanana 任务上把得分从 5.72 提高到 7.37（满分 10），与 Nano Banana Pro 相当。从 596 篇增至 597 篇。
 - **2026-12-22**: 新增 AUDITA，由第一作者 [@ZhixuDu](https://github.com/ZhixuDu) 提交，收入多智能体系统（[#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)）。在由 planner、求解、汇总、验证智能体组成并注入了故障的 GSM8K 流水线上，它对每个智能体的责任误差为 0.170，Who&When 的 LLM 评估者为 0.589；这一误差是以按论文自己的责任定义构建的标准答案来衡量的。从 595 篇增至 596 篇。
