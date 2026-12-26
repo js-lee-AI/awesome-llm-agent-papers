@@ -96,7 +96,7 @@
 - [🔥 值得关注的 10 篇 (2026)](#to-watch)
 - **🧭 背景**
   - [📚 综述与立场论文 (63)](#surveys)
-  - [🏗️ 智能体架构与框架 (54)](#architectures)
+  - [🏗️ 智能体架构与框架 (55)](#architectures)
 - **🧱 第一部分：核心组成**
   - [🧠 规划与推理 (56)](#planning)
   - [💾 记忆 (61)](#memory)
@@ -187,11 +187,11 @@
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="architectures"></a>
-### 🏗️ 智能体架构与框架 (54)
+### 🏗️ 智能体架构与框架 (55)
 *对应综述 §2（背景）以及贯穿全文的示例。*
 
 <details>
-<summary><b>展开 54 篇论文</b></summary>
+<summary><b>展开 55 篇论文</b></summary>
 
 - **[Auto-GPT for Online Decision Making: Benchmarks and Additional Opinions](https://arxiv.org/abs/2306.02224)** (Yang et al., arXiv 2023) - *AutoGPT 自主智能体设计模式影响广泛，却没有对应的论文；这是针对它的唯一一项接近同行评审水准的实证研究。* [[code](https://github.com/younghuman/LLMAgent)]
 - **[AgentBench: Evaluating LLMs as Agents](https://arxiv.org/abs/2308.03688)** (Liu et al., ICLR 2024) - *在异构环境中衡量单智能体通用能力的标准参考基准。* ⭐ [[code](https://github.com/THUDM/AgentBench)]
@@ -248,6 +248,7 @@
 - **[What Does a Harness Buy? Tokens, Mostly](https://arxiv.org/abs/2610.04433)** (Liu and Han, arXiv 2026) - *让五个模型分别在 Claude Code、mini-SWE-agent 和 OpenCode 中运行 SWE-bench Verified，并把每种配置重跑一遍来度量运行之间的噪声。在 447 个任务上，Claude Code 与 mini-SWE-agent 在这里运行的两个 Qwen 模型上都在 5 个点以内等效；在最难的 45 个任务上，换一个 harness 会让 13% 的任务结果翻转，与重跑一次的比例相同；唯一超出噪声的效应是 OpenCode 最多落后 9 个点。每个任务的成本则最多相差三倍，差距由固定的前置提示决定：Claude Code 为 16k token，mini-SWE-agent 不到一千。只用了一个基准。* [[code](https://github.com/YangzeLiu/what-does-a-harness-buy)]
 - **[When Sub-Agents Work in Parallel: The Promises and Pitfalls of Dynamic Concurrency in Long-Horizon Coding Tasks](https://arxiv.org/abs/2610.10263)** (Li et al., arXiv 2026) - *在 354 个编码任务上开关 Codex（GPT-5.4）、Claude Code（Claude Opus 5）和 Kimi Code（Kimi K3）内置的动态并发，即由主智能体在运行时决定是否派生并行的子智能体。通过率的变化介于下降 11.9 个点和上升 2.3 个点之间，token 用量增至 1.41 到 3.31 倍；Claude Code 在 SWE-bench Verified 上从 83.0% 降到 59.0%，在 long-horizon 的 LoopsBench 上却从 7.1% 升到 21.4%；在标注的 804 个失败中，33.2% 是共享状态和合并问题。每种配置在每个任务上只运行一次。*
 - **[Ask Your Advisor: Learning When to Consult Stronger Models in Agentic Systems](https://arxiv.org/abs/2610.13870)** (Sowietzki et al., arXiv 2026) - *学习廉价的执行模型何时该向更强的顾问模型求助：在 workflow 的每个接触点，根据精简的状态抽象选择保持沉默或求助，并在扣除成本的结果上用 Monte Carlo 控制来学习。在 Magentic-One 上由 gemini-3-flash-preview 执行、gemini-3.1-pro-preview 提供建议时，它在 SWE-bench Verified-Mini 上花 $22.09 达到 48.0%，只用执行模型为 18.0%，只用顾问模型则花 $45.90 达到 62.0%；它胜过 RouteLLM（$25.03 下 30.0%）和求助次数相近的随机方式（28.0%），但在 Terminal-Bench 上只与一个启发式方法持平，都是 34.7%。实验只用了一对模型、一个框架和 50 个任务的测试集。* [[code](https://github.com/Pasl4/ARIA)]
+- **[AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation](https://arxiv.org/abs/2609.35530)** (Oshima et al., ICLR 2027) - *让编码智能体在五轮搜索中改写冻结的图像生成模型和 reasoning model 外围的 harness 代码，把智能体读取反馈的任务与给候选排序的任务分开，并把表现最好的几个 harness 带入下一轮：在 133 个参考图为四张的 held-out MultiBanana 任务上，找到的 harness 把 FLUX.2 klein 4B 的得分从 5.72 提高到 7.37（满分 10），与 Nano Banana Pro（7.20）和 GPT-Image-1.5（7.07）相当；不再搜索，它也能提高另外两个生成模型、三张和五张参考图、用 GPT-4.1 评估模型打分的 OmniContext，以及用 Qwen3-VL-32B 替换 GPT-5.5 时的得分；四名人工评审在 70% 的成对比较中认为它优于基础生成模型，与 Nano Banana Pro 相比则大致各半。基础模型每个任务生成一张图，它生成三张；搜索只运行了一次，只用一个 Qwen3-VL-8B 评估模型在 96 个 MultiBanana 任务上打分，而 MultiBanana 是同一位第一作者的基准；参考图为五张时，Qwen-Image-Edit-2511 没有改善（1.89 对 1.87）。* [[code](https://github.com/KuOnoda/AutoRef)]
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -888,10 +889,11 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 这份清单由社区共同维护。感谢每一位推荐、核实或注释过论文的朋友：
 
 <details>
-<summary><b>展开 35 位贡献者</b></summary>
+<summary><b>展开 36 位贡献者</b></summary>
 
 | | 贡献者 | 贡献内容 |
 |---|---|---|
+| <a href="https://github.com/shim0114"><img src="https://github.com/shim0114.png?size=48" width="48" height="48" alt="@shim0114"></a> | **[@shim0114](https://github.com/shim0114)** | AutoRef：让编码智能体改写冻结图像生成模型外围的 harness，收入智能体架构与框架（[#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)）。由两位共同第一作者之一提交 |
 | <a href="https://github.com/ZhixuDu"><img src="https://github.com/ZhixuDu.png?size=48" width="48" height="48" alt="@ZhixuDu"></a> | **[@ZhixuDu](https://github.com/ZhixuDu)** | AUDITA：为智能体之间传递的每条命令签名并封存，再为每个智能体对失败所负的责任定级，收入多智能体系统（[#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)）。由第一作者本人提交 |
 | <a href="https://github.com/HeartyHaven"><img src="https://github.com/HeartyHaven.png?size=48" width="48" height="48" alt="@HeartyHaven"></a> | **[@HeartyHaven](https://github.com/HeartyHaven)** | Bench-DoReMi：让 LLM 通过编辑权重修复 65 个有缺陷的领域分类器，收入评估与基准（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。由两位共同第一作者之一提交 |
 | <a href="https://github.com/xdotli"><img src="https://github.com/xdotli.png?size=48" width="48" height="48" alt="@xdotli"></a> | **[@xdotli](https://github.com/xdotli)** | Feynman-0 Flash：用物理学家编写的研究任务对 GLM-5.3-Flash 做 RL 训练得到的模型，收入应用领域（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。由第一作者本人提交 |
@@ -939,6 +941,7 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 
 ## 🗓️ 更新记录
 
+- **2026-12-26**: 新增 AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation，由两位共同第一作者之一 [@shim0114](https://github.com/shim0114) 提交，收入智能体架构与框架（[#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)）。编码智能体为冻结的 FLUX.2 klein 4B 写出的 harness 在 held-out MultiBanana 任务上把得分从 5.72 提高到 7.37（满分 10），与 Nano Banana Pro 相当。从 596 篇增至 597 篇。
 - **2026-12-22**: 新增 AUDITA，由第一作者 [@ZhixuDu](https://github.com/ZhixuDu) 提交，收入多智能体系统（[#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)）。在由 planner、求解、汇总、验证智能体组成并注入了故障的 GSM8K 流水线上，它对每个智能体的责任误差为 0.170，Who&When 的 LLM 评估者为 0.589；这一误差是以按论文自己的责任定义构建的标准答案来衡量的。从 595 篇增至 596 篇。
 - **2026-12-10**: 新增 Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?，由共同第一作者之一 [@HeartyHaven](https://github.com/HeartyHaven) 提交，收入评估与基准（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。通过编辑权重修复有缺陷分类器的 LLM，在告知缺陷并允许运行模型时有 62% 的运行通过，在不告知缺陷且只能以文本读取权重时只有 4% 通过。从 594 篇增至 595 篇。
 - **2026-12-10**: 新增 Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks，由第一作者 [@xdotli](https://github.com/xdotli) 提交，收入应用领域（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。只用物理任务做 RL 训练后，该模型在涵盖多个学科的 Terminal-Bench-Science 上通过 10.0% 的任务，以同样方式运行的基础模型为 5.8%。从 593 篇增至 594 篇。

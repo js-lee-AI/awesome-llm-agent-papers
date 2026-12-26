@@ -96,7 +96,7 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
 - [🔥 10 artigos para acompanhar (2026)](#to-watch)
 - **🧭 Fundamentos**
   - [📚 Surveys e artigos de posicionamento (63)](#surveys)
-  - [🏗️ Arquiteturas e frameworks de agentes (54)](#architectures)
+  - [🏗️ Arquiteturas e frameworks de agentes (55)](#architectures)
 - **🧱 Parte I: Componentes centrais**
   - [🧠 Planejamento e raciocínio (56)](#planning)
   - [💾 Memória (61)](#memory)
@@ -187,11 +187,11 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
 <sub><a href="#contents">↑ Voltar ao sumário</a></sub>
 
 <a id="architectures"></a>
-### 🏗️ Arquiteturas e frameworks de agentes (54)
+### 🏗️ Arquiteturas e frameworks de agentes (55)
 *No survey: §2 (Fundamentos) e os exemplos usados ao longo do texto.*
 
 <details>
-<summary><b>Mostrar 54 artigos</b></summary>
+<summary><b>Mostrar 55 artigos</b></summary>
 
 - **[Auto-GPT for Online Decision Making: Benchmarks and Additional Opinions](https://arxiv.org/abs/2306.02224)** (Yang et al., arXiv 2023) - *O único estudo empírico, com rigor próximo ao de uma publicação revisada por pares, sobre o padrão de design de agente autônomo do AutoGPT, que foi muito influente, mas nunca teve artigo próprio.* [[code](https://github.com/younghuman/LLMAgent)]
 - **[AgentBench: Evaluating LLMs as Agents](https://arxiv.org/abs/2308.03688)** (Liu et al., ICLR 2024) - *O benchmark de referência padrão para medir a capacidade geral de um agente único em ambientes heterogêneos.* ⭐ [[code](https://github.com/THUDM/AgentBench)]
@@ -248,6 +248,7 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
 - **[What Does a Harness Buy? Tokens, Mostly](https://arxiv.org/abs/2610.04433)** (Liu and Han, arXiv 2026) - *Roda cinco modelos no Claude Code, no mini-SWE-agent e no OpenCode sobre o SWE-bench Verified e repete cada configuração para medir o ruído: em 447 tarefas, Claude Code e mini-SWE-agent ficam equivalentes dentro de 5 pontos com os dois modelos Qwen rodados ali; nas 45 tarefas mais difíceis, trocar o harness muda o resultado de 13% das tarefas, a mesma proporção de uma nova execução; e o único efeito acima do ruído é o OpenCode ficar até 9 pontos atrás. Já o custo por tarefa varia até o triplo, por causa de um preâmbulo fixo de 16k tokens no Claude Code contra menos de mil no mini-SWE-agent. Um único benchmark.* [[code](https://github.com/YangzeLiu/what-does-a-harness-buy)]
 - **[When Sub-Agents Work in Parallel: The Promises and Pitfalls of Dynamic Concurrency in Long-Horizon Coding Tasks](https://arxiv.org/abs/2610.10263)** (Li et al., arXiv 2026) - *Liga e desliga a concorrência dinâmica embutida no Codex (GPT-5.4), no Claude Code (Claude Opus 5) e no Kimi Code (Kimi K3), em que o agente principal decide em tempo de execução se cria subagentes paralelos, em 354 tarefas de programação: as taxas de aprovação variam entre uma queda de 11,9 pontos e um ganho de 2,3 pontos, enquanto o uso de tokens cresce de 1,41 a 3,31 vezes; o Claude Code cai de 83,0% para 59,0% no SWE-bench Verified, mas sobe de 7,1% para 21,4% no LoopsBench, de tarefas long-horizon; e 33,2% das 804 falhas anotadas são problemas de estado compartilhado e de merge. Cada configuração rodou uma vez por tarefa.*
 - **[Ask Your Advisor: Learning When to Consult Stronger Models in Agentic Systems](https://arxiv.org/abs/2610.13870)** (Sowietzki et al., arXiv 2026) - *Aprende quando um executor barato deve consultar um conselheiro mais forte, escolhendo ficar em silêncio ou consultar em cada ponto de contato do workflow a partir de uma abstração compacta do estado, com controle Monte Carlo sobre resultados penalizados pelo custo: no Magentic-One, com o gemini-3-flash-preview executando e o gemini-3.1-pro-preview aconselhando, chega a 48,0% no SWE-bench Verified-Mini por $22,09, contra 18,0% do executor sozinho e 62,0% por $45,90 do conselheiro sozinho, e supera o RouteLLM (30,0% por $25,03) e a consulta aleatória em volume parecido (28,0%), mas só empata com uma heurística no Terminal-Bench, em 34,7%. Usa um único par de modelos, um único framework e conjuntos de teste de 50 tarefas.* [[code](https://github.com/Pasl4/ARIA)]
+- **[AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation](https://arxiv.org/abs/2609.35530)** (Oshima et al., ICLR 2027) - *Põe um agente de programação para reescrever, ao longo de cinco rodadas de busca, o código do harness em torno de um gerador de imagens e de um reasoning model congelados, separando as tarefas cujo feedback o agente lê das tarefas que ordenam os candidatos e levando os melhores harnesses para a rodada seguinte: em 133 tarefas held-out do MultiBanana com quatro referências, o harness encontrado eleva o FLUX.2 klein 4B de 5,72 para 7,37 em 10, no nível do Nano Banana Pro (7,20) e do GPT-Image-1.5 (7,07), e sem nova busca também melhora dois outros geradores, três e cinco referências, o OmniContext com seu avaliador GPT-4.1 e o Qwen3-VL-32B no lugar do GPT-5.5, enquanto quatro avaliadores humanos o preferem ao gerador base em 70% dos pares e se dividem quase meio a meio contra o Nano Banana Pro. Ele gera três imagens por tarefa onde os modelos base geram uma, a busca rodou uma única vez com um só avaliador Qwen3-VL-8B em 96 tarefas do MultiBanana, um benchmark do mesmo primeiro autor, e com cinco referências não melhora o Qwen-Image-Edit-2511 (1,89 antes, 1,87 depois).* [[code](https://github.com/KuOnoda/AutoRef)]
 </details>
 
 <sub><a href="#contents">↑ Voltar ao sumário</a></sub>
@@ -888,10 +889,11 @@ A maioria dos idiomas para os quais esta lista foi traduzida não é minha líng
 Esta lista é mantida pela comunidade. Um agradecimento a todos que sugeriram, conferiram ou anotaram um artigo:
 
 <details>
-<summary><b>Mostrar 35 colaboradores</b></summary>
+<summary><b>Mostrar 36 colaboradores</b></summary>
 
 | | Colaborador | Contribuição |
 |---|---|---|
+| <a href="https://github.com/shim0114"><img src="https://github.com/shim0114.png?size=48" width="48" height="48" alt="@shim0114"></a> | **[@shim0114](https://github.com/shim0114)** | AutoRef, que põe um agente de programação para reescrever o harness em torno de um gerador de imagens congelado, enviado por um dos dois primeiros autores, em Arquiteturas e frameworks de agentes ([#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)) |
 | <a href="https://github.com/ZhixuDu"><img src="https://github.com/ZhixuDu.png?size=48" width="48" height="48" alt="@ZhixuDu"></a> | **[@ZhixuDu](https://github.com/ZhixuDu)** | AUDITA, que assina e sela cada comando trocado entre agentes e gradua a responsabilidade de cada agente por uma falha, enviado pelo primeiro autor, em Sistemas multiagente ([#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)) |
 | <a href="https://github.com/HeartyHaven"><img src="https://github.com/HeartyHaven.png?size=48" width="48" height="48" alt="@HeartyHaven"></a> | **[@HeartyHaven](https://github.com/HeartyHaven)** | Bench-DoReMi, 65 classificadores de domínio com defeito que um LLM precisa consertar editando os pesos, enviado por um dos dois primeiros autores, em Avaliação e benchmarks ([#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)) |
 | <a href="https://github.com/xdotli"><img src="https://github.com/xdotli.png?size=48" width="48" height="48" alt="@xdotli"></a> | **[@xdotli](https://github.com/xdotli)** | Feynman-0 Flash, o GLM-5.3-Flash treinado com RL em tarefas de pesquisa escritas por físicos, enviado pelo primeiro autor, em Aplicações ([#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)) |
@@ -939,6 +941,7 @@ Distribuído sob a [licença MIT](LICENSE).
 
 ## 🗓️ Atualizações
 
+- **2026-12-26**: AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation entrou em Arquiteturas e frameworks de agentes, enviado por um dos dois primeiros autores ([@shim0114](https://github.com/shim0114), [#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)). O harness que um agente de programação escreveu para o FLUX.2 klein 4B congelado o eleva de 5,72 para 7,37 em 10 nas tarefas held-out do MultiBanana, no nível do Nano Banana Pro. De 596 para 597.
 - **2026-12-22**: AUDITA entrou em Sistemas multiagente, enviado pelo primeiro autor ([@ZhixuDu](https://github.com/ZhixuDu), [#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)). Em execuções no GSM8K de um pipeline com planner, resolvedores, agregador e verificador, com falhas injetadas, o erro de responsabilidade por agente é 0,170, contra 0,589 do juiz LLM do Who&When, medido contra um gabarito construído com a definição de responsabilidade do próprio artigo. De 595 para 596.
 - **2026-12-10**: Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? entrou em Avaliação e benchmarks, enviado por um dos dois primeiros autores ([@HeartyHaven](https://github.com/HeartyHaven), [#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)). LLMs que consertam classificadores com defeito editando os pesos passam em 62% das execuções quando sabem qual é o defeito e podem rodar o modelo, e em 4% quando não sabem e só leem os pesos como texto. De 594 para 595.
 - **2026-12-10**: Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks entrou em Aplicações, enviado pelo primeiro autor ([@xdotli](https://github.com/xdotli), [#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)). Depois de RL só com tarefas de física, o modelo resolve 10,0% das tarefas do Terminal-Bench-Science, que cobre várias ciências, contra 5,8% do modelo base rodado da mesma forma. De 593 para 594.

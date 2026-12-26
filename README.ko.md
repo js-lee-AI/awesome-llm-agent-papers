@@ -96,7 +96,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - [🔥 주목할 10편 (2026)](#to-watch)
 - **🧭 배경**
   - [📚 서베이와 포지션 페이퍼 (63)](#surveys)
-  - [🏗️ 에이전트 아키텍처와 프레임워크 (54)](#architectures)
+  - [🏗️ 에이전트 아키텍처와 프레임워크 (55)](#architectures)
 - **🧱 제1부: 핵심 구성 요소**
   - [🧠 계획과 추론 (56)](#planning)
   - [💾 메모리 (61)](#memory)
@@ -187,11 +187,11 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
 <a id="architectures"></a>
-### 🏗️ 에이전트 아키텍처와 프레임워크 (54)
+### 🏗️ 에이전트 아키텍처와 프레임워크 (55)
 *서베이 §2(배경)와 서베이 전체에서 이어지는 예시에 해당합니다.*
 
 <details>
-<summary><b>논문 54편 보기</b></summary>
+<summary><b>논문 55편 보기</b></summary>
 
 - **[Auto-GPT for Online Decision Making: Benchmarks and Additional Opinions](https://arxiv.org/abs/2306.02224)** (Yang et al., arXiv 2023) - *큰 영향을 끼쳤지만 논문은 없는 AutoGPT 자율 에이전트 설계 패턴을 다룬, 동료 심사에 준하는 유일한 실증 연구다.* [[code](https://github.com/younghuman/LLMAgent)]
 - **[AgentBench: Evaluating LLMs as Agents](https://arxiv.org/abs/2308.03688)** (Liu et al., ICLR 2024) - *이질적인 여러 환경에 걸쳐 단일 에이전트의 일반 능력을 재는 표준 벤치마크다.* ⭐ [[code](https://github.com/THUDM/AgentBench)]
@@ -248,6 +248,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[What Does a Harness Buy? Tokens, Mostly](https://arxiv.org/abs/2610.04433)** (Liu and Han, arXiv 2026) - *모델 다섯 개를 Claude Code, mini-SWE-agent, OpenCode에서 각각 돌려 SWE-bench Verified를 풀게 하고, 같은 설정을 다시 실행해 실행 사이의 잡음이 얼마나 큰지 잰다. 과제 447개에서 Claude Code와 mini-SWE-agent는 여기서 돌린 두 Qwen 모델 모두에서 5포인트 이내로 동등했다. 가장 어려운 과제 45개에서는 harness를 바꾸면 과제의 13%에서 결과가 뒤집혔는데, 같은 설정을 다시 돌렸을 때와 같은 비율이다. 잡음보다 큰 효과는 OpenCode가 최대 9포인트 뒤처진 것 하나뿐이었다. 반면 과제당 비용은 최대 세 배까지 차이가 났고, 그 차이는 고정된 앞부분 프롬프트의 크기에서 나왔다. Claude Code는 16k 토큰, mini-SWE-agent는 천 토큰 미만이다. 벤치마크는 하나만 썼다.* [[code](https://github.com/YangzeLiu/what-does-a-harness-buy)]
 - **[When Sub-Agents Work in Parallel: The Promises and Pitfalls of Dynamic Concurrency in Long-Horizon Coding Tasks](https://arxiv.org/abs/2610.10263)** (Li et al., arXiv 2026) - *Codex(GPT-5.4), Claude Code(Claude Opus 5), Kimi Code(Kimi K3)에 내장된 동적 동시 실행, 즉 메인 에이전트가 실행 중에 병렬 하위 에이전트를 띄울지 스스로 정하는 기능을 코딩 과제 354개에서 켜고 끄며 비교한다. 통과율은 11.9포인트 하락에서 2.3포인트 상승 사이에서 움직였고, 토큰 사용량은 1.41배에서 3.31배로 늘었다. Claude Code는 SWE-bench Verified에서 83.0%에서 59.0%로 떨어졌지만, long-horizon 과제로 이루어진 LoopsBench에서는 7.1%에서 21.4%로 올랐다. 주석을 단 실패 804건 중 33.2%는 공유 상태와 병합 문제였다. 설정마다 과제당 한 번씩만 실행했다.*
 - **[Ask Your Advisor: Learning When to Consult Stronger Models in Agentic Systems](https://arxiv.org/abs/2610.13870)** (Sowietzki et al., arXiv 2026) - *값싼 실행 모델이 언제 더 강한 조언 모델에게 물어야 하는지를 학습한다. workflow의 각 접점에서 간추린 상태 표현을 보고 가만히 있을지 물을지를 고르며, 비용을 감점으로 반영한 결과에 Monte Carlo 제어를 적용해 학습한다. Magentic-One에서 gemini-3-flash-preview가 실행하고 gemini-3.1-pro-preview가 조언할 때, SWE-bench Verified-Mini에서 $22.09로 48.0%에 이르렀다. 실행 모델만 쓰면 18.0%, 조언 모델만 쓰면 $45.90로 62.0%였다. RouteLLM($25.03에 30.0%)과 비슷한 횟수로 무작위로 묻는 방식(28.0%)보다 나았지만, Terminal-Bench에서는 휴리스틱과 같은 34.7%에 그쳤다. 모델 쌍 하나, 프레임워크 하나, 과제 50개짜리 테스트 세트로 실험했다.* [[code](https://github.com/Pasl4/ARIA)]
+- **[AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation](https://arxiv.org/abs/2609.35530)** (Oshima et al., ICLR 2027) - *동결된 이미지 생성 모델과 reasoning model은 그대로 두고, 코딩 에이전트가 다섯 번의 탐색 라운드 동안 그 둘을 묶는 harness 코드를 고쳐 쓰게 한다. 에이전트가 피드백을 읽는 과제와 후보의 순위를 매기는 과제를 나누고, 성적이 좋은 harness 몇 개를 다음 라운드로 넘긴다. 참조 이미지가 네 장인 held-out MultiBanana 과제 133개에서 찾은 harness는 FLUX.2 klein 4B의 점수를 10점 만점에 5.72에서 7.37로 올려 Nano Banana Pro(7.20), GPT-Image-1.5(7.07)와 비슷한 수준이 되고, 다시 탐색하지 않아도 다른 생성 모델 두 개, 참조 세 장과 다섯 장, GPT-4.1 평가 모델로 채점하는 OmniContext, GPT-5.5 대신 Qwen3-VL-32B를 쓴 경우에도 점수를 올린다. 사람 평가자 네 명은 쌍 비교의 70%에서 이 harness를 기본 생성 모델보다 낫다고 골랐고, Nano Banana Pro와는 거의 반반으로 갈렸다. 기본 모델이 과제당 이미지를 한 장 만들 때 이 harness는 세 장을 만들고, 탐색은 Qwen3-VL-8B 평가 모델 하나로 MultiBanana 과제 96개에서 한 번만 돌렸으며, MultiBanana는 같은 제1저자가 만든 벤치마크이다. 참조가 다섯 장일 때 Qwen-Image-Edit-2511은 나아지지 않는다(1.89에서 1.87).* [[code](https://github.com/KuOnoda/AutoRef)]
 </details>
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
@@ -888,10 +889,11 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 이 목록은 커뮤니티가 함께 관리합니다. 논문을 제안하고, 검증하고, 설명을 달아 주신 모든 분께 감사드립니다:
 
 <details>
-<summary><b>기여자 35명 보기</b></summary>
+<summary><b>기여자 36명 보기</b></summary>
 
 | | 기여자 | 기여 내용 |
 |---|---|---|
+| <a href="https://github.com/shim0114"><img src="https://github.com/shim0114.png?size=48" width="48" height="48" alt="@shim0114"></a> | **[@shim0114](https://github.com/shim0114)** | 에이전트 아키텍처와 프레임워크 절에 동결된 이미지 생성 모델을 둘러싼 harness를 코딩 에이전트가 고쳐 쓰게 하는 AutoRef 추가([#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)). 공동 제1저자 중 한 명이 직접 제출 |
 | <a href="https://github.com/ZhixuDu"><img src="https://github.com/ZhixuDu.png?size=48" width="48" height="48" alt="@ZhixuDu"></a> | **[@ZhixuDu](https://github.com/ZhixuDu)** | 다중 에이전트 시스템 절에 에이전트 사이에 오가는 명령을 모두 서명해 봉인하고 실패에 대한 에이전트별 책임 정도를 매기는 AUDITA 추가([#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)). 제1저자가 직접 제출 |
 | <a href="https://github.com/HeartyHaven"><img src="https://github.com/HeartyHaven.png?size=48" width="48" height="48" alt="@HeartyHaven"></a> | **[@HeartyHaven](https://github.com/HeartyHaven)** | 평가와 벤치마크 절에 결함이 있는 분야별 분류기 65개를 LLM이 가중치를 고쳐 수리하게 하는 Bench-DoReMi 추가([#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)). 공동 제1저자 중 한 명이 직접 제출 |
 | <a href="https://github.com/xdotli"><img src="https://github.com/xdotli.png?size=48" width="48" height="48" alt="@xdotli"></a> | **[@xdotli](https://github.com/xdotli)** | 응용 분야 절에 물리학자들이 만든 연구 과제로 GLM-5.3-Flash를 RL 학습시킨 Feynman-0 Flash 추가([#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)). 제1저자가 직접 제출 |
@@ -939,6 +941,7 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 
 ## 🗓️ 업데이트 기록
 
+- **2026-12-26**: 공동 제1저자 중 한 명인 [@shim0114](https://github.com/shim0114)가 보내 준 AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation을 에이전트 아키텍처와 프레임워크 절에 추가했습니다([#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)). 코딩 에이전트가 동결된 FLUX.2 klein 4B에 맞춰 쓴 harness는 held-out MultiBanana 과제에서 점수를 10점 만점에 5.72에서 7.37로 올려 Nano Banana Pro와 비슷한 수준이 됩니다. 596편에서 597편으로 늘었습니다.
 - **2026-12-22**: 제1저자 [@ZhixuDu](https://github.com/ZhixuDu)가 보내 준 AUDITA를 다중 에이전트 시스템 절에 추가했습니다([#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)). planner, 풀이, 집계, 검증 에이전트로 이루어진 GSM8K 파이프라인에 결함을 주입한 실행에서 에이전트별 책임 오차는 0.170으로, Who&When의 LLM 심판(0.589)보다 낮았습니다. 이 오차는 논문이 직접 정한 책임 정의로 만든 정답을 기준으로 측정한 것입니다. 595편에서 596편으로 늘었습니다.
 - **2026-12-10**: 공동 제1저자 [@HeartyHaven](https://github.com/HeartyHaven)가 보내 준 Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?을 평가와 벤치마크 절에 추가했습니다([#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)). 결함 있는 분류기의 가중치를 고치는 LLM은 결함을 알려 주고 모델을 실행하게 하면 실행의 62%를 통과했지만, 결함을 알리지 않고 가중치를 텍스트로만 읽게 하면 4%만 통과했습니다. 594편에서 595편으로 늘었습니다.
 - **2026-12-10**: 제1저자 [@xdotli](https://github.com/xdotli)가 보내 준 Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks를 응용 분야 절에 추가했습니다([#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)). 물리학 과제로만 RL 학습을 한 이 모델은 여러 과학 분야를 다루는 Terminal-Bench-Science에서 과제의 10.0%를 통과해, 같은 방식으로 돌린 기반 모델의 5.8%보다 높았습니다. 593편에서 594편으로 늘었습니다.
