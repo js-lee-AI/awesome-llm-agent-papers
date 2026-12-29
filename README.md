@@ -104,7 +104,7 @@ Fresh 2026 work that is already drawing attention.
   - [🤝 Multi-Agent Systems (61)](#multi-agent)
 - **🌍 Part II: Agents in Context**
   - [🌐 Interactive Environments (61)](#environments)
-  - [🚀 Applications (61)](#applications)
+  - [🚀 Applications (62)](#applications)
 - **⚖️ Part III: Cross-Cutting Concerns**
   - [📊 Evaluation & Benchmarks (65)](#evaluation)
   - [🛡️ Safety & Alignment (71)](#safety)
@@ -609,11 +609,11 @@ Fresh 2026 work that is already drawing attention.
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
 <a id="applications"></a>
-### 🚀 Applications (61)
+### 🚀 Applications (62)
 *Corresponds to §10 (Applications).*
 
 <details>
-<summary><b>Show 61 papers</b></summary>
+<summary><b>Show 62 papers</b></summary>
 
 - **[AutoCodeRover: Autonomous Program Improvement](https://arxiv.org/abs/2404.05427)** (Zhang et al., arXiv 2024) - *One of the first cost-efficient autonomous program-repair agents grounded in structured code search.* [[code](https://github.com/nus-apr/auto-code-rover)]
 - **[Agentless: Demystifying LLM-based Software Engineering Agents](https://arxiv.org/abs/2407.01489)** (Xia et al., arXiv 2024) - *Influential counter-narrative showing simpler non-agentic pipelines can rival complex agents.* [[code](https://github.com/OpenAutoCoder/Agentless)]
@@ -677,6 +677,7 @@ Fresh 2026 work that is already drawing attention.
 - **[AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250)** (Ye et al., arXiv 2026) - *Mines formulaic trading alphas on WorldQuant BRAIN with two roles: a proposer that saves each candidate as a frozen report with its hypothesis, expression and platform evidence, and a reviewer in a fresh context that can rerun the evaluation and zero the candidate's score, while a scheduler that counts jobs still running splits the budget across lineages. Five of the authors ran it on separate accounts with six model backends: 17 of 60 submissions got BRAIN's top grade, the best alpha reached Fitness 9.50 and Sharpe 3.48, and the reviewer zeroed 2 of the 24 reports it audited. Every figure is BRAIN's score on the 2019 to 2023 window the formulas were also selected on; out-of-sample results are not reported, there is no baseline or ablation, and the code repository holds the prompts and the scheduler but not the run records.* [[code](https://github.com/AutoResearch-Factory/AgonAlpha)]
 - **[AutoSR: Automatic Symbolic Regression by Searching Research States](https://arxiv.org/abs/2608.16876)** (Zhang et al., arXiv 2026) - *Runs symbolic regression as a search over research states, each a candidate equation kept with its motivation, numerical probes, failed attempts and an independent review, which a proposer and a reviewer agent extend under Monte Carlo tree search, alongside a loop that runs PySR, SISSO and FEX. On nine problems picked for difficulty it finds an equation algebraically equivalent to the ground truth every time, including three cp3-bench problems that none of 12 published systems solved and six LSR-Transform tasks with no per-task baselines to compare against. Each case reports a single successful run, with no repeated runs or ablations; the 6 to 33 minutes given per case count only the proposer session that found the answer, the paper does not name the language model behind the agents, memorized scientific knowledge cannot be ruled out on these public benchmarks, and the repository has the prompts and scheduler but not the nine runs.* [[code](https://github.com/AutoResearch-Factory/AutoSR)]
 - **[Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/abs/2612.07814)** (Li et al., arXiv 2026) - *Trains GLM-5.3-Flash, a 320B mixture-of-experts model, as a rank-32 LoRA adapter with GRPO-style RL in mini-swe-agent on 195 containerized research tasks that physicists wrote from their own work, calibrated so that the base model solves some attempts and fails others, and rewarded only by programmatic tests, each of which had to give the reference solution full credit and an empty submission zero. Run in Claude Code, a harness not used in training, it rises from 1.5% to 7.1% on FrontierPhysics (4 of 56 tasks), from 4.8% to 10.0% on Terminal-Bench-Science, from 35.8% to 37.9% on Terminal-Bench 4.0, from 51.6% to 56.1% on SciCode and from 89.5% to 89.8% on GPQA Diamond; five of the six Terminal-Bench-Science tasks that only it scores on are outside physics, against two that only the base model scores on, and an audit of the agentic evaluation runs found no reward hacking. The model comes from one training run of 12 RL steps with no ablations, the 95% interval on Terminal-Bench 4.0 (25.8% to 50.0%) contains the base model's score, and the interval on the GPQA Diamond gain contains zero. Four of the five baselines are published scores from other setups: on Terminal-Bench-Science the base model ran in mini-swe-agent with an 8-hour limit while Feynman-0 Flash had 24 hours in Claude Code, and the authors' own run of the base model in the same setup as Feynman-0 Flash scores 5.8%. FrontierPhysics is the authors' own benchmark, the weights are released behind a reviewed access request, and the training tasks and code are available only on request.*
+- **[Weight-Space Model Pruning](https://arxiv.org/abs/2612.32566)** (Fadnavis et al., arXiv 2026) - *Has six coding agents (Claude Code and Codex CLI) prune ten trained speech, image and language models by editing the weights directly with closed-form linear algebra, with no gradients or retraining, and scores each on a held-out test.*
 </details>
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
