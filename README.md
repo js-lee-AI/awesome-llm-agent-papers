@@ -98,7 +98,7 @@ Fresh 2026 work that is already drawing attention.
   - [📚 Surveys & Position Papers (64)](#surveys)
   - [🏗️ Agent Architectures & Frameworks (55)](#architectures)
 - **🧱 Part I: Core Components**
-  - [🧠 Planning & Reasoning (56)](#planning)
+  - [🧠 Planning & Reasoning (57)](#planning)
   - [💾 Memory (61)](#memory)
   - [🔧 Tool Use (51)](#tools)
   - [🤝 Multi-Agent Systems (61)](#multi-agent)
@@ -257,11 +257,11 @@ Fresh 2026 work that is already drawing attention.
 ## 🧱 Part I: Core Components
 
 <a id="planning"></a>
-### 🧠 Planning & Reasoning (56)
+### 🧠 Planning & Reasoning (57)
 *Corresponds to §4 (Planning and Reasoning).*
 
 <details>
-<summary><b>Show 56 papers</b></summary>
+<summary><b>Show 57 papers</b></summary>
 
 - **[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903)** (Wei et al., NeurIPS 2022) - *The foundational technique underlying virtually all LLM-agent reasoning/planning modules; the starting point for the whole CoT/ToT/ReAct lineage.*
 - **[Self-Consistency Improves Chain of Thought Reasoning in Language Models](https://arxiv.org/abs/2203.11171)** (Wang et al., ICLR 2023) - *Standard inference-time ensembling/verification strategy widely reused inside agent reasoning and planning pipelines.*
@@ -320,6 +320,7 @@ Fresh 2026 work that is already drawing attention.
 - **[Judged Useless, Queried Anyway: Tool-Using Agents Rarely Turn Their Own Evidence Judgments into Stopping Decisions](https://arxiv.org/abs/2610.06191)** (Zhang et al., arXiv 2026) - *Separates what a tool-using agent concludes about its evidence from what it does next, on HotpotQA with a search source made to fail: the seven agents call the failing source's results useless 97 to 100% of the time, yet after five such judgments in a row unaided Qwen3-8B answers on 1 of 292 questions, and a stopping rule written into the prompt is followed at most partly; a rule enforced by the harness that forces an answer after five useless results raises success over six failure regimes by 0.026 to 0.097 for four open models and Claude Haiku 4.5, with the failures simulated.* [[code](https://github.com/bennidict23/judged-useless-queried-anyway)]
 - **[Thinking Before Thinking: Scaling Agentic Inference Through Meta-Reasoning](https://arxiv.org/abs/2609.38147)** (Dahal et al., arXiv 2026) - *Separates an agent's control from its work: workers do the task while a controller, in each cycle, updates a compact record of progress, proposes next steps, weighs them against the remaining call budget and dispatches workers, with full outputs kept in memory for reuse; against a direct-control agent with the same workers and budget it scores higher in all 12 model and benchmark pairings, by 3.6 to 4.2 points on average per benchmark, and reaches 71.5% on ProgramBench with GPT-5.5 against 58.0% for Codex and 63.7% for direct control, but with Opus 4.8 at 400 calls it trails direct control, 56.6% to 62.7%.*
 - **[Think Twice, Act Once: Verifier-Guided Action Selection For Embodied Agents (VegAS)](https://arxiv.org/abs/2605.12620)** (Singhi et al., CVPR Findings 2026) - *At every step of an MLLM agent acting in simulated homes, samples 16 candidate actions and executes the one a generative verifier scores highest over five verdicts each, leaving the policy unchanged; the verifier, the same Qwen2.5-VL-3B as the policy, is fine-tuned on failed trajectories that OpenAI o3 synthesizes from successful ones, with wrong objects, wrong receptacles and skipped preconditions. On LangR in Habitat 2.0 it raises average success from 65% for the chain-of-thought policy to 71%, and on multi-object tasks from 25% to 34%, while the same model used as a zero-shot verifier scores 64%; on EB-ALFRED it goes from 44% to 49%, and from 48% to 51% with Gemma-3-4B, the 3B verifier lifts the zero-shot Qwen2.5-VL-72B policy from 30% to 38%, and it scales better than self-consistency at the same number of calls. All tests are in simulators with high-level actions, each step takes 96 model calls and 8 seconds against 3 for a single action, on EB-ALFRED the visual-appearance tasks fall from 48% to 41%, a verifier that never sees the image does as well on LangR (71% both) and nearly as well on EB-ALFRED (47.5% against 49%), and the code is not yet released.*
+- **[Tail-Likelihood Reinforcement Learning (TailRL)](https://arxiv.org/abs/2609.02987)** (Ramasubramanian et al., arXiv 2026) - *Trains for the upper tail of a continuous reward instead of its mean, maximizing the log-probability that a rollout clears a randomly drawn reward threshold; its gradient is a mixture of Best-of-k gradients, it reduces to MaxRL on binary rewards, and it changes only the advantage of a GRPO or RLOO pipeline. On ScreenSpot-Pro GUI grounding it matches RLOO's Pass@1024 with 128 times fewer inference rollouts at Qwen2.5-VL-3B and 256 times fewer at 7B, and on C++ runtime optimization timed in gem5 with Qwen3-1.7B, GRPO and RLOO settle on copying the input program while TailRL keeps producing riskier rewrites, which lowers single-rollout correctness but reaches a mean Best-of-1024 speedup of 7.7 times on held-out programs against 0.98 for GRPO and 0.96 for RLOO; on maze navigation its edge is concentrated where high-reward rollouts are possible but rare, and the code-optimization runs are matched-compute rather than converged.* [[code](https://github.com/Zanette-Labs/TailRL)]
 </details>
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
