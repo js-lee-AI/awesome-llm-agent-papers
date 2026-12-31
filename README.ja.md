@@ -106,7 +106,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
   - [🌐 インタラクティブ環境 (61)](#environments)
   - [🚀 応用分野 (62)](#applications)
 - **⚖️ 第3部：横断的な課題**
-  - [📊 評価とベンチマーク (65)](#evaluation)
+  - [📊 評価とベンチマーク (66)](#evaluation)
   - [🛡️ 安全性とアライメント (71)](#safety)
 
 ## 🧭 背景
@@ -686,11 +686,11 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 ## ⚖️ 第3部：横断的な課題
 
 <a id="evaluation"></a>
-### 📊 評価とベンチマーク (65)
+### 📊 評価とベンチマーク (66)
 *サーベイの§9（評価とベンチマーク）に対応します。*
 
 <details>
-<summary><b>65本の論文を表示</b></summary>
+<summary><b>66本の論文を表示</b></summary>
 
 - **[GAIA: a benchmark for General AI Assistants](https://arxiv.org/abs/2311.12983)** (Mialon et al., ICLR 2024) - *ツールを使う汎用エージェントアシスタントの基準となるベンチマーク。フロンティアエージェントの進歩を追う、人気の公開リーダーボードの土台になっている。*
 - **[SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)** (Jimenez et al., ICLR 2024) - *コーディング／ソフトウェア工学エージェントの事実上の標準ベンチマーク。SWE-bench Verified/Lite/Live/Multimodalといった派生版を生んだ。* [[code](https://github.com/SWE-bench/SWE-bench)]
@@ -758,6 +758,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/abs/2601.05503)** (Xie et al., EACL 2026) - *OverSearchQAを構築する。1,188 問のうち半分は答えられない質問（答えが分かっていない、前提が誤っている、情報が足りない）で、それぞれ話題と長さが近い答えられる質問と対になっている。九つのモデルに、一問あたり最大十回検索できるWikipediaの検索器を与えて評価する。九つのモデルの平均では、検索によって答えられる質問の正答率は 55.5% から 68.8% に上がるが、答えられない質問で回答を控える割合は 54.7% から 47.7% に下がり、正解一つあたりのコストはおよそ二倍になる。このコストは論文が提案する指標で、検索の呼び出しにもコストを課す。o4-miniでreasoning effortをlowからhighに上げると、このコストは三倍近くになるのに、回答を控える割合は 46.6% から 45.4% に下がり、o4-mini-deep-researchは検索なしのGPT-4o-miniの 221 倍を正解一つに費やす。検索された文書がすべて答えられないことを示していれば、モデルはほぼ必ず回答を控えるが、答えられない質問でそうした文書は検索結果の 13% から 22% にすぎない。六つのモデルで、回答を控えてよいと伝えるか例を示すプロンプトはこの割合を 50.2% から 60.2% ないし 63.4% に上げ、正答率は最大 1.8 点下がる。一方、質問ごとにそうした合成文書を十件コーパスに加えても 3.6 点しか上がらない。正答かどうかと回答を控えたかどうかは、評価対象のモデルでもあるGPT-4o-miniが評価者として採点し、一人のアノテーターが 100 件の応答で照合した一致率は 84% である。表には設定ごとに数値が一つしかなくばらつきは報告されておらず、複数ターンの結果はGPT-4o-miniだけを扱い、リポジトリには非営利・改変禁止のライセンスで質問だけが公開されていて、検索を動かすコード、採点コード、モデルの出力はない。* [[code](https://github.com/apple/ml-over-searching)]
 - **[AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](https://arxiv.org/abs/2611.26613)** (Du et al., arXiv 2026) - *GPT-6 Astraに数値のツール呼び出しでロボットを操作させ、行動ごとにその場の意図を述べさせたうえで、同じモデルに各行動をその意図に照らして判定させ、失敗した行動には七種類の失敗類型のどれかを付けさせる。対象は 12 の操作ベンチマークの 2,734 エピソード、約 13 万の行動で、そのうち 2,100 エピソードはRoboDojoのものである。失敗した行動の 54% は把持の失敗で、述べた意図と違う物体や順序を選んだものは 0.2% にすぎない。失敗の 57.7% は同じエピソードの後の行動で立て直されるが、持った物体が目標からずれた失敗や、道具が効果を生まなかった失敗は約三分の一しか立て直されない。人がラベルを付けた 400 の行動では、このcriticは結果を 79.25%（κ 0.497）、失敗類型を 80.68% 当て、意図を外すとどちらも約 25% に下がる。そのラベル 12,844 件でファインチューニングしたMuse-Glimmer-30Bは、失敗類型の正解率が 32.58% から 74.24% に上がり、コストは約三十分の一である。すべてのtrajectoryはcriticも兼ねる一つのモデルから得たもので、論文が挙げる 90% 超の一致率は、アノテーターが見直して受け入れたcriticの判定も正解に数えている。zero-shotでの優位は、通常行うタスク別のファインチューニングをしていないπ0.5とInternW0-Δに対するものであり、一回の判断に約 32 秒かかってπ0.5の 0.11 秒とは大きな差がある。公開されているのはcriticの学習・テストデータとファインチューニング済みのモデルで、立て直しの分析に使った注釈付きtrajectoryの全体は含まれていない。* [[code](https://github.com/cxcscmu/AgentRoboCritic)]
 - **[Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093)** (Gao et al., arXiv 2026) - *七つの分野にわたり、ResNet-18、DistilBERT、小さなMLPからなる欠陥のある分類器を 65 個作る。大半は学習データの汚染や削除によって、backdoor、ラベルの反転、shortcut、部分集団の欠落、クラスの欠落といった欠陥を入れたものである。LLMはsandboxの中で最大 30 ターン、重みを直接編集してモデルを修復し、ラベル付きの例の数、ツール（重みをテキストとして読む、重みをコードで扱う、モデルを実行する）、欠陥を知らせるかどうかを変えて試す。欠陥を知らせ、コードは使えるが例もモデルの実行もない条件では、GPT-6.2 astraとGPT-6.2 solが 23 タスク中それぞれ 12 タスク、Opus 5.5が 10 タスク、DeepSeek V4 Proが 2 タスクに合格し、同じ大きさのランダムな編集 384 件は一つも合格しない。backdoorは完全に取り除かれるかそのまま残るかのどちらかで、ラベルの反転はほとんど直らない。六つのタスクでの 1,244 回の実行では、欠陥を知らせてモデルの実行を許すと合格率は 62% だが、欠陥を知らせず重みをテキストとして読ませるだけだと 4% に下がり、ラベル付きの例 100 件は合格率を約 15 ポイント上げる。変更した重みが 100 個以下の実行では、変更された重みの 36% が統計的な外れ値で、同じテンソル全体では外れ値は 1.7% にすぎない。GPT-6.2 astraに欠陥が必ずあると強調するプロンプトを与えると、欠陥のあるネットワークは毎回直ったが、欠陥のない双子のネットワークの重みも毎回書き換えた。各条件は一回ずつしか実行しておらず、デプロイ時の欠陥モデルではLLMを一度も動かしておらず、分野は入力の種類やネットワークの大きさと切り分けられていない。公開された実行で使われたsandboxでは、ラベル付きの例 100 件とホストのファイルシステムを読むことができ、情報を変えて行った実行のうち 43 回にこの穴を使うコードがある。ただし、それらを除いてもどのLLMの合格率も 0.7 ポイントを超えては変わらず、本評価でこの印が付いた実行に合格したものはない。公開物には、モデル、非公開のテストデータ、全実行の対話と重みの編集が含まれる。* [[code](https://github.com/HeartyHaven/Bench-DoReMi)]
+- **[AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/abs/2612.30293)** (Cha, arXiv 2026) - *ウェブの質問と六つのソフトウェア製品を扱う英語の電話の台本 1,092 件を、聞く、検索する、話すを同時にできる音声アシスタントに聞かせる。採点するのは二点で、そのアシスタントがすでに検索した内容を踏まえて追加の質問ごとに再検索が必要だったか、そして発信者が制限時間までに正しい答えを聞けたかである。正しい選択はアシスタントによって違い、ウェブの追加質問 628 件のうち 363 件では、評価した五つのシステムの中に再検索すべきものとその必要がないものがあった。テキストを読んで答えるモデルで確かめると、もう一度検索すると正答率は証拠がないときに 36 ポイント、すでにあるときには 0.3 ポイント上がる。全二重の三つのアシスタントは、証拠がないウェブの質問の 22% から 99% で検索をせず、正しい答えのうち質問の終わりから 5 秒以内に言い終えたものは半分だけだが、遅れた答えの四分の三以上は 2 秒以内に話し始めていた。制限時間は順位も変える。録音された同じ 503 組の返答を、発信者の次の発話が予定された時点で打ち切ると、MoshiRAGは音声認識、Qwen3.8-27B、音声合成を順に通すバッファ型のパイプラインを正答 170 対 85 で上回るが、最後まで聞くと 222 対 326 で下回る。発信者は合成音声で、返答に反応しない固定の台本を読んでおり、質問と正解はLLMが作って確認し、採点もLLMが行ったが、人による確認についての記述はなく、各システムは設定ごとに各通話を一回ずつしか行っていない。Hugging Faceのデータとスクリプトで、保存された記録から論文の表を計算し直せるが、新しいアシスタントを採点するには元の文書を別に入手する必要がある。データのライセンスは非営利の研究だけを認め、データとコードのライセンスはどちらもAnthropicを対象から外している。* [[code](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts)]
 </details>
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
@@ -900,10 +901,11 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 このリストはコミュニティの手で保守されています。論文の提案、確認、説明文の執筆に協力してくださったすべての方に感謝します。
 
 <details>
-<summary><b>41人のコントリビューターを表示</b></summary>
+<summary><b>42人のコントリビューターを表示</b></summary>
 
 | | コントリビューター | 貢献内容 |
 |---|---|---|
+| <a href="https://github.com/sunggukcha"><img src="https://github.com/sunggukcha.png?size=48" width="48" height="48" alt="@sunggukcha"></a> | **[@sunggukcha](https://github.com/sunggukcha)** | 「評価とベンチマーク」に、音声アシスタントがいつ再検索すべきか、発信者が時間内に答えを聞けるかを電話の通話で評価するAICC Bench（[#57](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/57)）。著者本人による投稿 |
 | <a href="https://github.com/stablegradients"><img src="https://github.com/stablegradients.png?size=48" width="48" height="48" alt="@stablegradients"></a> | **[@stablegradients](https://github.com/stablegradients)** | 「計画と推論」に、連続的な報酬で平均よりもまれな高報酬のrolloutを重視するRLの目的関数Tail-Likelihood Reinforcement Learning (TailRL)（[#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)）。第一著者による投稿 |
 | <a href="https://github.com/ShreyasFadnavis"><img src="https://github.com/ShreyasFadnavis.png?size=48" width="48" height="48" alt="@ShreyasFadnavis"></a> | **[@ShreyasFadnavis](https://github.com/ShreyasFadnavis)** | 「応用分野」に、六つのコーディングエージェントが学習済みモデル十個の重みを層ごとに編集して枝刈りするWeight-Space Model Pruning（[#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)）。第一著者による投稿 |
 | <a href="https://github.com/yagobski"><img src="https://github.com/yagobski.png?size=48" width="48" height="48" alt="@yagobski"></a> | **[@yagobski](https://github.com/yagobski)** | 「安全性とアライメント」に、自己進化するエージェントがある権限の文脈で学んだことが別の文脈でデータを漏らす問題を扱うLearned Behavior as Ambient Authority。第一著者による提案（[#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)） |
@@ -957,6 +959,7 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 
 ## 🗓️ 更新履歴
 
+- **2026-12-31**: 著者の[@sunggukcha](https://github.com/sunggukcha)が送ってくれたAICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?を「評価とベンチマーク」に追加しました（[#57](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/57)）。台本どおりの電話の通話で、評価した三つの音声アシスタントは証拠がないウェブの質問の 22% から 99% で検索をせず、正しい答えの半分は質問の終わりから 5 秒たっても言い終わっていませんでした。608 本から 609 本になりました。
 - **2026-12-31**: 第一著者の[@stablegradients](https://github.com/stablegradients)が送ってくれたTail-Likelihood Reinforcement Learning (TailRL)を「計画と推論」に追加しました（[#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)）。平均ではなく、まれな高い報酬が出る確率を上げるように学習する方法で、ScreenSpot-ProではQwen2.5-VL-3BがRLOOの 1,024 回のクリックでの成績に 8 回で届きます。ただし 1,024 回クリックさせると、学習していないモデルのほうがどちらよりも多くの問題に当たります。607 本から 608 本になりました。
 - **2026-12-31**: 第一著者の[@ShreyasFadnavis](https://github.com/ShreyasFadnavis)が送ってくれたWeight-Space Model Pruningを「応用分野」に追加しました（[#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)）。六つのコーディングエージェントが学習済みモデル十個の重みを編集して枝刈りし、結果 60 個のうち 34 個がエージェントの見ていないテストに合格しました。合格した中で最も良いものが減らした計算量は、中央値で 7.8% です。606 本から 607 本になりました。
 - **2026-12-26**: 第一著者の[@yagobski](https://github.com/yagobski)が[#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)で提案したLearned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agentsを「安全性とアライメント」に追加しました。攻撃者がいなくても、エージェントが学んだノートや手順は、学習したことのない文脈で方針上禁じられた開示を 1.7 倍から 3.2 倍に増やし、各項目をその出どころの文脈に結び付けるとこの増加は消えます。605 本から 606 本になりました。

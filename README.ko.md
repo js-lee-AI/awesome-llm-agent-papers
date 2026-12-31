@@ -106,7 +106,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
   - [🌐 상호작용 환경 (61)](#environments)
   - [🚀 응용 분야 (62)](#applications)
 - **⚖️ 제3부: 전반에 걸친 과제**
-  - [📊 평가와 벤치마크 (65)](#evaluation)
+  - [📊 평가와 벤치마크 (66)](#evaluation)
   - [🛡️ 안전과 정렬 (71)](#safety)
 
 ## 🧭 배경
@@ -686,11 +686,11 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 ## ⚖️ 제3부: 전반에 걸친 과제
 
 <a id="evaluation"></a>
-### 📊 평가와 벤치마크 (65)
+### 📊 평가와 벤치마크 (66)
 *서베이 §9(평가와 벤치마크)에 해당합니다.*
 
 <details>
-<summary><b>논문 65편 보기</b></summary>
+<summary><b>논문 66편 보기</b></summary>
 
 - **[GAIA: a benchmark for General AI Assistants](https://arxiv.org/abs/2311.12983)** (Mialon et al., ICLR 2024) - *도구를 쓰는 범용 에이전트 어시스턴트의 기준 벤치마크다. 널리 쓰이는 공개 순위표들이 이를 바탕으로 frontier 에이전트의 발전을 추적한다.*
 - **[SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)** (Jimenez et al., ICLR 2024) - *코딩·소프트웨어 공학 에이전트의 사실상 표준 벤치마크이며, 여기서 SWE-bench Verified/Lite/Live/Multimodal 계열이 파생되었다.* [[code](https://github.com/SWE-bench/SWE-bench)]
@@ -758,6 +758,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/abs/2601.05503)** (Xie et al., EACL 2026) - *OverSearchQA를 만든다. 질문 1,188개 중 절반은 답할 수 없는 질문(답이 알려지지 않았거나, 전제가 틀렸거나, 조건이 부족한 질문)이고, 각 질문은 주제와 길이가 비슷한 답할 수 있는 질문과 짝을 이룬다. 아홉 모델에 질문당 최대 열 번 검색할 수 있는 Wikipedia 검색기를 주고 평가한다. 아홉 모델 평균으로 검색은 답할 수 있는 질문의 정답률을 55.5%에서 68.8%로 높이지만, 답할 수 없는 질문에서 답을 삼가는 비율은 54.7%에서 47.7%로 낮추고, 논문이 제안한 정답 하나당 비용(검색 호출에도 비용을 매긴다)을 약 두 배로 늘린다. o4-mini에서 reasoning effort를 low에서 high로 올리면 이 비용이 세 배 가까이 되는데 답을 삼가는 비율은 46.6%에서 45.4%로 떨어지고, o4-mini-deep-research는 검색 없는 GPT-4o-mini보다 정답 하나에 221배를 쓴다. 검색된 문서가 모두 질문에 답할 수 없다고 말하면 모델은 거의 항상 답을 삼가지만, 답할 수 없는 질문에서 그런 문서는 검색 결과의 13%에서 22%에 불과하다. 여섯 모델에서 답을 삼가도 된다고 알리거나 그 예시를 보여 주는 프롬프트는 이 비율을 50.2%에서 60.2%와 63.4% 사이로 올리고 정답률은 최대 1.8점 낮추는 반면, 질문마다 그런 합성 문서 열 개를 코퍼스에 넣으면 3.6점만 오른다. 정답 여부와 답을 삼갔는지는 평가 대상 모델이기도 한 GPT-4o-mini가 채점하며, 사람 한 명이 응답 100개로 대조한 일치율은 84%이다. 표에는 설정마다 숫자가 하나뿐이고 편차는 보고되지 않으며, 다중 턴 결과는 GPT-4o-mini만 다루고, 저장소에는 비상업, 변경 금지 라이선스로 질문만 공개되어 있을 뿐 검색을 실행하는 코드, 채점 코드, 모델 출력은 없다.* [[code](https://github.com/apple/ml-over-searching)]
 - **[AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](https://arxiv.org/abs/2611.26613)** (Du et al., arXiv 2026) - *GPT-6 Astra가 수치로 된 도구 호출로 로봇을 조종하면서 행동마다 그 자리의 의도를 함께 밝히게 하고, 같은 모델이 각 행동을 그 의도에 비추어 판정해 일곱 가지 실패 유형 중 하나를 붙이게 한다. 조작 벤치마크 12개의 에피소드 2,734개, 행동 약 13만 개를 다루며, 그중 2,100개 에피소드는 RoboDojo에서 나왔다. 실패한 행동의 54%는 잡기 실패이고, 밝힌 의도와 다른 물체를 고르거나 순서를 바꾼 경우는 0.2%이다. 실패의 57.7%는 같은 에피소드 안에서 나중에 바로잡히지만, 쥔 물체가 목표에서 어긋나거나 도구가 효과를 내지 못한 실패는 약 3분의 1만 바로잡힌다. 사람이 라벨을 단 행동 400개에서 이 critic은 결과를 79.25%(κ 0.497), 실패 유형을 80.68% 맞히고, 의도를 빼면 둘 다 약 25%로 떨어진다. 그 라벨 12,844개로 fine-tuning한 Muse-Glimmer-30B는 실패 유형 정확도가 32.58%에서 74.24%로 오르고 비용은 약 30분의 1이다. 모든 trajectory는 critic도 맡은 모델 하나에서 나왔고, 논문이 내세우는 90%가 넘는 일치율은 라벨을 단 사람이 다시 보고 받아들인 critic의 판정까지 정답으로 센 것이다. zero-shot 우위는 보통 거치는 과제별 fine-tuning 없이 돌린 π0.5와 InternW0-Δ를 상대로 한 것이고, 결정 하나에 약 32초가 걸려 π0.5의 0.11초와 차이가 크다. 공개된 것은 critic의 학습·테스트 데이터와 fine-tuning한 모델이며, 복구 분석에 쓴 주석 달린 trajectory 전체는 공개되지 않았다.* [[code](https://github.com/cxcscmu/AgentRoboCritic)]
 - **[Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093)** (Gao et al., arXiv 2026) - *일곱 개 분야에 걸쳐 ResNet-18, DistilBERT, 작은 MLP로 된 결함 있는 분류기 65개를 만든다. 대부분은 학습 데이터를 오염시키거나 지워서 backdoor, 뒤바뀐 라벨, shortcut, 빠진 하위 집단, 빠진 클래스 같은 결함을 넣은 것이다. LLM은 sandbox 안에서 최대 30턴 동안 가중치를 직접 고쳐 모델 하나를 수리하며, 라벨이 붙은 예제의 수, 도구(가중치를 텍스트로 읽기, 코드로 가중치 다루기, 모델 실행), 결함을 알려 주는지를 바꿔 가며 시험한다. 결함을 알려 주고 코드는 쓰게 하되 예제와 모델 실행은 주지 않으면 GPT-6.2 astra와 GPT-6.2 sol은 23개 과제 중 각각 12개, Opus 5.5는 10개, DeepSeek V4 Pro는 2개를 통과하고, 같은 크기의 무작위 편집 384개는 하나도 통과하지 못한다. backdoor는 완전히 제거되거나 그대로 남거나 둘 중 하나이고, 뒤바뀐 라벨은 거의 고치지 못한다. 여섯 과제에서 돌린 1,244회의 실행에서 통과율은 결함을 알려 주고 모델 실행을 허용하면 62%이지만, 결함을 알리지 않고 가중치를 텍스트로만 읽게 하면 4%로 떨어지며, 라벨이 붙은 예제 100개는 통과율을 15포인트가량 올린다. 가중치를 100개 이하로 바꾼 실행에서는 바뀐 가중치의 36%가 통계적 이상치인데, 같은 텐서 전체에서 이상치는 1.7%뿐이다. 결함이 반드시 있다고 강조하는 프롬프트를 주면 GPT-6.2 astra는 결함 있는 네트워크를 매번 고쳤지만, 결함이 없는 쌍둥이 네트워크의 가중치도 매번 바꿨다. 조건마다 한 번씩만 돌렸고, 배포 단계의 결함 모델에는 LLM을 한 번도 돌리지 않았으며, 분야는 입력 형식, 네트워크 크기와 겹쳐 있어 따로 떼어 볼 수 없다. 공개된 실행에 쓰인 sandbox에서는 라벨이 붙은 예제 100개와 호스트 파일 시스템을 읽을 수 있었고, 정보를 바꿔 가며 돌린 실행 중 43회에 이 틈을 이용한 코드가 있다. 다만 이들을 빼도 어느 LLM의 통과율도 0.7포인트 넘게 바뀌지 않고, 본 평가에서 이런 표시가 붙은 실행은 하나도 통과하지 않았다. 공개 자료에는 모델, 숨겨 둔 테스트 데이터, 모든 실행의 대화와 가중치 편집이 들어 있다.* [[code](https://github.com/HeartyHaven/Bench-DoReMi)]
+- **[AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/abs/2612.30293)** (Cha, arXiv 2026) - *웹 질문과 소프트웨어 제품 여섯 개를 다루는 영어 전화 대본 1,092개를, 듣기와 검색과 말하기를 동시에 할 수 있는 음성 비서에게 들려준다. 채점하는 것은 두 가지로, 그 비서가 이미 검색해 둔 내용을 고려할 때 후속 질문마다 다시 검색해야 했는지, 그리고 발신자가 정해진 시간 안에 정답을 들었는지다. 무엇이 맞는 선택인지는 비서에 따라 다르다. 웹 후속 질문 628개 중 363개에서 평가한 다섯 시스템 가운데 일부는 다시 검색해야 했고 나머지는 그럴 필요가 없었으며, 텍스트를 읽고 답하는 모델로 확인하면 추가 검색은 근거가 없을 때 정답률을 36포인트 높이지만 이미 있을 때는 0.3포인트만 높인다. 전이중(full-duplex) 비서 셋은 근거가 없는 웹 질문의 22%에서 99%까지 검색을 건너뛰고, 이들의 정답 중 질문이 끝난 지 5초 안에 완성된 것은 절반뿐인데, 늦은 답의 4분의 3 이상은 2초 안에 말을 시작한 것이었다. 시간 제한은 순위도 바꾼다. 녹음된 답변 503쌍에서, 발신자의 다음 차례가 예정된 시점에 답을 끊으면 MoshiRAG가 음성 인식, Qwen3.8-27B, 음성 합성을 차례로 거치는 버퍼링 방식의 파이프라인을 정답 170개 대 85개로 앞서지만, 끝까지 들으면 222개 대 326개로 뒤진다. 발신자는 합성 음성이고 답변에 반응하지 않는 고정된 대본을 읽으며, 질문과 정답은 LLM이 만들고 검토했고 채점도 LLM이 했는데 사람이 확인했다는 언급은 없으며, 시스템마다 각 통화를 설정별로 한 번씩만 진행했다. Hugging Face에 있는 데이터와 스크립트로 저장된 기록에서 논문의 표를 다시 계산할 수 있지만, 새 비서를 채점하려면 원문 문서를 따로 받아야 한다. 데이터 라이선스는 비상업적 연구만 허용하고, 데이터와 코드 라이선스 모두 Anthropic을 제외한다.* [[code](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts)]
 </details>
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
@@ -900,10 +901,11 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 이 목록은 커뮤니티가 함께 관리합니다. 논문을 제안하고, 검증하고, 설명을 달아 주신 모든 분께 감사드립니다:
 
 <details>
-<summary><b>기여자 41명 보기</b></summary>
+<summary><b>기여자 42명 보기</b></summary>
 
 | | 기여자 | 기여 내용 |
 |---|---|---|
+| <a href="https://github.com/sunggukcha"><img src="https://github.com/sunggukcha.png?size=48" width="48" height="48" alt="@sunggukcha"></a> | **[@sunggukcha](https://github.com/sunggukcha)** | 평가와 벤치마크 절에 음성 비서가 언제 다시 검색해야 하는지, 발신자가 제때 답을 듣는지를 전화 통화로 평가하는 AICC Bench 추가([#57](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/57)). 저자가 직접 제출 |
 | <a href="https://github.com/stablegradients"><img src="https://github.com/stablegradients.png?size=48" width="48" height="48" alt="@stablegradients"></a> | **[@stablegradients](https://github.com/stablegradients)** | 계획과 추론 절에 연속적인 보상에서 평균보다 드물게 나오는 높은 보상의 rollout을 중시하는 RL 목적 함수 Tail-Likelihood Reinforcement Learning (TailRL) 추가([#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)). 제1저자가 직접 제출 |
 | <a href="https://github.com/ShreyasFadnavis"><img src="https://github.com/ShreyasFadnavis.png?size=48" width="48" height="48" alt="@ShreyasFadnavis"></a> | **[@ShreyasFadnavis](https://github.com/ShreyasFadnavis)** | 응용 분야 절에 코딩 에이전트 여섯이 학습된 모델 열 개의 가중치를 레이어별로 고쳐 가지치기하는 Weight-Space Model Pruning 추가([#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)). 제1저자가 직접 제출 |
 | <a href="https://github.com/yagobski"><img src="https://github.com/yagobski.png?size=48" width="48" height="48" alt="@yagobski"></a> | **[@yagobski](https://github.com/yagobski)** | 안전과 정렬 절에 자기 진화 에이전트가 한 권한 맥락에서 학습한 것이 다른 맥락에서 데이터를 유출하는 문제를 다룬 Learned Behavior as Ambient Authority. 제1저자가 제안([#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)) |
@@ -957,6 +959,7 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 
 ## 🗓️ 업데이트 기록
 
+- **2026-12-31**: 저자 [@sunggukcha](https://github.com/sunggukcha)가 보내 준 AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?을 평가와 벤치마크 절에 추가했습니다([#57](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/57)). 대본으로 만든 전화 통화에서, 평가한 음성 비서 셋은 근거가 없는 웹 질문의 22%에서 99%까지 검색을 건너뛰었고, 정답의 절반은 질문이 끝난 지 5초가 지나도 끝나지 않았습니다. 608편에서 609편으로 늘었습니다.
 - **2026-12-31**: 제1저자 [@stablegradients](https://github.com/stablegradients)가 보내 준 Tail-Likelihood Reinforcement Learning (TailRL)을 계획과 추론 절에 추가했습니다([#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)). 평균보다 드문 높은 보상이 나올 확률을 높이도록 학습하는 방법으로, ScreenSpot-Pro에서 Qwen2.5-VL-3B는 RLOO가 1,024번 클릭해야 얻는 성적에 8번 만에 도달합니다. 다만 1,024번 클릭하면 학습하지 않은 모델이 둘보다 더 많은 문항을 맞힙니다. 607편에서 608편으로 늘었습니다.
 - **2026-12-31**: 제1저자 [@ShreyasFadnavis](https://github.com/ShreyasFadnavis)가 보내 준 Weight-Space Model Pruning을 응용 분야 절에 추가했습니다([#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)). 코딩 에이전트 여섯이 학습된 모델 열 개의 가중치를 고쳐 가지치기했고, 결과 60개 중 34개가 에이전트가 보지 못한 테스트를 통과했습니다. 통과한 것 중 가장 나은 모델들은 연산량을 중앙값 기준 7.8% 줄였습니다. 606편에서 607편으로 늘었습니다.
 - **2026-12-26**: 제1저자 [@yagobski](https://github.com/yagobski)가 [#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)에서 제안한 Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents를 안전과 정렬 절에 추가했습니다. 공격자가 없어도 에이전트가 학습한 노트와 절차는 학습한 적 없는 맥락에서 정책상 금지된 공개를 1.7배에서 3.2배로 늘리며, 각 항목을 그것이 나온 맥락에 묶어 두면 이 증가가 사라집니다. 605편에서 606편으로 늘었습니다.
