@@ -98,7 +98,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
   - [📚 서베이와 포지션 페이퍼 (64)](#surveys)
   - [🏗️ 에이전트 아키텍처와 프레임워크 (55)](#architectures)
 - **🧱 제1부: 핵심 구성 요소**
-  - [🧠 계획과 추론 (56)](#planning)
+  - [🧠 계획과 추론 (57)](#planning)
   - [💾 메모리 (61)](#memory)
   - [🔧 도구 사용 (51)](#tools)
   - [🤝 다중 에이전트 시스템 (61)](#multi-agent)
@@ -257,11 +257,11 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 ## 🧱 제1부: 핵심 구성 요소
 
 <a id="planning"></a>
-### 🧠 계획과 추론 (56)
+### 🧠 계획과 추론 (57)
 *서베이 §4(계획과 추론)에 해당합니다.*
 
 <details>
-<summary><b>논문 56편 보기</b></summary>
+<summary><b>논문 57편 보기</b></summary>
 
 - **[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903)** (Wei et al., NeurIPS 2022) - *사실상 모든 LLM 에이전트 추론·계획 모듈의 바탕에 있는 기초 기법이자, CoT/ToT/ReAct 계보 전체의 출발점이다.*
 - **[Self-Consistency Improves Chain of Thought Reasoning in Language Models](https://arxiv.org/abs/2203.11171)** (Wang et al., ICLR 2023) - *에이전트의 추론·계획 파이프라인 안에서 널리 재사용되는 표준 추론 시점 ensemble·검증 전략이다.*
@@ -320,6 +320,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[Judged Useless, Queried Anyway: Tool-Using Agents Rarely Turn Their Own Evidence Judgments into Stopping Decisions](https://arxiv.org/abs/2610.06191)** (Zhang et al., arXiv 2026) - *도구를 쓰는 에이전트가 증거를 두고 내린 판단과 그다음 행동을 떼어서 본다. 실험은 검색 소스가 일부러 실패하도록 만든 HotpotQA에서 했다. 일곱 에이전트가 실패하는 소스의 결과를 쓸모없다고 판단한 비율은 97%에서 100%였지만, 그런 판단이 다섯 번 이어진 뒤에도 도움을 받지 않은 Qwen3-8B는 292문항 중 1문항에서만 답을 냈고, 프롬프트에 적은 중단 규칙은 기껏해야 일부만 지켜졌다. 쓸모없는 결과가 다섯 번 나오면 답하게 만드는 규칙을 harness가 강제하자, 여섯 가지 실패 조건에서 공개 모델 넷과 Claude Haiku 4.5의 성공률이 0.026에서 0.097만큼 올랐다. 실패는 시뮬레이션한 것이다.* [[code](https://github.com/bennidict23/judged-useless-queried-anyway)]
 - **[Thinking Before Thinking: Scaling Agentic Inference Through Meta-Reasoning](https://arxiv.org/abs/2609.38147)** (Dahal et al., arXiv 2026) - *에이전트의 제어와 실제 작업을 나눈다. 작업자가 과제를 하는 동안 제어기는 매 주기마다 진행 상황을 간추린 기록을 갱신하고, 다음 단계를 제안하고, 남은 호출 예산에 비춰 따져 본 뒤 작업자를 보낸다. 전체 출력은 메모리에 두고 다시 쓴다. 같은 작업자와 예산을 쓰는 직접 제어 에이전트와 비교하면 모델과 벤치마크 조합 12개 모두에서 점수가 높았고, 벤치마크별 평균으로 3.6에서 4.2포인트 앞섰다. ProgramBench에서는 GPT-5.5로 71.5%에 이르러 Codex의 58.0%, 직접 제어의 63.7%보다 높았다. 그러나 Opus 4.8로 호출을 400번 쓸 때는 56.6%로, 직접 제어의 62.7%에 뒤졌다.*
 - **[Think Twice, Act Once: Verifier-Guided Action Selection For Embodied Agents (VegAS)](https://arxiv.org/abs/2605.12620)** (Singhi et al., CVPR Findings 2026) - *가정 시뮬레이터 안에서 움직이는 MLLM 에이전트가 매 단계 후보 행동 16개를 뽑으면, 생성형 검증기가 각 행동에 판정을 다섯 번씩 내리고 점수가 가장 높은 행동을 실행하며, 정책 자체는 바꾸지 않는다. 검증기는 정책과 같은 Qwen2.5-VL-3B를, OpenAI o3가 성공한 trajectory에서 합성한 실패 trajectory로 미세 조정한 것이고, 합성된 실패에는 잘못 고른 물체, 잘못 고른 놓을 곳, 빠뜨린 선행 조건이 들어 있다. Habitat 2.0의 LangR에서 평균 성공률은 chain-of-thought 정책의 65%에서 71%로, 여러 물체를 다루는 과제에서는 25%에서 34%로 오르며, 같은 모델을 zero-shot 검증기로 쓰면 64%에 그친다. EB-ALFRED에서는 44%에서 49%로, Gemma-3-4B로는 48%에서 51%로 오르고, 3B 검증기는 zero-shot Qwen2.5-VL-72B 정책을 30%에서 38%로 끌어올리며, 호출 수를 같게 맞추면 호출을 늘릴수록 self-consistency보다 더 많이 오른다. 모든 실험은 고수준 행동을 쓰는 시뮬레이터 안에서 이루어졌고, 한 단계에 모델 호출 96번과 8초가 들어 행동 하나만 뽑을 때의 3초보다 길며, EB-ALFRED의 시각적 외형 과제는 48%에서 41%로 떨어진다. 이미지를 보지 않는 검증기도 LangR에서는 똑같고(둘 다 71%) EB-ALFRED에서는 거의 비슷하며(47.5% 대 49%), 코드는 아직 공개되지 않았다.*
+- **[Tail-Likelihood Reinforcement Learning (TailRL)](https://arxiv.org/abs/2609.02987)** (Ramasubramanian et al., arXiv 2026) - *연속적인 값을 갖는 보상으로 RL을 할 때, 보상의 평균 대신 분포의 위쪽 꼬리를 목표로 삼는 목적 함수다. 무작위로 뽑은 보상 기준값을 rollout이 넘을 로그 확률을 최대화하고, 그 gradient는 모든 k에 대한 Best-of-k gradient를 섞은 형태이며, GRPO나 RLOO 파이프라인에서는 advantage 계산만 바꾸면 된다. 스크린샷에서 올바른 요소를 클릭하는 벤치마크인 ScreenSpot-Pro에서 한 번만 클릭하면 RLOO와 비슷하지만, RLOO의 Pass@1024에는 Qwen2.5-VL-3B가 클릭 8번, 7B가 4번 만에 도달한다. 텍스트 미로에서는 최단 경로를 10,000번에 한 번꼴로 찾는 초기 정책에서도 학습하지만, GRPO와 RLOO는 이런 조건에서 안정적으로 학습하지 못한다. Qwen3-1.7B에게 C++ 프로그램을 더 빠르게 고쳐 쓰게 하면 GRPO와 RLOO는 입력을 그대로 베끼는 데 머무는 반면, TailRL이 고쳐 쓴 1,024개 중 가장 빠른 프로그램은 평균 7.7배 빠르다. 그 대신 한 번에 올바른 프로그램을 쓰는 비율은 55%로 GRPO의 98%보다 낮다. 모든 과제는 여러 단계로 이어지는 에이전트 실행이 아니라 응답 한 번으로 끝나며, Pass@k는 클릭 k번 중 맞은 것이 있는지만 셀 뿐 어느 클릭을 써야 하는지는 알려 주지 않는다. GUI 결과는 방법마다 한 번씩만 학습한 것이고, 저장소의 결과 파일을 보면 학습하지 않은 3B와 7B 모델이 1,024번 안에 맞힌 문항은 70%와 76%로 TailRL의 51%와 55%보다 많은데, 논문에는 이 비교가 없다. 같은 저장소는 C++ 과제의 baseline을 500 스텝에서, TailRL을 300 스텝에서 평가했지만, 논문은 모두 300 스텝이라고 적었다.* [[code](https://github.com/Zanette-Labs/TailRL)]
 </details>
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
@@ -899,10 +900,11 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 이 목록은 커뮤니티가 함께 관리합니다. 논문을 제안하고, 검증하고, 설명을 달아 주신 모든 분께 감사드립니다:
 
 <details>
-<summary><b>기여자 40명 보기</b></summary>
+<summary><b>기여자 41명 보기</b></summary>
 
 | | 기여자 | 기여 내용 |
 |---|---|---|
+| <a href="https://github.com/stablegradients"><img src="https://github.com/stablegradients.png?size=48" width="48" height="48" alt="@stablegradients"></a> | **[@stablegradients](https://github.com/stablegradients)** | 계획과 추론 절에 연속적인 보상에서 평균보다 드물게 나오는 높은 보상의 rollout을 중시하는 RL 목적 함수 Tail-Likelihood Reinforcement Learning (TailRL) 추가([#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)). 제1저자가 직접 제출 |
 | <a href="https://github.com/ShreyasFadnavis"><img src="https://github.com/ShreyasFadnavis.png?size=48" width="48" height="48" alt="@ShreyasFadnavis"></a> | **[@ShreyasFadnavis](https://github.com/ShreyasFadnavis)** | 응용 분야 절에 코딩 에이전트 여섯이 학습된 모델 열 개의 가중치를 레이어별로 고쳐 가지치기하는 Weight-Space Model Pruning 추가([#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)). 제1저자가 직접 제출 |
 | <a href="https://github.com/yagobski"><img src="https://github.com/yagobski.png?size=48" width="48" height="48" alt="@yagobski"></a> | **[@yagobski](https://github.com/yagobski)** | 안전과 정렬 절에 자기 진화 에이전트가 한 권한 맥락에서 학습한 것이 다른 맥락에서 데이터를 유출하는 문제를 다룬 Learned Behavior as Ambient Authority. 제1저자가 제안([#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)) |
 | <a href="https://github.com/1mocat"><img src="https://github.com/1mocat.png?size=48" width="48" height="48" alt="@1mocat"></a> | **[@1mocat](https://github.com/1mocat)** | 안전과 정렬 절에 에이전트 공격과 방어를 다룬 논문 일곱 편 RedCode, RedCodeAgent, BlueCodeAgent, DecodingTrust-Agent Platform (DTap), AgentCIScope, Where You Inject Matters, DecodingTrust-Lab 추가([#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)). 일곱 편 모두의 저자이자 다섯 편의 제1저자가 직접 제출 |
@@ -955,6 +957,7 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 
 ## 🗓️ 업데이트 기록
 
+- **2026-12-31**: 제1저자 [@stablegradients](https://github.com/stablegradients)가 보내 준 Tail-Likelihood Reinforcement Learning (TailRL)을 계획과 추론 절에 추가했습니다([#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)). 평균보다 드문 높은 보상이 나올 확률을 높이도록 학습하는 방법으로, ScreenSpot-Pro에서 Qwen2.5-VL-3B는 RLOO가 1,024번 클릭해야 얻는 성적에 8번 만에 도달합니다. 다만 1,024번 클릭하면 학습하지 않은 모델이 둘보다 더 많은 문항을 맞힙니다. 607편에서 608편으로 늘었습니다.
 - **2026-12-31**: 제1저자 [@ShreyasFadnavis](https://github.com/ShreyasFadnavis)가 보내 준 Weight-Space Model Pruning을 응용 분야 절에 추가했습니다([#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)). 코딩 에이전트 여섯이 학습된 모델 열 개의 가중치를 고쳐 가지치기했고, 결과 60개 중 34개가 에이전트가 보지 못한 테스트를 통과했습니다. 통과한 것 중 가장 나은 모델들은 연산량을 중앙값 기준 7.8% 줄였습니다. 606편에서 607편으로 늘었습니다.
 - **2026-12-26**: 제1저자 [@yagobski](https://github.com/yagobski)가 [#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)에서 제안한 Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents를 안전과 정렬 절에 추가했습니다. 공격자가 없어도 에이전트가 학습한 노트와 절차는 학습한 적 없는 맥락에서 정책상 금지된 공개를 1.7배에서 3.2배로 늘리며, 각 항목을 그것이 나온 맥락에 묶어 두면 이 증가가 사라집니다. 605편에서 606편으로 늘었습니다.
 - **2026-12-26**: 일곱 편 모두의 저자이자 다섯 편의 제1저자인 [@1mocat](https://github.com/1mocat)가 보내 준 에이전트 보안 논문 일곱 편 RedCode, RedCodeAgent, BlueCodeAgent, DecodingTrust-Agent Platform (DTap), AgentCIScope, Where You Inject Matters, DecodingTrust-Lab을 안전과 정렬 절에 추가했습니다([#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)). DTap에서는 시험한 에이전트 중 가장 강한 Claude Code도 공격의 25.2%에 뚫렸고, AgentCIScope에서는 모든 에이전트가 과제의 32.5% 이상에서 보호해야 할 정보를 유출했습니다. 598편에서 605편으로 늘었습니다.

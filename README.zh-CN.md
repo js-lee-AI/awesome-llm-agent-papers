@@ -98,7 +98,7 @@
   - [📚 综述与立场论文 (64)](#surveys)
   - [🏗️ 智能体架构与框架 (55)](#architectures)
 - **🧱 第一部分：核心组成**
-  - [🧠 规划与推理 (56)](#planning)
+  - [🧠 规划与推理 (57)](#planning)
   - [💾 记忆 (61)](#memory)
   - [🔧 工具使用 (51)](#tools)
   - [🤝 多智能体系统 (61)](#multi-agent)
@@ -257,11 +257,11 @@
 ## 🧱 第一部分：核心组成
 
 <a id="planning"></a>
-### 🧠 规划与推理 (56)
+### 🧠 规划与推理 (57)
 *对应综述 §4（规划与推理）。*
 
 <details>
-<summary><b>展开 56 篇论文</b></summary>
+<summary><b>展开 57 篇论文</b></summary>
 
 - **[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903)** (Wei et al., NeurIPS 2022) - *几乎所有 LLM 智能体推理与规划模块背后的基础技术，也是整个 CoT/ToT/ReAct 谱系的起点。*
 - **[Self-Consistency Improves Chain of Thought Reasoning in Language Models](https://arxiv.org/abs/2203.11171)** (Wang et al., ICLR 2023) - *标准的推理阶段 ensemble 与验证策略，在智能体的推理和规划流水线中广泛复用。*
@@ -320,6 +320,7 @@
 - **[Judged Useless, Queried Anyway: Tool-Using Agents Rarely Turn Their Own Evidence Judgments into Stopping Decisions](https://arxiv.org/abs/2610.06191)** (Zhang et al., arXiv 2026) - *把使用工具的智能体对证据得出的判断与它接下来的行动分开来看，实验在一个故意让搜索源失效的 HotpotQA 上进行：七个智能体判定失效源的结果无用的比例为 97% 到 100%，但在连续五次这样的判断之后，不加辅助的 Qwen3-8B 在 292 个问题中只对 1 个给出了答案，写进提示的停止规则最多只被部分遵守；由 harness 强制执行、在五次无用结果后强制作答的规则，让四个开放模型和 Claude Haiku 4.5 在六种失效情形下的成功率提高 0.026 到 0.097。失效是模拟的。* [[code](https://github.com/bennidict23/judged-useless-queried-anyway)]
 - **[Thinking Before Thinking: Scaling Agentic Inference Through Meta-Reasoning](https://arxiv.org/abs/2609.38147)** (Dahal et al., arXiv 2026) - *把智能体的控制与具体工作分开：由执行者完成任务，控制器在每个周期更新一份精简的进度记录，提出下一步，按剩余的调用预算权衡后分派执行者，完整输出存进记忆以便复用。与使用相同执行者和预算的直接控制智能体相比，它在全部 12 个模型与基准组合中得分都更高，按基准平均高出 3.6 到 4.2 个点；在 ProgramBench 上用 GPT-5.5 达到 71.5%，Codex 为 58.0%，直接控制为 63.7%。但用 Opus 4.8、调用 400 次时，它落后于直接控制，为 56.6% 对 62.7%。*
 - **[Think Twice, Act Once: Verifier-Guided Action Selection For Embodied Agents (VegAS)](https://arxiv.org/abs/2605.12620)** (Singhi et al., CVPR Findings 2026) - *在模拟家居环境中行动的 MLLM 智能体每一步采样 16 个候选动作，由生成式验证器对每个动作各给出五次判定，执行得分最高的动作，策略本身不变；验证器与策略同为 Qwen2.5-VL-3B，用 OpenAI o3 从成功 trajectory 合成的失败 trajectory 微调而成，合成的失败包括拿错物体、放错位置和漏掉前置条件。在 Habitat 2.0 的 LangR 上，平均成功率从 chain-of-thought 策略的 65% 升到 71%，多物体任务从 25% 升到 34%，而把同一模型当作 zero-shot 验证器只有 64%；在 EB-ALFRED 上从 44% 升到 49%，换成 Gemma-3-4B 则从 48% 升到 51%，这个 3B 验证器还把 zero-shot 的 Qwen2.5-VL-72B 策略从 30% 提高到 38%，在调用次数相同时，随着调用增加它比 self-consistency 提升得更多。所有测试都在使用高层动作的模拟器中进行，每一步要调用模型 96 次、耗时 8 秒，只出一个动作时为 3 秒；EB-ALFRED 上的视觉外观任务从 48% 降到 41%；看不到图像的验证器在 LangR 上同样好（都是 71%），在 EB-ALFRED 上也接近（47.5% 对 49%）；代码尚未发布。*
+- **[Tail-Likelihood Reinforcement Learning (TailRL)](https://arxiv.org/abs/2609.02987)** (Ramasubramanian et al., arXiv 2026) - *面向连续奖励的 RL 目标函数，不再优化奖励的均值，而是优化奖励分布的上尾：最大化 rollout 超过一个随机抽取的奖励阈值的对数概率，其梯度是所有 k 的 Best-of-k 梯度的混合，在 GRPO 或 RLOO 流水线中只需改动 advantage 的计算。ScreenSpot-Pro 考察在截图中点击正确元素的能力，只点一次时它与 RLOO 相当，但要达到 RLOO 的 Pass@1024，Qwen2.5-VL-3B 只需点 8 次，7B 只需 4 次。在文本迷宫中，即使初始策略大约每 10,000 次才找到一次最短路径，它也能学会，而 GRPO 和 RLOO 在这种条件下无法稳定学习。让 Qwen3-1.7B 把 C++ 程序改写得更快时，GRPO 和 RLOO 停留在照抄输入，而 TailRL 的 1,024 次改写中最快的一次平均加速 7.7 倍，代价是单次改写正确的比例更低（55%，GRPO 为 98%）。所有任务都是一次回答，而不是多步的智能体运行；Pass@k 只统计 k 次点击中有没有命中，并不说明该用哪一次。GUI 实验中每种方法只训练了一次，而且仓库的结果文件显示，未经训练的 3B 和 7B 模型在 1,024 次以内点中了 70% 和 76% 的题目，高于 TailRL 的 51% 和 55%，论文没有给出这一比较。同一仓库在第 500 步评估 C++ 任务的 baseline，在第 300 步评估 TailRL，而论文写的是全部在第 300 步。* [[code](https://github.com/Zanette-Labs/TailRL)]
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -899,10 +900,11 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 这份清单由社区共同维护。感谢每一位推荐、核实或注释过论文的朋友：
 
 <details>
-<summary><b>展开 40 位贡献者</b></summary>
+<summary><b>展开 41 位贡献者</b></summary>
 
 | | 贡献者 | 贡献内容 |
 |---|---|---|
+| <a href="https://github.com/stablegradients"><img src="https://github.com/stablegradients.png?size=48" width="48" height="48" alt="@stablegradients"></a> | **[@stablegradients](https://github.com/stablegradients)** | Tail-Likelihood Reinforcement Learning (TailRL)：面向连续奖励的 RL 目标函数，比起平均水平更看重少见的高奖励 rollout，收入规划与推理（[#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)）。由第一作者提交 |
 | <a href="https://github.com/ShreyasFadnavis"><img src="https://github.com/ShreyasFadnavis.png?size=48" width="48" height="48" alt="@ShreyasFadnavis"></a> | **[@ShreyasFadnavis](https://github.com/ShreyasFadnavis)** | Weight-Space Model Pruning：让六个编码智能体逐层编辑权重，为十个训练好的模型做剪枝，收入应用领域（[#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)）。由第一作者提交 |
 | <a href="https://github.com/yagobski"><img src="https://github.com/yagobski.png?size=48" width="48" height="48" alt="@yagobski"></a> | **[@yagobski](https://github.com/yagobski)** | Learned Behavior as Ambient Authority：研究自我进化智能体在一个授权情境中学到的东西如何在其他情境中泄露数据；由第一作者推荐，收入安全与对齐（[#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)） |
 | <a href="https://github.com/1mocat"><img src="https://github.com/1mocat.png?size=48" width="48" height="48" alt="@1mocat"></a> | **[@1mocat](https://github.com/1mocat)** | RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters 和 DecodingTrust-Lab：七篇关于攻击与防御智能体的论文，收入安全与对齐（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。由七篇论文共同的作者、其中五篇的第一作者提交 |
@@ -955,6 +957,7 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 
 ## 🗓️ 更新记录
 
+- **2026-12-31**: 新增 Tail-Likelihood Reinforcement Learning (TailRL)，由第一作者 [@stablegradients](https://github.com/stablegradients) 提交，收入规划与推理（[#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)）。它的训练目标是提高少见的高奖励出现的概率，而不是平均奖励；在 ScreenSpot-Pro 上，Qwen2.5-VL-3B 只需点 8 次就能达到 RLOO 点 1,024 次的成绩，不过同样点 1,024 次时，未经训练的模型命中的题目比两者都多。从 607 篇增至 608 篇。
 - **2026-12-31**: 新增 Weight-Space Model Pruning，由第一作者 [@ShreyasFadnavis](https://github.com/ShreyasFadnavis) 提交，收入应用领域（[#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)）。六个编码智能体通过编辑权重为十个训练好的模型做剪枝，60 个结果中有 34 个通过了它们从未见过的测试，最好的通过版本节省的计算量中位数为 7.8%。从 606 篇增至 607 篇。
 - **2026-12-26**: 新增 Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents，由第一作者 [@yagobski](https://github.com/yagobski) 在 [#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51) 中推荐，收入安全与对齐。即使没有攻击者，智能体学到的笔记和流程也会让它在从未学习过的情境中把政策禁止的泄露增至 1.7 到 3.2 倍；把每一项绑定到它所来自的情境，这一增幅就会消失。从 605 篇增至 606 篇。
 - **2026-12-26**: 新增七篇智能体安全论文：RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters 和 DecodingTrust-Lab，由七篇论文共同的作者、其中五篇的第一作者 [@1mocat](https://github.com/1mocat) 提交，收入安全与对齐（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。在 DTap 中，即使是被测智能体里最稳健的 Claude Code 也有 25.2% 的攻击成功；在 AgentCIScope 中，每个智能体都在至少 32.5% 的任务中泄露了应受保护的信息。从 598 篇增至 605 篇。

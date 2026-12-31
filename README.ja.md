@@ -98,7 +98,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
   - [📚 サーベイとポジションペーパー (64)](#surveys)
   - [🏗️ エージェントのアーキテクチャとフレームワーク (55)](#architectures)
 - **🧱 第1部：中核となる構成要素**
-  - [🧠 計画と推論 (56)](#planning)
+  - [🧠 計画と推論 (57)](#planning)
   - [💾 メモリ (61)](#memory)
   - [🔧 ツール利用 (51)](#tools)
   - [🤝 マルチエージェントシステム (61)](#multi-agent)
@@ -257,11 +257,11 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 ## 🧱 第1部：中核となる構成要素
 
 <a id="planning"></a>
-### 🧠 計画と推論 (56)
+### 🧠 計画と推論 (57)
 *サーベイの§4（計画と推論）に対応します。*
 
 <details>
-<summary><b>56本の論文を表示</b></summary>
+<summary><b>57本の論文を表示</b></summary>
 
 - **[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903)** (Wei et al., NeurIPS 2022) - *ほぼすべてのLLMエージェントの推論・計画モジュールの土台にある基礎技術で、CoT、ToT、ReActと続く系譜全体の出発点である。*
 - **[Self-Consistency Improves Chain of Thought Reasoning in Language Models](https://arxiv.org/abs/2203.11171)** (Wang et al., ICLR 2023) - *推論時のensembleと検証の標準的な戦略で、エージェントの推論・計画のパイプラインのなかで広く再利用されている。*
@@ -320,6 +320,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[Judged Useless, Queried Anyway: Tool-Using Agents Rarely Turn Their Own Evidence Judgments into Stopping Decisions](https://arxiv.org/abs/2610.06191)** (Zhang et al., arXiv 2026) - *ツールを使うエージェントが証拠について下した判断と、その次の行動を切り分けて調べる。実験は、検索ソースがわざと失敗するようにしたHotpotQAで行った。七つのエージェントは、失敗するソースの結果を 97% から 100% の割合で役に立たないと判断したが、そうした判断が五回続いた後でも、補助のないQwen3-8Bが回答したのは 292 問中 1 問だけで、プロンプトに書いた停止ルールは良くても部分的にしか守られなかった。役に立たない結果が五回出たら回答させるルールをharnessが強制すると、六つの失敗条件で、四つのオープンモデルとClaude Haiku 4.5の成功率が 0.026 から 0.097 上がった。失敗は模擬である。* [[code](https://github.com/bennidict23/judged-useless-queried-anyway)]
 - **[Thinking Before Thinking: Scaling Agentic Inference Through Meta-Reasoning](https://arxiv.org/abs/2609.38147)** (Dahal et al., arXiv 2026) - *エージェントの制御と作業を分ける。作業者がタスクをこなす一方で、制御器は毎サイクル、進み具合を簡潔にまとめた記録を更新し、次の手を提案し、残りの呼び出し予算と照らして比べたうえで作業者を送り出す。完全な出力はメモリに残して再利用する。同じ作業者と予算を使う直接制御のエージェントと比べると、モデルとベンチマークの 12 の組み合わせすべてで得点が高く、ベンチマークごとの平均で 3.6 から 4.2 ポイント上回った。ProgramBenchではGPT-5.5で 71.5% に達し、Codexの 58.0%、直接制御の 63.7% を上回った。ただし、Opus 4.8で呼び出しが 400 回のときは、56.6% 対 62.7% で直接制御を下回った。*
 - **[Think Twice, Act Once: Verifier-Guided Action Selection For Embodied Agents (VegAS)](https://arxiv.org/abs/2605.12620)** (Singhi et al., CVPR Findings 2026) - *模擬された家の中で動くMLLMエージェントが各ステップで候補の行動を 16 個サンプリングし、生成型の検証器がそれぞれに判定を五回ずつ出して最も点の高い行動を実行する。ポリシー自体は変えない。検証器はポリシーと同じQwen2.5-VL-3Bを、OpenAI o3が成功したtrajectoryから合成した失敗のtrajectoryで微調整したもので、合成された失敗には物体の取り違え、置き場所の取り違え、前提条件の見落としが含まれる。Habitat 2.0のLangRでは平均成功率がchain-of-thoughtのポリシーの 65% から 71% に、複数の物体を扱うタスクでは 25% から 34% に上がり、同じモデルをzero-shotの検証器として使うと 64% にとどまる。EB-ALFREDでは 44% から 49% に、Gemma-3-4Bでは 48% から 51% に上がり、3B の検証器はzero-shotのQwen2.5-VL-72Bのポリシーを 30% から 38% に引き上げ、呼び出し回数をそろえると、回数を増やしたときの伸びがself-consistencyより大きい。すべての実験は高レベルの行動を使うシミュレーターの中で行われ、一ステップにモデル呼び出し 96 回と 8 秒かかって行動を一つだけ出すときの 3 秒より長く、EB-ALFREDの見た目に関するタスクは 48% から 41% に下がる。画像を見ない検証器でもLangRでは同じ（どちらも 71%）、EB-ALFREDでもほぼ同じ（47.5% 対 49%）結果になり、コードはまだ公開されていない。*
+- **[Tail-Likelihood Reinforcement Learning (TailRL)](https://arxiv.org/abs/2609.02987)** (Ramasubramanian et al., arXiv 2026) - *連続的な値をとる報酬のためのRLの目的関数で、報酬の平均ではなく分布の上側の裾を目標にする。ランダムに選んだ報酬のしきい値をrolloutが超える対数確率を最大化し、その勾配はすべてのkについてのBest-of-kの勾配を混ぜたものになり、GRPOやRLOOのパイプラインではadvantageの計算を変えるだけで済む。スクリーンショットの中の正しい要素をクリックするベンチマークScreenSpot-Proでは、一回だけのクリックならRLOOと同程度だが、RLOOのPass@1024にはQwen2.5-VL-3Bで 8 回、7B で 4 回のクリックで届く。テキストの迷路では、最短経路を 10,000 回に一回ほどしか見つけない初期の方策からでも学習できるが、GRPOとRLOOはこの条件では安定して学習できない。Qwen3-1.7BにC++プログラムをより速く書き直させると、GRPOとRLOOは入力をそのまま写すだけになるのに対し、TailRLが書き直した 1,024 個のうち最も速いものは平均で 7.7 倍速い。その代わり、一回で正しいプログラムを書く割合は 55% で、GRPOの 98% より低い。どのタスクも複数ステップのエージェント実行ではなく応答一つで終わり、Pass@kはk回のクリックの中に当たりがあるかを数えるだけで、どのクリックを使うべきかは示さない。GUIの結果は手法ごとに一回の学習によるもので、リポジトリの結果ファイルによると、学習していない 3B と 7B のモデルが 1,024 回以内に当てた問題は 70% と 76% で、TailRLの 51% と 55% より多いが、論文にはこの比較がない。同じリポジトリではC++タスクのbaselineが 500 ステップ、TailRLが 300 ステップで評価されているが、論文はすべて 300 ステップとしている。* [[code](https://github.com/Zanette-Labs/TailRL)]
 </details>
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
@@ -899,10 +900,11 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 このリストはコミュニティの手で保守されています。論文の提案、確認、説明文の執筆に協力してくださったすべての方に感謝します。
 
 <details>
-<summary><b>40人のコントリビューターを表示</b></summary>
+<summary><b>41人のコントリビューターを表示</b></summary>
 
 | | コントリビューター | 貢献内容 |
 |---|---|---|
+| <a href="https://github.com/stablegradients"><img src="https://github.com/stablegradients.png?size=48" width="48" height="48" alt="@stablegradients"></a> | **[@stablegradients](https://github.com/stablegradients)** | 「計画と推論」に、連続的な報酬で平均よりもまれな高報酬のrolloutを重視するRLの目的関数Tail-Likelihood Reinforcement Learning (TailRL)（[#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)）。第一著者による投稿 |
 | <a href="https://github.com/ShreyasFadnavis"><img src="https://github.com/ShreyasFadnavis.png?size=48" width="48" height="48" alt="@ShreyasFadnavis"></a> | **[@ShreyasFadnavis](https://github.com/ShreyasFadnavis)** | 「応用分野」に、六つのコーディングエージェントが学習済みモデル十個の重みを層ごとに編集して枝刈りするWeight-Space Model Pruning（[#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)）。第一著者による投稿 |
 | <a href="https://github.com/yagobski"><img src="https://github.com/yagobski.png?size=48" width="48" height="48" alt="@yagobski"></a> | **[@yagobski](https://github.com/yagobski)** | 「安全性とアライメント」に、自己進化するエージェントがある権限の文脈で学んだことが別の文脈でデータを漏らす問題を扱うLearned Behavior as Ambient Authority。第一著者による提案（[#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)） |
 | <a href="https://github.com/1mocat"><img src="https://github.com/1mocat.png?size=48" width="48" height="48" alt="@1mocat"></a> | **[@1mocat](https://github.com/1mocat)** | 「安全性とアライメント」に、エージェントへの攻撃と防御を扱う七本の論文RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters、DecodingTrust-Lab（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。七本すべての著者で、うち五本の第一著者による投稿 |
@@ -955,6 +957,7 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 
 ## 🗓️ 更新履歴
 
+- **2026-12-31**: 第一著者の[@stablegradients](https://github.com/stablegradients)が送ってくれたTail-Likelihood Reinforcement Learning (TailRL)を「計画と推論」に追加しました（[#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)）。平均ではなく、まれな高い報酬が出る確率を上げるように学習する方法で、ScreenSpot-ProではQwen2.5-VL-3BがRLOOの 1,024 回のクリックでの成績に 8 回で届きます。ただし 1,024 回クリックさせると、学習していないモデルのほうがどちらよりも多くの問題に当たります。607 本から 608 本になりました。
 - **2026-12-31**: 第一著者の[@ShreyasFadnavis](https://github.com/ShreyasFadnavis)が送ってくれたWeight-Space Model Pruningを「応用分野」に追加しました（[#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)）。六つのコーディングエージェントが学習済みモデル十個の重みを編集して枝刈りし、結果 60 個のうち 34 個がエージェントの見ていないテストに合格しました。合格した中で最も良いものが減らした計算量は、中央値で 7.8% です。606 本から 607 本になりました。
 - **2026-12-26**: 第一著者の[@yagobski](https://github.com/yagobski)が[#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)で提案したLearned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agentsを「安全性とアライメント」に追加しました。攻撃者がいなくても、エージェントが学んだノートや手順は、学習したことのない文脈で方針上禁じられた開示を 1.7 倍から 3.2 倍に増やし、各項目をその出どころの文脈に結び付けるとこの増加は消えます。605 本から 606 本になりました。
 - **2026-12-26**: 七本すべての著者で、うち五本の第一著者である[@1mocat](https://github.com/1mocat)が送ってくれたエージェントのセキュリティに関する論文七本、RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters、DecodingTrust-Labを「安全性とアライメント」に追加しました（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。DTapでは試したエージェントの中で最も堅牢なClaude Codeでも攻撃の 25.2% に破られ、AgentCIScopeではどのエージェントもタスクの 32.5% 以上で守るべき情報を漏らしました。598 本から 605 本になりました。
