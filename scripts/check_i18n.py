@@ -91,6 +91,12 @@ BACK = {"ko": "↑ 목차로 돌아가기", "zh": "↑ 返回目录", "ja": "↑
 
 # The line under each section heading that maps it to the survey's chapters.
 FIXED_LINES = {
+    "<summary><b>Show all updates</b></summary>": {
+        "ko": "<summary><b>업데이트 기록 보기</b></summary>",
+        "zh": "<summary><b>展开更新记录</b></summary>",
+        "ja": "<summary><b>更新履歴を表示</b></summary>",
+        "pt": "<summary><b>Mostrar atualizações</b></summary>",
+        "es": "<summary><b>Mostrar actualizaciones</b></summary>"},
     "*Corresponds to §1-§3 (Introduction, Background, Taxonomy).*": {
         "ko": "*서베이 §1-§3(서론, 배경, 분류 체계)에 해당합니다.*",
         "zh": "*对应综述 §1-§3（引言、背景、分类体系）。*",
