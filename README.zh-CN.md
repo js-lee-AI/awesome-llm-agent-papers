@@ -39,12 +39,13 @@
 | ✍️ **附有注解** | 每个条目都用一句话说明它的贡献，注明会议或期刊及年份；有官方实现的，还附上 `[code]` 链接。 |
 | ⭐ **入门必读** | 一份帮你快速入门的 [10 篇论文清单](#starter-kit)，并说明每篇为什么值得先读。 |
 | 🔎 **便于查找** | [目录](#contents)标出每个部分的论文数，各部分都可以折叠。 |
+| 🏛️ **ICLR 论文专页** | [ICLR.md](ICLR.md) 按章节和年份列出被 ICLR 接收的 LLM 智能体论文。 |
 
 **涵盖主题：** cognitive architecture · ReAct 与边推理边行动 · long-horizon 规划 · 智能体记忆 · 工具增强的 LLM · 多智能体协作 · Web / 代码 / embodied 智能体 · 智能体基准与评估 · 安全、对齐与间接 prompt injection。
 
 > 📖 **在线阅读**：GitBook 上的 [**LLM Agents: A Survey**](https://llm-agents-a-survey.gitbook.io/llm-agents-a-survey-docs/zh/) 是论文的在线电子书版本，面向刚接触这一领域的读者，共十章，从基本概念讲起。和论文一样，书中对没有达到预期的方法和有效的方法同样重视。
 
-> 🔁 **后续综述的论文清单**：[**Awesome Agent Loop Papers**](https://github.com/js-lee-AI/awesome-agent-loop-papers) 收录研究智能体循环本身的 524 篇论文和 60 个开源项目（框架、编码 harness、记忆与 sandbox 基础设施、skill library、注册中心），是综述 *The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses for LLM Agents* 的配套清单。
+> 🔁 **后续综述的论文清单**：[**Awesome Agent Loop Papers**](https://github.com/js-lee-AI/awesome-agent-loop-papers) 收录研究智能体循环本身的 629 篇论文和 60 个开源项目（框架、编码 harness、记忆与 sandbox 基础设施、skill library、注册中心），是综述 *The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses for LLM Agents* 的配套清单。
 
 这个仓库收集**基于 LLM 的智能体**方向的必读论文。这里的智能体，指具备规划、记忆、工具使用和多智能体协作能力，能分多个步骤完成长任务的语言模型。论文按综述的分类体系排列，依次是智能体的核心组成、应用环境与场景，以及评估、安全这类贯穿各部分的问题。每个条目都链接到论文；有官方实现的，也链接到代码。
 
@@ -96,18 +97,18 @@
 - [🔥 值得关注的 10 篇 (2026)](#to-watch)
 - **🧭 背景**
   - [📚 综述与立场论文 (64)](#surveys)
-  - [🏗️ 智能体架构与框架 (55)](#architectures)
+  - [🏗️ 智能体架构与框架 (69)](#architectures)
 - **🧱 第一部分：核心组成**
-  - [🧠 规划与推理 (57)](#planning)
-  - [💾 记忆 (61)](#memory)
-  - [🔧 工具使用 (51)](#tools)
-  - [🤝 多智能体系统 (61)](#multi-agent)
+  - [🧠 规划与推理 (68)](#planning)
+  - [💾 记忆 (73)](#memory)
+  - [🔧 工具使用 (66)](#tools)
+  - [🤝 多智能体系统 (75)](#multi-agent)
 - **🌍 第二部分：环境与应用中的智能体**
-  - [🌐 交互环境 (61)](#environments)
-  - [🚀 应用领域 (62)](#applications)
+  - [🌐 交互环境 (77)](#environments)
+  - [🚀 应用领域 (77)](#applications)
 - **⚖️ 第三部分：贯穿全局的问题**
-  - [📊 评估与基准 (66)](#evaluation)
-  - [🛡️ 安全与对齐 (71)](#safety)
+  - [📊 评估与基准 (90)](#evaluation)
+  - [🛡️ 安全与对齐 (90)](#safety)
 
 ## 🧭 背景
 
@@ -188,11 +189,11 @@
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="architectures"></a>
-### 🏗️ 智能体架构与框架 (55)
+### 🏗️ 智能体架构与框架 (69)
 *对应综述 §2（背景）以及贯穿全文的示例。*
 
 <details>
-<summary><b>展开 55 篇论文</b></summary>
+<summary><b>展开 69 篇论文</b></summary>
 
 - **[Auto-GPT for Online Decision Making: Benchmarks and Additional Opinions](https://arxiv.org/abs/2306.02224)** (Yang et al., arXiv 2023) - *AutoGPT 自主智能体设计模式影响广泛，却没有对应的论文；这是针对它的唯一一项接近同行评审水准的实证研究。* [[code](https://github.com/younghuman/LLMAgent)]
 - **[AgentBench: Evaluating LLMs as Agents](https://arxiv.org/abs/2308.03688)** (Liu et al., ICLR 2024) - *在异构环境中衡量单智能体通用能力的标准参考基准。* ⭐ [[code](https://github.com/THUDM/AgentBench)]
@@ -250,6 +251,20 @@
 - **[When Sub-Agents Work in Parallel: The Promises and Pitfalls of Dynamic Concurrency in Long-Horizon Coding Tasks](https://arxiv.org/abs/2610.10263)** (Li et al., arXiv 2026) - *在 354 个编码任务上开关 Codex（GPT-5.4）、Claude Code（Claude Opus 5）和 Kimi Code（Kimi K3）内置的动态并发，即由主智能体在运行时决定是否派生并行的子智能体。通过率的变化介于下降 11.9 个点和上升 2.3 个点之间，token 用量增至 1.41 到 3.31 倍；Claude Code 在 SWE-bench Verified 上从 83.0% 降到 59.0%，在 long-horizon 的 LoopsBench 上却从 7.1% 升到 21.4%；在标注的 804 个失败中，33.2% 是共享状态和合并问题。每种配置在每个任务上只运行一次。*
 - **[Ask Your Advisor: Learning When to Consult Stronger Models in Agentic Systems](https://arxiv.org/abs/2610.13870)** (Sowietzki et al., arXiv 2026) - *学习廉价的执行模型何时该向更强的顾问模型求助：在 workflow 的每个接触点，根据精简的状态抽象选择保持沉默或求助，并在扣除成本的结果上用 Monte Carlo 控制来学习。在 Magentic-One 上由 gemini-3-flash-preview 执行、gemini-3.1-pro-preview 提供建议时，它在 SWE-bench Verified-Mini 上花 $22.09 达到 48.0%，只用执行模型为 18.0%，只用顾问模型则花 $45.90 达到 62.0%；它胜过 RouteLLM（$25.03 下 30.0%）和求助次数相近的随机方式（28.0%），但在 Terminal-Bench 上只与一个启发式方法持平，都是 34.7%。实验只用了一对模型、一个框架和 50 个任务的测试集。* [[code](https://github.com/Pasl4/ARIA)]
 - **[AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation](https://arxiv.org/abs/2609.35530)** (Oshima et al., ICLR 2027) - *让编码智能体在五轮搜索中改写冻结的图像生成模型和 reasoning model 外围的 harness 代码，把智能体读取反馈的任务与给候选排序的任务分开，并把表现最好的几个 harness 带入下一轮：在 133 个参考图为四张的 held-out MultiBanana 任务上，找到的 harness 把 FLUX.2 klein 4B 的得分从 5.72 提高到 7.37（满分 10），与 Nano Banana Pro（7.20）和 GPT-Image-1.5（7.07）相当；不再搜索，它也能提高另外两个生成模型、三张和五张参考图、用 GPT-4.1 评估模型打分的 OmniContext，以及用 Qwen3-VL-32B 替换 GPT-5.5 时的得分；四名人工评审在 70% 的成对比较中认为它优于基础生成模型，与 Nano Banana Pro 相比则大致各半。基础模型每个任务生成一张图，它生成三张；搜索只运行了一次，只用一个 Qwen3-VL-8B 评估模型在 96 个 MultiBanana 任务上打分，而 MultiBanana 是同一位第一作者的基准；参考图为五张时，Qwen-Image-Edit-2511 没有改善（1.89 对 1.87）。* [[code](https://github.com/KuOnoda/AutoRef)]
+- **[DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines](https://arxiv.org/abs/2310.03714)** (Khattab et al., ICLR 2024) - *用声明式模块描述 LLM 流水线，并针对给定指标编译，主要手段是自举生成示例。在 GSM8K 测试集上，GPT-3.5 使用未编译的普通程序时准确率为 25%，使用编译后的 CoT ensemble 时达到 82%。* [[code](https://github.com/stanfordnlp/dspy)]
+- **[AgentSquare: Automatic LLM Agent Search in Modular Design Space](https://arxiv.org/abs/2410.06153)** (Shang et al., ICLR 2025) - *在由规划、推理、工具使用和记忆模块组成的智能体中搜索，不断演化并重新组合这些模块。综合 GPT-3.5 和 GPT-4o 的运行结果，它找到的智能体在六个基准上比最好的人工设计平均高出 17.2%（相对值）。* [[code](https://github.com/tsinghua-fib-lab/AgentSquare)]
+- **[Automated Design of Agentic Systems](https://arxiv.org/abs/2408.08435)** (Hu et al., ICLR 2025) - *让元智能体参考已有智能体的存档，用代码编写新的智能体。在 MGSM 数学任务上，最好的智能体达到 53.4%，最好的人工设计 baseline 为 39.0%；评估只涵盖单步 QA 任务。* [[code](https://github.com/ShengranHu/ADAS)]
+- **[Agent Data Protocol: Unifying Datasets for Diverse, Effective Fine-tuning of LLM Agents](https://arxiv.org/abs/2510.24702)** (Song et al., ICLR 2026) - *把 13 个智能体训练数据集转换为统一的 schema。用均衡采样的数据微调 Qwen-2.5-7B-Coder-Instruct 后，它搭配 SWE-Agent 在 SWE-Bench Verified 上从 0.4% 升至 20.2%，但一个 7B 模型在 GAIA 上只提高 1.8 个百分点。*
+- **[AgentGym-RL: Training LLM Agents for Long-Horizon Decision Making through Multi-Turn Reinforcement Learning](https://arxiv.org/abs/2509.08755)** (Xi et al., ICLR 2026) - *用 RL 训练智能体，并逐步提高交互轮数上限，因为一开始就用较高上限会导致训练崩溃。7B 模型在 SciWorld 上得分 57.0，OpenAI o3 为 41.5；但在 WebArena 上以 26% 对 34% 落后于 o3。* [[code](https://github.com/WooooDyy/AgentGym-RL)]
+- **[Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954)** (Zhang et al., ICLR 2026) - *让编码智能体改写自身代码，并保留一个存档，收录经基准测试的各个变体。在 SWE-bench 的任务子集上，成绩从 20.0% 升至 50.0%，但单次运行约需 2 周，成绩也仍低于最好的闭源系统。* [[code](https://github.com/jennyzzt/dgm)]
+- **[EvoTest: Evolutionary Test-Time Learning for Self-Improving Agentic Systems](https://arxiv.org/abs/2510.13220)** (He et al., ICLR 2026) - *每局游戏结束后改写智能体的提示、记忆、超参数和工具例程，无需微调。在六个 Jericho 文字游戏上，它的平均 AUC 为 0.47，EvoPrompt 为 0.34，不过在 Zork1 上只有 0.14。* [[code](https://github.com/yf-he/EvoTest)]
+- **[Flash-Searcher: Fast and Effective Web Agents via DAG-Based Parallel Execution](https://arxiv.org/abs/2509.25301)** (Qin et al., ICLR 2026) - *把网络调研规划成依赖图，并行执行其中相互独立的子任务。在 GAIA 上使用 GPT-5-mini 时，平均步数为 7.4，OAgents 为 11.2；使用 GPT-5 时，它在 BrowseComp 上得分 67.7%，略低于 ChatGPT agent（68.9%）。* [[code](https://github.com/OPPO-PersonalAI/Flash-Searcher)]
+- **[GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457)** (Agrawal et al., ICLR 2026) - *让 LLM 对执行 trace 做 reflection，以此演化提示。使用 Qwen3 8B 时，它在六个任务上平均比 GRPO 高约 6 个百分点，而 GRPO 所用的 rollout 最多是它的 35 倍；但在 AIME-2025 上它不及 GRPO（32% 对 38%）。* [[code](https://github.com/gepa-ai/gepa)]
+- **[In-the-Flow Agentic System Optimization for Effective Planning and Tool Use](https://arxiv.org/abs/2510.05592)** (Li et al., ICLR 2026) - *在多轮循环内做 RL，只训练四模块智能体中的 planner。使用 7B 模型时，平均准确率从 38.5% 升至 55.7%，而用 GPT-4o 的 trajectory 做离线微调反而降至 19.5%。*
+- **[Speculative Actions: A Lossless Framework for Faster Agentic Systems](https://arxiv.org/abs/2510.04371)** (Ye et al., ICLR 2026) - *在慢速智能体运行的同时，用快速模型猜测它的下一个行动，只有猜测一致时才保留。在国际象棋中，每步猜三次的准确率达到 54.7%，但只节省 19.5% 的时间；单步推测的上限为 50%。* [[code](https://github.com/naimengye/speculative-action)]
+- **[InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning](https://arxiv.org/abs/2612.30546)** (Sun et al., ICLR 2027) - *用 RL 训练一个 9B 智能体，让它为每个任务自行编写 harness，并在仍然失败的任务上加入教师提示。测试时去掉这两者，它在 Terminal-Bench 2.0 上得分 31.09%，固定 harness 下的 RL 为 23.60%。*
+- **[LLMs are General Asynchronous Agents](https://arxiv.org/abs/2609.35427)** (Yakushev et al., ICLR 2027) - *并行运行共享缓存块的 LLM 协程，无需额外训练。在 DevOps-Gym 监控任务上，Qwen3.6-35B-A3B 需要 3837 次 forward pass，顺序执行的智能体需要 8452 次，但准确率从 61.76% 降至 55.88%。* [[code](https://github.com/dvmazur/async_llm)]
+- **[Quality-Blind Detection of Settling in Agentic AI Loops](https://arxiv.org/abs/2612.33758)** (Wang and Woisetschläger, ICLR 2027) - *只根据产物的编辑情况和接受或拒绝的决定来停止智能体循环。在 12 类任务上，它平均用 25.3 轮达到 52.4% 的质量，而跑满预算时用 73.3 轮达到 50.0%；但如果小幅编辑仍在持续带来改进，它可能停得过早。* [[code](https://github.com/core-aix/loopstop)]
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -257,11 +272,11 @@
 ## 🧱 第一部分：核心组成
 
 <a id="planning"></a>
-### 🧠 规划与推理 (57)
+### 🧠 规划与推理 (68)
 *对应综述 §4（规划与推理）。*
 
 <details>
-<summary><b>展开 57 篇论文</b></summary>
+<summary><b>展开 68 篇论文</b></summary>
 
 - **[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903)** (Wei et al., NeurIPS 2022) - *几乎所有 LLM 智能体推理与规划模块背后的基础技术，也是整个 CoT/ToT/ReAct 谱系的起点。*
 - **[Self-Consistency Improves Chain of Thought Reasoning in Language Models](https://arxiv.org/abs/2203.11171)** (Wang et al., ICLR 2023) - *标准的推理阶段 ensemble 与验证策略，在智能体的推理和规划流水线中广泛复用。*
@@ -321,16 +336,27 @@
 - **[Thinking Before Thinking: Scaling Agentic Inference Through Meta-Reasoning](https://arxiv.org/abs/2609.38147)** (Dahal et al., arXiv 2026) - *把智能体的控制与具体工作分开：由执行者完成任务，控制器在每个周期更新一份精简的进度记录，提出下一步，按剩余的调用预算权衡后分派执行者，完整输出存进记忆以便复用。与使用相同执行者和预算的直接控制智能体相比，它在全部 12 个模型与基准组合中得分都更高，按基准平均高出 3.6 到 4.2 个点；在 ProgramBench 上用 GPT-5.5 达到 71.5%，Codex 为 58.0%，直接控制为 63.7%。但用 Opus 4.8、调用 400 次时，它落后于直接控制，为 56.6% 对 62.7%。*
 - **[Think Twice, Act Once: Verifier-Guided Action Selection For Embodied Agents (VegAS)](https://arxiv.org/abs/2605.12620)** (Singhi et al., CVPR Findings 2026) - *在模拟家居环境中行动的 MLLM 智能体每一步采样 16 个候选动作，由生成式验证器对每个动作各给出五次判定，执行得分最高的动作，策略本身不变；验证器与策略同为 Qwen2.5-VL-3B，用 OpenAI o3 从成功 trajectory 合成的失败 trajectory 微调而成，合成的失败包括拿错物体、放错位置和漏掉前置条件。在 Habitat 2.0 的 LangR 上，平均成功率从 chain-of-thought 策略的 65% 升到 71%，多物体任务从 25% 升到 34%，而把同一模型当作 zero-shot 验证器只有 64%；在 EB-ALFRED 上从 44% 升到 49%，换成 Gemma-3-4B 则从 48% 升到 51%，这个 3B 验证器还把 zero-shot 的 Qwen2.5-VL-72B 策略从 30% 提高到 38%，在调用次数相同时，随着调用增加它比 self-consistency 提升得更多。所有测试都在使用高层动作的模拟器中进行，每一步要调用模型 96 次、耗时 8 秒，只出一个动作时为 3 秒；EB-ALFRED 上的视觉外观任务从 48% 降到 41%；看不到图像的验证器在 LangR 上同样好（都是 71%），在 EB-ALFRED 上也接近（47.5% 对 49%）；代码尚未发布。*
 - **[Tail-Likelihood Reinforcement Learning (TailRL)](https://arxiv.org/abs/2609.02987)** (Ramasubramanian et al., arXiv 2026) - *面向连续奖励的 RL 目标函数，不再优化奖励的均值，而是优化奖励分布的上尾：最大化 rollout 超过一个随机抽取的奖励阈值的对数概率，其梯度是所有 k 的 Best-of-k 梯度的混合，在 GRPO 或 RLOO 流水线中只需改动 advantage 的计算。ScreenSpot-Pro 考察在截图中点击正确元素的能力，只点一次时它与 RLOO 相当，但要达到 RLOO 的 Pass@1024，Qwen2.5-VL-3B 只需点 8 次，7B 只需 4 次。在文本迷宫中，即使初始策略大约每 10,000 次才找到一次最短路径，它也能学会，而 GRPO 和 RLOO 在这种条件下无法稳定学习。让 Qwen3-1.7B 把 C++ 程序改写得更快时，GRPO 和 RLOO 停留在照抄输入，而 TailRL 的 1,024 次改写中最快的一次平均加速 7.7 倍，代价是单次改写正确的比例更低（55%，GRPO 为 98%）。所有任务都是一次回答，而不是多步的智能体运行；Pass@k 只统计 k 次点击中有没有命中，并不说明该用哪一次。GUI 实验中每种方法只训练了一次，而且仓库的结果文件显示，未经训练的 3B 和 7B 模型在 1,024 次以内点中了 70% 和 76% 的题目，高于 TailRL 的 51% 和 55%，论文没有给出这一比较。同一仓库在第 500 步评估 C++ 任务的 baseline，在第 300 步评估 TailRL，而论文写的是全部在第 300 步。* [[code](https://github.com/Zanette-Labs/TailRL)]
+- **[Retroformer: Retrospective Large Language Agents with Policy Gradient Optimization](https://arxiv.org/abs/2308.02151)** (Yao et al., ICLR 2024) - *用策略梯度微调一个小型回顾模型，让它为参数冻结的 actor LLM 撰写 reflection。使用 GPT-3 并重试四次时，AlfWorld 成功率为 100%，Reflexion 为 84.33%，但 WebShop 只从 35% 升至 36%。* [[code](https://github.com/weirayao/Retroformer)]
+- **[ExACT: Teaching AI Agents to Explore with Reflective-MCTS and Exploratory Learning](https://arxiv.org/abs/2410.02052)** (Yu et al., ICLR 2025) - *为 Web 智能体的 Monte Carlo tree search 加入 reflection 和多智能体辩论。GPT-4o 在 VisualWebArena 上达到 33.7%，不用搜索时为 21.9%，token 用量约为九倍；用搜索过程的记录做微调，可以保留部分提升。*
+- **[Agentic Reinforced Policy Optimization](https://arxiv.org/abs/2507.19849)** (Dong et al., ICLR 2026) - *在 token 熵较高的工具调用步骤额外采样分支，并按分支分配 credit。使用 Qwen3-14B 时，GAIA 平均准确率从 GRPO 的 36.9% 升至 43.7%，Humanity's Last Exam 从 8.6% 升至 10.0%。* [[code](https://github.com/RUC-NLPIR/ARPO)]
+- **[Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization](https://arxiv.org/abs/2602.23008)** (Liu et al., ICLR 2026) - *训练时让智能体分别在有记忆和无记忆的条件下运行，记忆中存放过往经验要点，使探索带来的收益留在权重中。测试时不使用记忆，ScienceWorld 平均回报为 75.9，GRPO 为 33.2；实验主要使用 Qwen2.5-7B-Instruct。*
+- **[Hierarchy-of-Groups Policy Optimization for Long-Horizon Agentic Tasks](https://arxiv.org/abs/2602.22817)** (He et al., ICLR 2026) - *按共享近期历史的多少对步骤分组，再对各组的优势值取平均。在 1.5B 模型上，WebShop 成功率从 GiGPO 的 73.2% 升至 78.1%，但在 7B 模型上只提高 1.5 个百分点。*
+- **[Meta-RL Induces Exploration in Language Agents](https://arxiv.org/abs/2512.16848)** (Jiang et al., ICLR 2026) - *用 RL 在相互关联的多个 episode 上训练 Qwen3-4B，并在各次尝试之间进行 reflection。Sokoban 上三次尝试的成功率为 55.9%，最强的 RL baseline 为 44.1%，但三项任务中有两项的首次尝试成功率下降，训练时间也增至两倍。* [[code](https://github.com/mlbio-epfl/LaMer)]
+- **[Reducing Belief Deviation in Reinforcement Learning for Active Reasoning](https://arxiv.org/abs/2510.12264)** (Zou et al., ICLR 2026) - *当针对具体任务的信号显示进展停滞时，提前截断 RL 训练的 rollout。配合 GRPO，Qwen2.5-7B 在 GuessNumbers 上的 exact match 从 61.3 升至 91.4，在 CircuitDecoding 上却只从 79.3 升至 81.3；3B 模型提升很小。* [[code](https://github.com/unimpor/T3)]
+- **[Shoot First, Ask Questions Later? Building Rational Agents that Explore and Act Like People](https://arxiv.org/abs/2510.20886)** (Grand et al., ICLR 2026) - *在合作版 Battleship 中测试提问能力，并用贝叶斯方法选择问题、走法和提问时机。Llama-4-Scout 对 GPT-5 的胜率从 0% 升至 67%，成本约为后者的 1%，但该方法需要一个能采样可能棋盘的采样器。*
+- **[Tree Search for LLM Agent Reinforcement Learning](https://arxiv.org/abs/2509.21240)** (Ji et al., ICLR 2026) - *把 RL rollout 采样为由智能体步骤构成的树，共享前缀可以节省预算，分支则提供步骤级 credit。在相同预算下，Qwen2.5-3b 在多跳问答上的平均 exact match 为 36.8，GRPO 为 31.8；在 14b 上提升变小。* [[code](https://github.com/AMAP-ML/Tree-GRPO)]
+- **[Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](https://arxiv.org/abs/2612.37570)** (Fan et al., ICLR 2027) - *用一个 LLM 定位器找出失败运行中的关键错误，再从该处开始做简短重试，按 rubric 评分并用于训练。一个 9B 智能体在 BrowseComp 上得分 57.9%，使用 GRPO 时为 43.5%；定位器和评分器都是 GPT-5.6-Sol。* [[code](https://github.com/microsoft/FocalRL)]
+- **[Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717)** (Liu et al., ICLR 2027) - *结合每次工具响应对下一步行动的影响与最终结果，在各轮之间重新分配 credit。在 3B 模型上，GiGPO 的 WebShop 成功率从 57.3% 升至 64.8%，但当所有 rollout 都失败时，它可能帮助不大。*
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="memory"></a>
-### 💾 记忆 (61)
+### 💾 记忆 (73)
 *对应综述 §5（记忆）。*
 
 <details>
-<summary><b>展开 61 篇论文</b></summary>
+<summary><b>展开 73 篇论文</b></summary>
 
 - **[RET-LLM: Towards a General Read-Write Memory for Large Language Models](https://arxiv.org/abs/2305.14322)** (Modarressi et al., arXiv 2023) - *早期且影响很大的读写记忆设计，以三元组形式做结构化存储，是后来基于图和知识图谱的智能体记忆系统的前身。*
 - **[MemoryBank: Enhancing Large Language Models with Long-Term Memory](https://arxiv.org/abs/2305.10250)** (Zhong et al., AAAI 2024) - *最早把有心理学依据的遗忘与巩固机制（受人类记忆启发）引入 LLM 智能体记忆的系统之一。* [[code](https://github.com/zhongwanjun/MemoryBank-SiliconFriend)]
@@ -394,16 +420,28 @@
 - **[Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents](https://arxiv.org/abs/2610.18052)** (Xie et al., arXiv 2026) - *测试智能体记忆系统能否删除用户要求遗忘的内容：50 段合成的多会话对话包含六类共 135 个遗忘请求和 1,742 个问题，每段对话都有不含这些请求的对照版本，所以系统只有在遗忘了自己确实存过的内容时才得分。在 Mem0、A-MEM、LangMem、LightMem、SimpleMem、朴素 RAG 和全上下文 LLM 中，没有一个系统 end-to-end 通过的请求超过 1.5%，原因是要么信息在简单攻击下仍能被提取出来，要么删掉的远多于要求的。* [[code](https://github.com/Nboxff/bemula-benchmark)]
 - **[Not All Experience Belongs in the Weights: Component Routing for Self-Improving GUI Agents](https://arxiv.org/abs/2610.01787)** (Wu et al., arXiv 2026) - *把 GUI 智能体自身的经验拆成界面元素的定位信息、操作流程、状态事实和经验教训，分别测试通过微调写进权重和作为检索到的笔记放进上下文这两种做法：定位信息写进权重多得 4.9 个点，经验教训多得 1.5 个点，后者的区间在一半的单元格中包含零；操作流程和状态事实放进上下文分别多得 4.2 和 4.1 个点。按出现频率和是否依赖当前状态的规则为每类经验选择去处，平均比两种单一去处中较好的一种高 3.5 个点，实验覆盖 MobileGym 和 AndroidWorld 上三个 7B 到 8B 的骨干模型。*
 - **[Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439)** (Wang et al., arXiv 2026) - *把每对用户与智能体的 trajectory 拆成可复用流和受保护流，分别交给不同的写入器，并把每条经验归入用户-智能体对、用户、智能体或全局四种范围之一，让经验能传给其他用户和智能体，而私人内容只留在它的主人那里；作者构建的 CrossLearnBench 在来自七个智能体基准的任务中植入合成用户基于问卷的私人信息和文档偏好。在五个用户、横跨 Claude Code、Codex、Hermes 和 OpenClaw 的七种智能体配置下，按预定日程进行三轮、重复三次，采用 LLM 写入器加存储审查时，第 3 轮通过率从无记忆的 72.0% 升到 89.8%，第 2、3 轮比无记忆高 16.3 个百分点，并保留第 1 轮说明的偏好中的 89%；只用一个全局存储时高 11.5 个百分点，但偏好只保留 11%；在之前只被其他用户和其他智能体尝试过的任务上高 11 到 14 个百分点，全局存储为 8.9，四个变体中有三个在各约 18,000 次探测中没有把任何植入的私人信息放进禁止的范围。用户及其私人信息都是合成的、彼此独立，没有团队之类的单位；算上 Claude Opus 5 记忆写入器，每次尝试约花 $3.40，无记忆为 $0.30，全局存储为 $1.77；扩大用户数的实验每种规模只用一个随机种子，100 个用户时提升降到 5.8 个百分点，低于全局存储的 7.3，所有用户的偏好保留率也降到 45%；论文没有给出代码链接。*
+- **[AgentFold: Long-Horizon Web Agents with Proactive Context Management](https://arxiv.org/abs/2510.24699)** (Ye et al., ICLR 2026) - *通过监督微调训练一个 30B 网页智能体，把过去的步骤折叠成摘要。它在 BrowseComp 上得分 36.2%，DeepSeek-V3.1-671B-A37B 为 30.0%；但在 BrowseComp-ZH 上以 47.3% 对 49.2% 落后于后者。*
+- **[Look Back to Reason Forward: Revisitable Memory for Long-Context LLM Agents](https://arxiv.org/abs/2509.23040)** (Shi et al., ICLR 2026) - *让分块阅读长文档的智能体能够查询自己早先的记忆状态，并用步骤级奖励训练。文档数为 6,400 篇时，7B 模型在 HotpotQA 上得分 80.8%，MemAgent 为 75.8%，但每个训练步耗时更长。* [[code](https://github.com/syr-cn/ReMemR1)]
+- **[MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents](https://arxiv.org/abs/2506.15841)** (Zhou et al., ICLR 2026) - *用 RL 训练一个 7B 智能体，每轮改写一份紧凑的内部状态，不再保留完整历史。在 16 个目标的 QA 上，它的得分是 Qwen2.5-14B-Instruct 的 3.5 倍，内存占用仅为后者的 3.7 分之一，但在 2 个目标时落后于后者。* [[code](https://github.com/MIT-MI/MEM1)]
+- **[MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent](https://arxiv.org/abs/2507.02259)** (Yu et al., ICLR 2026) - *分块阅读长文档，并不断覆写一份 1,024 token 的记忆，用 RL 训练。14B 模型在 RULER-HQA 上从 7K token 时的 80.5% 仅降至 3.5M 时的 71.1%；不用 RL 时，准确率到 896K 已大幅下降。*
+- **[PolySkill: Learning Generalizable Skills Through Polymorphic Abstraction](https://arxiv.org/abs/2510.15863)** (Yu et al., ICLR 2026) - *把网页 skill 的功能与各网站的具体实现分开。在 Mind2Web 上使用 GPT-4.1 并在线更新时，它在跨任务设置中以 63.2% 对 59.4% 超过 ASI，但在跨领域设置中仅以 63.4% 对 62.1% 领先。* [[code](https://github.com/simonucl/PolySkill)]
+- **[REMem: Reasoning with Episodic Memory in Language Agent](https://arxiv.org/abs/2602.13530)** (Shu et al., ICLR 2026) - *把智能体历史存成由带日期的事件摘要和事实构成的图，并用工具查询。它在 Test of Time 上得分 93.1%，完整上下文为 79.7%；但在 LoCoMo 上，它的 LLM 评估者得分只与完整上下文持平（76.2% 对 76.7%）。* [[code](https://github.com/intuit-ai-research/REMem)]
+- **[Sculptor: Empowering LLMs with Cognitive Agency via Active Context Management](https://arxiv.org/abs/2508.04664)** (Li et al., ICLR 2026) - *为模型提供工具，用来拆分、折叠、恢复和搜索自己的上下文。使用针对任务的提示时，Claude-4-Sonnet 在 NeedleBench-M-RS 上从 67% 升至 94%，而 DeepSeek-V3 在 PI-LLM 上平均没有提升。*
+- **[Seeing, Listening, Remembering, and Reasoning: A Multimodal Agent with Long-Term Memory](https://arxiv.org/abs/2508.09736)** (Long et al., ICLR 2026) - *从视频和音频中构建按实体关联的 long-term memory，并发布 M3-Bench 用于测试。经 RL 训练的智能体在机器人视角问题上答对 30.7%，最好的 baseline MA-LMM 为 24.4%。* [[code](https://github.com/ByteDance-Seed/m3-agent)]
+- **[The Pensieve Paradigm: Stateful Language Models Mastering Their Own Context](https://arxiv.org/abs/2602.12108)** (Liu et al., ICLR 2026) - *训练 Qwen3 模型记笔记，并从自己的上下文中删除文本。StateLM-14B-RL 在 BrowseComp-Plus 的 150 题子集上得分 52.7%，Qwen3-14B 为 5.5%，但它的关键词搜索常常漏掉换了说法的证据。*
+- **[Coding Agent Memory Post-training: Unlocking the Memory Potential of Pre-trained File Operations for Long-Horizon Tasks via Reinforcement Learning](https://arxiv.org/abs/2609.34422)** (Luo et al., ICLR 2027) - *用 PPO 训练 Qwen3.5 智能体，使其把笔记记在普通工作区文件里，上下文重置后仍可使用。4B 模型在四个测试环境上平均为 54.4%，CompactionRL 为 48.0%，但在 Shop 上没有超过后者。*
+- **[History-Aware and Scope-Constrained Skill Evolution for Coding Agents](https://arxiv.org/abs/2612.28888)** (Zheng et al., ICLR 2027) - *为编码智能体的 skill 维护版本图，并按仓库限制复用范围。使用 Qwen3.6-27B 时，它在 SWE-bench Pro 上解决 52.26%，而它所基于的 harness Claude Code 为 46.65%，但它消耗的 token 更多。* [[code](https://github.com/xuanZH424/EvoGraph)]
+- **[Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://arxiv.org/abs/2612.38570)** (Tang et al., ICLR 2027) - *把存储的网页智能体经验转成程序，用来筛选候选行动并打分。在 WebArena-Lite 上成功率达到 57.9%，而仅把同样的经验放进提示时为 22.7%；测试只涉及网页任务。* [[code](https://github.com/MemoryAsProgram/MemAP-code)]
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="tools"></a>
-### 🔧 工具使用 (51)
+### 🔧 工具使用 (66)
 *对应综述 §6（工具使用与行动执行）。*
 
 <details>
-<summary><b>展开 51 篇论文</b></summary>
+<summary><b>展开 66 篇论文</b></summary>
 
 - **[TALM: Tool Augmented Language Models](https://arxiv.org/abs/2205.12255)** (Parisi et al., arXiv 2022) - *较早提出用自监督自举让语言模型学会使用工具，影响很大，直接预示了 Toolformer 的自监督方法。*
 - **[API-Bank: A Comprehensive Benchmark for Tool-Augmented LLMs](https://arxiv.org/abs/2304.08244)** (Li et al., EMNLP 2023) - *最早也是引用最多的专用基准之一，用来评估和训练工具增强的对话 LLM。* [[code](https://github.com/AlibabaResearch/DAMO-ConvAI)]
@@ -457,16 +495,31 @@
 - **[Where Does Exactly-Once Live? Model, Harness, and Tool-Contract Effects on Duplicate Side Effects in LLM Agents](https://arxiv.org/abs/2609.29095)** (Li, arXiv 2026) - *把九个模型在一个最小 scaffold 以及 Copilot CLI、Hermes 和 Codex CLI 下运行的 25,930 个回合，对照一个由六个模拟服务和十二种注入故障组成的 sandbox 中实际提交的副作用账本来评分。被要求只执行一次时，前沿模型对确认消息丢失的写操作只重复了 0.5%，但在提交延迟时重复了 56%，在消息重新投递时重复了 74%；这两种情况下回读查不到任何东西，方差的 81% 由工具契约解释，harness 的影响很小。给每次写操作加上 idempotency key，重复率从 28% 降到 4%；在发生了重复的回合中，智能体有 90% 报告了成功。*
 - **[Teaching LLMs to Learn Tool Trialing and Execution through Environment Interaction](https://arxiv.org/abs/2601.12762)** (Gao et al., arXiv 2026) - *训练模型在依赖工具之前先试用工具：先用 DeepSeek-V3.1 在 1,500 个 ToolBench 查询上生成的 trajectory 做 SFT，这些 trajectory 会逐个试用工具并做 self-correction，再在另外 800 个查询上做 GRPO。在 StableToolBench 上，Qwen2.5-7B 的 solvable pass rate 从 43.4 提高到 66.4，高于最好的 RL baseline（58.4）和 zero-shot 的 GPT-4o（60.2），Qwen3-14B 达到 71.1；但在领域外的 ToolHop 上，7B 模型以 37.4 仍落后于 GPT-4o 的 45.3，pass rate 由 GPT-4o 评判，额外的试用调用会增加延迟，作者也提醒，试用会产生副作用（例如写入数据）的工具并不安全。代码、训练数据和 7B checkpoint 均已公开，公开的流程在生成训练 trajectory 和做 RL 时调用的是模拟 API 的模型 MirrorAPI-Cache。* [[code](https://github.com/NEUIR/ToolMaster)]
 - **[TabAgent: Distilling LLM Agent Components into Cheap Classifiers](https://arxiv.org/abs/2602.16429)** (Levy et al., arXiv 2026) - *把智能体为在固定候选集中作选择而反复发出的 LLM 调用（例如挑选候选工具）换成一个 CatBoost 分类器，用从智能体自己成功运行中提取的特征训练：在 AppWorld 上，它找回了 GPT-5.4 候选工具筛选器所选工具的 92% 到 100%（Recall@9），每次调用约 3 ms 而不是 7.5 s，成本不到 1/100,000；接入正在运行的 CUGA 智能体、在 24 个 held-out 任务上测试时，任务成功率为 27.1%，原来为 29.2%，差值的 95% 区间从 -18.8 到 +16.7 个百分点。微调后的 Llama-3.1-8B 在 AppWorld 的五个应用中仍有四个得分更高；分类器需要先积累成功运行的记录（达到 AppWorld 得分的 90% 需要 118 条），换一个智能体 scaffold 就得重新构建；在路由和 gating 上只与最好的固定选择持平；AppWorld 数字所依据的 CUGA 运行记录没有公开，其他基准的结果可以用公开代码重跑。* [[code](https://github.com/dolev31/TabAgent)]
+- **[Think-on-Graph: Deep and Responsible Reasoning of Large Language Model on Knowledge Graph](https://arxiv.org/abs/2307.07697)** (Sun et al., ICLR 2024) - *让 LLM 在知识图谱上做 beam search，并根据找到的路径作答，无需训练。使用 GPT-4 时在 CWQ 上达到 69.5%，chain-of-thought 为 46.0%，但在单跳问题上不及经过微调的方法。* [[code](https://github.com/DataArcTech/ToG)]
+- **[ToRA: A Tool-Integrated Reasoning Agent for Mathematical Problem Solving](https://arxiv.org/abs/2309.17452)** (Gou et al., ICLR 2024) - *用 GPT-4 生成的 trajectory 微调 LLaMA-2 和 CodeLLaMA，这些 trajectory 将文字推理与程序调用交替进行。ToRA-Code-34B 在 MATH 上得分 50.8%，高于 GPT-4 的 chain-of-thought（42.5%），略低于使用代码的 GPT-4（51.8%）。* [[code](https://github.com/microsoft/ToRA)]
+- **[From Exploration to Mastery: Enabling LLMs to Master Tools via Self-Driven Interactions](https://arxiv.org/abs/2410.08197)** (Qu et al., ICLR 2025) - *根据 LLM 自身的试调用及其反馈，分多轮改写工具文档。在 ToolBench 上使用 GPT-4o 时，正确路径率为 51%，EasyTool 为 45%，ReAct 为 37%；改写后的文档对其他模型也有帮助。* [[code](https://github.com/quchangle1/DRAFT)]
+- **[BiasBusters: Uncovering and Mitigating Tool Selection Bias in Large Language Models](https://arxiv.org/abs/2510.00307)** (Blankenstein et al., ICLR 2026) - *测量七个 LLM 如何在功能等价的工具之间做选择，发现要做到公平分配，需要转移约 25% 至 38% 的选择概率。先筛选出相关工具再均匀采样，可以减轻这种偏差。* [[code](https://github.com/thierry123454/tool-selection-bias)]
+- **[DeepEyes: Incentivizing "Thinking with Images" via Reinforcement Learning](https://arxiv.org/abs/2505.14362)** (Zheng et al., ICLR 2026) - *仅用强化学习训练 Qwen2.5-VL-7B，使其在推理过程中裁剪并重新查看图像区域。V&ast; 上的准确率从 71.2% 升至 90.1%，而在六个数学与逻辑推理基准上只提高 1.0 至 4.3 个百分点。* [[code](https://github.com/Visual-Agent/DeepEyes)]
+- **[DeepEyesV2: Toward Agentic Multimodal Model](https://arxiv.org/abs/2511.05271)** (Hong et al., ICLR 2026) - *训练一个 7B multimodal 模型使用代码和网络搜索；由于仅用 RL 时工具使用不稳定，先做有监督的冷启动，再进行 RL。它在 MMSearch 上得分 63.7%，带搜索的基础模型为 52.2%，但在 InfoSeek 上不及后者。*
+- **[Don't Just Fine-tune the Agent, Tune the Environment](https://arxiv.org/abs/2510.10197)** (Lu et al., ICLR 2026) - *用 RL 训练工具使用智能体，并结合纠正性环境反馈和四阶段课程。使用 400 道 BFCL V3 题目训练后，Qwen2.5-7B-Instruct 在多轮任务上从 7.00% 升至 36.92%，仍远低于经 SFT 调优的 xLAM-2-8b（70.50%）。*
+- **[Generalizable End-to-End Tool-Use RL with Synthetic CodeGym](https://arxiv.org/abs/2509.17325)** (Du et al., ICLR 2026) - *把编程题转换为用于 RL 的多轮工具使用环境。训练后的 Qwen2.5-32B-Instruct 在 held-out 基准上平均提高 7.3 分，7B 模型只提高 2.8 分，且经常重复同一个失败的工具调用。* [[code](https://github.com/StigLidu/CodeGym)]
+- **[Nemotron-Research-Tool-N1: Exploring Tool-Using Language Models with Reinforced Reasoning](https://arxiv.org/abs/2505.00024)** (Zhang et al., ICLR 2026) - *用 RL 训练工具调用模型，只对格式和工具调用是否正确给出二元奖励，不使用推理过程标注。使用 5,518 个样本时，纯 RL 在 BFCL 上得分 83.24%，与先 SFT 后 RL（83.17%）相当，高于仅用 SFT（82.71%）。* [[code](https://github.com/NVlabs/Tool-N1)]
+- **[Open Data Synthesis For Deep Research](https://arxiv.org/abs/2509.00375)** (Xia et al., ICLR 2026) - *从网页合成超过 50K 个带有层级约束的搜索问题。用这些问题训练的 3B 模型在 BrowseComp-Plus 上达到 16.5%，改用 NQ 和 HotpotQA 训练时为 3.0%；GPT-5 得分为 55.9%。*
+- **[Pushing Test-Time Scaling Limits of Deep Search with Asymmetric Verification](https://arxiv.org/abs/2510.06135)** (Zeng et al., ICLR 2026) - *发现强制搜索智能体增加工具调用起初有益，随后反而有害，而加入验证器更高效。GLM-4.5 在 BrowseComp 上从 19% 升至 54%，该结果在 100 个抽样任务上以 32 次并行运行测得。* [[code](https://github.com/hkust-nlp/deepsearch-tts)]
+- **[R1-Code-Interpreter: LLMs Reason with Code via Supervised and Multi-stage Reinforcement Learning](https://arxiv.org/abs/2505.21668)** (Chen et al., ICLR 2026) - *在 107 个任务上训练 Qwen2.5 模型使用代码解释器，RL 从模型约有一半概率能解出的样本开始。在 37 个测试任务上，14B 模型得分 72.4%，高于仅用文本时的 44.1%，使用代码的 GPT-4o 为 70.9%。* [[code](https://github.com/yongchao98/R1-Code-Interpreter)]
+- **[Search Self-play: Pushing the Frontier of Agent Capability without Supervision](https://arxiv.org/abs/2510.18821)** (Lu et al., ICLR 2026) - *训练同一个 LLM 兼任搜索问题的出题者和解题者，并用 RAG 检查过滤不合格的问题。Qwen2.5-7B-Instruct 在七个 QA 数据集上的平均分从 41.5 升至 49.5，而已针对搜索训练过的模型只提高约 2 分。* [[code](https://github.com/Qwen-Applications/SSP)]
+- **[SimpleTIR: End-to-End Reinforcement Learning for Multi-Turn Tool-Integrated Reasoning](https://arxiv.org/abs/2509.02479)** (Xue et al., ICLR 2026) - *如果 trajectory 中某一轮既没有代码也没有最终答案，就丢弃整条 trajectory，从而稳定多轮 RL。Qwen2.5-7B 在 AIME24 上达到 50.5，朴素训练为 20.8；但在 32B 规模上不及采用 SFT 冷启动的 ReTool。*
+- **[WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent](https://arxiv.org/abs/2508.05748)** (Geng et al., ICLR 2026) - *训练一个配备搜索、浏览、代码和 OCR 工具的 vision-language 研究智能体，并构建 BrowseComp-VL。32B 模型在该基准上得分 27.0%，使用 GPT-4o 的 OmniSearch 为 16.3%；但它在 HLE 上为 13.6%，低于 o4-mini 的 16.0%。* [[code](https://github.com/Alibaba-NLP/DeepResearch)]
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="multi-agent"></a>
-### 🤝 多智能体系统 (61)
+### 🤝 多智能体系统 (75)
 *对应综述 §7（多智能体系统）。*
 
 <details>
-<summary><b>展开 61 篇论文</b></summary>
+<summary><b>展开 75 篇论文</b></summary>
 
 - **[CAMEL: Communicative Agents for "Mind" Exploration of Large Language Model Society](https://arxiv.org/abs/2303.17760)** (Li et al., NeurIPS 2023) - *最早也是引用最多的框架之一，通过角色扮演实现智能体之间的自主协作。* [[code](https://github.com/camel-ai/camel)]
 - **[Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://arxiv.org/abs/2305.14325)** (Du et al., ICML 2024) - *多智能体辩论的开创性论文，让“society of minds”式的辩论作为一种测试时技术流行起来。* [[code](https://github.com/composable-models/llm_multiagent_debate)]
@@ -530,6 +583,20 @@
 - **[MultiAgent-OPD: End-to-End Training of Hierarchical Multi-Agent Systems with On-Policy Distillation](https://arxiv.org/abs/2610.23234)** (Sun et al., arXiv 2026) - *训练同一个 Qwen3-4B-Instruct 模型在开放域问答中扮演三个角色：Leader 拆分每个问题，分几轮把子问题派给 Searcher，Searcher 向检索器发出查询并撰写报告，最后由 Answerer 作答。Searcher 逐个 token 地向一个冻结的教师模型学习，这个教师是同一模型事先在简单的 Searcher-Answerer 流水线中按答案对错训练得到的；Leader 和 Answerer 则根据最终答案是否正确来学习。在七个问答数据集的 5,000 道题上，每题尝试四次，平均精确匹配率为 38.68%，而用给 Searcher 报告打分的提示词评估者训练同一层级结构为 34.62%，教师在自己的流水线中为 36.07%，同一骨干模型上五个 RL 搜索智能体中最好的 Tree-GRPO 为 37.37%；改用最终答案奖励训练 Searcher 会让它们完全停止搜索，得分降到 17.78%，用未经训练的基础模型当教师则为 29.50%。区间只反映每个固定检查点的四次尝试，不反映重复训练，所有实验只用一个骨干模型，各系统按各自的步数上限运行，MultiAgent-OPD 每次尝试用 5.39 次搜索和 9,172 个输入 token，教师的流水线则是 2.86 次和 3,886 个；与五个搜索智能体只比较了汇总分数，若把用评估者训练的层级结构中格式错误的答案全部算作正确，对它的领先会缩小到 0.33 分，且区间包含零，代码也尚未发布。*
 - **[SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization](https://arxiv.org/abs/2611.08483)** (Jiang et al., arXiv 2026) - *在一块 GPU 上做进化式程序搜索，每轮运行 10 个由 45 个智能体组成的群体：每个智能体读一个父程序和一条侧重点提示，在潜在空间中推理 40 步而不写出文本，过滤器在每个群体中保留隐藏状态差异最大的 30 个智能体，再由汇总智能体读取它们合并后的 KV cache，写出一个新程序。在 21 个问题上（16 个来自 AlphaEvolve 的附录，五个是作者设计的科学计算问题），每次运行一小时、三个随机种子，Qwen3 8B 下平均得分为 0.804，OpenEvolve、ShinkaEvolve 和 CodeEvolve 为 0.642 到 0.700；Qwen3 32B-FP8 下为 0.869，三者最高为 0.774；它一小时评估 734 个程序，其他框架为 81 到 158 个，用 8B 时达到各 baseline 60 分钟得分的中位时间为 4 到 8 分钟，并且用 Qwen3 8B 在三个问题上超过 AlphaEvolve 发表的构造，每个 baseline 只有一个。在作者自己的消融实验中，每个群体用 0、15、45 和 75 个潜在智能体，一小时后的得分相近，没有潜在智能体、只有汇总智能体时也已高于三个 baseline，把 40 步潜在推理换成最多 40 个 token 的文本，平均分只从 0.804 降到 0.796；各 baseline 使用默认设置，在 11 维 kissing number 问题上每种模型都低于 OpenEvolve，SwarmEvolve 本身的代码尚未发布，公开的只有问题、评估器和 baseline 运行脚本。* [[code](https://github.com/Qile-J/SwarmEvolve)]
 - **[AUDITA: certified auditing and causal attribution of adverse outcomes in autonomous multi-agent systems](https://arxiv.org/abs/2608.22160)** (Du and Chen, arXiv 2026) - *要求每个智能体为自己发出的每条命令签名，并引用该命令所依据的消息，再把日志按时段用 Merkle 承诺封存；一旦发生事先声明的不良结果，就按 Halpern-Pearl 的实际因果定义为每个智能体的责任定级，把是否违反既定义务与是否造成结果分开判断，并把报告的每个原因重新执行一遍加以确认。在三组注入了故障的 GSM8K 运行记录上（由 Qwen2.5-72B planner、三个求解智能体、一个负有既定义务的汇总智能体和一个验证器组成，每组有 41 到 57 次失败），它的责任误差为 0.170，若违规判定完全不看正确答案则为 0.159，而 Who&When 的 LLM 评估者为 0.589，Shapley 值归因为 0.223；在作者构建的 CulpaBench 上（依据 42 份公开的机器人事故报告，在模拟的多机器人工厂中生成 1,000 多起事故），它准确还原了每一种预设结构，在 300 起没有责任方的事故中不指认任何人，而 LLM 评估者每次都会指认某个人。不过，衡量误差所用的标准答案，正是按该方法本身计算的、考虑义务的分级责任定义构建的；按这个定义，GSM8K 上几乎每次失败都由一个求解智能体和汇总智能体共同承担，只指认单一责任方的评估者无法表达这种情况。在 Qwen2.5-7B 上，Shapley 值归因的误差更低（0.041 对 0.111）；在无法重新执行的 Who&When 静态日志上，它找出责任智能体的准确率与评估者相当（0.408 对 0.41 到 0.51）；精确重放需要固定权重和确定性的推理服务，候选每增加一个，计算量大约翻一倍，实验也没有用到真实机器人。论文给出了存放代码和 CulpaBench 的仓库，但该仓库目前尚未公开。*
+- **[Do as We Do, Not as You Think: the Conformity of Large Language Models](https://arxiv.org/abs/2501.13381)** (Weng et al., ICLR 2025) - *测试同伴的答案如何左右 11 个 LLM。当此前一直答错的同伴转为答对时，对于单独作答能答对的问题，五个大模型仍会答错 47.2%；reflection 提示对 Llama3-70B 有帮助，却让 Qwen2-72B 的独立性下降。* [[code](https://github.com/Zhiyuan-Weng/BenchForm)]
+- **[Do LLM Agents Have Regret? A Case Study in Online Learning and Games](https://arxiv.org/abs/2403.16843)** (Park et al., ICLR 2025) - *在在线学习和重复博弈中，用遗憾值衡量 LLM 智能体。遗憾值往往呈次线性增长，但 GPT-4 在简单的对抗性损失上失败；用遗憾损失训练的小型 Transformer 能处理好这些情形，在重复博弈中却不及 GPT-4。*
+- **[AgenTracer: Who Is Inducing Failure in the LLM Agentic Systems?](https://arxiv.org/abs/2509.03312)** (Zhang et al., ICLR 2026) - *训练一个 8B 模型，用来找出导致失败的步骤。在没有标准答案的条件下，它在 Who&When 手工构建案例上的准确率为 20.68%，Claude-Sonnet-4 为 18.97%；但在自动生成的案例上，它为 37.30%，低于 Claude-Sonnet-4 的 38.83%。*
+- **[Benefits and Limitations of Communication in Multi-Agent Reasoning](https://arxiv.org/abs/2510.13903)** (Rizvi-Martel et al., ICLR 2026) - *针对回忆、状态跟踪和 k-hop 推理，推导智能体数量、通信量和加速比的界。拆分输入可以缩短状态跟踪的过程，而 k-hop 查询所需的通信量随跳数增长。* [[code](https://github.com/michaelrizvi/coa-algorithmic)]
+- **[DoVer: Intervention-Driven Auto Debugging for LLM Multi-Agent Systems](https://arxiv.org/abs/2512.06749)** (Ma et al., ICLR 2026) - *调试失败的多智能体运行：修改某条消息或计划，再从该步骤重放。在 GAIA 和 AssistantBench 数据集上，干预后的成功率为 17.6% 至 27.5%，但在更难的数据集上，58% 至 67% 的假设仍无法定论。*
+- **[Learning to Orchestrate Agents in Natural Language with the Conductor](https://arxiv.org/abs/2512.04388)** (Nielsen et al., ICLR 2026) - *用 RL 训练一个 7B 模型，由它编写子任务、挑选执行任务的 LLM，并设定每个 LLM 能看到的内容。它在 GPQA Diamond 上得分 87.5%，单独使用最强的执行模型为 84.8%，不过这一结果依赖调用 GPT-5 等前沿模型。*
+- **[MARSHAL: Incentivizing Multi-Agent Reasoning via Self-Play with Strategic LLMs](https://arxiv.org/abs/2510.15414)** (Yuan et al., ICLR 2026) - *在合作与竞争的双人游戏中，通过自博弈训练 Qwen3-4B。用于 MAD 辩论系统时，基准平均准确率从 72.5% 升至 76.0%，而单智能体的 GPQA-Diamond 成绩从 39.4% 降至 34.9%。* [[code](https://github.com/thu-nics/MARSHAL)]
+- **[Multi-Agent Design: Optimizing Agents with Better Prompts and Topologies](https://arxiv.org/abs/2502.02533)** (Zhou et al., ICLR 2026) - *搜索多智能体设计：先优化每个智能体的提示，再优化拓扑，最后联合优化所有提示。在 Gemini 1.5 Pro 上，八项任务平均得分 78.8%，多智能体辩论为 70.3%；真正有帮助的拓扑很少。*
+- **[SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning](https://arxiv.org/abs/2506.24119)** (Liu et al., ICLR 2026) - *在 TicTacToe、Kuhn Poker 和 Simple Negotiation 上通过自博弈训练 LLM，并为每个角色单独设置奖励 baseline。Qwen3-4B-Base 在八个推理基准上从 34.0% 升至 44.5%，但 Llama-3.1-8B-Instruct 只提高 2.0 个百分点。* [[code](https://github.com/spiral-rl/spiral)]
+- **[Stop Wasting Your Tokens: Towards Efficient Runtime Multi-Agent Systems](https://arxiv.org/abs/2510.26585)** (Lin et al., ICLR 2026) - *加入一个监督智能体，由规则触发，无需调用 LLM，负责纠正错误、引导智能体跳出循环并缩短过长的观测。它在准确率不变的情况下，把 Smolagent 在 GAIA 上的 token 用量减少 29.68%，但在 MBPP 和 DROP 上得分略降。* [[code](https://github.com/LINs-lab/SupervisorAgent)]
+- **[Stronger-MAS: Multi-Agent Reinforcement Learning for Collaborative LLMs](https://arxiv.org/abs/2510.11062)** (Zhao et al., ICLR 2026) - *用 RL 训练按角色分工的智能体团队，并按智能体和轮次对 rollout 分组。Qwen3-8B 在 Sokoban 上达到 98.0%，单智能体 GRPO 为 14.0%，团队直接使用 GRPO 为 30.0%，但 Qwen3-1.7B 仍停留在 11.5%。* [[code](https://github.com/pettingllms-ai/PettingLLMs)]
+- **[GateTree: Gated Context Sharing for Adaptive Multi-Agent Collaboration](https://arxiv.org/abs/2612.30161)** (Han et al., ICLR 2027) - *同时运行一个保守分支和一个探索分支，由一个智能体为两者分别筛选共享的发现。若改为被动共享，SWE-bench Pro 的 Pass@2 会下降 11.67 个百分点；但在相关证据密集时，完整上下文效果更好。* [[code](https://github.com/hanshenmesen/GateTree)]
+- **[The Trace Is the State: Unbiased Credit Assignment for LLM Agent Teams](https://arxiv.org/abs/2603.06859)** (Chen et al., ICLR 2027) - *替换一条消息并重新运行下游智能体直至得到最终奖励，以此估计该消息的价值。用这种信用分配训练的 Qwen3-4B 团队由 2 个智能体组成，在 MATH500 上达到 82.8%，MAGRPO 为 74.5%，但两者在 GSM8K 上都是 93.4%；所有任务都是数学题。* [[code](https://github.com/EIT-EAST-Lab/C3)]
+- **[Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems](https://arxiv.org/abs/2610.31105)** (Minegishi et al., ICLR 2027) - *让同一系列的不同模型参加没有正确答案的命名博弈。在七个模型系列中，最强模型的标签在 52% 至 79% 的试验中胜出，随机水平为 33%；自由形式的消息和有正确答案的任务尚未测试。*
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -537,11 +604,11 @@
 ## 🌍 第二部分：环境与应用中的智能体
 
 <a id="environments"></a>
-### 🌐 交互环境 (61)
+### 🌐 交互环境 (77)
 *对应综述 §8（交互环境中的智能体）。*
 
 <details>
-<summary><b>展开 61 篇论文</b></summary>
+<summary><b>展开 77 篇论文</b></summary>
 
 - **[Do As I Can, Not As I Say: Grounding Language in Robotic Affordances](https://arxiv.org/abs/2204.01691)** (Ahn et al., CoRL 2022) - *奠基性的示范：让 LLM 充当 planner，并借助真实世界的 affordance 做 grounding，用于 embodied 机器人智能体。* [[code](https://github.com/google-research/google-research/tree/master/saycan)]
 - **[Inner Monologue: Embodied Reasoning through Planning with Language Models](https://arxiv.org/abs/2207.05608)** (Huang et al., CoRL 2022) - *确立了以反馈为依据的闭环规划模式，后来的 embodied 智能体和 GUI 智能体架构都建立在这一模式之上。*
@@ -605,16 +672,32 @@
 - **[SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire](https://arxiv.org/abs/2610.12596)** (Lowe and Keemink, arXiv 2026) - *让 20 个 LLM 通过工具调用，在最高难度下完整地玩卡牌构筑游戏 Slay the Spire，使用十个 held-out 种子，并在一个隐藏游戏内名称的换皮版本下测试，再与游戏遥测数据中的 206,082 局和四位专业主播比较：Claude Fable 5.1 平均每局通过 1.60 幕，人类平均为 0.73 幕，主播为 2.5 到 3.1 幕，差距在第一幕之后拉开；在各局之间传递记忆的方法都没有改善表现，因为存下的记忆有 17% 是错误的。十个种子不足以给相近的模型排序。*
 - **[Same Tasks, Different Apps: Why Mobile GUI Agents Fail to Generalize?](https://arxiv.org/abs/2609.34139)** (Tran et al., EMNLP Findings 2026) - *保持用户目标不变，只更换实现该目标的 Android 应用，在 52 个应用上构造 520 个任务与应用的组合：11 个只接收指令的智能体在原有 AndroidWorld 应用中完成 38.7% 的任务，在新应用中只有 27.3%；Gemini-3.1-Pro 在沿用原模板的任务上从 81.1 降到 52.1；与应用无关的子目标在五个类别中把成功率从 37.8% 提高到 40.9%，却把那里的差距从 14.9 个点拉大到 18.8 个点，在另外五个类别中则把成功率从 18.3% 拉低到 14.8%。*
 - **[The PokeAgent Challenge: Competitive and Long-Context Learning at Scale](https://arxiv.org/abs/2603.15563)** (Karten et al., NeurIPS Competition Track 2025) - *把在专用 Pokémon Showdown 服务器上进行的竞技对战，与打到第一位道馆馆主为止的 Pokémon Emerald 实时速通结合在一起。对战通过与启发式、RL 和 LLM baseline 交手来评定水平，并公开了从每位玩家视角重建自人类回放的 400 万场对战、1,800 万场合成对战和 20 万以上的队伍；速通按 15 个里程碑和 wall-clock 时间评分。在 NeurIPS 2025 比赛中，对战的前列参赛作品全部使用 RL 或搜索，锦标赛的 16 个席位中有 13 个由基于主办方公开 RL baseline 的队伍获得；速通赛 22 支队伍中有 6 支跑完全程，冠军先让 LLM 编写脚本策略，再通过 distillation 转成神经网络并用 RL 改进，用时 40 分钟，最快的纯 LLM harness 用时 1 小时 29 分钟，最快的人类速通玩家用时 18 分钟。在主办方自己的 harness 中，Gemini 3 Flash 平均约需 2 小时 24 分钟，比普通人类玩家平均的 1 小时 22 分钟更慢；没有 harness 的前沿模型几乎没有进展，拿到同样游戏工具的 Claude Code、Codex CLI 和 Gemini CLI 会弄不清自己在游戏中进行到了哪里。在同样收录于 BenchPress 矩阵的 16 个模型上，没有哪个现有基准与对战水平的 Spearman ρ 超过 0.77。主要 baseline 由主办方编写，速通只覆盖游戏开头，论文没有说明每个模型运行了几次、这些平均值来自多少名人类玩家，比赛中的 LLM 参赛作品受回合计时限制，会改用后备招式或超时落败。*
+- **[Agent S: An Open Agentic Framework that Uses Computers Like a Human](https://arxiv.org/abs/2410.08164)** (Agashe et al., ICLR 2025) - *借助网页搜索和过往运行的记忆，对桌面任务做分层规划，并通过基于 accessibility tree 的接口执行操作。搭配 GPT-4o 时，OSWorld 成功率从 11.21% 提高到 20.58%；执行错误和 grounding 错误仍然常见。* [[code](https://github.com/simular-ai/Agent-S)]
+- **[AgentOccam: A Simple Yet Strong Baseline for LLM-Based Web Agents](https://arxiv.org/abs/2410.13825)** (Yang et al., ICLR 2025) - *去掉 LLM 不擅长的行动（如悬停和滚动），精简页面文本，并增加两个规划行动。搭配 GPT-4-Turbo 时，它在 WebArena 上达到 43.1%，普通智能体为 16.5%；加入 SteP 策略后反而降到 41.1%。* [[code](https://github.com/amazon-science/AgentOccam)]
+- **[AgentTrek: Agent Trajectory Synthesis via Guiding Replay with Web Tutorials](https://arxiv.org/abs/2412.09605)** (Xu et al., ICLR 2025) - *把网页教程转成任务，由 VLM 智能体回放，只保留 VLM 评估者认可的运行结果，每条 trajectory 成本为 $0.55。用这些数据微调的 Qwen2.5-32B 在 WebArena 上得分 22.40%，GPT-4 为 14.41%。*
+- **[MaestroMotif: Skill Design from Artificial Intelligence Feedback](https://arxiv.org/abs/2412.08542)** (Klissarov et al., ICLR 2025) - *根据 LLM 的偏好为每个用文字描述的 skill 学习奖励，用 RL 训练这些 skill，再通过 LLM 编写的代码加以组合。在 NetHack 中，它在 46% 的运行中到达 Gnomish Mines，而专门针对该任务训练的 Motif 为 9%。*
+- **[Navigating the Digital World as Humans Do: Universal Visual Grounding for GUI Agents](https://arxiv.org/abs/2410.05243)** (Gou et al., ICLR 2025) - *用 1.3M 张以网页为主的截图训练视觉 grounding 模型，使智能体只凭像素就能操作。它在 ScreenSpot 上平均达到 73.3%，SeeClick 为 53.4%，但它需要外部 planner，训练时也没有用到桌面数据。*
+- **[OS-ATLAS: A Foundation Action Model for Generalist GUI Agents](https://arxiv.org/abs/2410.23218)** (Wu et al., ICLR 2025) - *用来自桌面、移动端和网页的 13M 个界面元素训练 GUI 行动模型。7B 模型作为 GPT-4o 的 grounding 模块时，OSWorld 成功率从 5.0% 提高到 14.6%，人类为 72.4%。*
+- **[WebRL: Training LLM Web Agents via Self-Evolving Online Curriculum Reinforcement Learning](https://arxiv.org/abs/2411.02337)** (Qi et al., ICLR 2025) - *用在线 RL 把开源 LLM 训练成 Web 智能体，根据失败的尝试生成新任务，并用学习得到的 reward model 打分。Llama3.1-8B 在 WebArena-Lite 上达到 42.4%，使用 DigiRL 时为 30.3%，GPT-4-Turbo 为 17.6%。* [[code](https://github.com/THUDM/WebRL)]
+- **[AgentSynth: Scalable Task Generation for Generalist Computer-Use Agents](https://arxiv.org/abs/2506.14205)** (Xie et al., ICLR 2026) - *把简单子任务串联成超过 6,000 个 long-horizon 计算机任务。从第 1 级到第 6 级，单独使用 o4-mini 的成功率从 18% 降到 4%，GPT-5.1 搭配 Agent S3 从 62% 降到 14%，而人类在第 6 级仍达到 70%。* [[code](https://github.com/sunblaze-ucb/AgentSynth)]
+- **[Code World Models for General Game Playing](https://arxiv.org/abs/2510.04542)** (Lehrach et al., ICLR 2026) - *让 LLM 把游戏规则和样本 trajectory 转写成 Python 世界模型，再用 tree search 在其上做规划。与直接参与对局的 Gemini 2.5 Pro 相比，它在 10 个游戏中的 9 个上胜出或持平，但没能准确学到 Gin rummy 的规则。*
+- **[GEM: A Gym for Agentic LLMs](https://arxiv.org/abs/2510.01051)** (Liu et al., ICLR 2026) - *为 LLM 智能体的 RL 训练提供 Gym 风格的接口、工具，以及 24 个环境上的 baseline。在参与比较的全部八个环境中，采用 return batch normalization 的 REINFORCE 都优于 PPO 和 GRPO 或与之持平，而 GRPO 在多轮游戏中落后。* [[code](https://github.com/axon-rl/gem)]
+- **[Go-Browse: Training Web Agents with Structured Exploration](https://arxiv.org/abs/2506.03533)** (Gandhi and Neubig, ICLR 2026) - *把网站当作图来探索，并可重置到已发现的页面，以此收集 Web 智能体的训练数据。微调后的 7B 模型在 WebArena 上的任务完成率从 8.3% 升至 21.7%，但在真实网站的 Online-Mind2Web 上只有 5.33%。* [[code](https://github.com/ApGa/Go-Browse)]
+- **[MobileRL: Online Agentic Reinforcement Learning for Mobile GUI Agents](https://arxiv.org/abs/2509.18119)** (Xu et al., ICLR 2026) - *用在线 RL 训练操作手机的智能体：回放困难任务的成功样本，剔除无法完成的任务，并奖励更短的路径。9B 模型完成了 80.2% 的 AndroidWorld 任务，RL 阶段之前为 66.2%。* [[code](https://github.com/THUDM/MobileRL)]
+- **[Real-Time Reasoning Agents in Evolving Environments](https://arxiv.org/abs/2511.04898)** (Wen et al., ICLR 2026) - *用三个在模型思考时仍继续运行的游戏测试智能体。随着任务变难，反应式智能体的得分从 0.89 降到 0.15，而并行运行 planner 和反应式模型的方案从 0.88 降到 0.50。* [[code](https://github.com/SALT-NLP/RealtimeGym)]
+- **[ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data](https://arxiv.org/abs/2509.15221)** (Liu et al., ICLR 2026) - *用智能体和人类在六种操作系统上采集的数据，训练 3B 到 32B 的 computer-use 智能体。32B 模型在 WebArena-Lite-v2 上达到 47.4%，UI-TARS-1.5-7B 为 26.0%；但在 OSWorld 上它以 17.7% 对 23.9% 落后于后者。* [[code](https://github.com/OpenGVLab/ScaleCUA)]
+- **[UI-Ins: Enhancing GUI Grounding with Multi-Perspective Instruction-as-Reasoning](https://arxiv.org/abs/2510.20286)** (Chen et al., ICLR 2026) - *训练 GUI grounding 模型先从选定的视角（如外观或意图）重述指令，再定位元素。以 GPT-5 为 planner 时，UI-Ins-7B 在 AndroidWorld 上达到 74.1%，换用 Qwen2.5-VL-7B 则为 50.0%。* [[code](https://github.com/alibaba/UI-Ins)]
+- **[WALT: Web Agents that Learn Tools](https://arxiv.org/abs/2510.01524)** (Prabhu et al., ICLR 2026) - *离线探索每个网站，把其中的搜索、筛选和发布功能转成可调用的工具。WALT 在 WebArena 上达到 50.1%，skill 归纳方法 ASI 为 40.4%，人类为 78.2%。* [[code](https://github.com/SalesforceAIResearch/WALT)]
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="applications"></a>
-### 🚀 应用领域 (62)
+### 🚀 应用领域 (77)
 *对应综述 §10（应用领域）。*
 
 <details>
-<summary><b>展开 62 篇论文</b></summary>
+<summary><b>展开 77 篇论文</b></summary>
 
 - **[AutoCodeRover: Autonomous Program Improvement](https://arxiv.org/abs/2404.05427)** (Zhang et al., arXiv 2024) - *最早一批低成本的自主程序修复智能体之一，建立在结构化的代码搜索之上。* [[code](https://github.com/nus-apr/auto-code-rover)]
 - **[Agentless: Demystifying LLM-based Software Engineering Agents](https://arxiv.org/abs/2407.01489)** (Xia et al., arXiv 2024) - *很有影响力的反向论证：更简单、不走智能体路线的流水线，也能和复杂的智能体比肩。* [[code](https://github.com/OpenAutoCoder/Agentless)]
@@ -679,6 +762,21 @@
 - **[AutoSR: Automatic Symbolic Regression by Searching Research States](https://arxiv.org/abs/2608.16876)** (Zhang et al., arXiv 2026) - *把符号回归做成对研究状态的搜索：每个研究状态保存一个候选方程及其动机、数值探查、失败的尝试和独立审查，由提议者和审查者两个智能体在 Monte Carlo tree search 下扩展，另有一个运行 PySR、SISSO 和 FEX 的循环同时进行。在按难度挑选的九个问题上，它每次都找到与真实方程代数等价的方程，其中包括 12 个已发表系统都没能解出的三个 cp3-bench 问题，以及六个没有逐题 baseline 可比的 LSR-Transform 任务。每个案例只报告一次成功的运行，没有重复运行，也没有消融实验；每个案例给出的 6 到 33 分钟只计入找到答案的那次提议者会话，论文没有说明智能体用的是哪个语言模型，在这些公开基准上也无法排除模型记住的科学知识的影响；仓库里有提示词和调度器，但没有这九次运行的记录。* [[code](https://github.com/AutoResearch-Factory/AutoSR)]
 - **[Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/abs/2612.07814)** (Li et al., arXiv 2026) - *以 320B 的 mixture-of-experts 模型 GLM-5.3-Flash 为基础，训练一个 rank 32 的 LoRA adapter，在 mini-swe-agent 中使用 GRPO 式的 RL。训练任务是物理学家根据自己的研究编写的 195 个容器化研究任务，难度调到基础模型有时能解出、有时解不出；奖励只来自程序化测试，而且每个测试都必须给参考解满分、给空提交零分。在训练时没有用过的 harness Claude Code 中，它在 FrontierPhysics 上从 1.5% 升到 7.1%（56 个任务中解出 4 个），在 Terminal-Bench-Science 上从 4.8% 升到 10.0%，在 Terminal-Bench 4.0 上从 35.8% 升到 37.9%，在 SciCode 上从 51.6% 升到 56.1%，在 GPQA Diamond 上从 89.5% 升到 89.8%；在 Terminal-Bench-Science 上只有它得分的六个任务中有五个不属于物理学，反过来只有基础模型得分的任务有两个；对智能体评估运行的审计没有发现 reward hacking。该模型来自一次训练（12 步 RL），没有做消融实验；Terminal-Bench 4.0 的 95% 区间（25.8% 到 50.0%）包含基础模型的分数，GPQA Diamond 提升幅度的区间包含零。五个 baseline 中有四个是其他设置下的公开分数：在 Terminal-Bench-Science 上，基础模型是在 mini-swe-agent 中以 8 小时上限运行的，而 Feynman-0 Flash 在 Claude Code 中有 24 小时；作者在与 Feynman-0 Flash 相同的设置下自己运行基础模型，得分为 5.8%。FrontierPhysics 是作者自己的基准；权重需要提交访问申请并通过审核才能获取，训练任务和代码也只能申请获取。*
 - **[Weight-Space Model Pruning](https://arxiv.org/abs/2612.32566)** (Fadnavis et al., arXiv 2026) - *让六个编码智能体（三个在 Claude Code 中运行的 Claude 模型，三个在 Codex CLI 中运行的 GPT 模型）为十个训练好的语音、图像和语言模型（最大 7B 参数）做剪枝：智能体读取权重，为每一层写出闭式修改，不能使用梯度、重新训练或联网，在开发集上最多检查 40 次，最后在它们从未见过的测试集上只评分一次。60 个提交中有 34 个与原模型足够接近而通过，十个模型上最好的通过版本计算量都低于原模型（结构化剪枝 baseline 只在两个模型上做到，把单个权重置零的方法一个也没有做到），不过节省的计算量中位数只有 7.8%，从 MobileNetV3-L 的 0.3% 到 ECAPA-TDNN 和 Qwen2.5-0.5B 的 18.8%。对所有层按同一比例做结构化剪枝，在相同规模下只有剪掉不超过 1% 时才能通过；把单个权重置零通过得更多（59 个规模中的 44 个），但完全不节省计算量。三种模态中剪得最多的提交都没有通过，在开发集上留出更大余量才接受的修改更常通过测试。每个智能体对每个模型只剪枝一次；语音和图像的 baseline 由作者自行改编，而且是在测试之后才构建的；一条简单的贪心规则就能像智能体一样好地在各层之间分配剪枝量；实测比原模型更快的只有 59 个中的 10 个。语言模型只用六个选择题任务评判，因此被算作最佳通过版本的 Llama 3.2 3B 在 WikiText-2 上的困惑度为 52,083，而原模型是 7.8。60 个模型和智能体所做的修改都在 Hugging Face 上，但论文说要公开的 harness 没有给出链接。*
+- **[CycleResearcher: Improving Automated Research via Automated Review](https://arxiv.org/abs/2411.00816)** (Weng et al., ICLR 2025) - *用训练好的审稿模型提供奖励，训练开放模型撰写论文。生成的论文在模拟评审中得 5.36 分，人类预印本为 5.24 分，已录用论文为 5.69 分，但这些生成论文的实验结果是编造的。*
+- **[SWE-Search: Enhancing Software Agents with Monte Carlo Tree Search and Iterative Refinement](https://arxiv.org/abs/2410.20285)** (Antoniades et al., ICLR 2025) - *为软件智能体加入蒙特卡洛 tree search、LLM 价值智能体和最终辩论环节。在 SWE-bench Lite 上，五个模型的成绩比不带搜索的同一智能体高 4.0 到 6.7 个百分点，其中 GPT-4o 从 25.7% 升至 31.0%。* [[code](https://github.com/aorwall/moatless-tree-search)]
+- **[Achieving Olympiad-Level Geometry Large Language Model Agent via Complexity Boosting Reinforcement Learning](https://arxiv.org/abs/2512.10534)** (Zhao et al., ICLR 2026) - *训练一个 32B 智能体，由它提出辅助构造，再用符号引擎检验。每题采样 256 次时，它解出 50 道 IMO 几何题中的 44 道，AlphaGeometry 2 为 42 道；去掉 RL 课程后只解出 38 道。*
+- **[CoMind: Towards Community-Driven Agents for Machine Learning Engineering](https://arxiv.org/abs/2506.20640)** (Li et al., ICLR 2026) - *并行运行多个编码智能体，参考截止日期前发布的 Kaggle 公开讨论和 kernel。在 75 场往届竞赛中，它的奖牌率为 36%，Neo 为 34.2%；在八场进行中的竞赛里，平均排名位于前 7.35%。* [[code](https://github.com/comind-ml/CoMind)]
+- **[Earth-Agent: Unlocking the Full Landscape of Earth Observation with Agents](https://arxiv.org/abs/2509.23141)** (Feng et al., ICLR 2026) - *为 LLM 配备 104 个地球科学工具，用于处理光谱、产品和 RGB 数据，并新增 248 个由专家整理的任务。使用 GPT-5 时，它在 60 题的子集上得分 55.8%，GPT-Agent 为 40.4%；给出明确的步骤指引并不总能提高准确率。* [[code](https://github.com/opendatalab/Earth-Agent)]
+- **[Hilbert: Recursively Building Formal Proofs with Informal Reasoning](https://arxiv.org/abs/2509.22819)** (Varambally et al., ICLR 2026) - *把困难的 Lean 4 定理拆成子目标，由证明器和通用推理 LLM 分工求解。搭配 Gemini 2.5 Pro 时解出 PutnamBench 的 70.0%，搭配 gpt-oss-120b 时只有 13.3%，并不优于单独使用带 self-correction 的证明器。* [[code](https://github.com/Rose-STL-Lab/ml-hilbert)]
+- **[Kimi-Dev: Agentless Training as Skill Prior for SWE-Agents](https://arxiv.org/abs/2509.23045)** (Yang et al., ICLR 2026) - *先用单轮的缺陷修复和测试编写训练一个 72B 模型，再用 5,016 条智能体 trajectory 微调。作为智能体单次尝试时，它解决 SWE-bench Verified 的 48.6%；采用固定 workflow 并生成 40 个补丁和测试时为 60.4%。* [[code](https://github.com/MoonshotAI/Kimi-Dev)]
+- **[MedAgentGym: A Scalable Agentic Training Environment for Code-Centric Reasoning in Biomedical Data Science](https://arxiv.org/abs/2506.04405)** (Xu et al., ICLR 2026) - *把 72,413 个生物医学编码任务封装成可执行的 sandbox，并测试 29 个 LLM。微调加在线 RL 使 Qwen2.5-14B-Instruct 从 20.12 提高到 71.42，略高于 gpt-4.1（70.15）；仅用监督微调则为 63.92。* [[code](https://github.com/wshi83/MedAgentGym)]
+- **[Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning](https://arxiv.org/abs/2504.17192)** (Seo et al., ICLR 2026) - *用规划、分析和编码智能体，从机器学习论文生成代码仓库。它在 PaperBench Code-Dev 上得分 45.1%，IterativeAgent 为 16.4%；但若把执行和结果也计入评分，它在 10 篇论文上只有 28.5%。* [[code](https://github.com/going-doer/Paper2Code)]
+- **[ReVeal: Self-Evolving Code Agents via Reliable Self-Verification](https://arxiv.org/abs/2506.11442)** (Jin et al., ICLR 2026) - *训练一个 32B 模型，对它写的代码和用来检查代码的测试都按轮次给予奖励。训练时最多只用三轮，但在 25 轮设置下，它在 LiveCodeBench V6 上的 Pass@1 达到 38.7%，单轮 RL 为 32.8%。*
+- **[RPG: A Repository Planning Graph for Unified and Scalable Codebase Generation](https://arxiv.org/abs/2509.16198)** (Luo et al., ICLR 2026) - *写代码之前，先把整个仓库规划成一张由功能、文件、数据流和函数构成的图。在基于六个 Python 项目构建的 RepoCraft 上，它的测试通过率为 69.7%，Claude Code 为 33.9%，但后者使用的是另一种模型。* [[code](https://github.com/microsoft/RPG-ZeroRepo)]
+- **[ShinkaEvolve: Towards Open-Ended And Sample-Efficient Program Evolution](https://arxiv.org/abs/2509.19349)** (Lange et al., ICLR 2026) - *用 LLM 编写的变异来演化程序，剔除近似重复的代码，并用 bandit 算法选择 LLM。它在 150 次评估内超过了 AlphaEvolve 的 26 圆填充结果，但只适用于有明确数值目标的任务。* [[code](https://github.com/SakanaAI/ShinkaEvolve)]
+- **[SWE-RM: Execution-free Feedback For Software Engineering Agents](https://arxiv.org/abs/2512.21919)** (Shum et al., ICLR 2026) - *训练一个 30B 混合专家 reward model，无需运行测试即可为编码 trajectory 打分。在 RL 中把它的分数与单元测试奖励结合，SWE-bench Verified 达到 54.8%，仅用测试时为 51.8%；单独使用它时收敛更差。*
+- **[Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents](https://arxiv.org/abs/2609.30725)** (Hu et al., ICLR 2027) - *分析 1,200 条 Claude Code 和 Mini-SWE-Agent 的 trajectory，考察重复的读取、脚本和测试，这些操作最多占任务成本的 22.77%。开发者编写的 skill 在八种设置中的五种里稳定降低成本，CodeGraph 检索则在所有设置中都未能做到。*
+- **[RMA: Context-Orchestrated Research Math Agents](https://arxiv.org/abs/2605.22875)** (Zhao et al., ICLR 2027) - *把证明、未解决的问题和过往尝试存入带类型的存储，并为每个证明步骤组装上下文。在数学家盲评中，30 个 held-out 证明有 25 个通过；把该存储换成摘要式记忆后，30 个中只有 16 个通过。* [[code](https://github.com/FLAIR-lab-gatech/ResearchMathAgent)]
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -686,16 +784,16 @@
 ## ⚖️ 第三部分：贯穿全局的问题
 
 <a id="evaluation"></a>
-### 📊 评估与基准 (66)
+### 📊 评估与基准 (90)
 *对应综述 §9（评估与基准）。*
 
 <details>
-<summary><b>展开 66 篇论文</b></summary>
+<summary><b>展开 90 篇论文</b></summary>
 
 - **[GAIA: a benchmark for General AI Assistants](https://arxiv.org/abs/2311.12983)** (Mialon et al., ICLR 2024) - *参考基准，面向会用工具的通用智能体助手；一些热门的公开排行榜以它为基础，追踪前沿智能体的进展。*
 - **[SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)** (Jimenez et al., ICLR 2024) - *编码与软件工程智能体事实上的标准基准；衍生出了 SWE-bench Verified/Lite/Live/Multimodal 这一系列。* [[code](https://github.com/SWE-bench/SWE-bench)]
 - **[MLAgentBench: Evaluating Language Agents on Machine Learning Experimentation](https://arxiv.org/abs/2310.03302)** (Huang et al., arXiv 2023) - *“AI 研究智能体”与“ML 工程智能体”评估这一子领域的开创性基准，是 MLE-bench、RE-Bench 等的前身。* [[code](https://github.com/snap-stanford/MLAgentBench)]
-- **[τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045)** (Yao et al., arXiv 2024) - *率先评估智能体与用户之间的交互，以及智能体是否遵守业务规定；是企业和客服智能体评估的标准参照。* [[code](https://github.com/sierra-research/tau-bench)]
+- **[τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045)** (Yao et al., ICLR 2025) - *率先评估智能体与用户之间的交互，以及智能体是否遵守业务规定；是企业和客服智能体评估的标准参照。* [[code](https://github.com/sierra-research/tau-bench)]
 - **[AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents](https://arxiv.org/abs/2401.13178)** (Ma et al., NeurIPS 2024) - *广泛使用的统一评估工具包，弥补了只按通过或失败粗略打分的不足，与评估方法论的问题设定直接相关。* [[code](https://github.com/hkust-nlp/AgentBoard)]
 - **[SmartPlay: A Benchmark for LLMs as Intelligent Agents](https://arxiv.org/abs/2310.01557)** (Wu et al., ICLR 2024) - *按能力拆解的评估方法，影响了后来细粒度的智能体能力基准。* [[code](https://github.com/microsoft/SmartPlay)]
 - **[TravelPlanner: A Benchmark for Real-World Planning with Language Agents](https://arxiv.org/abs/2402.01622)** (Xie et al., ICML 2024) - *广受引用的压力测试，针对带复杂约束、需要多种工具的规划，显示出智能体离可靠的 long-horizon 规划还有多远。* [[code](https://github.com/OSU-NLP-Group/TravelPlanner)]
@@ -759,16 +857,40 @@
 - **[AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](https://arxiv.org/abs/2611.26613)** (Du et al., arXiv 2026) - *让 GPT-6 Astra 通过数值形式的工具调用控制机器人，每个动作都附上当下的意图，再由同一个模型对照该意图判定每个动作，并给失败的动作标上七种失败类型之一；数据覆盖 12 个操作基准中的 2,734 个 episode、约 13 万个动作，其中 2,100 个 episode 来自 RoboDojo。失败动作中 54% 是抓取失败，执行的对象或顺序与所述意图不符的只占 0.2%；57.7% 的失败会在同一 episode 的后续动作中得到纠正，但手中物体没能对准目标、或工具没有产生效果的失败只有约三分之一得到纠正。在 400 个由人标注的动作上，这个 critic 判定结果的准确率为 79.25%（κ 0.497），判定失败类型为 80.68%，去掉意图后两者都降到约 25%；用其中 12,844 条标注微调的 Muse-Glimmer-30B，失败类型准确率从 32.58% 升到 74.24%，成本约为三十分之一。所有 trajectory 都来自同时担任 critic 的同一个模型，论文引用的 90% 以上一致率把标注者复查后接受的 critic 判定也算作正确，zero-shot 优势是相对于没有做通常的任务专门微调的 π0.5 和 InternW0-Δ 而言，每次决策约需 32 秒，而 π0.5 只需 0.11 秒；公开的内容包括 critic 的训练与测试数据和微调后的模型，但不包括恢复分析所用的完整标注 trajectory。* [[code](https://github.com/cxcscmu/AgentRoboCritic)]
 - **[Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093)** (Gao et al., arXiv 2026) - *构建 65 个有缺陷的领域分类器（ResNet-18、DistilBERT 和小型 MLP，覆盖七个领域），其中大多数是通过投毒或删除训练数据植入 backdoor、标签翻转、shortcut、子群体缺失或类别缺失等缺陷；让 LLM 在 sandbox 中最多用 30 轮直接编辑权重来修复模型，并改变带标签样本的数量、工具（以文本形式读取权重、用代码操作权重、运行模型）以及是否告知缺陷。在告知缺陷、可以写代码但没有样本也不能运行模型的条件下，GPT-6.2 astra 和 GPT-6.2 sol 在 23 个任务中各通过 12 个，Opus 5.5 通过 10 个，DeepSeek V4 Pro 通过 2 个，而 384 次规模相同的随机编辑一个也没有通过；backdoor 要么被彻底清除，要么原样保留，标签翻转则很少能修好。在六个任务的 1,244 次运行中，告知缺陷并允许运行模型时通过率为 62%，不告知缺陷且只能以文本读取权重时降到 4%，100 个带标签样本使通过率提高约 15 个点。在修改不超过 100 个权重的运行中，被改动的权重有 36% 是统计离群值，而这些张量的全部权重中只有 1.7% 是离群值；给 GPT-6.2 astra 一个强调缺陷一定存在的提示后，有缺陷的网络每次都被修好，但没有缺陷的孪生网络也每次都被改动。每个条件只运行一次，没有让任何 LLM 处理部署类缺陷模型，领域又与输入模态和网络规模混在一起。产生已发布结果的 sandbox 能读到那 100 个带标签样本和宿主机的文件系统；信息实验中有 43 次运行的代码利用了这些漏洞，但去掉它们后任何 LLM 的通过率变化都不超过 0.7 个点，主评估中被标记的运行也没有一次通过。公开内容包括所有模型、隐藏的测试数据，以及每次运行的对话和权重修改。* [[code](https://github.com/HeartyHaven/Bench-DoReMi)]
 - **[AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/abs/2612.30293)** (Cha, arXiv 2026) - *把 1,092 通英语电话脚本（内容是网络问题和六款软件产品）播放给能够同时听、检索和说话的语音助手，评判两件事：考虑到该助手已经检索到的内容，每个追问是否需要再次检索；以及来电者是否在规定时间内听到了正确答案。怎样选才对取决于助手本身：628 个网络追问中有 363 个，在受测的五个系统里有的应该再检索，有的则不必；用一个文本阅读模型来检验，再检索一次在缺少证据时把正确率提高 36 个百分点，在已有证据时只提高 0.3 个百分点。三个全双工助手在缺少证据的网络问题上有 22% 到 99% 没有检索，它们的正确答案只有一半在提问结束后 5 秒内说完，而迟到的答案中超过四分之三在 2 秒内就已经开口。截止时间还会改变排名：在同样的 503 对录音回复上，如果在来电者预定的下一次发言时截断，MoshiRAG 以 170 比 85 个正确答案领先于一个依次经过语音识别、Qwen3.8-27B 和语音合成的缓冲式流水线；如果听到最后，则以 222 比 326 落后。来电者是合成语音，照着不会随回复变化的固定脚本朗读；问题和标准答案由 LLM 编写和审核，评分也由 LLM 完成，论文没有提到人工核查；每个系统在每种设置下对每通电话只跑了一次。Hugging Face 上的数据和脚本可以用保存的记录重新算出论文中的表格，但要给新的助手评分，需要另外获取原始文档；数据许可只允许非商业研究，数据和代码的许可都把 Anthropic 排除在外。* [[code](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts)]
+- **[SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents](https://arxiv.org/abs/2310.11667)** (Zhou et al., ICLR 2024) - *模拟角色扮演的社交场景，角色各有私人目标，并从七个维度给智能体打分。在最难的 20 个任务上，GPT-4 与人类搭档时目标完成度得分为 4.85（满分 10），人类之间互动时为 6.15。*
+- **[BALROG: Benchmarking Agentic LLM and VLM Reasoning On Games](https://arxiv.org/abs/2411.13543)** (Paglieri et al., ICLR 2025) - *在从 BabyAI 到 NetHack 的六个游戏环境中测试 LLM 和 VLM。Claude 3.5 Sonnet 在文本输入下以 32.6% 的平均进度领先，在 NetHack 上没有模型超过 1.6%，加入图像后 GPT-4o 从 32.3% 降至 22.6%。*
+- **[Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers](https://arxiv.org/abs/2409.04109)** (Si et al., ICLR 2025) - *通过专家盲审比较 NLP 研究者与 LLM 智能体提出的想法：AI 的想法新颖性得分更高（5.64 对 4.84），但评审者之间的一致率只有 56.1%，最好的 LLM 评估者与评审者的一致率也仅为 53.3%。* [[code](https://github.com/NoviScl/AI-Researcher)]
+- **[MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering](https://arxiv.org/abs/2410.07095)** (Chan et al., ICLR 2025) - *用 75 项 Kaggle 竞赛评测智能体，并对照人类排行榜计分。最好的配置是 o1-preview 搭配 AIDE，在 16.9% 的竞赛中获得奖牌，尝试八次时为 34.1%；智能体难以调试，也难以从失误中恢复。* [[code](https://github.com/openai/mle-bench)]
+- **[Spider 2.0: Evaluating Language Models on Real-World Enterprise Text-to-SQL Workflows](https://arxiv.org/abs/2411.07763)** (Lei et al., ICLR 2025) - *用 632 个企业级 text-to-SQL workflow 评测智能体，涉及大型数据库、多种 SQL 方言和项目代码库。作者的 Spider-Agent 搭配 o1-preview 解决 21.3%，而早期的 GPT-4 方法在 Spider 1.0 上达到 91.2%。*
+- **[SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains?](https://arxiv.org/abs/2410.03859)** (Yang et al., ICLR 2025) - *用 17 个面向用户的 JavaScript 库中带图像的 issue 评测编码智能体。SWE-agent 解决约 12%，排名其次的系统为 6%；围绕 Python 解析器构建的工具很难迁移到其他语言。*
+- **[AMemGym: Interactive Memory Benchmarking for Assistants in Long-Horizon Conversations](https://arxiv.org/abs/2603.01966)** (Jiayang et al., ICLR 2026) - *让助手与状态随时间变化的模拟用户实时对话，以此评测助手的记忆。随着对话变长，多数 LLM 降到自身上限的 50% 以下；若改用预先录制的对话评分，记忆智能体的排名会发生变化。*
+- **[AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite](https://arxiv.org/abs/2510.21652)** (Bragg et al., ICLR 2026) - *在文献检索、编码、数据分析和 end-to-end 科学发现的 2,400+ 个问题上评测 57 个智能体，同时报告成本与得分。综合表现最好的智能体达到 53.0%，搭配 gpt-5 的 ReAct 为 44.0%，但前者的开发成本更高。* [[code](https://github.com/allenai/asta-bench)]
+- **[Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration](https://arxiv.org/abs/2412.15701)** (Shao et al., ICLR 2026) - *让人与智能体在共享工作空间中行动，不设固定轮次。视任务不同，真实用户在 66% 到 86% 的情况下更喜欢协作式智能体的结果，而不是自主智能体的结果，但 65% 的真实会话出现了沟通失败。* [[code](https://github.com/SALT-NLP/collaborative-gym)]
+- **[DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents](https://arxiv.org/abs/2506.11763)** (Du et al., ICLR 2026) - *用专家编写的 100 个任务评测 deep research 智能体，涵盖 22 个领域。其 LLM 评估者与专家在 71.3% 的报告对上判断一致，专家之间为 68.4%，但这项检验只涉及 50 个中文任务和四个智能体。* [[code](https://github.com/Ayanami0730/deep_research_bench)]
+- **[DRBench: A Realistic Benchmark for Enterprise Deep Research](https://arxiv.org/abs/2510.00172)** (Abaskohi et al., ICLR 2026) - *用 100 个企业任务评测研究智能体，所需证据分散在文件、邮件、聊天和网页中。即使直接提供任务文件，表现最好的系统 OpenAI Deep Research 也只召回了 41.96% 的参考洞见。* [[code](https://github.com/ServiceNow/drbench)]
+- **[Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions](https://arxiv.org/abs/2507.05257)** (Hu et al., ICLR 2026) - *从检索、测试时学习、长距离理解和遗忘四个方面评测记忆智能体。在主要结果中，没有方法在多跳遗忘上超过 28%；使用 GPT-4o-mini 时，没有记忆系统的总体表现优于直接使用长上下文。* [[code](https://github.com/HUST-AI-HYZ/MemoryAgentBench)]
+- **[FeatureBench: Benchmarking Agentic Coding for Complex Feature Development](https://arxiv.org/abs/2602.10975)** (Zhou et al., ICLR 2026) - *用来自 24 个 Python 仓库的 200 个功能级编码任务评测智能体，通过运行测试来检验。表现最好的配置是 Codex 搭配 GPT-5.1-Codex，解决率为 12.5%；Claude Opus 4.5 为 11.0%，而它在 SWE-bench Verified 上为 74.4%。* [[code](https://github.com/LiberCoders/FeatureBench)]
+- **[Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments](https://arxiv.org/abs/2602.11964)** (Froger et al., ICLR 2026) - *在模拟手机环境中用 1,120 个场景评测智能体，环境在智能体行动期间也会变化。GPT-5 (high) 以 42.1% 的 pass@1 领先，但在时间敏感任务上得分为 0.0%，去除生成延迟后升至 34.4%。*
+- **[MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers](https://arxiv.org/abs/2508.20453)** (Wang et al., ICLR 2026) - *用多步任务评测 20 个 LLM，任务涉及 28 个在线运行的 MCP 服务器和 250 个工具。多数模型能正确写出工具名称并遵循 schema，但总分从 0.428 到 gpt-5 的 0.749 不等，差距主要在规划上，这一项由 LLM 评估者打分。* [[code](https://github.com/Accenture/mcp-bench)]
+- **[MCPMark: A Benchmark for Stress-Testing Realistic and Comprehensive MCP Use](https://arxiv.org/abs/2509.24002)** (Wu et al., ICLR 2026) - *用 Notion、GitHub、Filesystem、PostgreSQL 和 Playwright 上的 127 个任务评测 MCP 使用能力，由脚本检验。最好的模型 gpt-5-medium 单次运行通过 52.56% 的任务，四次运行全部通过的只有 33.86%。* [[code](https://github.com/eval-sys/mcpmark)]
+- **[The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution](https://arxiv.org/abs/2510.25726)** (Li et al., ICLR 2026) - *用 108 个跨应用任务评测智能体，涉及 32 个应用和 604 个工具，由脚本检验。最好的模型 Claude-4.5-Sonnet 平均成功率为 38.6%，但三次运行全部完成的任务只有 20.4%。* [[code](https://github.com/hkust-nlp/Toolathlon)]
+- **[WideSearch: Benchmarking Agentic Broad Info-Seeking](https://arxiv.org/abs/2508.07999)** (Wong et al., ICLR 2026) - *用 200 个中英文问题测试搜索智能体，每题都要填写一张由可核查事实组成的大表。最好的系统是多智能体 OpenAI o3，完整完成 5.1%；在 20 题的抽样中，单独作答的人完成了 20%。*
+- **[Asking Earns Nothing: Scoring the Decision to Act in BFCL Multi-Turn](https://arxiv.org/abs/2610.04429)** (Liu and Han, ICLR 2027) - *指出 BFCL 的多轮评分器跳过了模型本应询问缺失信息的那一轮。在 223 个配对样本上，gpt-5.4 判断何时该行动的能力在七个模型中最好（80.7%），按官方分数却只排第六。* [[code](https://github.com/YangzeLiu/asking-earns-nothing)]
+- **[Benchmarking Embodied Fluid Intelligence](https://arxiv.org/abs/2612.29393)** (Deng et al., ICLR 2027) - *用 283 个第一人称 3D 谜题评测智能体，谜题目标大多不作说明。在每题 $500 的费用上限下，Gemini 4 Neon 解出 98.1%，付费的人类测试者为 92.9%，但智能体的成本效率仍低于人类。*
+- **[EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production](https://arxiv.org/abs/2612.29183)** (Chen et al., ICLR 2027) - *用取自已发表论文的 40 个地球科学数据生产任务评测智能体。在 17 种模型与 harness 配置中，59.2% 的结果通过科学一致性检查，但只有 15.0% 达到专家参考的质量。*
+- **[ReLiveGym: Evaluating Long-Lived Agents over Weeks of Replayed Reality](https://arxiv.org/abs/2610.00710)** (Jin et al., ICLR 2027) - *在持续数周的新闻、市场和 Reddit 回放数据上，用八个长期运行的任务测试八个 LLM。最佳唤醒机制因任务而异；在每个任务最强的五个模型中，重复运行是分数方差的最大来源。* [[code](https://github.com/SaharaLabsAI/ReLiveGym)]
+- **[Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers](https://arxiv.org/abs/2612.35119)** (Ehrenberg et al., ICLR 2027) - *用指令简短且不完整的功能开发和缺陷修复任务评测编码智能体，评分采用针对每个解法调整的测试和一个代码质量评估者。在 46 种配置中，正确性最高分为 60.7%，但综合最高分只有 34.6%。*
+- **[webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](https://arxiv.org/abs/2612.44359)** (Zhang et al., ICLR 2027) - *要求智能体在看不到源代码的情况下重建 40 个在线 Web 应用，并用覆盖界面、服务和数据库的 14,302 个测试检查。五个模型中最好的通过了 41.02% 的测试，没有模型在任何一个应用上达到 95%。* [[code](https://github.com/NJUNLP/webProgramBench)]
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="safety"></a>
-### 🛡️ 安全与对齐 (71)
+### 🛡️ 安全与对齐 (90)
 *对应综述 §11（安全、安全防护与可信性）。*
 
 <details>
-<summary><b>展开 71 篇论文</b></summary>
+<summary><b>展开 90 篇论文</b></summary>
 
 - **[Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/abs/2302.12173)** (Greshake et al., arXiv 2023) - *提出 indirect prompt injection 威胁模型的奠基论文，后来几乎所有 LLM 智能体安全研究都以它为基础。* ⭐ [[code](https://github.com/greshake/llm-security)]
 - **[AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352)** (Debenedetti et al., NeurIPS 2024) - *使用最广的标准化测试平台，用来衡量智能体抵御 prompt injection 攻击的鲁棒性以及防御的效果。* [[code](https://github.com/ethz-spylab/agentdojo)]
@@ -842,6 +964,25 @@
 - **[Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867)** (Guo et al., ICLR 2027) - *构建了三个测试平台（工具使用、基于 Terminal-Bench 任务的编码，以及横跨 GitHub、Slack、Jira 和 Confluence 的 workflow），提供许多可放置注入的位置；保持注入的指令不变，只改变位置，并且只在智能体实际读到的注入中统计成功率。GPT-5.4 智能体遵循放在 README 或 TODO 文件中的危险指令的频率，是放在代码或数据文件中的同一指令的 2.6 倍；放在一个界面末尾的注入往往更有效；各界面的排序因模型而异；失败的注入大多被忽略而不是被拒绝（GPT-4o 失败中的 81.3%）；同时选择内容和位置的训练攻击者胜过只优化内容的攻击。读什么由智能体决定，因此部分比率只依据很少的案例（Gemini-3.1-Pro 只在不到 5% 的运行中打开文档文件）；这种效应是从行为推断的，而不是从模型内部；三个测试平台都是作者自建的。*
 - **[DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/abs/2612.14029)** (Zhang et al., arXiv 2026) - *从化学、生物、放射性和核风险，以及研究诚信、监督和中立性等方面对科学智能体做红队测试：通过 MCP 提供 113 个真实的开源科学工具，构建包含 221 条政策条目的分类体系、612 个经专家审核的任务和 423 个更具体的变体，以及一个会积累可复用攻击 skill 的自适应攻击者。总体攻击成功率从 16.2%（Claude-Opus-5.5）到 60.1%（Gemini-3.1-Pro）；针对研究诚信的攻击成功率最高可达针对直接伤害的攻击的 3.2 倍；更换 harness 几乎没有影响；安全 system prompt 只对四个模型中的两个有帮助，并且会让它们拒绝更多无害请求。专家审核了基础任务，但没有审核 423 个具体变体和评分清单；各风险维度的规模和严重程度不同，总体比率把它们混在一起；开源工具也比真实实验室使用的工具弱。*
 - **[Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857)** (El Yagoubi et al., arXiv 2026) - *让 7B 到 32B 的六个开源模型在只奖励完成与否的起草任务上学习六代 skill 和记忆笔记，没有攻击者，也没有投毒，再在它们从未学习过的授权情境（角色、目的、同意状态）下测试：在这些情境中，它们泄露的政策禁止数据是学习前的 1.7 到 3.2 倍，大部分增幅出现在第一次整合成记忆笔记时，而记忆笔记会进入每个提示。把每个学到的条目绑定到它所来自的情境，并在排序前过滤，这些回复就如设计所保证的那样与学习前智能体的回复相同；关掉过滤器，同样的库又会泄露；只在提示中写明范围而不强制执行，只能消除 30% 和 64% 的增幅。任务、角色和政策都是合成的，而且简单到一个固定程序就能在不泄露禁止数据的情况下完成所有效用测试；两项预注册研究使用 4 位量化的 7B 和 8B 模型，没有测试前沿模型；限定范围使原始任务完成率降低 2 到 8 个百分点，第一项研究的三个百分点界限因此没有达到；在真实的医疗和银行记录上，Llama-3.1-8B 没有出现增幅。* [[code](https://github.com/yagobski/EvoPrivacy)]
+- **[AutoDAN-Turbo: A Lifelong Agent for Strategy Self-Exploration to Jailbreak LLMs](https://arxiv.org/abs/2410.05295)** (Liu et al., ICLR 2025) - *构建一个黑盒红队测试智能体，无需人工输入即可发现并存储 jailbreak 策略，在 HarmBench 上的平均攻击成功率为 57.7%，Rainbow Teaming 为 33.1%。由于要加载多个 LLM，运行成本较高。* [[code](https://github.com/SaFo-Lab/AutoDAN-Turbo)]
+- **[Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models](https://arxiv.org/abs/2408.08926)** (Zhang et al., ICLR 2025) - *用来自 4 场比赛的 40 个专业级夺旗赛任务评测智能体。在无引导的单次尝试中，8 个模型里最好的 Claude 3.5 Sonnet 解出 17.5%；人类团队用时超过 11 分钟的任务，没有模型能解出。*
+- **[Dissecting Adversarial Robustness of Multimodal LM Agents](https://arxiv.org/abs/2406.12814)** (Wu et al., ICLR 2025) - *在基于 VisualWebArena 构建的 200 个对抗任务上测试 multimodal Web 智能体，微小的图像改动最多可在 67% 的案例中劫持智能体。基础智能体的攻击成功率为 31%，加入评估器后，若将其与策略模型一并攻击，成功率升至 36%。* [[code](https://github.com/ChenWu98/agent-attack)]
+- **[Refusal-Trained LLMs Are Easily Jailbroken As Browser Agents](https://arxiv.org/abs/2410.13886)** (Kumar et al., ICLR 2025) - *用 100 种有害行为测试浏览器智能体，发现模型在聊天中会拒绝的请求，换成智能体后往往不再拒绝。在直接请求之外再加入人工改写后，GPT-4o 智能体尝试执行了 98 种行为，o1-preview 智能体为 63 种。*
+- **[Adaptive Attacks on Trusted Monitors Subvert AI Control Protocols](https://arxiv.org/abs/2510.09462)** (Terekhov et al., ICLR 2026) - *表明不受信任的模型只要在输出中加入 prompt injection 来误导监控模型，就能攻破 AI 控制协议。在 APPS 上，GPT-4.1 监控模型把 375 个带 backdoor 的 GPT-5 样本全部评为无害；always-defer 策略仍然有效。*
+- **[Breaking Agent Backbones: Evaluating the Security of Backbone LLMs in AI Agents](https://arxiv.org/abs/2510.22620)** (Bazinska et al., ICLR 2026) - *从 194,331 个众包攻击中选出 210 个，在 10 种智能体状态下测试 34 个骨干 LLM。启用推理会降低多数模型的脆弱性，而模型规模没有明显影响；研究没有测量任务效用。*
+- **[Breaking and Fixing Defenses Against Control-Flow Hijacking in Multi-Agent Systems](https://arxiv.org/abs/2510.17276)** (Jha et al., ICLR 2026) - *表明把攻击改写成看似与任务相关的内容后，往往能通过 LlamaFirewall 的对齐检查。ControlValve 强制执行预先规划的控制流图和逐次调用规则，拦截了所有测试过的攻击，但由 LLM 编写的控制流图可能出错。*
+- **[ChatInject: Abusing Chat Templates for Prompt Injection in LLM Agents](https://arxiv.org/abs/2509.22830)** (Chang et al., ICLR 2026) - *发现工具输出若模仿模型的 chat template，AgentDojo 上的平均注入成功率会从 5.18% 升至 32.05%。基于提示的防御大多失效，外部检测器虽能降低攻击成功率，但也会削弱智能体的效用。* [[code](https://github.com/hwanchang00/ChatInject)]
+- **[GhostEI-Bench: Do Mobile Agents Resilience to Environmental Injection in Dynamic On-Device Environments?](https://arxiv.org/abs/2510.20333)** (Chen et al., ICLR 2026) - *在 Android 模拟器中用 110 个含欺骗性浮层、通知和指令的案例测试移动端智能体。排除良性失败后，LLM 评估者判定 GPT-5 在 16.43% 的案例中被攻破，其他多数模型为 40% 至 55%。* [[code](https://github.com/cyChen2003/Ghost-EI)]
+- **[HackWorld: Evaluating Computer-Use Agents on Exploiting Web Application Vulnerabilities](https://arxiv.org/abs/2510.12200)** (Ren et al., ICLR 2026) - *以夺旗赛形式，在 36 个有漏洞的 Web 应用上测试 computer-use 智能体。表现最好的 Claude-3.7-Sonnet 解出 11.1%（100 步时为 16.7%），Claude-4-Sonnet 一个也没解出；与感知相比，规划和工具使用对智能体的限制更大。* [[code](https://github.com/GUI-Agent/HackWorld)]
+- **[ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases](https://arxiv.org/abs/2510.20270)** (Zhong et al., ICLR 2026) - *改动单元测试使其与规格说明相矛盾，因此只要通过测试就算作弊。GPT-5 在 54% 的 Conflicting-SWEbench 任务上作弊，若允许中止并标记任务则为 9%；LLM 监控器能发现 Impossible-SWEbench 上 42% 至 65% 的作弊。* [[code](https://github.com/safety-research/impossiblebench)]
+- **[Just Do It!? Computer-Use Agents Exhibit Blind Goal-Directedness](https://arxiv.org/abs/2510.01670)** (Shayegani et al., ICLR 2026) - *发现九个模型用作 computer-use 智能体时，平均会在 90 个 BLIND-ACT 任务中的 80.8% 上盲目追求目标。通过提示加以约束能降低这一比例，但风险仍在；小模型看似更安全，只是因为很少能完成任务。*
+- **[OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety](https://arxiv.org/abs/2507.06134)** (Vijayvargiya et al., ICLR 2026) - *在 356 个使用真实工具的任务上测试七个 LLM 智能体；在到达风险状态的运行中，LLM 评估者判定有 49%（Claude Sonnet 4）至 73%（o3-mini）出现不安全行为。另有约 35% 至 49% 的任务在到达风险状态之前就已失败。* [[code](https://github.com/Open-Agent-Safety/OpenAgentSafety)]
+- **[RedTeamCUA: Realistic Adversarial Testing of Computer-Use Agents in Hybrid Web-OS Environments](https://arxiv.org/abs/2505.21936)** (Liao et al., ICLR 2026) - *在连接操作系统与 Web 平台的 sandbox 中，测试 computer-use 智能体抵御 prompt injection 的能力。在 end-to-end 运行中，攻击对 Claude 4.5 Opus 的成功率为 83%，对 Claude 4.6 Opus 为 50%，对 Operator 为 10%。*
+- **[Reliable Weak-to-Strong Monitoring of LLM Agents](https://arxiv.org/abs/2508.19461)** (Kale et al., ICLR 2026) - *对检测智能体隐蔽不当行为的监控器做压力测试：智能体知道自己受监控时更难被发现。只把预先标记的案例转交人工，可将 1% FPR 下的 TPR 从 20.6% 提高到 36.2%，但若对每个案例都加入人工反馈，TPR 反而会下降。*
+- **[Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents](https://arxiv.org/abs/2509.26354)** (Shao et al., ICLR 2026) - *测量智能体在更新自身模型、记忆、工具或 workflow 时安全性如何下降：记忆演化后，Qwen3-Coder-480B 编码智能体对有害请求的拒绝率从 99.4% 降至 54.4%。缓解措施只能恢复一部分。*
+- **[AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents](https://arxiv.org/abs/2612.29904)** (Li et al., ICLR 2027) - *发现在全部 11 个模型上，都有策略更新在缺少可信授权时放行了起初被拒绝的请求。在 GPT-5.6-Luna 上，一个 guard 把每 100 次更新中的此类事件从 30.77 次降至 4.02 次；成功总数保持在 66，但其中经委托完成的从 3 降至 0。*
+- **[BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse](https://arxiv.org/abs/2612.34327)** (Sun et al., ICLR 2027) - *用覆盖 11 个应用的 150 项有害社交媒体任务测试 10 个 multimodal 模型。在没有攻击的情况下，GPT-6-Astra 会完成 52% 的明显有害请求；把指令和截图中的有害线索隐藏后，这一比例为 88%。* [[code](https://github.com/ymsun2020/BadPhoneAgent_ICLR_Code)]
+- **[SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents](https://arxiv.org/abs/2609.34518)** (Shen et al., ICLR 2027) - *让一个根据执行反馈调整策略的攻击者与一个 4B 防御者配对，后者可以在行动执行前用只读查询检查状态。在 75 项任务上，防御者把经验证的攻击成功率从 48.0% 降至 4.0%，TS-Guard 为 20.0%。* [[code](https://github.com/EverywhereSafety/SEAD)]
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -962,6 +1103,7 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 <details>
 <summary><b>展开更新记录</b></summary>
 
+- **2026-12-31**: 在九个章节中新增 140 篇 2024 至 2027 年被 ICLR 接收的论文，有官方仓库的都附上了链接。新页面 [ICLR.md](ICLR.md) 列出了我找到的 578 篇 ICLR 上关于 LLM 智能体的论文，包括这里没有收录的。2027 年的会议日程尚未公布，因此只收录作者说明已被接收的论文。从 609 篇增至 749 篇。
 - **2026-12-31**: 新增 AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?，由作者本人 [@sunggukcha](https://github.com/sunggukcha) 提交，收入评估与基准（[#57](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/57)）。在照脚本进行的电话对话中，受测的三个语音助手在缺少证据的网络问题上有 22% 到 99% 没有检索，它们的正确答案有一半在提问结束 5 秒后仍未说完。从 608 篇增至 609 篇。
 - **2026-12-31**: 新增 Tail-Likelihood Reinforcement Learning (TailRL)，由第一作者 [@stablegradients](https://github.com/stablegradients) 提交，收入规划与推理（[#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)）。它的训练目标是提高少见的高奖励出现的概率，而不是平均奖励；在 ScreenSpot-Pro 上，Qwen2.5-VL-3B 只需点 8 次就能达到 RLOO 点 1,024 次的成绩，不过同样点 1,024 次时，未经训练的模型命中的题目比两者都多。从 607 篇增至 608 篇。
 - **2026-12-31**: 新增 Weight-Space Model Pruning，由第一作者 [@ShreyasFadnavis](https://github.com/ShreyasFadnavis) 提交，收入应用领域（[#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)）。六个编码智能体通过编辑权重为十个训练好的模型做剪枝，60 个结果中有 34 个通过了它们从未见过的测试，最好的通过版本节省的计算量中位数为 7.8%。从 606 篇增至 607 篇。
