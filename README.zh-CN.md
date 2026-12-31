@@ -104,7 +104,7 @@
   - [🤝 多智能体系统 (61)](#multi-agent)
 - **🌍 第二部分：环境与应用中的智能体**
   - [🌐 交互环境 (61)](#environments)
-  - [🚀 应用领域 (61)](#applications)
+  - [🚀 应用领域 (62)](#applications)
 - **⚖️ 第三部分：贯穿全局的问题**
   - [📊 评估与基准 (65)](#evaluation)
   - [🛡️ 安全与对齐 (71)](#safety)
@@ -609,11 +609,11 @@
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="applications"></a>
-### 🚀 应用领域 (61)
+### 🚀 应用领域 (62)
 *对应综述 §10（应用领域）。*
 
 <details>
-<summary><b>展开 61 篇论文</b></summary>
+<summary><b>展开 62 篇论文</b></summary>
 
 - **[AutoCodeRover: Autonomous Program Improvement](https://arxiv.org/abs/2404.05427)** (Zhang et al., arXiv 2024) - *最早一批低成本的自主程序修复智能体之一，建立在结构化的代码搜索之上。* [[code](https://github.com/nus-apr/auto-code-rover)]
 - **[Agentless: Demystifying LLM-based Software Engineering Agents](https://arxiv.org/abs/2407.01489)** (Xia et al., arXiv 2024) - *很有影响力的反向论证：更简单、不走智能体路线的流水线，也能和复杂的智能体比肩。* [[code](https://github.com/OpenAutoCoder/Agentless)]
@@ -677,6 +677,7 @@
 - **[AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250)** (Ye et al., arXiv 2026) - *在 WorldQuant BRAIN 上用两个角色挖掘公式化的交易 alpha 因子：提议者把每个候选连同假设、表达式和平台证据存成冻结的报告，在全新上下文中运行的审查者可以重新跑评估，并能把候选的分数清零；调度器把仍在运行的任务也算在内，在各条谱系之间分配预算。五位作者在各自的账户上用六种模型后端运行，60 次提交中有 17 次获得 BRAIN 的最高评级，最好的 alpha 因子 Fitness 为 9.50、Sharpe 为 3.48，审查者在审核过的 24 份报告中把 2 份清零。所有数字都是 BRAIN 在 2019 至 2023 年区间上的评分，而公式也是在同一区间上选出的；论文没有报告样本外结果，也没有 baseline 或消融实验，代码仓库只有提示词和调度器，没有运行记录。* [[code](https://github.com/AutoResearch-Factory/AgonAlpha)]
 - **[AutoSR: Automatic Symbolic Regression by Searching Research States](https://arxiv.org/abs/2608.16876)** (Zhang et al., arXiv 2026) - *把符号回归做成对研究状态的搜索：每个研究状态保存一个候选方程及其动机、数值探查、失败的尝试和独立审查，由提议者和审查者两个智能体在 Monte Carlo tree search 下扩展，另有一个运行 PySR、SISSO 和 FEX 的循环同时进行。在按难度挑选的九个问题上，它每次都找到与真实方程代数等价的方程，其中包括 12 个已发表系统都没能解出的三个 cp3-bench 问题，以及六个没有逐题 baseline 可比的 LSR-Transform 任务。每个案例只报告一次成功的运行，没有重复运行，也没有消融实验；每个案例给出的 6 到 33 分钟只计入找到答案的那次提议者会话，论文没有说明智能体用的是哪个语言模型，在这些公开基准上也无法排除模型记住的科学知识的影响；仓库里有提示词和调度器，但没有这九次运行的记录。* [[code](https://github.com/AutoResearch-Factory/AutoSR)]
 - **[Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/abs/2612.07814)** (Li et al., arXiv 2026) - *以 320B 的 mixture-of-experts 模型 GLM-5.3-Flash 为基础，训练一个 rank 32 的 LoRA adapter，在 mini-swe-agent 中使用 GRPO 式的 RL。训练任务是物理学家根据自己的研究编写的 195 个容器化研究任务，难度调到基础模型有时能解出、有时解不出；奖励只来自程序化测试，而且每个测试都必须给参考解满分、给空提交零分。在训练时没有用过的 harness Claude Code 中，它在 FrontierPhysics 上从 1.5% 升到 7.1%（56 个任务中解出 4 个），在 Terminal-Bench-Science 上从 4.8% 升到 10.0%，在 Terminal-Bench 4.0 上从 35.8% 升到 37.9%，在 SciCode 上从 51.6% 升到 56.1%，在 GPQA Diamond 上从 89.5% 升到 89.8%；在 Terminal-Bench-Science 上只有它得分的六个任务中有五个不属于物理学，反过来只有基础模型得分的任务有两个；对智能体评估运行的审计没有发现 reward hacking。该模型来自一次训练（12 步 RL），没有做消融实验；Terminal-Bench 4.0 的 95% 区间（25.8% 到 50.0%）包含基础模型的分数，GPQA Diamond 提升幅度的区间包含零。五个 baseline 中有四个是其他设置下的公开分数：在 Terminal-Bench-Science 上，基础模型是在 mini-swe-agent 中以 8 小时上限运行的，而 Feynman-0 Flash 在 Claude Code 中有 24 小时；作者在与 Feynman-0 Flash 相同的设置下自己运行基础模型，得分为 5.8%。FrontierPhysics 是作者自己的基准；权重需要提交访问申请并通过审核才能获取，训练任务和代码也只能申请获取。*
+- **[Weight-Space Model Pruning](https://arxiv.org/abs/2612.32566)** (Fadnavis et al., arXiv 2026) - *让六个编码智能体（三个在 Claude Code 中运行的 Claude 模型，三个在 Codex CLI 中运行的 GPT 模型）为十个训练好的语音、图像和语言模型（最大 7B 参数）做剪枝：智能体读取权重，为每一层写出闭式修改，不能使用梯度、重新训练或联网，在开发集上最多检查 40 次，最后在它们从未见过的测试集上只评分一次。60 个提交中有 34 个与原模型足够接近而通过，十个模型上最好的通过版本计算量都低于原模型（结构化剪枝 baseline 只在两个模型上做到，把单个权重置零的方法一个也没有做到），不过节省的计算量中位数只有 7.8%，从 MobileNetV3-L 的 0.3% 到 ECAPA-TDNN 和 Qwen2.5-0.5B 的 18.8%。对所有层按同一比例做结构化剪枝，在相同规模下只有剪掉不超过 1% 时才能通过；把单个权重置零通过得更多（59 个规模中的 44 个），但完全不节省计算量。三种模态中剪得最多的提交都没有通过，在开发集上留出更大余量才接受的修改更常通过测试。每个智能体对每个模型只剪枝一次；语音和图像的 baseline 由作者自行改编，而且是在测试之后才构建的；一条简单的贪心规则就能像智能体一样好地在各层之间分配剪枝量；实测比原模型更快的只有 59 个中的 10 个。语言模型只用六个选择题任务评判，因此被算作最佳通过版本的 Llama 3.2 3B 在 WikiText-2 上的困惑度为 52,083，而原模型是 7.8。60 个模型和智能体所做的修改都在 Hugging Face 上，但论文说要公开的 harness 没有给出链接。*
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -898,10 +899,11 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 这份清单由社区共同维护。感谢每一位推荐、核实或注释过论文的朋友：
 
 <details>
-<summary><b>展开 39 位贡献者</b></summary>
+<summary><b>展开 40 位贡献者</b></summary>
 
 | | 贡献者 | 贡献内容 |
 |---|---|---|
+| <a href="https://github.com/ShreyasFadnavis"><img src="https://github.com/ShreyasFadnavis.png?size=48" width="48" height="48" alt="@ShreyasFadnavis"></a> | **[@ShreyasFadnavis](https://github.com/ShreyasFadnavis)** | Weight-Space Model Pruning：让六个编码智能体逐层编辑权重，为十个训练好的模型做剪枝，收入应用领域（[#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)）。由第一作者提交 |
 | <a href="https://github.com/yagobski"><img src="https://github.com/yagobski.png?size=48" width="48" height="48" alt="@yagobski"></a> | **[@yagobski](https://github.com/yagobski)** | Learned Behavior as Ambient Authority：研究自我进化智能体在一个授权情境中学到的东西如何在其他情境中泄露数据；由第一作者推荐，收入安全与对齐（[#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)） |
 | <a href="https://github.com/1mocat"><img src="https://github.com/1mocat.png?size=48" width="48" height="48" alt="@1mocat"></a> | **[@1mocat](https://github.com/1mocat)** | RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters 和 DecodingTrust-Lab：七篇关于攻击与防御智能体的论文，收入安全与对齐（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。由七篇论文共同的作者、其中五篇的第一作者提交 |
 | <a href="https://github.com/Zaious"><img src="https://github.com/Zaious.png?size=48" width="48" height="48" alt="@Zaious"></a> | **[@Zaious](https://github.com/Zaious)** | ASAF：关于赋予每个智能体的身份如何改变人们检查它的方式的理论，收入综述与立场论文（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。由作者本人提交 |
@@ -953,6 +955,7 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 
 ## 🗓️ 更新记录
 
+- **2026-12-31**: 新增 Weight-Space Model Pruning，由第一作者 [@ShreyasFadnavis](https://github.com/ShreyasFadnavis) 提交，收入应用领域（[#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)）。六个编码智能体通过编辑权重为十个训练好的模型做剪枝，60 个结果中有 34 个通过了它们从未见过的测试，最好的通过版本节省的计算量中位数为 7.8%。从 606 篇增至 607 篇。
 - **2026-12-26**: 新增 Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents，由第一作者 [@yagobski](https://github.com/yagobski) 在 [#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51) 中推荐，收入安全与对齐。即使没有攻击者，智能体学到的笔记和流程也会让它在从未学习过的情境中把政策禁止的泄露增至 1.7 到 3.2 倍；把每一项绑定到它所来自的情境，这一增幅就会消失。从 605 篇增至 606 篇。
 - **2026-12-26**: 新增七篇智能体安全论文：RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters 和 DecodingTrust-Lab，由七篇论文共同的作者、其中五篇的第一作者 [@1mocat](https://github.com/1mocat) 提交，收入安全与对齐（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。在 DTap 中，即使是被测智能体里最稳健的 Claude Code 也有 25.2% 的攻击成功；在 AgentCIScope 中，每个智能体都在至少 32.5% 的任务中泄露了应受保护的信息。从 598 篇增至 605 篇。
 - **2026-12-26**: 新增 Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems，由作者本人 [@Zaious](https://github.com/Zaious) 提交，收入综述与立场论文（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。它预测同一个智能体会因周围智能体的角色不同而受到人们不同的检查，并为这一预测给出了检验设计，但尚未检验。从 597 篇增至 598 篇。

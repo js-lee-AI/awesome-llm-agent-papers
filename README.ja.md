@@ -104,7 +104,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
   - [🤝 マルチエージェントシステム (61)](#multi-agent)
 - **🌍 第2部：環境と応用のなかのエージェント**
   - [🌐 インタラクティブ環境 (61)](#environments)
-  - [🚀 応用分野 (61)](#applications)
+  - [🚀 応用分野 (62)](#applications)
 - **⚖️ 第3部：横断的な課題**
   - [📊 評価とベンチマーク (65)](#evaluation)
   - [🛡️ 安全性とアライメント (71)](#safety)
@@ -609,11 +609,11 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
 <a id="applications"></a>
-### 🚀 応用分野 (61)
+### 🚀 応用分野 (62)
 *サーベイの§10（応用分野）に対応します。*
 
 <details>
-<summary><b>61本の論文を表示</b></summary>
+<summary><b>62本の論文を表示</b></summary>
 
 - **[AutoCodeRover: Autonomous Program Improvement](https://arxiv.org/abs/2404.05427)** (Zhang et al., arXiv 2024) - *構造化されたコード検索に基づく、低コストな自律型プログラム修復エージェントの最初期の一つ。* [[code](https://github.com/nus-apr/auto-code-rover)]
 - **[Agentless: Demystifying LLM-based Software Engineering Agents](https://arxiv.org/abs/2407.01489)** (Xia et al., arXiv 2024) - *エージェントを使わない単純なパイプラインでも複雑なエージェントに匹敵しうることを示した、主流の見方に対する影響力のある反論。* [[code](https://github.com/OpenAutoCoder/Agentless)]
@@ -677,6 +677,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250)** (Ye et al., arXiv 2026) - *WorldQuant BRAIN上で、二つの役割を使って数式型のトレーディングアルファを探す。提案役は候補ごとに仮説、式、プラットフォーム上の根拠をまとめた報告を凍結して残し、新しいコンテキストで動くレビュー役は評価をやり直すことができ、候補のスコアをゼロにすることもできる。スケジューラは実行中のジョブも数に入れて、系統ごとに予算を配分する。著者五人がそれぞれ別のアカウントで六つのモデルバックエンドを使って動かしたところ、60 件の提出のうち 17 件がBRAINの最高評価を受け、最良のアルファはFitness 9.50、Sharpe 3.48 で、レビュー役は確認した 24 件の報告のうち 2 件のスコアをゼロにした。数値はすべて、式の選定にも使った 2019〜2023 年の区間でのBRAINのスコアであり、サンプル外の結果は報告されておらず、baselineもablationもない。コードリポジトリにはプロンプトとスケジューラだけがあり、実行記録はない。* [[code](https://github.com/AutoResearch-Factory/AgonAlpha)]
 - **[AutoSR: Automatic Symbolic Regression by Searching Research States](https://arxiv.org/abs/2608.16876)** (Zhang et al., arXiv 2026) - *記号回帰を研究状態の探索として行う。研究状態は候補となる式に、その動機、数値による検証、失敗した試み、独立したレビューをまとめたもので、提案役とレビュー役の二つのエージェントがMonte Carlo tree searchのもとでこれを広げていき、別にPySR、SISSO、FEXを走らせるループも並行して動く。難しさで選んだ九つの問題すべてで正解と代数的に等価な式を見つけ、その中には発表済みの 12 のシステムがどれも解けなかったcp3-benchの三問と、問題ごとに比べられるbaselineのないLSR-Transformの六つの課題が含まれる。各事例で報告されているのは成功した実行一回だけで、繰り返し実行もablationもない。事例ごとに示された 6〜33 分は答えを見つけた提案役のセッションだけを測った時間であり、エージェントにどの言語モデルを使ったかは論文に書かれておらず、公開ベンチマークなので記憶された科学知識の影響も排除できない。リポジトリにはプロンプトとスケジューラはあるが、九回の実行記録はない。* [[code](https://github.com/AutoResearch-Factory/AutoSR)]
 - **[Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/abs/2612.07814)** (Li et al., arXiv 2026) - *320Bのmixture-of-expertsモデルであるGLM-5.3-Flashにrank 32 のLoRA adapterを付け、mini-swe-agent上でGRPO型のRLで学習させる。学習タスクは、物理学者が自分の研究をもとに作ったコンテナ化された研究タスク 195 件で、ベースモデルが解ける試行と解けない試行の両方が出るよう難易度を合わせてある。報酬はプログラムによるテストだけから与えられ、どのテストも参照解には満点を、空の提出には零点を与えることが求められた。学習に使っていないharnessであるClaude Codeで動かすと、FrontierPhysicsで 1.5% から 7.1%（56 タスク中 4 タスク）に、Terminal-Bench-Scienceで 4.8% から 10.0% に、Terminal-Bench 4.0で 35.8% から 37.9% に、SciCodeで 51.6% から 56.1% に、GPQA Diamondで 89.5% から 89.8% に上がる。Terminal-Bench-Scienceでこのモデルだけが得点したタスク六件のうち五件は物理学以外のもので、逆にベースモデルだけが得点したタスクは二件あり、エージェント評価の実行を監査した結果、reward hackingは見つからなかった。モデルはRL 12 ステップの学習一回から得たものでablationはなく、Terminal-Bench 4.0の 95% 区間（25.8% から 50.0%）はベースモデルのスコアを含み、GPQA Diamondでの上昇幅の区間はゼロを含む。五つのbaselineのうち四つは別の設定での公開スコアで、Terminal-Bench-Scienceではベースモデルがmini-swe-agentで 8 時間の制限のもとで動いたのに対し、Feynman-0 FlashはClaude Codeで 24 時間を使っており、著者らがFeynman-0 Flashと同じ設定でベースモデルを動かした結果は 5.8% である。FrontierPhysicsは著者ら自身のベンチマークで、重みは申請が審査を通った人だけが入手でき、学習タスクとコードは申請した場合にのみ提供される。*
+- **[Weight-Space Model Pruning](https://arxiv.org/abs/2612.32566)** (Fadnavis et al., arXiv 2026) - *六つのコーディングエージェント（Claude Codeで動くClaudeモデル三つと、Codex CLIで動くGPTモデル三つ）に、学習済みの音声・画像・言語モデル十個（最大 7B パラメータ）を枝刈りさせる。エージェントは重みを読み、層ごとに閉じた式の編集を書く。勾配、再学習、ウェブは使えず、開発セットで確認できるのも最大 40 回で、最後にエージェントが見ていないテストセットで一度だけ採点する。提出された 60 個のうち 34 個が元のモデルに十分近い性能を保って合格し、十個のモデルすべてで、合格した中で最も良いものは元のモデルより計算量が少なかった（構造化枝刈りのbaselineがこれを満たしたのは二つのモデルだけで、個々の重みをゼロにする方法は一つも満たさなかった）。ただし削減できた計算量の中央値は 7.8% で、MobileNetV3-Lの 0.3% からECAPA-TDNNとQwen2.5-0.5Bの 18.8% までである。すべての層を同じ比率で削る構造化枝刈りは、同じサイズにそろえると削減が 1% 以下のときしか合格せず、個々の重みをゼロにする方法は 59 サイズ中 44 サイズで合格して合格は多いものの、計算量はまったく減らない。音声、画像、言語のどれでも最も多く削った提出は合格せず、開発セットで余裕を残して採用した編集ほどテストに合格しやすい。各エージェントは各モデルを一度しか枝刈りしておらず、音声と画像のbaselineは著者らが自分で手を加え、テストの後に作ったもので、層ごとに削る量は単純な貪欲則でもエージェントと同じくらいうまく決められる。実測で元のモデルより速くなったのは 59 個中 10 個だけである。言語モデルは六つの選択式タスクだけで評価するため、合格した中で最も良いとされたLlama 3.2 3Bでは、WikiText-2のperplexityが元のモデルの 7.8 に対して 52,083 になっている。60 個のモデルとエージェントの編集はHugging Faceにあるが、論文が公開するとしているharnessにはリンクがない。*
 </details>
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
@@ -898,10 +899,11 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 このリストはコミュニティの手で保守されています。論文の提案、確認、説明文の執筆に協力してくださったすべての方に感謝します。
 
 <details>
-<summary><b>39人のコントリビューターを表示</b></summary>
+<summary><b>40人のコントリビューターを表示</b></summary>
 
 | | コントリビューター | 貢献内容 |
 |---|---|---|
+| <a href="https://github.com/ShreyasFadnavis"><img src="https://github.com/ShreyasFadnavis.png?size=48" width="48" height="48" alt="@ShreyasFadnavis"></a> | **[@ShreyasFadnavis](https://github.com/ShreyasFadnavis)** | 「応用分野」に、六つのコーディングエージェントが学習済みモデル十個の重みを層ごとに編集して枝刈りするWeight-Space Model Pruning（[#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)）。第一著者による投稿 |
 | <a href="https://github.com/yagobski"><img src="https://github.com/yagobski.png?size=48" width="48" height="48" alt="@yagobski"></a> | **[@yagobski](https://github.com/yagobski)** | 「安全性とアライメント」に、自己進化するエージェントがある権限の文脈で学んだことが別の文脈でデータを漏らす問題を扱うLearned Behavior as Ambient Authority。第一著者による提案（[#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)） |
 | <a href="https://github.com/1mocat"><img src="https://github.com/1mocat.png?size=48" width="48" height="48" alt="@1mocat"></a> | **[@1mocat](https://github.com/1mocat)** | 「安全性とアライメント」に、エージェントへの攻撃と防御を扱う七本の論文RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters、DecodingTrust-Lab（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。七本すべての著者で、うち五本の第一著者による投稿 |
 | <a href="https://github.com/Zaious"><img src="https://github.com/Zaious.png?size=48" width="48" height="48" alt="@Zaious"></a> | **[@Zaious](https://github.com/Zaious)** | 「サーベイとポジションペーパー」に、各エージェントに与えたアイデンティティが人によるそのエージェントの確認の仕方を変えるという理論ASAF（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。著者本人による投稿 |
@@ -953,6 +955,7 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 
 ## 🗓️ 更新履歴
 
+- **2026-12-31**: 第一著者の[@ShreyasFadnavis](https://github.com/ShreyasFadnavis)が送ってくれたWeight-Space Model Pruningを「応用分野」に追加しました（[#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)）。六つのコーディングエージェントが学習済みモデル十個の重みを編集して枝刈りし、結果 60 個のうち 34 個がエージェントの見ていないテストに合格しました。合格した中で最も良いものが減らした計算量は、中央値で 7.8% です。606 本から 607 本になりました。
 - **2026-12-26**: 第一著者の[@yagobski](https://github.com/yagobski)が[#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)で提案したLearned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agentsを「安全性とアライメント」に追加しました。攻撃者がいなくても、エージェントが学んだノートや手順は、学習したことのない文脈で方針上禁じられた開示を 1.7 倍から 3.2 倍に増やし、各項目をその出どころの文脈に結び付けるとこの増加は消えます。605 本から 606 本になりました。
 - **2026-12-26**: 七本すべての著者で、うち五本の第一著者である[@1mocat](https://github.com/1mocat)が送ってくれたエージェントのセキュリティに関する論文七本、RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters、DecodingTrust-Labを「安全性とアライメント」に追加しました（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。DTapでは試したエージェントの中で最も堅牢なClaude Codeでも攻撃の 25.2% に破られ、AgentCIScopeではどのエージェントもタスクの 32.5% 以上で守るべき情報を漏らしました。598 本から 605 本になりました。
 - **2026-12-26**: 著者の[@Zaious](https://github.com/Zaious)が送ってくれたAgentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systemsを「サーベイとポジションペーパー」に追加しました（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。同じエージェントでも周りのエージェントの役割によって人の確認の仕方が変わると予測し、その検証の設計を示していますが、まだ検証はしていません。597 本から 598 本になりました。

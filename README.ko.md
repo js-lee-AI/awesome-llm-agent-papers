@@ -104,7 +104,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
   - [🤝 다중 에이전트 시스템 (61)](#multi-agent)
 - **🌍 제2부: 환경과 응용 속의 에이전트**
   - [🌐 상호작용 환경 (61)](#environments)
-  - [🚀 응용 분야 (61)](#applications)
+  - [🚀 응용 분야 (62)](#applications)
 - **⚖️ 제3부: 전반에 걸친 과제**
   - [📊 평가와 벤치마크 (65)](#evaluation)
   - [🛡️ 안전과 정렬 (71)](#safety)
@@ -609,11 +609,11 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
 <a id="applications"></a>
-### 🚀 응용 분야 (61)
+### 🚀 응용 분야 (62)
 *서베이 §10(응용 분야)에 해당합니다.*
 
 <details>
-<summary><b>논문 61편 보기</b></summary>
+<summary><b>논문 62편 보기</b></summary>
 
 - **[AutoCodeRover: Autonomous Program Improvement](https://arxiv.org/abs/2404.05427)** (Zhang et al., arXiv 2024) - *구조화된 코드 검색에 기반해 비용 효율적으로 프로그램을 자율 수정하는 초기 에이전트 중 하나다.* [[code](https://github.com/nus-apr/auto-code-rover)]
 - **[Agentless: Demystifying LLM-based Software Engineering Agents](https://arxiv.org/abs/2407.01489)** (Xia et al., arXiv 2024) - *에이전트 구조 없이 짠 단순한 파이프라인도 복잡한 에이전트에 견줄 수 있음을 보인, 영향력 있는 반론이다.* [[code](https://github.com/OpenAutoCoder/Agentless)]
@@ -677,6 +677,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250)** (Ye et al., arXiv 2026) - *WorldQuant BRAIN에서 수식 형태의 트레이딩 알파를 두 역할로 찾는다. 제안자는 후보마다 가설, 수식, 플랫폼 근거를 담은 보고서를 고정해 남기고, 새 컨텍스트에서 돌아가는 검토자는 평가를 다시 돌려 볼 수 있고 후보의 점수를 영점 처리할 수 있다. 스케줄러는 아직 돌고 있는 작업까지 세어 예산을 계보별로 나눈다. 저자 다섯 명이 각자 다른 계정에서 모델 백엔드 여섯 개로 돌린 결과, 제출 60건 중 17건이 BRAIN 최고 등급을 받았고, 가장 좋은 알파는 Fitness 9.50, Sharpe 3.48이었으며, 검토자는 살펴본 보고서 24건 중 2건을 영점 처리했다. 모든 수치는 수식을 고를 때도 쓴 2019~2023년 구간의 BRAIN 점수이고, 표본 외 결과는 보고되지 않았으며, baseline도 ablation도 없다. 코드 저장소에는 프롬프트와 스케줄러만 있고 실행 기록은 없다.* [[code](https://github.com/AutoResearch-Factory/AgonAlpha)]
 - **[AutoSR: Automatic Symbolic Regression by Searching Research States](https://arxiv.org/abs/2608.16876)** (Zhang et al., arXiv 2026) - *기호 회귀를 연구 상태에 대한 탐색으로 푼다. 연구 상태 하나에는 후보 수식과 함께 그 동기, 수치 실험, 실패한 시도, 독립 검토가 담기고, 제안자와 검토자 두 에이전트가 Monte Carlo tree search로 연구 상태를 넓혀 가며, 이와 별도로 PySR, SISSO, FEX를 돌리는 루프가 함께 돈다. 난도를 보고 고른 아홉 문제에서 매번 정답과 대수적으로 같은 수식을 찾았고, 여기에는 발표된 시스템 12개가 모두 풀지 못한 cp3-bench 문제 세 개와, 과제별로 비교할 baseline이 없는 LSR-Transform 과제 여섯 개가 들어 있다. 사례마다 성공한 실행 하나만 보고하며 반복 실행도 ablation도 없다. 사례별로 적힌 6~33분은 답을 찾은 제안자 세션만 잰 시간이고, 에이전트에 어떤 언어 모델을 썼는지는 논문에 나오지 않으며, 공개 벤치마크라서 모델이 외운 과학 지식의 영향을 배제할 수 없다. 저장소에는 프롬프트와 스케줄러가 있지만 아홉 번의 실행 기록은 없다.* [[code](https://github.com/AutoResearch-Factory/AutoSR)]
 - **[Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/abs/2612.07814)** (Li et al., arXiv 2026) - *320B mixture-of-experts 모델인 GLM-5.3-Flash에 rank 32 LoRA adapter를 붙여, mini-swe-agent에서 GRPO 방식의 RL로 학습시킨다. 학습 과제는 물리학자들이 자신의 연구를 바탕으로 만든 컨테이너 기반 연구 과제 195개로, 기반 모델이 어떤 시도에서는 풀고 어떤 시도에서는 못 풀도록 난이도를 맞췄다. 보상은 프로그램으로 된 테스트에서만 나오며, 모든 테스트는 참조 풀이에 만점을 주고 빈 제출에는 점수를 주지 않아야 했다. 학습에 쓰지 않은 harness인 Claude Code에서 돌리면 FrontierPhysics는 1.5%에서 7.1%(56개 과제 중 4개)로, Terminal-Bench-Science는 4.8%에서 10.0%로, Terminal-Bench 4.0은 35.8%에서 37.9%로, SciCode는 51.6%에서 56.1%로, GPQA Diamond는 89.5%에서 89.8%로 오른다. Terminal-Bench-Science에서 이 모델만 점수를 얻은 과제 여섯 개 중 다섯 개는 물리학 밖의 과제이고, 반대로 기반 모델만 점수를 얻은 과제는 두 개이며, 에이전트 평가 실행을 감사한 결과 reward hacking은 없었다. 모델은 RL 12 스텝짜리 학습 한 번에서 나왔고 ablation은 없으며, Terminal-Bench 4.0의 95% 구간(25.8%에서 50.0%)에는 기반 모델의 점수가 들어가고, GPQA Diamond에서 오른 폭의 구간에는 오르지 않은 경우까지 들어간다. baseline 다섯 개 중 네 개는 다른 설정에서 나온 공개 점수다. Terminal-Bench-Science에서 기반 모델은 mini-swe-agent에서 8시간 제한으로 돌았지만 Feynman-0 Flash는 Claude Code에서 24시간을 썼고, 저자들이 Feynman-0 Flash와 같은 설정에서 기반 모델을 직접 돌린 점수는 5.8%이다. FrontierPhysics는 저자들이 직접 만든 벤치마크이고, 가중치는 접근 요청을 심사받은 뒤에야 받을 수 있으며, 학습 과제와 코드는 요청해야만 받을 수 있다.*
+- **[Weight-Space Model Pruning](https://arxiv.org/abs/2612.32566)** (Fadnavis et al., arXiv 2026) - *코딩 에이전트 여섯(Claude Code에서 도는 Claude 모델 셋, Codex CLI에서 도는 GPT 모델 셋)에게 학습이 끝난 음성, 이미지, 언어 모델 열 개(최대 7B)를 가지치기하게 한다. 에이전트는 가중치를 읽고 레이어마다 닫힌 형태의 계산으로 가중치를 고치며, gradient, 재학습, 웹 접근은 쓸 수 없고 개발용 데이터로 확인할 수 있는 횟수도 최대 40번이다. 결과는 에이전트가 보지 못한 테스트로 한 번만 채점한다. 제출된 모델 60개 중 34개가 원래 모델에 충분히 가까운 성능을 유지해 통과했고, 열 모델 모두에서 통과한 것 중 가장 나은 모델은 원래 모델보다 연산량이 적었다(구조적 가지치기 baseline은 두 모델에서만 그랬고, 개별 가중치를 0으로 만드는 방식은 한 모델에서도 그러지 못했다). 다만 줄어든 연산량은 중앙값이 7.8%로, MobileNetV3-L의 0.3%에서 ECAPA-TDNN과 Qwen2.5-0.5B의 18.8%까지다. 모든 레이어를 같은 비율로 줄이는 구조적 가지치기는 같은 크기로 맞추면 1% 이하로 줄였을 때만 통과했고, 개별 가중치를 0으로 만드는 방식은 59개 크기 중 44개에서 통과해 더 자주 통과하지만 연산량은 전혀 줄지 않는다. 음성, 이미지, 언어 모두에서 가장 많이 줄인 제출물은 통과하지 못했고, 개발용 데이터에서 여유를 두고 받아들인 수정일수록 테스트를 더 자주 통과했다. 에이전트마다 각 모델을 한 번씩만 가지치기했고, 음성과 이미지의 baseline은 저자들이 직접 변형해 테스트가 끝난 뒤에 만들었으며, 레이어별로 줄일 양은 단순한 탐욕 규칙도 에이전트만큼 잘 정한다. 실제로 측정했을 때 원래 모델보다 빨라진 모델은 59개 중 10개뿐이다. 언어 모델은 객관식 과제 여섯 개로만 평가하기 때문에, 통과한 것 중 가장 나은 모델로 꼽힌 Llama 3.2 3B는 WikiText-2 perplexity가 52,083으로 원래 모델의 7.8과 크게 다르다. 모델 60개와 에이전트가 고친 내용은 Hugging Face에 있지만, 논문이 공개한다고 밝힌 harness는 링크가 없다.*
 </details>
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
@@ -898,10 +899,11 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 이 목록은 커뮤니티가 함께 관리합니다. 논문을 제안하고, 검증하고, 설명을 달아 주신 모든 분께 감사드립니다:
 
 <details>
-<summary><b>기여자 39명 보기</b></summary>
+<summary><b>기여자 40명 보기</b></summary>
 
 | | 기여자 | 기여 내용 |
 |---|---|---|
+| <a href="https://github.com/ShreyasFadnavis"><img src="https://github.com/ShreyasFadnavis.png?size=48" width="48" height="48" alt="@ShreyasFadnavis"></a> | **[@ShreyasFadnavis](https://github.com/ShreyasFadnavis)** | 응용 분야 절에 코딩 에이전트 여섯이 학습된 모델 열 개의 가중치를 레이어별로 고쳐 가지치기하는 Weight-Space Model Pruning 추가([#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)). 제1저자가 직접 제출 |
 | <a href="https://github.com/yagobski"><img src="https://github.com/yagobski.png?size=48" width="48" height="48" alt="@yagobski"></a> | **[@yagobski](https://github.com/yagobski)** | 안전과 정렬 절에 자기 진화 에이전트가 한 권한 맥락에서 학습한 것이 다른 맥락에서 데이터를 유출하는 문제를 다룬 Learned Behavior as Ambient Authority. 제1저자가 제안([#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)) |
 | <a href="https://github.com/1mocat"><img src="https://github.com/1mocat.png?size=48" width="48" height="48" alt="@1mocat"></a> | **[@1mocat](https://github.com/1mocat)** | 안전과 정렬 절에 에이전트 공격과 방어를 다룬 논문 일곱 편 RedCode, RedCodeAgent, BlueCodeAgent, DecodingTrust-Agent Platform (DTap), AgentCIScope, Where You Inject Matters, DecodingTrust-Lab 추가([#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)). 일곱 편 모두의 저자이자 다섯 편의 제1저자가 직접 제출 |
 | <a href="https://github.com/Zaious"><img src="https://github.com/Zaious.png?size=48" width="48" height="48" alt="@Zaious"></a> | **[@Zaious](https://github.com/Zaious)** | 서베이와 포지션 페이퍼 절에 각 에이전트에 준 정체성이 사람이 그 에이전트를 검사하는 방식을 바꾼다는 이론 ASAF 추가([#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)). 저자가 직접 제출 |
@@ -953,6 +955,7 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 
 ## 🗓️ 업데이트 기록
 
+- **2026-12-31**: 제1저자 [@ShreyasFadnavis](https://github.com/ShreyasFadnavis)가 보내 준 Weight-Space Model Pruning을 응용 분야 절에 추가했습니다([#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)). 코딩 에이전트 여섯이 학습된 모델 열 개의 가중치를 고쳐 가지치기했고, 결과 60개 중 34개가 에이전트가 보지 못한 테스트를 통과했습니다. 통과한 것 중 가장 나은 모델들은 연산량을 중앙값 기준 7.8% 줄였습니다. 606편에서 607편으로 늘었습니다.
 - **2026-12-26**: 제1저자 [@yagobski](https://github.com/yagobski)가 [#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)에서 제안한 Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents를 안전과 정렬 절에 추가했습니다. 공격자가 없어도 에이전트가 학습한 노트와 절차는 학습한 적 없는 맥락에서 정책상 금지된 공개를 1.7배에서 3.2배로 늘리며, 각 항목을 그것이 나온 맥락에 묶어 두면 이 증가가 사라집니다. 605편에서 606편으로 늘었습니다.
 - **2026-12-26**: 일곱 편 모두의 저자이자 다섯 편의 제1저자인 [@1mocat](https://github.com/1mocat)가 보내 준 에이전트 보안 논문 일곱 편 RedCode, RedCodeAgent, BlueCodeAgent, DecodingTrust-Agent Platform (DTap), AgentCIScope, Where You Inject Matters, DecodingTrust-Lab을 안전과 정렬 절에 추가했습니다([#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)). DTap에서는 시험한 에이전트 중 가장 강한 Claude Code도 공격의 25.2%에 뚫렸고, AgentCIScope에서는 모든 에이전트가 과제의 32.5% 이상에서 보호해야 할 정보를 유출했습니다. 598편에서 605편으로 늘었습니다.
 - **2026-12-26**: 저자 [@Zaious](https://github.com/Zaious)가 보내 준 Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems를 서베이와 포지션 페이퍼 절에 추가했습니다([#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)). 같은 에이전트라도 주변 에이전트의 역할에 따라 사람이 다르게 검사한다고 예측하고, 이 예측을 검증할 설계를 내놓았지만 아직 검증하지는 않았습니다. 597편에서 598편으로 늘었습니다.
