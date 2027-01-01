@@ -43,14 +43,11 @@ main{padding:36px clamp(20px,4vw,64px) 80px;max-width:1040px;width:100%}
 .box input::placeholder{color:var(--soft);opacity:1}
 .box:focus-within{outline:3px solid var(--pale)}
 kbd{font:14px Lato,sans-serif;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
-.years{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:14px 0 20px;max-width:620px}
-.years button{display:flex;flex-direction:column;justify-content:flex-end;background:none;border:0;padding:0;cursor:pointer;border-radius:4px;color:var(--soft);font-size:14px}
-.years .col{height:72px;position:relative;border-bottom:1px solid var(--line)}
-.years i{position:absolute;bottom:0;left:0;right:0;border-radius:3px 3px 0 0;background:var(--pale)}
-.years i+i{background:var(--accent);transition:height .18s}
-.years .n{font-variant-numeric:tabular-nums;color:var(--ink)}
-.years button[aria-pressed=true]{color:var(--ink);font-weight:700}
-.years button:hover .col,.years button[aria-pressed=true] .col{background:var(--field)}
+.years{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+.years button{background:none;border:1px solid var(--line);border-radius:5px;padding:5px 10px;cursor:pointer;color:var(--ink);font:inherit;font-size:15px}
+.years .n{font-variant-numeric:tabular-nums;color:var(--soft);margin-left:7px}
+.years button:hover{background:var(--field)}
+.years button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}.years button[aria-pressed=true] .n{color:#fff}
 .tools{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px}
 .tools output{font-weight:700;margin-right:auto}
 .tools label{display:flex;gap:7px;align-items:center;cursor:pointer}
@@ -71,7 +68,7 @@ mark{background:var(--mark);color:inherit;border-radius:2px}
 .more{margin-top:24px;background:var(--accent);color:var(--page);border:0;border-radius:6px;padding:12px 22px;cursor:pointer;font-weight:700}
 .none{padding:36px 0;max-width:60ch}
 @media(max-width:860px){body{display:block}.panel{position:static;height:auto;padding:24px 20px 18px}.panel p{margin-bottom:14px}h1{font-size:32px}
-.secs{display:flex;overflow:auto;gap:4px;margin:0 -20px;padding:0 14px}.secs li{flex:0 0 190px}.links{padding-top:16px}main{padding-top:20px}kbd{display:none}.years{gap:3px}.years .col{height:54px}.box input{font-size:17px}}
+.secs{display:flex;overflow:auto;gap:4px;margin:0 -20px;padding:0 14px}.secs li{flex:0 0 190px}.links{padding-top:16px}main{padding-top:20px}kbd{display:none}.years{gap:6px}.box input{font-size:17px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -142,11 +139,11 @@ function update(keep){
   if(S.sort=="kit")hits.sort((a,b)=>b.k-a.k);
   if(S.sort=="old")hits.reverse();
   if(S.sort=="az")hits.sort((a,b)=>a.t.localeCompare(b.t));
-  const sm=Math.max(...secTotal),ym=Math.max(...Object.values(yearTotal));
+  const sm=Math.max(...secTotal);
   $("secs").querySelectorAll("button").forEach((b,i)=>{b.setAttribute("aria-pressed",S.s.has(i));b.querySelector(".n").textContent=sc[i];
     b.querySelector("i+i").style.width=sc[i]/sm*100+"%"});
   $("years").querySelectorAll("button").forEach((b,i)=>{const y=years[i],n=yc[y]||0;b.setAttribute("aria-pressed",S.y.has(y));
-    b.title=`${n} of ${yearTotal[y]} papers from ${y}`;b.querySelector(".n").textContent=n;b.querySelector("i+i").style.height=n/ym*100+"%"});
+    b.title=`${n} of ${yearTotal[y]} papers from ${y}`;b.querySelector(".n").textContent=n});
   const all=D.papers.length;
   $("count").textContent=hits.length==all?`${all.toLocaleString("en")} papers`:`${hits.length.toLocaleString("en")} of ${all.toLocaleString("en")} papers`;
   $("clear").hidden=!(S.q||S.s.size||S.y.size||S.star||S.code);
@@ -160,9 +157,9 @@ fetch("papers.json").then(r=>r.json()).then(d=>{
   D=d;secTotal=Array(d.sections.length).fill(0);yearTotal={};
   for(const p of d.papers){p.x=fold([p.t,p.a,p.v,p.n,d.sections[p.s]].join(" "));secTotal[p.s]++;yearTotal[p.y]=(yearTotal[p.y]||0)+1}
   years=Object.keys(yearTotal).map(Number).sort();
-  const sm=Math.max(...secTotal),ym=Math.max(...Object.values(yearTotal));
+  const sm=Math.max(...secTotal);
   $("secs").innerHTML=d.sections.map((s,i)=>`<li><button><span>${esc(s)}</span><span class="n"></span><span class="bar"><i style="width:${secTotal[i]/sm*100}%"></i><i></i></span></button></li>`).join("");
-  $("years").innerHTML=years.map(y=>`<button><span class="n"></span><span class="col"><i style="height:${yearTotal[y]/ym*100}%"></i><i></i></span><span>${y}</span></button>`).join("");
+  $("years").innerHTML=years.map(y=>`<button>${y}<span class="n"></span></button>`).join("");
   const flip=(set,v)=>{set.has(v)?set.delete(v):set.add(v);update()};
   $("secs").querySelectorAll("button").forEach((b,i)=>b.onclick=()=>flip(S.s,i));
   $("years").querySelectorAll("button").forEach((b,i)=>b.onclick=()=>flip(S.y,years[i]));

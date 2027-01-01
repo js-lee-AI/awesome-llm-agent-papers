@@ -6,7 +6,7 @@ Reads README.md and papers/*.md and writes a folder that is served as is:
     index.html, fonts/       copied from site/
     papers.json              every paper on the list
     banner-*.svg             the picture at the top of the READMEs
-    charts-*.svg             papers per section and per year
+    charts-*.svg             papers per section and per venue
 
 Nothing here is edited by hand: change an entry in the list and build again.
 
@@ -93,7 +93,9 @@ SECS, P = read_list()
 P.sort(key=lambda p: p["t"].lower())
 P.sort(key=posted, reverse=True)
 BY_S = [sum(p["s"] == i for p in P) for i in range(len(SECS))]
-BY_Y = sorted(Counter(p["y"] for p in P).items())
+# Venues without the year or the track ("EMNLP Findings 2026" counts as EMNLP), the nine largest and the rest.
+_v = Counter(re.split(r"[ ,]", p["v"])[0] for p in P).most_common()
+BY_V = _v[:9] + [("Other", sum(n for _, n in _v[9:]))]
 
 # --- the images -----------------------------------------------------------
 
@@ -168,7 +170,7 @@ def banner(name, t):
 
 def charts(name, t):
     W, H = 1200, 430
-    g = Svg(W, H, "Papers per section and per year", t)
+    g = Svg(W, H, "Papers per section and per venue", t)
     g.rect(1, 1, W - 2, H - 2, t["page"], 13, f'stroke="{t["line"]}" stroke-width="2"')
     g.text(40, 52, "Papers per section", 25, t["ink"], "Libertine", 700)
     lab, bx, bw, top = 40, 354, 226, max(BY_S)
@@ -177,14 +179,13 @@ def charts(name, t):
         g.text(lab, y + 6, s, 19, t["ink"]); w = bw * BY_S[i] / top
         g.raw(f'<path d="M{bx} {y-8}h{w-4:.1f}q4 0 4 4v8q0 4-4 4h-{w-4:.1f}z" fill="{t["accent"]}"/>')
         g.text(bx + w + 9, y + 6, str(BY_S[i]), 19, t["mute"])
-    x0, x1, base, full = 700, 1160, 372, 250
-    g.text(x0, 52, "Papers per year", 25, t["ink"], "Libertine", 700)
-    step = (x1 - x0) / len(BY_Y); m = max(n for _, n in BY_Y)
-    for i, (y, n) in enumerate(BY_Y):
-        h = max(2, full * n / m); cx = x0 + step * (i + .5); w = 38; r = min(4, h / 2)
-        g.raw(f'<path d="M{cx-w/2:.1f} {base}v-{h-r:.1f}q0-{r} {r}-{r}h{w-2*r}q{r} 0 {r} {r}v{h-r:.1f}z" fill="{t["accent"]}"/>')
-        g.text(cx, base - h - 9, str(n), 19, t["mute"], anchor="middle"); g.text(cx, base + 24, str(y), 19, t["ink"], anchor="middle")
-    g.rect(x0, base, x1 - x0, 1, t["line"])
+    lab, bx, bw, top = 700, 800, 300, max(n for _, n in BY_V)
+    g.text(lab, 52, "Papers per venue", 25, t["ink"], "Libertine", 700)
+    for i, (v, n) in enumerate(BY_V):
+        y = 92 + i * 32
+        g.text(lab, y + 6, v, 19, t["ink"]); w = max(5, bw * n / top)
+        g.raw(f'<path d="M{bx} {y-8}h{w-4:.1f}q4 0 4 4v8q0 4-4 4h-{w-4:.1f}z" fill="{t["accent"]}"/>')
+        g.text(bx + w + 9, y + 6, str(n), 19, t["mute"])
     g.save(OUT / f"charts-{name}.svg")
 
 

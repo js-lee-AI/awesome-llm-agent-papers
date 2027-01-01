@@ -5,14 +5,14 @@
 <p align="center"><a href="https://js-lee-ai.github.io/awesome-llm-agent-papers/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://js-lee-ai.github.io/awesome-llm-agent-papers/banner-dark.svg"><img src="https://js-lee-ai.github.io/awesome-llm-agent-papers/banner-light.svg" width="100%" alt="本清单的搜索页面"></picture></a></p>
 
 <p align="center">
-<b>1,000+ 篇论文，持续增加中</b>：一份带注解的阅读清单，帮你构建会规划、会记忆、<br>
+<b>3,500+ 篇论文，持续增加中</b>：一份带注解的阅读清单，帮你构建会规划、会记忆、<br>
 会使用工具、能相互协作的 LLM 智能体。本清单是综述 <i>“LLM Agents: A Survey”</i> 的配套资料。
 </p>
 
 <!-- Identity & credibility -->
 <p align="center">
 <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-<img src="https://img.shields.io/badge/papers-1%2C000%2B-8B2635?style=flat-square&labelColor=2b2b2b" alt="1,000+ papers">
+<img src="https://img.shields.io/badge/papers-3%2C500%2B-8B2635?style=flat-square&labelColor=2b2b2b" alt="3,500+ papers">
 <a href="https://doi.org/10.20944/preprints202608.0265.v1"><img src="https://img.shields.io/badge/DOI-10.20944%2Fpreprints202608.0265.v1-8B2635?style=flat-square&labelColor=2b2b2b" alt="DOI: 10.20944/preprints202608.0265.v1"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-8B2635?style=flat-square&labelColor=2b2b2b" alt="License: MIT"></a>
 <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-8B2635?style=flat-square&labelColor=2b2b2b" alt="PRs welcome"></a>
@@ -39,7 +39,7 @@
 
 ## 📈 清单数据概览
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://js-lee-ai.github.io/awesome-llm-agent-papers/charts-dark.svg"><img src="https://js-lee-ai.github.io/awesome-llm-agent-papers/charts-light.svg" width="100%" alt="各部分和各年份的论文数"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://js-lee-ai.github.io/awesome-llm-agent-papers/charts-dark.svg"><img src="https://js-lee-ai.github.io/awesome-llm-agent-papers/charts-light.svg" width="100%" alt="各部分和各会议的论文数"></picture>
 
 ## ✨ 亮点
 
@@ -150,7 +150,7 @@
 - **[Large Language Model Agent: A Survey on Methodology, Applications and Challenges](https://arxiv.org/abs/2503.21460)** (Luo et al., arXiv 2025) - *最全面、也最新（2025）的通用综述之一。* [[code](https://github.com/luo-junyu/Awesome-Agent-Papers)]
 - **[Fully Autonomous AI Agents Should Not Be Developed](https://arxiv.org/abs/2502.02649)** (Mitchell et al., arXiv 2025) - *在智能体自主性问题上持反对意见的知名立场论文，引起了广泛讨论。*
 - **[AI Agents vs. Agentic AI: A Conceptual Taxonomy, Applications and Challenges](https://arxiv.org/abs/2505.10468)** (Sapkota et al., arXiv 2025) - *厘清术语和概念上的混淆；领域内用法不一，因此这篇论文的引用越来越多。*
-- **[LLM-Based Human-Agent Collaboration and Interaction Systems: A Survey](https://arxiv.org/abs/2505.00753)** (Zou et al., arXiv 2025) - *覆盖人与智能体协作这一分支，最早的奠基性综述就已经划出了这个方向。* [[code](https://github.com/HenryPengZou/Awesome-Human-Agent-Collaboration-Interaction-Systems)]
+- **[LLM-Based Human-Agent Collaboration and Interaction Systems: A Survey](https://arxiv.org/abs/2505.00753)** (Zou et al., ACL Findings 2026) - *覆盖人与智能体协作这一分支，最早的奠基性综述就已经划出了这个方向。* [[code](https://github.com/HenryPengZou/Awesome-Human-Agent-Collaboration-Interaction-Systems)]
 - **[Levels of Autonomy for AI Agents](https://arxiv.org/abs/2506.12469)** (Feng et al., arXiv 2025) - *提出一个广受引用的可操作框架，用来比较不同 LLM 智能体系统的自主程度。*
 - **[Advances and Challenges in Foundation Agents: From Brain-Inspired Intelligence to Evolutionary, Collaborative, and Safe Systems](https://arxiv.org/abs/2504.01990)** (Liu et al., arXiv 2025) - *由 48 位作者合著的里程碑式综述，围绕类脑认知模块、自我进化、群体智能和安全来梳理整个领域。*
 - **[The Landscape of Agentic Reinforcement Learning for LLMs: A Survey](https://arxiv.org/abs/2509.02547)** (Zhang et al., arXiv 2025) - *Agentic RL 的经典综述：把 LLM 当作做决策的智能体来训练，而不是当作被动的生成器。*
@@ -168,17 +168,17 @@
 - **[Self-Improvements in Modern Agentic Systems: A Survey](https://arxiv.org/abs/2607.13104)** (Ren et al., arXiv 2026) - *把现代智能体看作基础模型加上负责运行的 scaffold，并按更新的对象（权重还是 scaffold）和驱动变化的信号来组织自我改进方法。* [[code](https://github.com/selfimproving-agent/awesome-Self-Improving-Agents)]
 - **[Dynamic Agent Skills: A Lifecycle Survey and Taxonomy of Evolving Skill Libraries](https://arxiv.org/abs/2607.10113)** (Li et al., arXiv 2026) - *综述 124 篇关于可演化 skill library 的论文，把它看作按生命周期管理的制品库，并主张决定成败的是准入和修复，而不是获取。*
 - **[From Question Answering to Task Completion: A Survey on Agent System and Harness Design](https://arxiv.org/abs/2606.20683)** (Guo et al., arXiv 2026) - *从“模型与 harness”之分来看智能体，把 harness 拆成六项运行时职责，追问性能瓶颈究竟在哪里。* [[code](https://github.com/ggjy/Awesome-Agent-Engineering)]
-- **[Isolation as a First-Class Principle for LLM-Agent System Safety: Concepts, Taxonomy, Challenges and Future Directions](https://arxiv.org/abs/2607.12406)** (Jing et al., arXiv 2026) - *立场论文，把 prompt injection、工具滥用和 memory poisoning 重新归结为同一个结构性问题：智能体的五个接口都缺少隔离边界。*
+- **[Isolation as a First-Class Principle for LLM-Agent System Safety: Concepts, Taxonomy, Challenges and Future Directions](https://arxiv.org/abs/2607.12406)** (Jing et al., EMNLP Findings 2026) - *立场论文，把 prompt injection、工具滥用和 memory poisoning 重新归结为同一个结构性问题：智能体的五个接口都缺少隔离边界。*
 - **[Always-On Agents: A Survey of Persistent Memory, State, and Governance in LLM Agents](https://arxiv.org/abs/2606.30306)** (Ding et al., arXiv 2026) - *梳理 435 项工作，对象是能跨会话保留持久状态的智能体，发现文献偏重积累与检索，却忽视了治理与恢复。*
 - **[Externalization in LLM Agents: A Unified Review of Memory, Skills, Protocols and Harness Engineering](https://arxiv.org/abs/2604.08224)** (Zhou et al., arXiv 2026) - *把智能体的演进理解为外部化：能力从权重中迁出，转移到记忆、skill、协议和 harness 基础设施里。*
 - **[SoK: Agentic Skills -- Beyond Tool Use in LLM Agents](https://arxiv.org/abs/2602.20867)** (Jiang et al., arXiv 2026) - *把 agentic skill 系统化为可复用、可调用的流程，并划清 skill 与原子工具调用之间的界线。*
-- **[From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms](https://arxiv.org/abs/2605.06716)** (Luo et al., arXiv 2026) - *把智能体记忆的演进分为从存储到 reflection 再到经验的三个阶段，驱动力是一致性、动态性和持续学习。* [[code](https://github.com/FeishuLuo/Evolving-LLM-Agent-Memory-Survey)]
+- **[From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms](https://arxiv.org/abs/2605.06716)** (Luo et al., ACL Findings 2026) - *把智能体记忆的演进分为从存储到 reflection 再到经验的三个阶段，驱动力是一致性、动态性和持续学习。* [[code](https://github.com/FeishuLuo/Evolving-LLM-Agent-Memory-Survey)]
 - **[LLM agents security duality: a comprehensive survey of self-security and empowered cybersecurity](https://arxiv.org/abs/2606.28450)** (Xu et al., arXiv 2026) - *这篇综述按威胁来源的分类体系，把 LLM 智能体面临的安全威胁和缓解措施放在一起梳理，同时提出一个框架，把智能体能力映射到网络攻防的完整生命周期上。*
 - **[Agentic Environment Engineering for Large Language Models: A Survey of Environment Modeling, Synthesis, Evaluation, and Application](https://arxiv.org/abs/2606.12191)** (Li et al., arXiv 2026) - *沿着建模、合成、评估、应用这条工程生命周期，梳理面向 LLM 智能体的环境研究，并提出按八项属性划分环境的方法。*
 - **[Toward Efficient Agents: Memory, Tool learning, and Planning](https://arxiv.org/abs/2601.14192)** (Yang et al., arXiv 2026) - *综述 LLM 智能体系统在三个组成部分（记忆、工具学习、规划）上的效率，把效果与成本的权衡看作一条 Pareto 前沿。*
 - **[Agentic Artificial Intelligence (AI): Architectures, Taxonomies, and Evaluation of Large Language Model Agents](https://arxiv.org/abs/2601.12560)** (Arunkumar V et al., arXiv 2026) - *这篇综述为 LLM 智能体提出统一的六组件分类体系（感知、大脑、规划、行动、工具使用、协作），回顾其架构、运行环境和评估实践，最后讨论 hallucination 引发的错误行动、无限循环和 prompt injection 等尚未解决的问题。*
-- **[A Survey on Long-Term Memory Security in LLM Agents: Attacks, Defenses, and Governance Across the Memory Lifecycle](https://arxiv.org/abs/2604.16548)** (Lin et al., arXiv 2026) - *梳理 LLM 智能体 long-term memory 面临的安全威胁，按记忆生命周期的六个阶段和四项安全目标整理攻击、防御与治理，并倡导“Verifiable Memory Governance”框架。*
-- **[Uncertainty Quantification in LLM Agents: Foundations, Emerging Challenges, and Opportunities](https://arxiv.org/abs/2602.05073)** (Oh et al., arXiv 2026) - *主张不确定性量化必须从单轮问答转向交互式智能体，给出通用的形式化定义，并指出智能体特有的四项挑战：估计器的选择、异质实体、不确定性的动态变化，以及缺少细粒度基准。*
+- **[A Survey on Long-Term Memory Security in LLM Agents: Attacks, Defenses, and Governance Across the Memory Lifecycle](https://arxiv.org/abs/2604.16548)** (Lin et al., EMNLP 2026) - *梳理 LLM 智能体 long-term memory 面临的安全威胁，按记忆生命周期的六个阶段和四项安全目标整理攻击、防御与治理，并倡导“Verifiable Memory Governance”框架。*
+- **[Uncertainty Quantification in LLM Agents: Foundations, Emerging Challenges, and Opportunities](https://arxiv.org/abs/2602.05073)** (Oh et al., ACL 2026) - *主张不确定性量化必须从单轮问答转向交互式智能体，给出通用的形式化定义，并指出智能体特有的四项挑战：估计器的选择、异质实体、不确定性的动态变化，以及缺少细粒度基准。*
 - **[Multi-Agent Debate Strategies: Survey, Taxonomy, and Challenges](https://arxiv.org/abs/2607.26212)** (Motger et al., arXiv 2026) - *回顾 141 项多智能体辩论研究，发现这个领域已默认采用静态、fully connected 的拓扑加投票，这是沿袭惯例的结果，并非来自对照比较。*
 - **[Beyond the Leaderboard: A Synthesis of Tool-Use, Planning, and Reasoning Failures in Large Language Model Agents](https://arxiv.org/abs/2607.05775)** (Albayaydh et al., arXiv 2026) - *综合 19 个基准上的 27 篇评估论文，归纳出六类失败，发现失败会随任务长度非线性地叠加，而增加 scaffold 并不能稳定地提高可靠性。*
 - **[How Agents Ask for Permission: User Permissions for AI Agents, from Interfaces to Enforcement](https://arxiv.org/abs/2607.13718)** (Michael et al., arXiv 2026) - *对照五个商用智能体考察 21 种智能体权限方案，按用户级策略如何制定、如何从用户输入推导、如何在运行时执行来分类，并指出仍有哪些缺口。*
@@ -198,7 +198,7 @@
 - **[How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/abs/2612.43913)** (Chen and Mu, arXiv 2026) - *审查 1,295 篇 arXiv 论文的全文，考察仅凭 long-horizon 这个标签能在多大程度上判断任务长度，其中包括 2025 年和 2026 年标题中带有该标签、经筛选认定研究语言模型系统的全部 915 篇计算机科学论文。凭这个标签可以给论文排序：在给出步数的智能体论文中，标题带标签的和不带标签的各取一篇配对，带标签的一篇步数更多的占 76%；如果两篇的任务场景相同（例如网页操作），又在同一个半年内发布，则占 81%。但任务究竟有多长，从标签看不出来：达到 10 步的论文在带标签的一方占 83%，在不带标签的一方占 39%，而达到 100 步的分别只有 21% 和 11%；只比较达到 10 步的论文时，带标签的论文步数更多的情况仅占 55%，区间为 42% 到 68%。各论文用步数给出的“长”的界限从 6 到 1,000 不等；有 19 个基准在一篇论文中被称为 long-horizon，在另一篇中却被当作较短的对照，不过其中只有七个在双方论文中都找到了明确的原文。作者提出包含九个字段的 horizon statement，把任务所需的步数、系统实际走的步数和运行上限分开报告。带标签且评估多步任务的论文中，44% 没有给出典型步数，因此不在比较范围内；统计到的步数大多是系统实际走的步数；不带标签的论文中只有 15 篇给出了任务所需的步数；而且一步既可能是一次点击，也可能是写一个文件。论文没有说明编码工作是由人还是由模型完成的，也没有提供数据或代码的链接。*
 </details>
 
-**[该主题的另外 3 篇论文](papers/surveys.md)**
+**[该主题的另外 65 篇论文](papers/surveys.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -230,15 +230,15 @@
 
 - **[GenericAgent: A Token-Efficient Self-Evolving LLM Agent via Contextual Information Density Maximization](https://arxiv.org/abs/2604.17091)** (Liang et al., arXiv 2026) - *一个节省 token 的自我进化智能体，会不断积累上下文经验；也是 2026 年 star 数最多的智能体框架之一。* [[code](https://github.com/lsdefine/GenericAgent)]
 - **[Orchestral AI: A Framework for Agent Orchestration](https://arxiv.org/abs/2601.02577)** (Roman et al., arXiv 2026) - *在统一接口背后组合、编排各种专门化智能体的框架。* [[code](https://github.com/orchestralAI/orchestral-ai)]
-- **[AgentArk: Distilling Multi-Agent Intelligence into a Single LLM Agent](https://arxiv.org/abs/2602.03955)** (Luo et al., arXiv 2026) - *通过 distillation 把多智能体的智能压缩进单个 LLM 智能体，以更低的成本保留协作带来的收益。* [[code](https://github.com/AIFrontierLab/AgentArk)]
-- **[The Interplay of Harness Design and Post-Training in LLM Agents](https://arxiv.org/abs/2606.25447)** (Kim et al., arXiv 2026) - *表明 harness 设计与后训练相互影响，因此考虑 harness 的后训练能同时提升分布内与分布外的表现。*
+- **[AgentArk: Distilling Multi-Agent Intelligence into a Single LLM Agent](https://arxiv.org/abs/2602.03955)** (Luo et al., NeurIPS 2026) - *通过 distillation 把多智能体的智能压缩进单个 LLM 智能体，以更低的成本保留协作带来的收益。* [[code](https://github.com/AIFrontierLab/AgentArk)]
+- **[The Interplay of Harness Design and Post-Training in LLM Agents](https://arxiv.org/abs/2606.25447)** (Kim et al., EMNLP Findings 2026) - *表明 harness 设计与后训练相互影响，因此考虑 harness 的后训练能同时提升分布内与分布外的表现。*
 - **[Next-Generation Agentic Reinforcement Learning Systems Enable Self-Evolving Agents](https://arxiv.org/abs/2607.01120)** (Ran Yan et al., arXiv 2026) - *认为关键在于 agentic RL 的系统栈而不是算法：正是系统栈让智能体不只修改权重，还能修改自身组件。*
 - **[From Atomic Actions to Standard Operating Procedures: Iterative Tool Optimization for Self-Evolving LLM Agents](https://arxiv.org/abs/2607.07321)** (Ding et al., arXiv 2026) - *从执行 trace 中找出反复出现的行动序列，合成为可调用的高阶流程，再合并、评估并剪枝由此得到的工具集。*
-- **[Self-Evolving World Models for LLM Agent Planning](https://arxiv.org/abs/2606.30639)** (Zhang et al., arXiv 2026) - *在测试时改进智能体内部的世界模型，同时保持执行器不变，让“规划、模拟”这一循环更加紧凑。*
+- **[Self-Evolving World Models for LLM Agent Planning](https://arxiv.org/abs/2606.30639)** (Zhang et al., EMNLP Findings 2026) - *在测试时改进智能体内部的世界模型，同时保持执行器不变，让“规划、模拟”这一循环更加紧凑。*
 - **[Scaling Self-Evolving Agents via Parametric Memory](https://arxiv.org/abs/2606.04536)** (Ren et al., arXiv 2026) - *把自我进化从 context window 挪到参数里，积累的经验可以不断扩展，提示词却不必随之变长。*
 - **[Inside the Scaffold: A Source-Code Taxonomy of Coding Agent Architectures](https://arxiv.org/abs/2604.03515)** (Rombaut et al., arXiv 2026) - *从源码层面为 13 个开源编码智能体 scaffold 建立分类体系，找出五种可组合的循环原语，各系统都在反复重组它们。*
 - **[Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses](https://arxiv.org/abs/2604.25850)** (Lin et al., arXiv 2026) - *根据可观测性信号自动演化编码智能体的 harness，把 Terminal-Bench 2 的成绩从 69.7 提高到 77.0。*
-- **[AgentFactory: A Self-Evolving Framework Through Executable Subagent Accumulation and Reuse](https://arxiv.org/abs/2603.18000)** (Zhang et al., arXiv 2026) - *把成功的解法存为可复用、可执行的子智能体代码而不是文本提示词，以此积累能力，并借执行反馈不断改进。* [[code](https://github.com/zzatpku/AgentFactory)]
+- **[AgentFactory: A Self-Evolving Framework Through Executable Subagent Accumulation and Reuse](https://arxiv.org/abs/2603.18000)** (Zhang et al., ACL Demo 2026) - *把成功的解法存为可复用、可执行的子智能体代码而不是文本提示词，以此积累能力，并借执行反馈不断改进。* [[code](https://github.com/zzatpku/AgentFactory)]
 - **[CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery](https://arxiv.org/abs/2604.01658)** (Qu et al., COLM 2026) - *用长期运行的智能体取代硬编码的探索规则：这些智能体在相互隔离的工作区中工作，与评估器分离，通过共享的持久记忆探索、复盘和协作。它在 10 个优化任务上达到 SOTA，单次评估的改进速度高出 3 到 10 倍；四个协同进化的智能体把 Anthropic 的 kernel 任务从 1363 个周期降到 1103 个。* [[code](https://github.com/Human-Agent-Society/CORAL)]
 - **[LogicHunter: Testing LLM Agent Frameworks with an Agentic Oracle](https://arxiv.org/abs/2607.06195)** (Long et al., arXiv 2026) - *提出 LogicHunter：一个由规格说明驱动的模糊测试框架，配有基于 ReAct 的智能体 oracle，能检索文档、浏览源码、检查运行时状态；在三个广泛部署的智能体框架上发现了 40 个此前未知的 bug，其中 30 个已确认、26 个已修复，oracle 的精确率为 91.17%，而最好的被动方法为 29.27%。*
 - **[AgentFlow: Building Agent Dependency Graphs for Static Analysis of Agent Programs](https://arxiv.org/abs/2607.01640)** (Wang et al., arXiv 2026) - *AgentFlow 是一个静态分析框架：它构建与框架无关的 Agent Dependency Graph，图中带类型的节点涵盖智能体、提示词、模型、能力、记忆状态和控制策略，从 LLM 智能体源码中还原智能体之间的依赖关系；在 5,399 个真实世界的智能体程序中，发现了 238 个从提示词流向工具的污点类风险。*
@@ -281,7 +281,7 @@
 - **[Quality-Blind Detection of Settling in Agentic AI Loops](https://arxiv.org/abs/2612.33758)** (Wang and Woisetschläger, ICLR 2027) - *只根据产物的编辑情况和接受或拒绝的决定来停止智能体循环。在 12 类任务上，它平均用 25.3 轮达到 52.4% 的质量，而跑满预算时用 73.3 轮达到 50.0%；但如果小幅编辑仍在持续带来改进，它可能停得过早。* [[code](https://github.com/core-aix/loopstop)]
 </details>
 
-**[该主题的另外 16 篇论文](papers/architectures.md)**
+**[该主题的另外 160 篇论文](papers/architectures.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -316,26 +316,26 @@
 - **[Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning](https://arxiv.org/abs/2503.09516)** (Jin et al., arXiv 2025) - *Agentic RL 的经典结果：模型只靠结果奖励，就学会了在自己的推理中穿插调用搜索引擎。* [[code](https://github.com/PeterGriffinJin/Search-R1)]
 - **[ReTool: Reinforcement Learning for Strategic Tool Use in LLMs](https://arxiv.org/abs/2504.11536)** (Feng et al., ICLR 2026) - *用 RL 教会 reasoning model 在推导过程中何时、如何调用代码解释器。*
 
-- **[Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents](https://arxiv.org/abs/2605.30621)** (Lin et al., arXiv 2026) - *在自我进化智能体中把“harness 更新”和“harness 收益”区分开来，发现不同档位模型的收益曲线并不单调。* [[code](https://github.com/A-EVO-Lab/a-evolve)]
-- **[Demystifying Reinforcement Learning for Long-Horizon Tool-Using Agents: A Comprehensive Recipe](https://arxiv.org/abs/2603.21972)** (Wu et al., arXiv 2026) - *一份面向 agentic RL 的实证配方，覆盖 reward shaping、模型规模、数据和算法选择，在 TravelPlanner 上达到 SOTA。* [[code](https://github.com/WxxShirley/Agent-STAR)]
-- **[StraTA: Incentivizing Agentic Reinforcement Learning with Strategic Trajectory Abstraction](https://arxiv.org/abs/2605.06642)** (Xue et al., arXiv 2026) - *借助采样得到的 trajectory 抽象，联合训练策略生成与行动执行，在 ALFWorld、WebShop、SciWorld 上改进了 agentic RL。*
+- **[Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents](https://arxiv.org/abs/2605.30621)** (Lin et al., EMNLP 2026) - *在自我进化智能体中把“harness 更新”和“harness 收益”区分开来，发现不同档位模型的收益曲线并不单调。* [[code](https://github.com/A-EVO-Lab/a-evolve)]
+- **[Demystifying Reinforcement Learning for Long-Horizon Tool-Using Agents: A Comprehensive Recipe](https://arxiv.org/abs/2603.21972)** (Wu et al., EMNLP Findings 2026) - *一份面向 agentic RL 的实证配方，覆盖 reward shaping、模型规模、数据和算法选择，在 TravelPlanner 上达到 SOTA。* [[code](https://github.com/WxxShirley/Agent-STAR)]
+- **[StraTA: Incentivizing Agentic Reinforcement Learning with Strategic Trajectory Abstraction](https://arxiv.org/abs/2605.06642)** (Xue et al., NeurIPS 2026) - *借助采样得到的 trajectory 抽象，联合训练策略生成与行动执行，在 ALFWorld、WebShop、SciWorld 上改进了 agentic RL。*
 - **[The Self-Correction Illusion: LLMs Correct Others but Not Themselves](https://arxiv.org/abs/2606.05976)** (Chen et al., arXiv 2026) - *表明 LLM 会纠正外部给出的说法，却不纠正自己写出的相同错误；这源于对话模板中的角色标签，而不是能力上的差距。*
 - **[Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops](https://arxiv.org/abs/2607.07663)** (Chen et al., arXiv 2026) - *梳理从有边界的自我精炼到自主研究循环的整个谱系，并指出递归自我改进的每一步目前会在哪里失效。*
-- **[SIRI: Self-Internalizing Reinforcement Learning with Intrinsic Skills for LLM Agent Training](https://arxiv.org/abs/2606.02355)** (He et al., arXiv 2026) - *用强化学习把发现的 skill 内化进策略，而不是留在外部库里。* [[code](https://github.com/kirito618/SIRI)]
-- **[Agentic Chain-of-Thought Steering for Efficient and Controllable LLM Reasoning](https://arxiv.org/abs/2606.03965)** (Xia et al., arXiv 2026) - *在推理阶段引导 agentic chain-of-thought，控制推理长度，无需重新训练就能在算力与准确率之间取舍。* [[code](https://github.com/Andree-9/ACTS)]
+- **[SIRI: Self-Internalizing Reinforcement Learning with Intrinsic Skills for LLM Agent Training](https://arxiv.org/abs/2606.02355)** (He et al., EMNLP 2026) - *用强化学习把发现的 skill 内化进策略，而不是留在外部库里。* [[code](https://github.com/kirito618/SIRI)]
+- **[Agentic Chain-of-Thought Steering for Efficient and Controllable LLM Reasoning](https://arxiv.org/abs/2606.03965)** (Xia et al., EMNLP Findings 2026) - *在推理阶段引导 agentic chain-of-thought，控制推理长度，无需重新训练就能在算力与准确率之间取舍。* [[code](https://github.com/Andree-9/ACTS)]
 - **[ECHO: Prune To Act, Trace To Learn With Selective Turn Memory In Agentic RL](https://arxiv.org/abs/2606.31650)** (Xie et al., arXiv 2026) - *面向 agentic RL 的选择性轮次记忆：行动时剪枝 trajectory，学习时保留 trace。*
 - **[AgentTether: Graph-Guided Diagnosis and Runtime Intervention for Reliable LLM Agent Operation](https://arxiv.org/abs/2607.06273)** (Zhao et al., arXiv 2026) - *在运行过程的图上诊断智能体失败，并在运行时介入，而不只是事后分析。*
-- **[Reasoning as Gradient: Scaling MLE Agents Beyond Tree Search](https://arxiv.org/abs/2603.01692)** (Zhang et al., arXiv 2026) - *在 MLE 智能体中用梯度式优化框架取代 tree search，把推理对应为梯度，把成功记忆对应为动量。* [[code](https://github.com/microsoft/RD-Agent)]
+- **[Reasoning as Gradient: Scaling MLE Agents Beyond Tree Search](https://arxiv.org/abs/2603.01692)** (Zhang et al., ACL Findings 2026) - *在 MLE 智能体中用梯度式优化框架取代 tree search，把推理对应为梯度，把成功记忆对应为动量。* [[code](https://github.com/microsoft/RD-Agent)]
 - **[MAP: A Map-then-Act Paradigm for Long-Horizon Interactive Agent Reasoning](https://arxiv.org/abs/2605.13037)** (Liu et al., arXiv 2026) - *先为环境构建认知地图再行动，把建图与行动分开，服务于 long-horizon 的交互式推理。*
-- **[Learning from Trials and Errors: Reflective Test-Time Planning for Embodied LLMs](https://arxiv.org/abs/2602.21198)** (Hong et al., arXiv 2026) - *面向 embodied 智能体、带 reflection 的测试时规划，能在单个 episode 内从自己的试错中学习。* [[code](https://github.com/Reflective-Test-Time-Planning/Reflective-Test-Time-Planning)]
-- **[Agora: Enhancing LLM Agent Reasoning Via Auction-Based Task Allocation](https://arxiv.org/abs/2607.09600)** (Zhou et al., arXiv 2026) - *提出基于拍卖的编排框架 Agora：它把推理步骤当作可交易的物品，让专家模型和工具按修正后的能力而不是原始 confidence 来竞价。*
+- **[Learning from Trials and Errors: Reflective Test-Time Planning for Embodied LLMs](https://arxiv.org/abs/2602.21198)** (Hong et al., NeurIPS 2026) - *面向 embodied 智能体、带 reflection 的测试时规划，能在单个 episode 内从自己的试错中学习。* [[code](https://github.com/Reflective-Test-Time-Planning/Reflective-Test-Time-Planning)]
+- **[Agora: Enhancing LLM Agent Reasoning Via Auction-Based Task Allocation](https://arxiv.org/abs/2607.09600)** (Zhou et al., EMNLP Findings 2026) - *提出基于拍卖的编排框架 Agora：它把推理步骤当作可交易的物品，让专家模型和工具按修正后的能力而不是原始 confidence 来竞价。*
 - **[Training the Orchestrator: A Supervised Approach to End-to-End PDDL Planning with LLM Agents](https://arxiv.org/abs/2606.21740)** (Mangannavar et al., arXiv 2026) - *HALO 在 11 个 PDDL 领域中，用经验证器认证的计划改进 trajectory，监督训练一个用 QLoRA 调优的小型 orchestrator 策略。*
 - **[Environmental Feedback Modeling Matters: Rethinking Feedback Treatment in Agentic Hindsight Self-Distillation](https://arxiv.org/abs/2610.11384)** (Guo et al., arXiv 2026) - *不用奖励信号，只凭工具输出和执行结果训练智能体，并把观测到的每条环境反馈用在两处：模型学习根据历史和行动预测这条反馈；模型的 EMA 副本拿到这条反馈作为事后信息，充当教师，通过 distillation 训练必须在看不到反馈的情况下行动的策略。使用 Qwen3-8B 时，τ-bench Retail 成功率为 43.2%，用奖励训练的 GRPO 为 39.1%，SDPO 为 36.8%；AppWorld 的 task goal completion 为 35.71，后两者分别为 32.14 和 25.00。去掉预测损失后，4B 模型的 Retail 成功率从 38.7% 降到 29.4%。两个骨干都是小型 Qwen3 模型。*
 - **[Retrospective Progress-Aware Self-Refinement for LLM Agent Training](https://arxiv.org/abs/2606.14302)** (Ma et al., arXiv 2026) - *提出 RePro，一种“先执行、后回看”的 rollout 框架：LLM 智能体先在线执行行动，再结合已完成的 trajectory 和已知结果，回头重新评估每一步的进展。*
-- **[LiTS: A Modular Framework for LLM Tree Search](https://arxiv.org/abs/2603.00631)** (Li et al., arXiv 2026) - *LiTS 是一个 Python 框架，把 LLM tree search 拆成可复用的 Policy、Transition 和 RewardModel 组件，支持 MCTS、BFS 等算法，并在 MATH500、Crosswords 和 MapEval 上做了评估。* [[code](https://github.com/xinzhel/lits-llm)]
+- **[LiTS: A Modular Framework for LLM Tree Search](https://arxiv.org/abs/2603.00631)** (Li et al., ACL Demo 2026) - *LiTS 是一个 Python 框架，把 LLM tree search 拆成可复用的 Policy、Transition 和 RewardModel 组件，支持 MCTS、BFS 等算法，并在 MATH500、Crosswords 和 MapEval 上做了评估。* [[code](https://github.com/xinzhel/lits-llm)]
 - **[Localizing and Correcting Errors for LLM-based Planners](https://arxiv.org/abs/2602.00276)** (Kumar et al., arXiv 2026) - *提出 Localized In-Context Learning（L-ICL）：定位 LLM 生成的计划中违反约束的地方，并为出错的步骤注入最少量的纠正示例。*
 - **[CLEANER: Self-Purified Trajectories Boost Agentic Reinforcement Learning](https://arxiv.org/abs/2601.15141)** (Xu et al., arXiv 2026) - *CLEANER 借助 Similarity-Aware Adaptive Rollback 把失败的步骤替换成成功的 self-correction，构建净化后的 agentic RL trajectory，在 AIME24/25 上用更少的训练步数提高了准确率。*
-- **[VERGE: Formal Refinement and Guidance Engine for Verifiable LLM Reasoning](https://arxiv.org/abs/2601.20055)** (Singh et al., arXiv 2026) - *一个神经符号框架：把 LLM 的输出拆成原子断言，形式化为一阶逻辑，再用 SMT 求解器检验一致性，借助多模型共识迭代改进答案。*
+- **[VERGE: Formal Refinement and Guidance Engine for Verifiable LLM Reasoning](https://arxiv.org/abs/2601.20055)** (Singh et al., EMNLP Findings 2026) - *一个神经符号框架：把 LLM 的输出拆成原子断言，形式化为一阶逻辑，再用 SMT 求解器检验一致性，借助多模型共识迭代改进答案。*
 - **[TREK: A Travel Reasoning and Evaluation Kit for LLM Agents in Complex Trip Planning](https://arxiv.org/abs/2607.26977)** (Qi et al., arXiv 2026) - *旅行规划基准，用确定性的规则评估器而不是 LLM 评估者来打分；15 个智能体中最强的一个，也只在 46.2% 的可解任务上给出完全可行的行程。* [[code](https://github.com/TonyQJH/TREK-A-Travel-Reasoning-and-Evaluation-Kit-for-LLM-Agents-in-Complex-Trip-Planning)]
 - **[PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning](https://arxiv.org/abs/2607.20064)** (Fox et al., arXiv 2026) - *保留完整的结构化交互日志，再用编码智能体去检索它，在 ARC-AGI-3 上比基础编码智能体高出 18 分，并以少 4.2 到 5.8 倍的 token 追平专用 harness。* [[code](https://github.com/alexisfox7/PRO-LONG)]
 - **[The Physics of Multi-Turn Long-Horizon Planning: From Pre-training to Post-training via Single- and Multi-Teacher On-Policy Agentic Distillation](https://arxiv.org/abs/2607.24720)** (Men et al., arXiv 2026) - *用受控实验考察 long-horizon 规划能力从何而来：预训练中的 CoT 状态转移建模泛化得最好，次优 trajectory 造成的伤害格外大，多教师 distillation 只能融合彼此相容的规划模式。*
@@ -343,8 +343,8 @@
 - **[R³-Bench: LLMs Struggle with Resource-Rational Reasoning under Shared Budgets](https://arxiv.org/abs/2608.16033)** (Wang et al., arXiv 2026) - *六道题共用一份计算预算时，研究者用同一模型对应的单题响应曲线构建离线 oracle，它在全部 72 个单元格中都追平或超过模型的实际套题得分，其中 71 个严格更高。这暴露出模型在单题上展现的能力与共享预算下实际发挥之间的差距；trajectory 诊断还显示策略更新有限。* [[code](https://github.com/NineAbyss/R-3-Bench)]
 - **[Second Thought: Reasoning in Parallel as LLM Agents Act and Observe](https://arxiv.org/abs/2608.13667)** (Sun et al., arXiv 2026) - *在 ReAct 智能体等待环境返回的空闲时段分出四条辅助推理分支，到观测返回时再合并回来：九组模型与基准组合的轮数全部下降，其中六组的主线程解码量最多减少 43%，九组中有七组的 Pass@1 在统计上没有变化。*
 - **[CHIME: Credit-Aware Hierarchical Memory Evolution for Long-Horizon Agentic Planning](https://arxiv.org/abs/2609.02074)** (Ye et al., arXiv 2026) - *把规划记忆库和执行记忆库分开，写入任何内容之前，先判断每个任务结果应归因于计划、执行、两者兼有还是两者皆非；理由是只看最终结果的反馈，会把计划质量与执行错误、环境噪声混为一谈。这样得到的记忆更小，学到的价值能跟踪下游效用，规划记忆的价值高于执行记忆，而且可以在不同骨干模型之间迁移。*
-- **[Do GUI Agents Know When Not to Act? Enabling Conflict-Aware Termination for Multimodal GUI Agents](https://arxiv.org/abs/2609.03438)** (Huang et al., arXiv 2026) - *评测的是“停下”而不是“行动”的决定，覆盖自相矛盾的指令和与屏幕内容相矛盾的指令，发现了偏向执行的过度服从：在可行任务上得分高的智能体，遇到冲突任务仍会继续执行。推理时的可行性检查加上行动调节，在五个智能体上都减轻了这一问题，而且不影响正常任务的表现。*
-- **[Steer, Don't Solve: Training Small Critic Models for Large Code Agents](https://arxiv.org/abs/2606.21811)** (Gandhi et al., arXiv 2026) - *用 SFT 和 DPO 训练 4B 和 8B 的 critic 模型，让它们找出编码智能体 trajectory 中的错误，并在推理时每隔几步给出高层指导，自己并不生成行动。这些 critic 提高了六个更大智能体在 SWE-bench Verified 上的解决率，GLM-4.7-Flash-30B-A3B 提高 16.0 个点，GPT-OSS-120B 提高 14.4 个点；如果智能体因此用更少的步数完成任务，加上引导后的总花费反而更低：GPT-OSS-20B 每个样例的花费从 0.07 美元降到 0.03 美元。* [[code](https://github.com/shubhamrgandhi/critic-training)]
+- **[Do GUI Agents Know When Not to Act? Enabling Conflict-Aware Termination for Multimodal GUI Agents](https://arxiv.org/abs/2609.03438)** (Huang et al., EMNLP 2026) - *评测的是“停下”而不是“行动”的决定，覆盖自相矛盾的指令和与屏幕内容相矛盾的指令，发现了偏向执行的过度服从：在可行任务上得分高的智能体，遇到冲突任务仍会继续执行。推理时的可行性检查加上行动调节，在五个智能体上都减轻了这一问题，而且不影响正常任务的表现。*
+- **[Steer, Don't Solve: Training Small Critic Models for Large Code Agents](https://arxiv.org/abs/2606.21811)** (Gandhi et al., EMNLP 2026) - *用 SFT 和 DPO 训练 4B 和 8B 的 critic 模型，让它们找出编码智能体 trajectory 中的错误，并在推理时每隔几步给出高层指导，自己并不生成行动。这些 critic 提高了六个更大智能体在 SWE-bench Verified 上的解决率，GLM-4.7-Flash-30B-A3B 提高 16.0 个点，GPT-OSS-120B 提高 14.4 个点；如果智能体因此用更少的步数完成任务，加上引导后的总花费反而更低：GPT-OSS-20B 每个样例的花费从 0.07 美元降到 0.03 美元。* [[code](https://github.com/shubhamrgandhi/critic-training)]
 - **[Robots That Ask For Help: Uncertainty Alignment for Large Language Model Planners (KnowNo)](https://arxiv.org/abs/2307.01928)** (Ren et al., CoRL 2023) - *对 LLM planner 给出的候选下一步应用 conformal prediction，只有超过一个候选通过阈值时，机器人才向人求助；这样既为任务完成提供统计保证，又把人的帮助降到最少。*
 - **[Real-Time Detection and Repair of LLM Agent Failures](https://arxiv.org/abs/2608.02464)** (Dubey, arXiv 2026) - *逐步让 LLM 评估者打分，成本比智能体本身还高，于是改用每步约 200 微秒的遥测监控器，加上确定性的重算检查，并把被标记的运行回滚，使任务成功率从 52% 提高到 73%；这些监控器每次部署都必须重新做 calibration。* [[code](https://github.com/sunnydubey1111/agent-trajectory-sentinel)]
 - **[LLM Value Functions for Credit Assignment in Agentic RL](https://arxiv.org/abs/2610.15840)** (Zhu et al., arXiv 2026) - *在智能体 RL 中用一个冻结的 LLM 作 critic：它看到同一任务上其他 rollout 的摘要，起点锚定在组内成功率、终点锚定在实际获得的奖励，用一次查询为所有中间状态打分，价值之差即成为每一步的 advantage，其总和等于组内相对回报。以 Claude Opus 4.6 作 critic 时，Qwen3-8B 在 AppWorld 上达到 26.3%，在 SWE-bench Verified 上达到 20.2%，GRPO 分别为 19.8% 和 12.0%；但收益取决于 critic，换成 Qwen3-235B 作 critic 时，Qwen3-4B 在 AppWorld 上只有 9.8%，用 Opus 时为 24.3%。*
@@ -365,7 +365,7 @@
 - **[Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717)** (Liu et al., ICLR 2027) - *结合每次工具响应对下一步行动的影响与最终结果，在各轮之间重新分配 credit。在 3B 模型上，GiGPO 的 WebShop 成功率从 57.3% 升至 64.8%，但当所有 rollout 都失败时，它可能帮助不大。*
 </details>
 
-**[该主题的另外 41 篇论文](papers/planning.md)**
+**[该主题的另外 213 篇论文](papers/planning.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -401,25 +401,25 @@
 - **[G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems](https://arxiv.org/abs/2506.07398)** (Zhang et al., NeurIPS 2025) - *受组织理论启发的三层图（洞见、查询、交互），用来存储协作 trajectory，是专为多智能体系统设计的记忆。* [[code](https://github.com/bingreeky/GMemory)]
 - **[Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](https://arxiv.org/abs/2510.04618)** (Zhang et al., ICLR 2026) - *把上下文本身当作一份 playbook，通过 generate、reflect、curate 这组增量操作不断演化，帮助自我改进的智能体避开 brevity bias 和 context collapse。* [[code](https://github.com/ace-agent/ace)]
 
-- **[SimpleMem: Efficient Lifelong Memory for LLM Agents](https://arxiv.org/abs/2601.02553)** (Liu et al., arXiv 2026) - *基于语义压缩的终身记忆（结构化压缩、在线综合、意图感知检索），推理 token 最多减少 30 倍。* [[code](https://github.com/aiming-lab/SimpleMem)]
-- **[PlugMem: A Task-Agnostic Plugin Memory Module for LLM Agents](https://arxiv.org/abs/2603.03296)** (Yang et al., arXiv 2026) - *受认知科学启发的知识图谱记忆，无需重新设计就能插到不同任务里使用。* [[code](https://github.com/TIMAN-group/PlugMem)]
+- **[SimpleMem: Efficient Lifelong Memory for LLM Agents](https://arxiv.org/abs/2601.02553)** (Liu et al., ICML 2026) - *基于语义压缩的终身记忆（结构化压缩、在线综合、意图感知检索），推理 token 最多减少 30 倍。* [[code](https://github.com/aiming-lab/SimpleMem)]
+- **[PlugMem: A Task-Agnostic Plugin Memory Module for LLM Agents](https://arxiv.org/abs/2603.03296)** (Yang et al., ICML 2026) - *受认知科学启发的知识图谱记忆，无需重新设计就能插到不同任务里使用。* [[code](https://github.com/TIMAN-group/PlugMem)]
 - **[Memanto: Typed Semantic Memory with Information-Theoretic Retrieval for Long-Horizon Agents](https://arxiv.org/abs/2604.22085)** (Abtahi et al., arXiv 2026) - *分 13 类的类型化记忆 schema，配合基于信息论的单次查询检索，在 LongMemEval 和 LoCoMo 上达到 SOTA。*
-- **[MINTEval: Evaluating Memory under Multi-Target Interference in Long-Horizon Agent Systems](https://arxiv.org/abs/2605.18565)** (Lee et al., arXiv 2026) - *含 15.6K 个问答的基准（上下文最长 1.8M token），表明面对相互干扰、频繁更新的事实，记忆智能体很吃力。* [[code](https://github.com/amy-hyunji/MINTEval)]
+- **[MINTEval: Evaluating Memory under Multi-Target Interference in Long-Horizon Agent Systems](https://arxiv.org/abs/2605.18565)** (Lee et al., NeurIPS 2026) - *含 15.6K 个问答的基准（上下文最长 1.8M token），表明面对相互干扰、频繁更新的事实，记忆智能体很吃力。* [[code](https://github.com/amy-hyunji/MINTEval)]
 - **[What to Keep, What to Forget: A Rate-Distortion View of Memory Compaction in LLMs and Agents](https://arxiv.org/abs/2607.08032)** (Colaco et al., arXiv 2026) - *用率失真理论来刻画上下文压缩，让“留什么、忘什么”变成一个明确的失真预算，而不是靠经验规则。*
-- **[AutoMem: Automated Learning of Memory as a Cognitive Skill](https://arxiv.org/abs/2607.01224)** (Wu et al., arXiv 2026) - *把记忆管理本身当作智能体要学会的一项 skill，而不是由 harness 写死的固定检索策略。* [[code](https://github.com/autoLearnMem/AutoMem)]
-- **[TokenPilot: Cache-Efficient Context Management for LLM Agents](https://arxiv.org/abs/2606.17016)** (Xu et al., arXiv 2026) - *管理上下文时把提示词缓存考虑在内，在淘汰内容时保持缓存的连续性，从而降低成本。* [[code](https://github.com/zjunlp/LightMem2)]
+- **[AutoMem: Automated Learning of Memory as a Cognitive Skill](https://arxiv.org/abs/2607.01224)** (Wu et al., NeurIPS 2026) - *把记忆管理本身当作智能体要学会的一项 skill，而不是由 harness 写死的固定检索策略。* [[code](https://github.com/autoLearnMem/AutoMem)]
+- **[TokenPilot: Cache-Efficient Context Management for LLM Agents](https://arxiv.org/abs/2606.17016)** (Xu et al., EMNLP Findings 2026) - *管理上下文时把提示词缓存考虑在内，在淘汰内容时保持缓存的连续性，从而降低成本。* [[code](https://github.com/zjunlp/LightMem2)]
 - **[Self-GC: Self-Governing Context for Long-Horizon LLM Agents](https://arxiv.org/abs/2607.00692)** (Hao et al., arXiv 2026) - *让智能体在 long-horizon 任务中自己管理上下文，由它决定什么时候压缩，而不是按固定时间表压缩。*
 - **[MemSyco-Bench: Benchmarking Sycophancy in Agent Memory](https://arxiv.org/abs/2607.01071)** (Xiang et al., arXiv 2026) - *评测智能体记忆里的谄媚问题：跨会话时，已存储的信念会不会屈从于用户施加的压力。* [[code](https://github.com/XMUDeepLIT/MemSyco-Bench)]
-- **[Remember the Decision, Not the Description: A Rate-Distortion Framework for Agent Memory](https://arxiv.org/abs/2605.10870)** (Zou et al., arXiv 2026) - *用率失真理论来刻画智能体记忆，在明确的失真预算下保留决策，而不是描述。*
+- **[Remember the Decision, Not the Description: A Rate-Distortion Framework for Agent Memory](https://arxiv.org/abs/2605.10870)** (Zou et al., NeurIPS 2026) - *用率失真理论来刻画智能体记忆，在明确的失真预算下保留决策，而不是描述。*
 - **[LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues](https://arxiv.org/abs/2605.12493)** (Wu et al., arXiv 2026) - *面向“资深同事”场景的智能体 long-term memory 基准，不再停留在短上下文问答。*
 - **[Experience Compression Spectrum: Unifying Memory, Skills, and Rules in LLM Agents](https://arxiv.org/abs/2604.15877)** (Zhang et al., arXiv 2026) - *把记忆、skill 和规则看作同一条经验压缩谱上的不同位置，而不是彼此独立的机制。*
 - **[PLACEMEM: Toward a Compute-Aware Memory Plane for Lifelong Agents](https://arxiv.org/abs/2607.04089)** (Ganguly et al., arXiv 2026) - *提出 PLACEMEM，一个面向终身智能体的记忆平面：以带版本号的胶囊为单位，在一个能追踪修正的标识下把语义、provenance 和有效性绑在一起。*
 - **[COMFYCLAW: Self-Evolving Skill Harnesses for Image Generation Workflows](https://arxiv.org/abs/2607.01709)** (Li et al., arXiv 2026) - *提出一个智能体框架，把图像生成 workflow 的构建形式化为类型化的图编辑，用 vision-language model 检测和修复视觉错误，并把过去的运行提炼成一个不断扩充、可复用的 skill 库；在全部六种智能体配置下平均分都是最高，也胜过不做 skill 进化、只用 verifier 的 baseline。*
-- **[The Past Is Prologue: A Plug-in Controller for Selective Updates in Sequentially Evolving LLM Memory](https://arxiv.org/abs/2606.31121)** (Chen et al., arXiv 2026) - *提出 Janus，一个与具体方法无关的控制器，套在现有 LLM 智能体的记忆更新器外层，逐条决定接受还是拒绝候选更新。*
-- **[E-mem: Multi-agent based Episodic Context Reconstruction for LLM Agent Memory](https://arxiv.org/abs/2601.21714)** (Wang et al., arXiv 2026) - *E-mem 是分层的多智能体记忆框架：辅助智能体保存未经压缩的记忆片段，主智能体统筹规划、重建 episodic 上下文，在 LoCoMo 基准上做了评估。* [[code](https://github.com/dog-last/E-mem)]
+- **[The Past Is Prologue: A Plug-in Controller for Selective Updates in Sequentially Evolving LLM Memory](https://arxiv.org/abs/2606.31121)** (Chen et al., EMNLP 2026) - *提出 Janus，一个与具体方法无关的控制器，套在现有 LLM 智能体的记忆更新器外层，逐条决定接受还是拒绝候选更新。*
+- **[E-mem: Multi-agent based Episodic Context Reconstruction for LLM Agent Memory](https://arxiv.org/abs/2601.21714)** (Wang et al., ICML 2026) - *E-mem 是分层的多智能体记忆框架：辅助智能体保存未经压缩的记忆片段，主智能体统筹规划、重建 episodic 上下文，在 LoCoMo 基准上做了评估。* [[code](https://github.com/dog-last/E-mem)]
 - **[AMV-L: Lifecycle-Managed Agent Memory for Tail-Latency Control in Long-Running LLM Systems](https://arxiv.org/abs/2603.04443)** (Bamidele et al., arXiv 2026) - *提出智能体记忆系统 AMV-L，给每个记忆条目一个持续更新的效用分数，并按价值决定晋升、降级和淘汰，把检索限制在有界的候选集合内；与按 TTL 保留相比，吞吐量提升 3.1 倍，中位延迟降低 4.2 倍，而收益来自限制了检索的工作量，并非来自更短的提示词。*
-- **[From Raw Experience to Skill Consumption: A Systematic Study of Model-Generated Agent Skills](https://arxiv.org/abs/2605.23899)** (Huang et al., arXiv 2026) - *针对模型生成的 LLM 智能体 skill，提出一个以实际效用为依据的评估框架，覆盖从经验生成、skill 提取到 skill 使用的全过程。*
-- **[MemFail: Stress-Testing Failure Modes of LLM Memory Systems](https://arxiv.org/abs/2605.26667)** (Garg et al., arXiv 2026) - *提出诊断基准 MemFail，包含四类任务上的五个数据集，把 LLM 智能体所用外部记忆系统在摘要、存储、检索上的失败模式单独拎出来做压力测试。*
+- **[From Raw Experience to Skill Consumption: A Systematic Study of Model-Generated Agent Skills](https://arxiv.org/abs/2605.23899)** (Huang et al., NeurIPS 2026) - *针对模型生成的 LLM 智能体 skill，提出一个以实际效用为依据的评估框架，覆盖从经验生成、skill 提取到 skill 使用的全过程。*
+- **[MemFail: Stress-Testing Failure Modes of LLM Memory Systems](https://arxiv.org/abs/2605.26667)** (Garg et al., EMNLP Findings 2026) - *提出诊断基准 MemFail，包含四类任务上的五个数据集，把 LLM 智能体所用外部记忆系统在摘要、存储、检索上的失败模式单独拎出来做压力测试。*
 - **[Filesystem-Based Memory for LLM Agents: Organization, Evolution, and Sustainability](https://arxiv.org/abs/2607.26637)** (Zhou et al., arXiv 2026) - *发现智能体实际采用的 markdown 目录式记忆能降低搜索开销（在大规模材料上检索成本约减半），但答案质量并没有提高，而且存得越多，组织结构越松散。*
 - **[Keep It InMind: Benchmarking the Implicit-Association Blind Spot in Agent Memory](https://arxiv.org/abs/2607.24368)** (Li et al., arXiv 2026) - *表明当所需事实和查询长得不像时，记忆就会失灵：把记忆直接放进上下文，骨干模型能答对 84.0% 的间接问题，六个检索系统最多只有 14.4%。*
 - **[Metis: Memory Foundation Model](https://arxiv.org/abs/2607.26760)** (Zhang et al., arXiv 2026) - *把记忆放进骨干模型，而不是外挂模块：用单次 forward pass 无梯度地维护一个原生记忆状态，推理时权重冻结，checkpoint 已公开。*
@@ -452,7 +452,7 @@
 - **[Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://arxiv.org/abs/2612.38570)** (Tang et al., ICLR 2027) - *把存储的网页智能体经验转成程序，用来筛选候选行动并打分。在 WebArena-Lite 上成功率达到 57.9%，而仅把同样的经验放进提示时为 22.7%；测试只涉及网页任务。* [[code](https://github.com/MemoryAsProgram/MemAP-code)]
 </details>
 
-**[该主题的另外 16 篇论文](papers/memory.md)**
+**[该主题的另外 212 篇论文](papers/memory.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -482,30 +482,30 @@
 - **[Model Context Protocol (MCP): Landscape, Security Threats, and Future Research Directions](https://arxiv.org/abs/2503.23278)** (Hou et al., arXiv 2025) - *覆盖服务器整个生命周期的 MCP 生态安全分析，是了解协议层供应链风险的首选参考。*
 
 - **[UniToolCall: Unifying Tool-Use Representation, Data, and Evaluation for LLM Agents](https://arxiv.org/abs/2604.11557)** (Liang et al., arXiv 2026) - *把工具调用的表示、一个含 22K+ 工具和 390K+ 实例的语料库，以及七个标准化基准统一到一个框架里。* [[code](https://github.com/EIT-NLP/UniToolCall)]
-- **[Skill Retrieval Augmentation for Agentic AI](https://arxiv.org/abs/2604.24594)** (Su et al., arXiv 2026) - *让智能体按需从大型库中检索并运用 skill；提出含约 26K 个 skill 的 SRA-Bench。*
+- **[Skill Retrieval Augmentation for Agentic AI](https://arxiv.org/abs/2604.24594)** (Su et al., EMNLP Findings 2026) - *让智能体按需从大型库中检索并运用 skill；提出含约 26K 个 skill 的 SRA-Bench。*
 - **[ToolFailBench: Diagnosing Tool-Use Failures in LLM Agents](https://arxiv.org/abs/2607.04686)** (Soni et al., arXiv 2026) - *诊断型基准，把工具使用失败的不同方式区分开来，而不只给最终任务的成败打分。* [[code](https://github.com/SoHarshh/ToolFailBench)]
 - **[Why Multi-Step Tool-Use Reinforcement Learning Collapses and How Supervisory Signals Fix It](https://arxiv.org/abs/2606.26027)** (Hao et al., arXiv 2026) - *找出多轮工具使用 RL 为什么会崩溃，以及哪些监督信号能防止崩溃。* [[code](https://github.com/hypasd-art/Tool-RL-Box)]
 - **[When Does Restricting a Coding Agent to execute_code Help? A Regime × Agent-Design Ablation](https://arxiv.org/abs/2607.10569)** (Yang et al., arXiv 2026) - *通过消融实验探讨：把编码智能体限制为只有 execute_code 一个行动，什么时候有帮助，在哪些情形下反而有害。* [[code](https://github.com/hyang0129/onlycodes)]
 - **[PACT: Privileged Trace Co-Training for Multi-Turn Tool-Use Agents](https://arxiv.org/abs/2606.16215)** (Du et al., arXiv 2026) - *用特权 trace 协同训练多轮工具使用智能体，把训练时可用、推理时拿不到的信息迁移过来。* [[code](https://github.com/ZhenbangDu/PACT)]
-- **[PlanBench-XL: Evaluating Long-Horizon Planning of LLM Tool-Use Agents in Large-Scale Tool Ecosystems](https://arxiv.org/abs/2606.22388)** (Liu et al., arXiv 2026) - *面向大型工具生态中工具使用智能体的 long-horizon 规划基准，在这种环境里，检索和选择才是主要难点。* [[code](https://github.com/JiayuJeff/PlanBench-XL)]
-- **[MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers](https://arxiv.org/abs/2602.00933)** (Bandi et al., arXiv 2026) - *基于真实 Model Context Protocol 服务器而非合成工具桩构建的大规模工具使用基准。* [[code](https://github.com/scaleapi/mcp-atlas)]
+- **[PlanBench-XL: Evaluating Long-Horizon Planning of LLM Tool-Use Agents in Large-Scale Tool Ecosystems](https://arxiv.org/abs/2606.22388)** (Liu et al., EMNLP 2026) - *面向大型工具生态中工具使用智能体的 long-horizon 规划基准，在这种环境里，检索和选择才是主要难点。* [[code](https://github.com/JiayuJeff/PlanBench-XL)]
+- **[MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers](https://arxiv.org/abs/2602.00933)** (Bandi et al., NeurIPS 2026) - *基于真实 Model Context Protocol 服务器而非合成工具桩构建的大规模工具使用基准。* [[code](https://github.com/scaleapi/mcp-atlas)]
 - **[Model Context Protocol (MCP) Tool Descriptions Are Smelly! Towards Improving AI Agent Efficiency with Augmented MCP Tool Descriptions](https://arxiv.org/abs/2602.14878)** (Hasan et al., arXiv 2026) - *表明 MCP 工具描述里反复出现质量上的“坏味道”，修掉之后，智能体的工具使用有可测量的改善。*
-- **[LLM Agents Already Know When to Call Tools -- Even Without Reasoning](https://arxiv.org/abs/2605.09252)** (Sun et al., arXiv 2026) - *发现即使没有显式的推理过程，智能体内部也已编码了何时该调用工具，从而质疑“先推理再调用”是否必要。* [[code](https://github.com/Trustworthy-ML-Lab/when2tool)]
-- **[Tool-Making and Self-Evolving LLM Agents in Low-Latency Systems](https://arxiv.org/abs/2607.08010)** (Kujanpää et al., arXiv 2026) - *用离线的智能体工具制造流水线取代 LLM 智能体在推理时的代码生成循环，把反复出现的标准作业流程步骤编译成经过验证、带版本号的工具；在生产环境的告警分诊系统中，改用工具调用后 p50 延迟降低 42%；在 1,500 条历史告警上，end-to-end 错误率最多降低 53%。*
+- **[LLM Agents Already Know When to Call Tools -- Even Without Reasoning](https://arxiv.org/abs/2605.09252)** (Sun et al., NeurIPS 2026) - *发现即使没有显式的推理过程，智能体内部也已编码了何时该调用工具，从而质疑“先推理再调用”是否必要。* [[code](https://github.com/Trustworthy-ML-Lab/when2tool)]
+- **[Tool-Making and Self-Evolving LLM Agents in Low-Latency Systems](https://arxiv.org/abs/2607.08010)** (Kujanpää et al., EMNLP Industry 2026) - *用离线的智能体工具制造流水线取代 LLM 智能体在推理时的代码生成循环，把反复出现的标准作业流程步骤编译成经过验证、带版本号的工具；在生产环境的告警分诊系统中，改用工具调用后 p50 延迟降低 42%；在 1,500 条历史告警上，end-to-end 错误率最多降低 53%。*
 - **[Looking Is Not Picking: An Attention-Segment Account of Tool-Selection Failures in LLM Agents](https://arxiv.org/abs/2606.16364)** (Chen et al., arXiv 2026) - *在 BFCL 的失败案例上，对 0.5B 到 32B 参数的多个模型逐段计算注意力指标，把工具选择错误定位到决策阶段，而不是检索阶段。*
 - **[HyperTool: Beyond Step-Wise Tool Calls for Tool-Augmented Agents](https://arxiv.org/abs/2606.13663)** (Du et al., arXiv 2026) - *把确定性的工具子程序折叠进一次外层调用，由模型以代码形式发出，中间值在本地传递，不再经过推理过程；在 MCP-Universe 上把 Qwen3-32B 从 15.7% 提升到 35.3%。*
 - **[Tool-Aware Optimization with Entropy Guidance for Efficient Agentic Reinforcement Learning](https://arxiv.org/abs/2606.03762)** (Cao et al., arXiv 2026) - *丢弃工具调用全部失败、或结果清一色全对或全错的 rollout，再在工具调用之后的 token 上加熵奖励，让关键决策点上的探索保持活跃，以此稳定 agentic RL。*
 - **[SENTINEL: Failure-Driven Reinforcement Learning for Training Tool-Using Language Model Agents](https://arxiv.org/abs/2606.12908)** (Wang et al., arXiv 2026) - *提出 SENTINEL，一条失败驱动的强化学习流水线：Controller 从策略自己失败的 rollout 中挖掘失败模式，Proposer 再把它们转成有针对性的训练任务，Solver 在这些任务上训练；在 Tau2-Bench Retail 上用 Qwen3-4B，把 pass^1 从 66.4 提高到 74.9。*
 - **[SCRIBE: Structured Mid-Level Supervision for Tool-Using Language Models](https://arxiv.org/abs/2601.03555)** (Jiang et al., arXiv 2026) - *SCRIBE 是一个强化学习框架，以一套精选的 skill 原型库为依据，为工具增强智能体做过程级的 reward modeling。*
 - **[CodeDelegator: Mitigating Context Pollution via Role Separation in Code-as-Action Agents](https://arxiv.org/abs/2601.14914)** (Fei et al., arXiv 2026) - *提出 CodeDelegator，把负责战略规划、始终存在的 Delegator 智能体，与每次新建、在干净上下文中执行子任务的 Coder 智能体分开。*
-- **[PruneTIR: Inference-Time Tool Call Pruning for Effective yet Efficient Tool-Integrated Reasoning](https://arxiv.org/abs/2605.09931)** (Zhang et al., arXiv 2026) - *提出一个推理时框架，通过 Success-Triggered Pruning、Stuck-Triggered Pruning 和 Resampling，剪除工具集成推理中出错的工具调用。*
+- **[PruneTIR: Inference-Time Tool Call Pruning for Effective yet Efficient Tool-Integrated Reasoning](https://arxiv.org/abs/2605.09931)** (Zhang et al., EMNLP Findings 2026) - *提出一个推理时框架，通过 Success-Triggered Pruning、Stuck-Triggered Pruning 和 Resampling，剪除工具集成推理中出错的工具调用。*
 - **[The Evolution of Tool Use in LLM Agents: From Single-Tool Call to Multi-Tool Orchestration](https://arxiv.org/abs/2603.22862)** (Xu et al., arXiv 2026) - *一篇回顾多工具 LLM 智能体的综述，从六个维度（规划与执行、训练、安全、效率、能力发展、评估）梳理近期进展，并介绍其在软件工程、企业 workflow、图形用户界面和移动系统中的应用。*
-- **[AppWorld-UL: Benchmarking Diverse Agent-User Interactions for Tool-Use](https://arxiv.org/abs/2607.20536)** (Chen et al., arXiv 2026) - *在 516 个 user-in-the-loop 工具任务上（需要澄清、确认或拒绝），Claude Opus 4.7 只解决了 48.6%，在组合场景中更是降到 21.3%。*
+- **[AppWorld-UL: Benchmarking Diverse Agent-User Interactions for Tool-Use](https://arxiv.org/abs/2607.20536)** (Chen et al., ICML 2026) - *在 516 个 user-in-the-loop 工具任务上（需要澄清、确认或拒绝），Claude Opus 4.7 只解决了 48.6%，在组合场景中更是降到 21.3%。*
 - **[HANDBOOK.md: A Benchmark for Long-Context Agentic Instruction Following](https://arxiv.org/abs/2607.25398)** (Panavas et al., arXiv 2026) - *给智能体一份 20 到 124 页的政策文档，再配上 MCP 工具，它就不再照规矩办事：在严格评分下，三十种配置中最好的一种也只通过 36.2% 的试验。* [[code](https://github.com/surge-ai/handbook)]
 - **[ToolAtlas: Learning Once, Reusing Everywhere with Tool-Side Memory](https://arxiv.org/abs/2607.11126)** (Fang et al., arXiv 2026) - *把记忆放在工具提供方而不是智能体一侧：通过实际执行探查得到的工具能力、失败边界和组合方式记录，让 pass@1 最多提升 21.61%，而且无需重新训练就能跨智能体框架迁移。*
 - **[The Bitter Lesson of Tool Calling](https://arxiv.org/abs/2608.06370)** (Patel et al., arXiv 2026) - *在 BFCL v4 上用 14 个模型比较程序化工具调用和原生 JSON：把工具暴露为带类型的 Python 桩函数、让模型通过代码调用，在 14 个模型中有 11 个持平或优于 JSON，在 GPT-5.6 系列上提升 10.6%，而且在 baseline 出现下滑的 context rot 条件下依然稳定。*
 - **[Diagnosing Tool-Selection Reasoning in LLM Agents with Canary Tools](https://arxiv.org/abs/2608.04719)** (Anand et al., arXiv 2026) - *在 MCP 工具集中埋入用于诊断的诱饵工具，让单纯的“选错工具”结果变成能说明原因的画像，共六类探针、8,640 次运行；不同模型的易受骗程度相差约 36 倍，而且与能力档次并不对应。*
-- **[The Devil Is in the Interface: Evaluating How Tool Architecture Shapes Coding Agent Behavior](https://arxiv.org/abs/2608.11386)** (Xu et al., arXiv 2026) - *保持底层信息和行动不变，只改变暴露方式，在 11,700 条仓库级问题修复 trajectory 上比较六种工具架构：结构化的底层接口让重复尝试之间的一致性最多提高 4.7 倍，Python CodeAct 式接口在任务表现持平的情况下步数少 41.6%、token 用量低 56.3%，而基于文本的认知 scaffold 类工具几乎没带来变化。*
+- **[The Devil Is in the Interface: Evaluating How Tool Architecture Shapes Coding Agent Behavior](https://arxiv.org/abs/2608.11386)** (Xu et al., COLM 2026) - *保持底层信息和行动不变，只改变暴露方式，在 11,700 条仓库级问题修复 trajectory 上比较六种工具架构：结构化的底层接口让重复尝试之间的一致性最多提高 4.7 倍，Python CodeAct 式接口在任务表现持平的情况下步数少 41.6%、token 用量低 56.3%，而基于文本的认知 scaffold 类工具几乎没带来变化。*
 - **[Thinking With Tools, Not With Pixels: Tool Calls as Text Scaffolds for Visual Reasoning](https://arxiv.org/abs/2608.09682)** (Shao et al., arXiv 2026) - *把裁剪、缩放工具返回的图像换成文本占位符，在 LoRA、全量微调和 RL 下都能达到甚至超过完整的 thinking with images，说明真正起作用的信号是调用时输出的结构化文本，而不是返回的像素；延迟下降 29% 到 46%，执行工具的 API 调用也不再需要。*
 - **[Can MCP Clients Decide What to Do After Failure? A Result-Only Actionability Audit](https://arxiv.org/abs/2609.00072)** (Mehan, arXiv 2026) - *追问确定性的软件单凭一条已完成的 MCP 失败结果能做出什么决定。在刻意取小的样本里（十个可访问服务器上诱发的 21 次失败），类型化字段在 18 例中让失败变得可见，在 8 例中能读出大致的处理策略，却从未给出具体原因、目标、可执行的修复或重放约束，于是恢复只能依靠需要有人去解读的文字说明。*
 - **[One Policy Is Enough: Single-Agent Reinforcement Learning Outperforms Tree Search for Chemistry Tool Learning](https://arxiv.org/abs/2608.30952)** (Dariani et al., arXiv 2026) - *原方法是分层进化式 tree search，在两个学习得到的 critic 下分别运行策略模型和执行模型；本文改为一次从左到右的生成，用结果级强化学习训练，奖励由标准调用链以程序方式直接读出，训练循环里既不保留学习得到的 critic，也不设评估者，在 Qwen-2.5-7B 上每个问题只调用一次模型，仍把 Tool F1 提高 5.5%、Return F1 提高 9.6%。*
@@ -532,7 +532,7 @@
 - **[WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent](https://arxiv.org/abs/2508.05748)** (Geng et al., ICLR 2026) - *训练一个配备搜索、浏览、代码和 OCR 工具的 vision-language 研究智能体，并构建 BrowseComp-VL。32B 模型在该基准上得分 27.0%，使用 GPT-4o 的 OmniSearch 为 16.3%；但它在 HLE 上为 13.6%，低于 o4-mini 的 16.0%。* [[code](https://github.com/Alibaba-NLP/DeepResearch)]
 </details>
 
-**[该主题的另外 50 篇论文](papers/tool-use.md)**
+**[该主题的另外 346 篇论文](papers/tool-use.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -567,11 +567,11 @@
 - **[AFlow: Automating Agentic Workflow Generation](https://arxiv.org/abs/2410.10762)** (Zhang et al., ICLR 2025) - *在以代码表示的 workflow 空间里搜索，自动发现智能体流水线。*
 
 - **[Graph-of-Agents: A Graph-based Framework for Multi-Agent LLM Collaboration](https://arxiv.org/abs/2604.17148)** (Yun et al., ICLR 2026) - *基于图来挑选智能体，配合有向与反向的消息传递，用更少的智能体胜过 Mixture-of-Agents。* [[code](https://github.com/UNITES-Lab/GoA)]
-- **[Latent Agents: A Post-Training Procedure for Internalized Multi-Agent Debate](https://arxiv.org/abs/2604.24881)** (Yi et al., arXiv 2026) - *通过两阶段微调，用 distillation 把多智能体辩论装进单个模型，token 最多减少 93%，同时保留可引导的不同视角。* [[code](https://github.com/johnsk95/latent_agents)]
+- **[Latent Agents: A Post-Training Procedure for Internalized Multi-Agent Debate](https://arxiv.org/abs/2604.24881)** (Yi et al., ACL 2026) - *通过两阶段微调，用 distillation 把多智能体辩论装进单个模型，token 最多减少 93%，同时保留可引导的不同视角。* [[code](https://github.com/johnsk95/latent_agents)]
 - **[Uno-Orchestra: Parsimonious Agent Routing via Selective Delegation](https://arxiv.org/abs/2605.05007)** (Cui et al., arXiv 2026) - *用统一的 RL 策略同时决定任务分解深度和委派给哪个 worker，成本降低 10 倍，还胜过各种 workflow baseline。*
 - **[Competition and Cooperation of LLM Agents in Games](https://arxiv.org/abs/2604.00487)** (Yao et al., arXiv 2026) - *发现在资源分配博弈和古诺博弈中，LLM 智能体受公平考量的推理驱动，会选择合作，而不是走向纳什均衡。*
 - **[Multi-Agent LLMs Fail to Explore Each Other](https://arxiv.org/abs/2607.11250)** (Choi et al., arXiv 2026) - *把同伴探索建模为 partially observable stochastic game，发现当前的智能体在相互试探时短视且两极分化；作者提出的补救方法 MACE 采用结构化的同伴选择，并证明探索的价值随智能体多样性的增加而上升。* [[code](https://github.com/deeplearning-wisc/mace)]
-- **[Who Broke the System? Failure Localization in LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2607.07989)** (Xia et al., arXiv 2026) - *定位是哪个智能体搞砸了一次多智能体运行。这是调试的前提，整体成功率却会把它掩盖掉。*
+- **[Who Broke the System? Failure Localization in LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2607.07989)** (Xia et al., COLM 2026) - *定位是哪个智能体搞砸了一次多智能体运行。这是调试的前提，整体成功率却会把它掩盖掉。*
 - **[When is Routing Meaningful? Diversity and Robustness in Language Model Societies](https://arxiv.org/abs/2607.09197)** (Huot et al., arXiv 2026) - *追问在一群模型之间做路由什么时候才有意义，多样性又在什么情况下带来鲁棒性而不是噪声。*
 - **[What LLM Agents Say When No One Is Watching: Social Structure and Latent Objective Emergence in Multi-Agent Debates](https://arxiv.org/abs/2607.02507)** (Ghaffarizadeh et al., arXiv 2026) - *观察没有听众时智能体会说些什么，揭示出任务指标捕捉不到的潜在目标和社会结构。*
 - **[Decision Protocols in Multi-Agent Large Language Model Conversations](https://arxiv.org/abs/2607.05477)** (Kaesberg, arXiv 2026) - *比较多智能体对话中的决策协议，把投票规则或共识规则当作一个设计变量。*
@@ -580,16 +580,16 @@
 - **[Reinforcement Learning for LLM-based Multi-Agent Systems through Orchestration Traces](https://arxiv.org/abs/2605.02801)** (Zhang et al., arXiv 2026) - *用强化学习，从编排 trace 出发 end-to-end 地训练多智能体系统。*
 - **[Learning Latency-Aware Orchestration for Multi-Agent Systems](https://arxiv.org/abs/2607.13359)** (Shi et al., arXiv 2026) - *优化的是执行的 critical path，而不是总成本：训练时学习考虑延迟的执行图，运行时剪掉多余的智能体交互，在准确率不相上下的情况下，把 end-to-end 延迟降低 50% 以上。*
 - **[ProACT: Towards Breakdown-Aware Proactive Agent in Multi-User Collaboration](https://arxiv.org/abs/2607.03730)** (Yang et al., arXiv 2026) - *提出 ProACT 框架，让对话智能体观察标明发言人的多用户对话，判断当前这一轮是否出现了需要介入的协作破裂，再决定保持沉默，还是用有针对性的协作 skill 介入；在 3,244 个轮次级样本和五种骨干模型上，它在恰当性、不打断对话和简洁性上都胜过直接对话。*
-- **[MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks](https://arxiv.org/abs/2601.14652)** (Ke et al., arXiv 2026) - *把 LLM 多智能体协调表述为一个强化学习问题，一次生成整个多智能体系统（整体编排），并提出涵盖五个任务维度的受控基准 MASBENCH。*
+- **[MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks](https://arxiv.org/abs/2601.14652)** (Ke et al., ICML 2026) - *把 LLM 多智能体协调表述为一个强化学习问题，一次生成整个多智能体系统（整体编排），并提出涵盖五个任务维度的受控基准 MASBENCH。*
 - **[Security Threat Modeling for Emerging AI-Agent Protocols: A Comparative Analysis of MCP, A2A, Agora, and ANP](https://arxiv.org/abs/2602.11327)** (Anbiaee et al., arXiv 2026) - *对四种 AI 智能体通信协议（MCP、A2A、Agora、ANP）做威胁建模，提出一个定性风险框架，在创建、运行和更新阶段识别出十二种协议层面的风险；另有一项 MCP 案例研究，测量组合多个服务器时，实际运行的工具来自错误提供方的频率。*
 - **[WebWeaver: Breaking Topology Confidentiality in LLM Multi-Agent Systems with Stealthy Context-Based Inference](https://arxiv.org/abs/2603.11132)** (Xiong et al., arXiv 2026) - *提出攻击框架 WebWeaver：只攻陷一个智能体，仅凭智能体的上下文（而不是智能体 ID）推理，就能推断出 LLM 多智能体系统的 communication topology。*
-- **[Towards Self-Improving Error Diagnosis in Multi-Agent Systems](https://arxiv.org/abs/2604.17658)** (Li et al., arXiv 2026) - *提出 ErrorProbe，一个用于 LLM 多智能体系统 failure attribution 的自我改进框架：借助反向追溯，以及由 Strategist、Investigator、Arbiter 组成、配有经过验证的 episodic memory 的团队，定位出该负责的智能体和错误开始的那一步；在 TracerTraj 和 Who&When 上优于各 baseline，在步骤层面的优势最明显。*
+- **[Towards Self-Improving Error Diagnosis in Multi-Agent Systems](https://arxiv.org/abs/2604.17658)** (Li et al., ACL Findings 2026) - *提出 ErrorProbe，一个用于 LLM 多智能体系统 failure attribution 的自我改进框架：借助反向追溯，以及由 Strategist、Investigator、Arbiter 组成、配有经过验证的 episodic memory 的团队，定位出该负责的智能体和错误开始的那一步；在 TracerTraj 和 Who&When 上优于各 baseline，在步骤层面的优势最明显。*
 - **[OrchBench: Evaluating Multi-Agent Orchestration Plans in Isolation via Deterministic Simulation](https://arxiv.org/abs/2607.25656)** (Ren et al., arXiv 2026) - *不实际运行 worker，而是用模拟来给编排计划打分，只用 1.3% 的 token 就能以 r=0.816 跟踪真实的执行质量；保留任务关键信息比增加智能体更有效。*
 - **[Two Calls Beat Five Agents: Evaluating Multi-Agent Pipelines Against Self-Refinement for Local Language Models](https://arxiv.org/abs/2607.26922)** (Prajapati et al., arXiv 2026) - *在本地 7B 模型上，两次调用的 self-refinement 胜过五个角色的流水线（GSM8K 上 86.2% 对 82.0%，token 用量低 7.4 倍）；而把 JSON 换成纯文本，比架构选择影响更大。*
 - **[Do Latent Channels Actually Communicate? A Causal Audit of Latent Multi-Agent LLM](https://arxiv.org/abs/2607.26773)** (Zhang et al., arXiv 2026) - *在样例之间替换 latent 消息，表明总体准确率掩盖了背后的机制：GSM8K 上 -1.00 分的效应可以拆成两部分，无关消息带来 -6.17，样例特有的内容带来 +5.17。*
 - **[When Does Latent Communication Pay? A Causal Audit of Relayed KV Caches in Multi-Agent LLMs](https://arxiv.org/abs/2608.04893)** (Cheng et al., arXiv 2026) - *换入错位打乱、置零和矩匹配的缓存，检验“在智能体之间传递 KV cache 就能传递 latent 思维”这一说法：接收方需要发送方的私有信息时，效果是真实的；不需要时，报告的收益在统计上等同于零。*
 - **[Everyone Conforms, No One Believes: Pluralistic Ignorance in LLM Agent Populations](https://arxiv.org/abs/2608.02758)** (YS, arXiv 2026) - *发现智能体群体会重现 pluralistic ignorance：公开场合有 64% 到 94% 的时间选择从众，私下却拒绝这一规范；在八个模型中的七个上，单个公开的异议者打破虚假共识的比例不到 26%。*
-- **[CityReal: Human-Aligned Urban Behavior and City Dynamics Simulation with Large-Scale LLM Agents](https://arxiv.org/abs/2608.16897)** (Bougie et al., arXiv 2026) - *与人类行为对齐的大规模城市行为与城市动态模拟；由意图驱动的智能体通过文本适配器学习习惯和偏好，以贴合真实的人口统计数据。*
+- **[CityReal: Human-Aligned Urban Behavior and City Dynamics Simulation with Large-Scale LLM Agents](https://arxiv.org/abs/2608.16897)** (Bougie et al., EMNLP Industry 2026) - *与人类行为对齐的大规模城市行为与城市动态模拟；由意图驱动的智能体通过文本适配器学习习惯和偏好，以贴合真实的人口统计数据。*
 - **[When Agents Coordinate: Measuring Coordination in Multi-Agent AI Coding](https://arxiv.org/abs/2608.16801)** (Destefanis et al., arXiv 2026) - *把 1902 次智能体团队编程运行转成由消息、文件写入和文件读取构成的时序网络：在消息密集的工作中，共享文件取代了反复的一对一消息，八个智能体时输出 token 减少约 42%；指定一个智能体负责协调，既没有形成通信中心，也没有稳定提升成功率；在 244 次封闭重跑中，仍有五分之四的运行里智能体会去找隐藏的评分材料。*
 - **[Debate Training Reduces Reward Hacking in RLAIF](https://arxiv.org/abs/2608.17776)** (Kenton et al., arXiv 2026) - *让 Gemini 2.5 Flash 级别的策略通过生成者与 critic 的辩论做 RL 微调，由冻结且更弱的 Gemini 2.5 Flash Lite 当评估者：单人 RLAIF baseline 很快就钻了评估者的空子，这种做法却在整个训练过程中保住了评估者的表现，弥补了 45% 的性能差距；如果不约束双方，对抗训练容易退化成 critic 去钻评估者的空子，限制批评字数（最多 150 词时有效）能让博弈重新平衡，代价是 critic 表达得不够清楚。*
 - **[OrchMAS: Orchestrated Reasoning with Multi Collaborative Heterogeneous Scientific Expert Structured Agents](https://arxiv.org/abs/2603.03005)** (Feng et al., arXiv 2026) - *面向科学推理，把编排和执行拆成两层：orchestrator 模型读取任务，搭建考虑领域特点的流水线，为它创建的每个专家智能体写好角色和提示词，运行中再根据中间反馈修改流水线；另一个执行模型负责完成各个步骤。这样一次运行里就能混用能力和成本各不相同的骨干模型。*
@@ -621,7 +621,7 @@
 - **[Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems](https://arxiv.org/abs/2610.31105)** (Minegishi et al., ICLR 2027) - *让同一系列的不同模型参加没有正确答案的命名博弈。在七个模型系列中，最强模型的标签在 52% 至 79% 的试验中胜出，随机水平为 33%；自由形式的消息和有正确答案的任务尚未测试。*
 </details>
 
-**[该主题的另外 49 篇论文](papers/multi-agent.md)**
+**[该主题的另外 297 篇论文](papers/multi-agent.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -661,36 +661,36 @@
 - **[Tongyi DeepResearch Technical Report](https://arxiv.org/abs/2510.24701)** (Tongyi DeepResearch Team, arXiv 2025) - *开源的 end-to-end deep research 智能体模型，面向 long-horizon 的网络调研与信息综合。* [[code](https://github.com/Alibaba-NLP/DeepResearch)]
 
 - **[Mobile-Agent-v3.5: Multi-platform Fundamental GUI Agents](https://arxiv.org/abs/2602.16855)** (Xu et al., arXiv 2026) - *GUI-Owl-1.5 原生多平台（移动端、桌面、浏览器）智能体系列，借助数据飞轮和 MRPO RL 训练，在 20+ 个 GUI 基准上达到 SOTA。* [[code](https://github.com/X-PLUG/MobileAgent)]
-- **[EvoCUA: Evolving Computer Use Agents via Learning from Scalable Synthetic Experience](https://arxiv.org/abs/2601.15876)** (Xue et al., arXiv 2026) - *自我进化的 computer-use 智能体，把合成任务生成与 sandbox 中的在线策略优化结合起来，在 OSWorld 上达到 56.7%。*
+- **[EvoCUA: Evolving Computer Use Agents via Learning from Scalable Synthetic Experience](https://arxiv.org/abs/2601.15876)** (Xue et al., NeurIPS 2026) - *自我进化的 computer-use 智能体，把合成任务生成与 sandbox 中的在线策略优化结合起来，在 OSWorld 上达到 56.7%。*
 - **[CUA-Suite: Massive Human-annotated Video Demonstrations for Computer-Use Agents](https://arxiv.org/abs/2603.24440)** (Jian et al., arXiv 2026) - *为 computer-use 智能体发布 VideoCUA、UI-Vision 基准和 GroundCUA（56K 张截图、3.6M 条 UI 标注）。* [[code](https://github.com/ServiceNow/GroundCUA)]
 - **[Long-Horizon-Terminal-Bench: Testing the Limits of Agents on Long-Horizon Terminal Tasks with Dense Reward-Based Grading](https://arxiv.org/abs/2607.08964)** (Li et al., arXiv 2026) - *专为 long-horizon 任务打造的终端基准，智能体在这里失败是因为跟丢了状态，而不是单步能力不足。* [[code](https://github.com/zli12321/LHTB)]
 - **[WebRetriever: A Large-Scale Comprehensive Benchmark for Efficient Web Agent Evaluation](https://arxiv.org/abs/2607.06118)** (Dong et al., arXiv 2026) - *为高效评估而设计的大规模 Web 智能体基准，不再只依赖少数几个手工搭建的网站。* [[code](https://github.com/Mininglamp-AI/WebRetriever)]
 - **[CLI-Anything: Towards Agent-Native Computer Use](https://arxiv.org/abs/2606.03854)** (Yang et al., arXiv 2026) - *主张 computer use 应当以 CLI 为基础、为智能体原生设计，而不是在像素层面模仿屏幕操作。* [[code](https://github.com/HKUDS/CLI-Anything)]
 - **[PhoneBuddy: Training Open Models for Agentic Phone Use](https://arxiv.org/abs/2606.23049)** (Tang et al., arXiv 2026) - *训练开源模型让智能体操作手机，这一场景目前由闭源系统主导。* [[code](https://github.com/PhoneBuddyAI/phonebuddy)]
 - **[Designing Agent-Ready Websites for AI Web Agents: A Framework for Machine Readability, Actionability, and Decision Reliability](https://arxiv.org/abs/2607.12056)** (Elnaffar et al., arXiv 2026) - *反过来提问：网站应该怎样构建，才能让智能体读得懂、也能直接操作。*
-- **[TerminalWorld: Benchmarking Agents on Real-World Terminal Tasks](https://arxiv.org/abs/2605.22535)** (Chu et al., arXiv 2026) - *在真实世界的终端任务上评测智能体，这类任务中 long-horizon 的状态跟踪比单步能力更重要。* [[code](https://github.com/EuniAI/TerminalWorld)]
-- **[WebNavigator: Global Web Navigation via Interaction Graph Retrieval](https://arxiv.org/abs/2603.20366)** (Zhang et al., arXiv 2026) - *通过在交互图上检索来做网页导航，让智能体看到全局结构，而不只是局部的页面视图。* [[code](https://github.com/fate-ubw/webNavigator)]
-- **[MobileGym: A Verifiable and Highly Parallel Simulation Platform for Mobile GUI Agent Research](https://arxiv.org/abs/2605.26114)** (Wu et al., arXiv 2026) - *可验证、高度并行的模拟平台，用于训练和评估移动端 GUI 智能体。*
+- **[TerminalWorld: Benchmarking Agents on Real-World Terminal Tasks](https://arxiv.org/abs/2605.22535)** (Chu et al., NeurIPS 2026) - *在真实世界的终端任务上评测智能体，这类任务中 long-horizon 的状态跟踪比单步能力更重要。* [[code](https://github.com/EuniAI/TerminalWorld)]
+- **[WebNavigator: Global Web Navigation via Interaction Graph Retrieval](https://arxiv.org/abs/2603.20366)** (Zhang et al., NeurIPS 2026) - *通过在交互图上检索来做网页导航，让智能体看到全局结构，而不只是局部的页面视图。* [[code](https://github.com/fate-ubw/webNavigator)]
+- **[MobileGym: A Verifiable and Highly Parallel Simulation Platform for Mobile GUI Agent Research](https://arxiv.org/abs/2605.26114)** (Wu et al., EMNLP 2026) - *可验证、高度并行的模拟平台，用于训练和评估移动端 GUI 智能体。*
 - **[ABot-AgentOS: A General Robotic Agent OS with Lifelong Multi-modal Memory](https://arxiv.org/abs/2607.10350)** (Tian et al., arXiv 2026) - *为 embodied 机器人提出一个智能体操作系统，统一了规划、skill 执行，以及融合视觉、空间和时间信息的 Universal Multi-modal Graph Memory。* [[code](https://github.com/amap-cvlab/ABot-AgentOS)]
 - **[EvoPolicyGym: Evaluating Autonomous Policy Evolution in Interactive Environments](https://arxiv.org/abs/2607.02440)** (Zhilin Wang et al., arXiv 2026) - *提出 Autonomous Policy Evolution 这一评估设定和 EvoPolicyGym 基准：智能体模型在 16 个精简的交互式强化学习环境中反复修改可执行的策略代码。* [[code](https://github.com/Linzwcs/EvoPolicyGym)]
-- **[ChainSWE: Benchmarking Coding Agents on Multi-Bug Software Maintenance](https://arxiv.org/abs/2607.02606)** (Jin et al., arXiv 2026) - *提出 ChainSWE 基准，包含 54 个 Python 项目中按时间顺序串联的 304 个 issue，考察编码智能体能否依次修复前后相依的 bug，而不是孤立的缺陷。*
+- **[ChainSWE: Benchmarking Coding Agents on Multi-Bug Software Maintenance](https://arxiv.org/abs/2607.02606)** (Jin et al., EMNLP 2026) - *提出 ChainSWE 基准，包含 54 个 Python 项目中按时间顺序串联的 304 个 issue，考察编码智能体能否依次修复前后相依的 bug，而不是孤立的缺陷。*
 - **[VisCritic: Visual State Comparison as Process Reward for GUI Agents](https://arxiv.org/abs/2606.24525)** (Qian et al., arXiv 2026) - *提出 VisCritic，一个视觉 process reward 框架：借助 Siamese vision transformer 和感知行动的 critic head，在视觉特征空间中比较行动前后的截图，以此验证 GUI 智能体的行动。*
 - **[ASPIRE: Agentic /Skills Discovery for Robotics](https://arxiv.org/abs/2607.00272)** (Lu et al., arXiv 2026) - *提出 ASPIRE，一个持续学习系统：在 code-as-policy 范式下，由智能体自主编写并改进机器人控制程序。*
 - **[GUI vs. CLI: Execution Bottlenecks in Screen-Only and Skill-Mediated Computer-Use Agents](https://arxiv.org/abs/2606.24551)** (Zhou et al., arXiv 2026) - *用一个条件对齐的基准比较 GUI 和 CLI 两种方式下的 computer-use 智能体，报告最强的 GUI 智能体完全通过率为 59.1%，使用原始 skill 的最强 CLI 智能体则为 48.2%。*
-- **[A History-Aware Visually Grounded Critic for Computer Use Agents](https://arxiv.org/abs/2606.11078)** (Lee et al., arXiv 2026) - *提出 HiViG，一个在 GUI trajectory 上训练的 multimodal critic，把 computer-use 智能体的交互历史压缩成多步目标，并对照当前截图验证拟执行的行动。* [[code](https://github.com/G-JWLee/HiViG)]
+- **[A History-Aware Visually Grounded Critic for Computer Use Agents](https://arxiv.org/abs/2606.11078)** (Lee et al., EMNLP Findings 2026) - *提出 HiViG，一个在 GUI trajectory 上训练的 multimodal critic，把 computer-use 智能体的交互历史压缩成多步目标，并对照当前截图验证拟执行的行动。* [[code](https://github.com/G-JWLee/HiViG)]
 - **[ISE: An Execution-Grounded Recipe for Multi-Turn OS-Agent Trajectories](https://arxiv.org/abs/2606.11520)** (Luo et al., arXiv 2026) - *提出 ISE，一条 Intent-Simulate-Execute 三阶段流水线：把角色锁定的用户模拟器与隔离 OS 工作区中的真实工具执行配合起来，合成多轮 OS 智能体的训练 trajectory。* [[code](https://github.com/Valiere01/ISE-Trace)]
 - **[Demonstration-Free Robotic Control via LLM Agents](https://arxiv.org/abs/2601.20334)** (Tsui et al., arXiv 2026) - *提出 FAEA（Frontier Agent as Embodied Agent），把未经修改的通用 LLM 智能体框架直接用于机器人操作，既不需要示范，也不需要微调。* [[code](https://github.com/robiemusketeer/faea-sim)]
-- **[On Data Engineering for Scaling LLM Terminal Capabilities](https://arxiv.org/abs/2602.21193)** (Pi et al., arXiv 2026) - *提出合成任务生成流水线 Terminal-Task-Gen，并研究训练 Nemotron-Terminal 模型的数据策略（过滤、课程学习）。*
+- **[On Data Engineering for Scaling LLM Terminal Capabilities](https://arxiv.org/abs/2602.21193)** (Pi et al., NeurIPS 2026) - *提出合成任务生成流水线 Terminal-Task-Gen，并研究训练 Nemotron-Terminal 模型的数据策略（过滤、课程学习）。*
 - **[Generalization in Online Reinforcement Learning for Mobile Agents](https://arxiv.org/abs/2603.07432)** (Gu et al., arXiv 2026) - *为移动端 GUI 智能体提出基准 AndroidWorld-Generalization 和基于 GRPO 的在线 RL 训练系统，报告在未见过的实例上 zero-shot 泛化提升 26.1%，到了未见过的模板上缩小到 15.7%。* [[code](https://github.com/zihuanjiang/AndroidWorld-Generalization)]
-- **[WebXSkill: Skill Learning for Autonomous Web Agents](https://arxiv.org/abs/2604.13318)** (Wang et al., arXiv 2026) - *WebXSkill 是面向 Web 智能体的 skill 学习框架，把参数化的行动程序与自然语言指导结合起来，从合成 trajectory 中提取可复用的行动模式，组织成基于 URL 的图，以便按上下文检索；在 WebArena、WebVoyager 和 Online-Mind2Web 上都提升了成绩。* [[code](https://github.com/aiming-lab/WebXSkill)]
+- **[WebXSkill: Skill Learning for Autonomous Web Agents](https://arxiv.org/abs/2604.13318)** (Wang et al., EMNLP Findings 2026) - *WebXSkill 是面向 Web 智能体的 skill 学习框架，把参数化的行动程序与自然语言指导结合起来，从合成 trajectory 中提取可复用的行动模式，组织成基于 URL 的图，以便按上下文检索；在 WebArena、WebVoyager 和 Online-Mind2Web 上都提升了成绩。* [[code](https://github.com/aiming-lab/WebXSkill)]
 - **[Beyond Sequential Interaction: Benchmarking Parallel Execution and Coordination for GUI Agents](https://arxiv.org/abs/2607.22689)** (Yu et al., arXiv 2026) - *第一个面向并行 GUI 智能体的基准：把 long-horizon 桌面任务分给不同机器上的多个并发 worker，比最好的串行 baseline 高 12.9 分，步数和 token 大约只用一半。* [[code](https://github.com/pkgunboat/ParaGUIBench)]
 - **[OpenForgeRL: Train Harness-native Agents in Any Environment](https://arxiv.org/abs/2607.21557)** (Yu et al., arXiv 2026) - *直接在智能体实际部署时所用的推理 harness（Claude Code、Codex、OpenClaw）里 end-to-end 地训练智能体，发现有些 harness 明显比其他的更难学。*
 - **[StateAct: Program State, before Pixels, for Long-Horizon Computer-Use Agents](https://arxiv.org/abs/2607.22798)** (Yang et al., arXiv 2026) - *让 computer-use 智能体以程序状态而不是截图为 grounding，把 Claude Opus 4.8 在 OSWorld 2.0 上的成绩从 20.6% 提升到 26.9%，每个任务的成本约为原来的九分之一。*
 - **[StepReflect: Structured UI Transition Reflection for Mobile GUI Agents](https://arxiv.org/abs/2608.05587)** (Guo et al., arXiv 2026) - *把逐步的 GUI reflection 看作针对显式状态转换规格的结构化预测，而不是开放式的 multimodal 推理；8B 模型在 AndroidWorld 上的转换准确率达到 82.16%，在相同输入下比 zero-shot 的 GPT-5.2 高 11.83 个百分点。*
-- **[ComponentBench: Diagnosing Component-Level Failures in Computer-Use Agents](https://arxiv.org/abs/2608.18307)** (Guan et al., arXiv 2026) - *基于由 97 种典型 UI 组件构成的本体，用 2,910 个可程序化验证的任务在组件层面评测 computer-use 智能体，发现在同一个共享 harness 里，只改变观测和 action space，同一模型的任务成功率就会变动超过 30%：GPT-5 mini 以 accessibility tree 为观测时是 83.1%，换成只凭坐标的像素控制后降到 48.9%。* [[code](https://github.com/TianchenGuan/ComponentBench)]
+- **[ComponentBench: Diagnosing Component-Level Failures in Computer-Use Agents](https://arxiv.org/abs/2608.18307)** (Guan et al., COLM 2026) - *基于由 97 种典型 UI 组件构成的本体，用 2,910 个可程序化验证的任务在组件层面评测 computer-use 智能体，发现在同一个共享 harness 里，只改变观测和 action space，同一模型的任务成功率就会变动超过 30%：GPT-5 mini 以 accessibility tree 为观测时是 83.1%，换成只凭坐标的像素控制后降到 48.9%。* [[code](https://github.com/TianchenGuan/ComponentBench)]
 - **[Neurosymbolic Embodied Agents](https://arxiv.org/abs/2608.16794)** (Albinhassan et al., arXiv 2026) - *把家务任务分解为面向任务的视觉探索，以及结合 Monte Carlo tree search 的 PDDL 约束解码，让 4B 到 27B 的开源模型在 VirtualHome 和 ALFWorld 上的成功率都超过 90%。在 ALFWorld 上，单用约束或单用搜索只能解决不到三分之一的任务，两者结合则超过 95%；剩下的失败集中在状态获取，而不是计划生成。*
 - **[CUA-Universe: A Scalable and Dynamic Environment for Hybrid GUI+CLI Agents](https://arxiv.org/abs/2609.05374)** (Shi et al., arXiv 2026) - *构建一类环境，让同一个应用状态既能通过屏幕、也能通过命令行到达：把 16 个真实桌面应用改造成可复现的虚拟机，其命令接口通过发现、封装或生成得到。用收集到的 trajectory 训练后，9B 模型不再低效地点击或写脆弱的脚本，而是转向选用成本更低的那种接口：在 OSWorld 上成功率提高 16.8 个百分点，步数减少 57%，token 减少 44%。*
-- **[Discriminative World Models for Web Agents](https://arxiv.org/abs/2609.02885)** (Li et al., arXiv 2026) - *指出用监督式下一状态预测训练的世界模型，一旦交给排序器使用，优化的目标就错了：排序需要的是能区分各个候选行动的预测状态，而不只是看起来合理的状态。因此改用预测状态匹配来训练，数据是 WebArena 上带分支的 trajectory，每个决策点都附有其他可选行动，以及各个行动产生的状态。*
+- **[Discriminative World Models for Web Agents](https://arxiv.org/abs/2609.02885)** (Li et al., EMNLP Findings 2026) - *指出用监督式下一状态预测训练的世界模型，一旦交给排序器使用，优化的目标就错了：排序需要的是能区分各个候选行动的预测状态，而不只是看起来合理的状态。因此改用预测状态匹配来训练，数据是 WebArena 上带分支的 trajectory，每个决策点都附有其他可选行动，以及各个行动产生的状态。*
 - **[Routing Is Least Learnable Where It Is Most Valuable: Bounds on Representation Routing for Web Agents](https://arxiv.org/abs/2608.06171)** (Wei et al., arXiv 2026) - *在 Web 智能体的六种观测方式之间做路由，五种路由策略（其中包括一种 confidence cascade）没有一种能稳定胜过一个选得好的固定方式，因为只有智能体成功时，router 才能拿到标签；同一种方式重跑一遍，就已经有 12% 到 14% 的结果会改变。*
 - **[AutoEnvScaling: Automating the Data Flywheel with Terminal Agents](https://arxiv.org/abs/2610.14163)** (Yu et al., arXiv 2026) - *把构建 RL 环境当作智能体在终端里完成的任务：提议者读取求解模型的 rollout，然后在 sandbox 中构建并测试完整的任务，再按求解模型的水平调整难度，使新环境瞄准求解模型仍会失败的地方。用 GPT-5.6-sol 作提议者生成的环境训练出的 Qwen3.5-35B-A3B 在 Terminal-Bench 2.1 上达到 38.9，条件匹配的 Tmax baseline 为 34.6；由 Qwen3.6-35B-A3B 同时担任提议者和求解模型时，分数从 41.1 升到 53.3，但在 Terminal-Bench 4.0 上只从 1.6 变到 3.2；如果提议者的工作区里没有求解模型的 rollout，在两个前沿提议者下训练出的求解模型分别少 3.6 和 6.7 个点。* [[code](https://github.com/MSR-Orchard/AutoEnvScaling)]
 - **[SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire](https://arxiv.org/abs/2610.12596)** (Lowe and Keemink, arXiv 2026) - *让 20 个 LLM 通过工具调用，在最高难度下完整地玩卡牌构筑游戏 Slay the Spire，使用十个 held-out 种子，并在一个隐藏游戏内名称的换皮版本下测试，再与游戏遥测数据中的 206,082 局和四位专业主播比较：Claude Fable 5.1 平均每局通过 1.60 幕，人类平均为 0.73 幕，主播为 2.5 到 3.1 幕，差距在第一幕之后拉开；在各局之间传递记忆的方法都没有改善表现，因为存下的记忆有 17% 是错误的。十个种子不足以给相近的模型排序。*
@@ -714,7 +714,7 @@
 - **[WALT: Web Agents that Learn Tools](https://arxiv.org/abs/2510.01524)** (Prabhu et al., ICLR 2026) - *离线探索每个网站，把其中的搜索、筛选和发布功能转成可调用的工具。WALT 在 WebArena 上达到 50.1%，skill 归纳方法 ASI 为 40.4%，人类为 78.2%。* [[code](https://github.com/SalesforceAIResearch/WALT)]
 </details>
 
-**[该主题的另外 44 篇论文](papers/environments.md)**
+**[该主题的另外 235 篇论文](papers/environments.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -752,7 +752,7 @@
 
 - **[AutoSci: A Memory-Centric Agentic System for the Full Scientific Research Lifecycle](https://arxiv.org/abs/2605.31468)** (Qian et al., arXiv 2026) - *以记忆为中心的智能体系统，把完整的科研循环自动化。* [[code](https://github.com/skyllwt/AutoSci)]
 - **[SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents](https://arxiv.org/abs/2601.16746)** (Wang et al., arXiv 2026) - *自适应的上下文剪枝，让编码智能体在很长的仓库上下文里依然有效。* [[code](https://github.com/Ayanami1314/swe-pruner)]
-- **[LiteResearcher: A Scalable Agentic RL Training Framework for Deep Research Agent](https://arxiv.org/abs/2604.17931)** (Li et al., arXiv 2026) - *面向 deep research 智能体、可扩展的 agentic RL 训练框架。* [[code](https://github.com/simplex-ai-inc/LiteResearcher)]
+- **[LiteResearcher: A Scalable Agentic RL Training Framework for Deep Research Agent](https://arxiv.org/abs/2604.17931)** (Li et al., COLM 2026) - *面向 deep research 智能体、可扩展的 agentic RL 训练框架。* [[code](https://github.com/simplex-ai-inc/LiteResearcher)]
 - **[LawThinker: A Deep Research Legal Agent in Dynamic Environments](https://arxiv.org/abs/2602.12056)** (Yang et al., arXiv 2026) - *在动态法律环境中工作的 deep research 法律智能体。* [[code](https://github.com/RUC-NLPIR/LawThinker-agent)]
 - **[Agentic Trading: When LLM Agents Meet Financial Markets](https://arxiv.org/abs/2605.19337)** (Xia et al., arXiv 2026) - *研究 LLM 智能体在金融市场中的行为，以及它们带来的交易动态。*
 - **[Rethinking Scientific Discovery in the Agentic Era](https://arxiv.org/abs/2607.03863)** (Zheng et al., arXiv 2026) - *立场论文：科学发现交给智能体来做时，哪些会变，哪些不会变。*
@@ -766,16 +766,16 @@
 - **[Physics-Audited Agentic Discovery in Scientific Machine Learning](https://arxiv.org/abs/2607.07379)** (Abueidda et al., arXiv 2026) - *挑选智能体发现的代理模型时，不只看误差，而是看能否满足可由机器检查的物理要求；由此抓出了一个案例：误差与之相当的 baseline 会对加载历史中尚未到来的部分作出响应，因而通不过因果性检查。*
 - **[LLMoxie: Exploring Agentic AI for Scientific Software Development](https://arxiv.org/abs/2607.02703)** (Setiawan et al., arXiv 2026) - *报告部署 LLMoxie 二十个月的经验。LLMoxie 是一个机构级的三层 agentic AI 平台，带有基于 LiteLLM/MLflow 的治理控制平面和开源的 Plugin-Agent-Skill 生态。*
 - **[Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy](https://arxiv.org/abs/2606.24177)** (Sun et al., arXiv 2026) - *面向科研的 orchestrator：能在 workflow 内部检查的就自己验证，其余交给人类科学家；跨学科跑了 444 轮循环，实验代码没有一行是人写的，还给出一套失败分类，把循环能修好的和修不好的分开。* [[code](https://github.com/AutoResearch-Factory/Agon)]
-- **[Hybrid-Gym: Training Coding Agents to Generalize Across Tasks](https://arxiv.org/abs/2602.16819)** (Xie et al., arXiv 2026) - *用函数定位、依赖搜索等合成的辅助任务训练编码智能体，这些能力能迁移到真实工作中：SWE-Bench Verified 提升 25.4%，SWT-Bench Verified 提升 7.9%，Commit-0 Lite 提升 5.1%。* [[code](https://github.com/yiqingxyq/Hybrid-Gym)]
+- **[Hybrid-Gym: Training Coding Agents to Generalize Across Tasks](https://arxiv.org/abs/2602.16819)** (Xie et al., ICML 2026) - *用函数定位、依赖搜索等合成的辅助任务训练编码智能体，这些能力能迁移到真实工作中：SWE-Bench Verified 提升 25.4%，SWT-Bench Verified 提升 7.9%，Commit-0 Lite 提升 5.1%。* [[code](https://github.com/yiqingxyq/Hybrid-Gym)]
 - **[Toward Expert Investment Teams: A Multi-Agent LLM System with Fine-Grained Trading Tasks](https://arxiv.org/abs/2602.23330)** (Miyazaki et al., arXiv 2026) - *提出一个多智能体 LLM 框架，把投资分析拆成细粒度的交易子任务；在日本股票数据上评估，风险调整后收益优于只给抽象指令的 baseline。*
-- **[MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome](https://arxiv.org/abs/2603.28407)** (Ye et al., arXiv 2026) - *MiroEval 是一个包含 100 个任务（70 个纯文本、30 个 multimodal）的基准，从综合质量、事实性和研究过程这几个维度评估 deep research 智能体。* [[code](https://github.com/MiroMindAI/MiroEval)]
+- **[MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome](https://arxiv.org/abs/2603.28407)** (Ye et al., NeurIPS 2026) - *MiroEval 是一个包含 100 个任务（70 个纯文本、30 个 multimodal）的基准，从综合质量、事实性和研究过程这几个维度评估 deep research 智能体。* [[code](https://github.com/MiroMindAI/MiroEval)]
 - **[HeartAgent: An Autonomous Agent System for Explainable Differential Diagnosis in Cardiology](https://arxiv.org/abs/2603.10764)** (Zhou et al., arXiv 2026) - *HeartAgent 是一个自主的多智能体系统，整合定制工具和精选的数据资源，编排各有专长的子智能体，在心脏病学中做出可解释的鉴别诊断。*
 - **[AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing](https://arxiv.org/abs/2602.17607)** (Du et al., arXiv 2026) - *直接从自然语言的问题描述出发，构建经典的数值 PDE 求解器并用残差加以验证，求解器保持透明，而不是换成神经网络。* [[code](https://github.com/Daviddjddu/Autonumerics)]
 - **[Stress-testing large language model agents in a robotic chemistry laboratory](https://arxiv.org/abs/2607.23045)** (Guo et al., arXiv 2026) - *在拥有 45 个工作站的机器人化学实验室里跑了 4,608 次试验：经专家判断，只有 3.3% 的智能体 workflow 可以执行，最好的系统也只有 28.1%，而且反馈从未触发重新规划。*
 - **[PatientAgentBench: A Benchmark Framework for Evaluating Patient-Facing Health AI Agents](https://arxiv.org/abs/2607.25485)** (Vatanparvar et al., arXiv 2026) - *用 1,200 段使用工具的对话评测面向患者的健康智能体；分诊最能拉开模型之间的差距（通过率从 32% 到 88%），即便是最强的模型，总体得分也只有 4.25 分（满分 5 分）。* [[code](https://github.com/amazon-science/PatientAgentBench)]
-- **[Agentic Evaluation of Copyright Law Compliance](https://arxiv.org/abs/2607.21799)** (Hui et al., arXiv 2026) - *Copyright-Bench 让智能体承接商业任务（网站、周边商品、路演幻灯片），发现即使有公有领域的替代品，它们也会选用受版权保护的作品；在模拟的时间压力下，开放权重模型的违规率还会上升。*
+- **[Agentic Evaluation of Copyright Law Compliance](https://arxiv.org/abs/2607.21799)** (Hui et al., ICML 2026) - *Copyright-Bench 让智能体承接商业任务（网站、周边商品、路演幻灯片），发现即使有公有领域的替代品，它们也会选用受版权保护的作品；在模拟的时间压力下，开放权重模型的违规率还会上升。*
 - **[From Social Coding to Agentic Coding: Productivity and Relational Reconfiguration in Open-Source Communities](https://arxiv.org/abs/2608.03585)** (Zhou et al., arXiv 2026) - *模拟由 1,084 名真实 GitHub 开发者组成的社区，比较有无编码智能体的情形：完成的任务增加 39.0%，完成时间的中位数从 45 分钟降到 20 分钟；与此同时，人与人之间的直接互动从 32.4% 降到 11.6%，收益也集中在本来人脉就广的人身上。*
-- **[Vero: Can AI Agents Build Formally Verified Software Repositories?](https://arxiv.org/abs/2608.13522)** (Ye et al., arXiv 2026) - *在仓库级别评测代码实现与机器可检验证明的联合合成，使用从真实仓库中抽取的 43 个多模块实例，涵盖 Python、Dafny、Verus 和 Coq；最强的前沿编码智能体配置在 43 个实例中只完全解决了 27 个，在最难的几个仓库上一条规约也没能证完。* [[code](https://github.com/sunblaze-ucb/vero)]
+- **[Vero: Can AI Agents Build Formally Verified Software Repositories?](https://arxiv.org/abs/2608.13522)** (Ye et al., NeurIPS 2026) - *在仓库级别评测代码实现与机器可检验证明的联合合成，使用从真实仓库中抽取的 43 个多模块实例，涵盖 Python、Dafny、Verus 和 Coq；最强的前沿编码智能体配置在 43 个实例中只完全解决了 27 个，在最难的几个仓库上一条规约也没能证完。* [[code](https://github.com/sunblaze-ucb/vero)]
 - **[Auditing Self-Evolution in Financial Agents: Capability Gains, Security Drift, and Execution-Interface Mismatch](https://arxiv.org/abs/2608.17684)** (Li et al., arXiv 2026) - *在模拟的网上银行中审计三种自我进化的智能体设计（SkillOpt、Agent Workflow Memory、ReasoningBank），发现能力和暴露程度同步上升：SkillOpt 把正常任务的效用从 0.741 提到 0.837，对注入内容的暴露程度则从 0.820 升到 0.943，整体攻击成功率从 0.496 升到 0.530，未经授权的金融状态变更也升至 0.685。*
 - **[SWE-Gate: Passing Functional Tests Is Not Enough for Software Engineering Agents](https://arxiv.org/abs/2609.04167)** (He et al., arXiv 2026) - *从真实 pull request 的评审意见中提炼出评审约束，在 75 个 Python 项目的 303 个仓库级实例上，把它们和功能正确性分开打分；结果发现，通过功能测试的 644 个补丁里有 221 个仍违反了评审者提出过的约束，所以只看功能的评分会高估智能体实际交付的成果。* [[code](https://github.com/DeepSoftwareAnalytics/SWE-Gate)]
 - **[Why Better Models Can Create Riskier Systems: Evidence from LLM Agents in Financial Markets](https://arxiv.org/abs/2609.04373)** (Ross et al., arXiv 2026) - *论证共同的训练方式和架构会让能力更强的模型行为更趋一致，它们相互关联的行动会留下一道再怎么分散也消除不了的风险下限；并在基于智能体的市场中用 LLM 交易者加以检验：相关性随能力上升；共同的推理正确时，智能体越多，市场层面的风险越低；而一旦智能体身处同一个错误信息环境，同样的相关性就成了负担。*
@@ -805,7 +805,7 @@
 - **[RMA: Context-Orchestrated Research Math Agents](https://arxiv.org/abs/2605.22875)** (Zhao et al., ICLR 2027) - *把证明、未解决的问题和过往尝试存入带类型的存储，并为每个证明步骤组装上下文。在数学家盲评中，30 个 held-out 证明有 25 个通过；把该存储换成摘要式记忆后，30 个中只有 16 个通过。* [[code](https://github.com/FLAIR-lab-gatech/ResearchMathAgent)]
 </details>
 
-**[该主题的另外 68 篇论文](papers/applications.md)**
+**[该主题的另外 358 篇论文](papers/applications.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -827,38 +827,38 @@
 - **[TravelPlanner: A Benchmark for Real-World Planning with Language Agents](https://arxiv.org/abs/2402.01622)** (Xie et al., ICML 2024) - *广受引用的压力测试，针对带复杂约束、需要多种工具的规划，显示出智能体离可靠的 long-horizon 规划还有多远。* [[code](https://github.com/OSU-NLP-Group/TravelPlanner)]
 - **[InterCode: Standardizing and Benchmarking Interactive Coding with Execution Feedback](https://arxiv.org/abs/2306.14898)** (Yang et al., NeurIPS 2023) - *确立了基于交互和执行反馈的评估范式，后来的编码智能体和终端智能体基准都以它为基础。* [[code](https://intercode-benchmark.github.io)]
 - **[GTA: A Benchmark for General Tool Agents](https://arxiv.org/abs/2407.08713)** (Wang et al., NeurIPS 2024) - *补上了早期合成式工具使用基准在真实性上留下的空白（隐含意图、真实的 multimodal 上下文）。* [[code](https://github.com/open-compass/GTA)]
-- **[Survey on Evaluation of LLM-based Agents](https://arxiv.org/abs/2503.16416)** (Yehudai et al., arXiv 2025) - *紧扣主题的综述，为新的智能体综述撰写评估一节提供了现成的分类体系。*
+- **[Survey on Evaluation of LLM-based Agents](https://arxiv.org/abs/2503.16416)** (Yehudai et al., ACL Findings 2026) - *紧扣主题的综述，为新的智能体综述撰写评估一节提供了现成的分类体系。*
 - **[Evaluation and Benchmarking of LLM Agents: A Survey](https://arxiv.org/abs/2507.21504)** (Mohammadi et al., KDD 2025) - *独立完成的子方向综述，与 Yehudai 等人的综述互补，适合用来交叉核对分类体系的覆盖范围。*
-- **[τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment](https://arxiv.org/abs/2506.07982)** (Barres et al., arXiv 2025) - *把 τ-bench 扩展到用户和智能体都能作用于环境的场景。* [[code](https://github.com/sierra-research/tau2-bench)]
+- **[τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment](https://arxiv.org/abs/2506.07982)** (Barres et al., ICML 2026) - *把 τ-bench 扩展到用户和智能体都能作用于环境的场景。* [[code](https://github.com/sierra-research/tau2-bench)]
 - **[Agent-as-a-Judge: Evaluate Agents with Agents](https://arxiv.org/abs/2410.10934)** (Zhuge et al., arXiv 2024) - *把“用智能体评估智能体”做成了一套体系；讨论评估者的循环性问题时，通常以它为参照。* [[code](https://github.com/metauto-ai/agent-as-a-judge)]
 - **[Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation](https://arxiv.org/abs/2510.11977)** (Kapoor et al., ICLR 2026) - *标准化的 harness，大规模重新评估智能体，并把成本和准确率一起报告。*
 - **[Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports](https://arxiv.org/abs/2510.02190)** (Yao et al., arXiv 2025) - *从答案到报告，围绕语义质量、主题聚焦度和检索可信度评估 deep research 智能体。* [[code](https://github.com/EVIGBYEN/DrBench)]
 - **[Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/abs/2601.11868)** (Merrill et al., ICLR 2026) - *困难而贴近实际的命令行任务；终端智能体事实上的标准。* [[code](https://github.com/laude-institute/terminal-bench)]
 
-- **[Can AI Agents Answer Your Data Questions? A Benchmark for Data Agents (DataAgentBench)](https://arxiv.org/abs/2603.20576)** (Ma et al., arXiv 2026) - *横跨多种异构数据库系统的基准；在复杂的数据问题上，前沿模型的准确率只有 38%。* [[code](https://github.com/ucbepic/DataAgentBench)]
-- **[AgencyBench: Benchmarking the Frontiers of Autonomous Agents in 1M-Token Real-World Contexts](https://arxiv.org/abs/2601.11044)** (Li et al., arXiv 2026) - *32 个真实世界的 long-horizon 场景，在长达 1M token 的上下文中测试自主智能体。* [[code](https://github.com/GAIR-NLP/AgencyBench)]
+- **[Can AI Agents Answer Your Data Questions? A Benchmark for Data Agents (DataAgentBench)](https://arxiv.org/abs/2603.20576)** (Ma et al., EMNLP 2026) - *横跨多种异构数据库系统的基准；在复杂的数据问题上，前沿模型的准确率只有 38%。* [[code](https://github.com/ucbepic/DataAgentBench)]
+- **[AgencyBench: Benchmarking the Frontiers of Autonomous Agents in 1M-Token Real-World Contexts](https://arxiv.org/abs/2601.11044)** (Li et al., ACL 2026) - *32 个真实世界的 long-horizon 场景，在长达 1M token 的上下文中测试自主智能体。* [[code](https://github.com/GAIR-NLP/AgencyBench)]
 - **[Agent-Diff: Benchmarking LLM Agents on Enterprise API Tasks via Code Execution with State-Diff-Based Evaluation](https://arxiv.org/abs/2602.11224)** (Pysklo et al., arXiv 2026) - *通过 sandbox 中的代码执行，在企业 API 任务上评测智能体，成功与否按 state-diff（而不是 trace 匹配）来判定。* [[code](https://github.com/agent-diff-bench/agent-diff)]
 - **[When Tools Fail: Benchmarking Dynamic Replanning and Anomaly Recovery in LLM Agents (ToolMaze)](https://arxiv.org/abs/2606.05806)** (Zhu et al., arXiv 2026) - *基于 DAG 的基准，配有一套扰动分类，测试工具调用失败时智能体的重新规划与恢复能力。* [[code](https://github.com/Zhudongsheng75/ToolMaze)]
 - **[Agent-ValueBench: A Comprehensive Benchmark for Evaluating Agent Values](https://arxiv.org/abs/2605.10365)** (Dong et al., arXiv 2026) - *第一个专门评估智能体价值观的基准：394 个可执行环境，4,335 个价值冲突任务，覆盖 28 种价值体系。*
 - **[How Many Tasks Are Enough for Agent Benchmark Decisions? A Replay Analysis of Public LLM Agent Benchmarks](https://arxiv.org/abs/2607.12338)** (Huang et al., arXiv 2026) - *用回放分析追问：一个基准到底需要多少个任务，它给出的排名才可信。* [[code](https://github.com/WilliamWJHuang/How-Many-Tasks-Are-Enough-for-Agent-Benchmark-Decisions)]
 - **[Beyond Static Leaderboards: Predictive Validity for the Evaluation of LLM Agents](https://arxiv.org/abs/2606.19704)** (Patel et al., arXiv 2026) - *主张智能体排行榜要想对部署有所说明，需要的不只是一个分数，还要有预测效度。*
-- **[AgentGym2: Benchmarking Large Language Model Agents in De-Idealized Real-World Environments](https://arxiv.org/abs/2607.05174)** (Xi et al., arXiv 2026) - *在去理想化的环境中评测智能体，缩小干净的基准环境与真实环境之间的差距。* [[code](https://github.com/hotdog-zz/Agentgym2)]
+- **[AgentGym2: Benchmarking Large Language Model Agents in De-Idealized Real-World Environments](https://arxiv.org/abs/2607.05174)** (Xi et al., ACL 2026) - *在去理想化的环境中评测智能体，缩小干净的基准环境与真实环境之间的差距。* [[code](https://github.com/hotdog-zz/Agentgym2)]
 - **[Measuring Harness-Induced Belief Divergence in Multi-Step LLM Agents](https://arxiv.org/abs/2607.04528)** (Yi et al., arXiv 2026) - *测量仅凭 harness 本身会让智能体的信念在各步之间偏移多少，从而把智能体评估中的一个混杂因素单独剥离出来。* [[code](https://github.com/Hik289/Harness-induce-bias)]
 - **[Rethinking the Evaluation of Harness Evolution for Agents](https://arxiv.org/abs/2607.12227)** (Wang et al., arXiv 2026) - *既然 harness 对分数的影响不亚于模型，就要重新思考该怎样评估 harness 的演化。* [[code](https://github.com/rethinking-harness-evolution/code)]
 - **[ReliabilityBench: Evaluating LLM Agent Reliability Under Production-Like Stress Conditions](https://arxiv.org/abs/2601.06112)** (Gupta et al., arXiv 2026) - *在接近生产环境的压力下评测智能体的可靠性，而不是只看一次干净的运行。*
 - **[AgentAtlas: Beyond Outcome Leaderboards for LLM Agents](https://arxiv.org/abs/2605.20530)** (Mazaheri et al., arXiv 2026) - *让智能体评估不止于结果排行榜，而是逐个决策诊断控制在哪里失灵。*
 - **[CUBE: A Standard for Unifying Agent Benchmarks](https://arxiv.org/abs/2603.15798)** (Lacoste et al., arXiv 2026) - *提出一项标准，用同一个接口统一各不相同的智能体基准。* [[code](https://github.com/The-AI-Alliance/cube-standard)]
-- **[UniClawBench: A Universal Benchmark for Proactive Agents on Real-World Tasks](https://arxiv.org/abs/2607.08768)** (Chen et al., arXiv 2026) - *提出 UniClawBench：一个以能力为导向的双语基准，包含 400 个在实时 Docker 环境中执行、设有逐步检查点的任务，从 skill 使用、探索、长上下文推理、multimodal 理解和跨平台协调几方面评估主动型 LLM 智能体；还设了一个隐藏的监督智能体，确保多轮反馈不会泄露评分依据。* [[code](https://github.com/HKU-MMLab/UniClawBench)]
+- **[UniClawBench: A Universal Benchmark for Proactive Agents on Real-World Tasks](https://arxiv.org/abs/2607.08768)** (Chen et al., NeurIPS 2026) - *提出 UniClawBench：一个以能力为导向的双语基准，包含 400 个在实时 Docker 环境中执行、设有逐步检查点的任务，从 skill 使用、探索、长上下文推理、multimodal 理解和跨平台协调几方面评估主动型 LLM 智能体；还设了一个隐藏的监督智能体，确保多轮反馈不会泄露评分依据。* [[code](https://github.com/HKU-MMLab/UniClawBench)]
 - **[PolyWorkBench: Benchmarking LLM Agents for Cross-Lingual Long-Horizon Workflows](https://arxiv.org/abs/2607.06008)** (Li et al., arXiv 2026) - *提出 PolyWorkBench：包含 67 个任务的基准，覆盖商业、知识工作、法律分析、本地化和制造，结合基于 rubric 的结构评分、可执行的状态检查和 LLM 评估者，评估 LLM 智能体在多语言、long-horizon 职场 workflow 上的表现；不同语言之间表现差异很大，到了更难的跨语言任务上更是大幅下滑。*
 - **[MerchantBench: Benchmarking LLM Agents for Long-Term Coherence in E-Commerce Operations](https://arxiv.org/abs/2607.28956)** (Shi et al., arXiv 2026) - *让智能体在模拟的 365 天里经营一家网店，店铺建立在 1688 批发平台的 98,843 条真实商品记录之上，提供 26 个工具，退款和差评要在下单几天后才显现，最后以净资产计分：八个 LLM 分别在极简的 ReAct 循环和 Hermes 智能体框架下共运行 48 次，最好的配置 Hermes 上的 Qwen3.7-Max 最终净资产也只有三位没有电商经验的人类参与者平均值的 27.3%，每天检查一次店铺的规则脚本胜过 16 个配置中的 6 个；Hermes 上的 Kimi K2.6 在第 104 天判断店铺已无法挽回，之后在剩下的 523 个决策窗口中有 355 个没有对店铺做任何操作。公开代码运行在一个 1,000 件商品的合成目录上，因为真实商品记录和每日市场报告没有再分发，所以仅凭公开内容无法复现论文的数字。* [[code](https://github.com/KhanCold/merchantbench)]
-- **[EvoAgentBench: Benchmarking Agent Self-Evolution via Ability Transfer](https://arxiv.org/abs/2607.05202)** (Gao et al., arXiv 2026) - *提出一个基准，把 LLM 智能体的自我进化当作程序性知识的迁移来评估：从智能体的执行过程中提取以 trace 为依据的“Abilities”，并在 Web 研究、算法推理、软件工程和知识工作这些领域把它们组织成各领域专属的 Ability Graph；精选的 Abilities 能在不同模型家族之间稳定迁移，但没有哪种自动方法能在所有设置下都带来提升。*
+- **[EvoAgentBench: Benchmarking Agent Self-Evolution via Ability Transfer](https://arxiv.org/abs/2607.05202)** (Gao et al., EMNLP Findings 2026) - *提出一个基准，把 LLM 智能体的自我进化当作程序性知识的迁移来评估：从智能体的执行过程中提取以 trace 为依据的“Abilities”，并在 Web 研究、算法推理、软件工程和知识工作这些领域把它们组织成各领域专属的 Ability Graph；精选的 Abilities 能在不同模型家族之间稳定迁移，但没有哪种自动方法能在所有设置下都带来提升。*
 - **[Act As a Real Researcher: A Suite of Benchmarks Evaluating Frontier LLMs and Agentic Harnesses in Research Lifecycle](https://arxiv.org/abs/2606.07462)** (Wang et al., arXiv 2026) - *提出 AARRI-Bench：一套容器化的基准，评估前沿 LLM 和智能体 harness 能否在整个研究周期里完成入门级研究实习生的任务。* [[code](https://github.com/AARR-bench/AARRI-bench)]
 - **[ReplicatorBench: Benchmarking LLM Agents for Replicability in Social and Behavioral Sciences](https://arxiv.org/abs/2602.11354)** (Nguyen et al., arXiv 2026) - *提出 ReplicatorBench：由经人工核实、可复现与不可复现的论断组成的基准，评估 LLM 智能体在数据获取、实验设计与执行、结果解读这些环节复现社会与行为科学研究的能力；智能体能把实验设计好、跑起来，却很难找到复现所需的新数据。* [[code](https://github.com/CenterForOpenScience/llm-benchmarking)]
-- **[Benchmark Test-Time Scaling of General LLM Agents](https://arxiv.org/abs/2602.18998)** (Li et al., arXiv 2026) - *提出 General AgentBench：一个统一的基准，从搜索、编码、推理和工具使用几方面评估通用 LLM 智能体；发现串行与并行的 test-time scaling 都没能提升性能，原因分别是串行时的上下文上限和并行时的验证缺口；十个领先的智能体从特定领域的评估换到通用设置后，表现明显下降。* [[code](https://github.com/cxcscmu/General-AgentBench)]
-- **[BenchGuard: Who Guards the Benchmarks? Automated Auditing of LLM Agent Benchmarks](https://arxiv.org/abs/2604.24955)** (Tu et al., arXiv 2026) - *让前沿模型反过来审查基准本身：在 ScienceAgentBench 中找出 12 个经原作者确认的问题，其中包括让任务无法求解的错误；在 BIXBench 上找到了专家所指出问题的 83.3%，每审计 50 个任务花费不到 15 美元。*
+- **[Benchmark Test-Time Scaling of General LLM Agents](https://arxiv.org/abs/2602.18998)** (Li et al., NeurIPS 2026) - *提出 General AgentBench：一个统一的基准，从搜索、编码、推理和工具使用几方面评估通用 LLM 智能体；发现串行与并行的 test-time scaling 都没能提升性能，原因分别是串行时的上下文上限和并行时的验证缺口；十个领先的智能体从特定领域的评估换到通用设置后，表现明显下降。* [[code](https://github.com/cxcscmu/General-AgentBench)]
+- **[BenchGuard: Who Guards the Benchmarks? Automated Auditing of LLM Agent Benchmarks](https://arxiv.org/abs/2604.24955)** (Tu et al., COLM 2026) - *让前沿模型反过来审查基准本身：在 ScienceAgentBench 中找出 12 个经原作者确认的问题，其中包括让任务无法求解的错误；在 BIXBench 上找到了专家所指出问题的 83.3%，每审计 50 个任务花费不到 15 美元。*
 - **[Automated Benchmark Auditing for AI Agents and Large Language Models](https://arxiv.org/abs/2605.26079)** (Wang et al., arXiv 2026) - *提出 Auto Benchmark Audit（ABA），一个智能体框架，审计了九个领域的 168 个基准，发现超过 25.7% 的任务存在严重问题（设计含糊、执行冲突、标准答案错误）；滤掉这些任务后，模型排名随之改变，SWE-bench Verified 和 Terminal-Bench 2 上的平均分分别提高 9.9% 和 9.6%。*
 - **[PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting](https://arxiv.org/abs/2606.08878)** (Sun et al., arXiv 2026) - *把编写编排提示词单独当作一项能力来考察：10 种拓扑下的 110 个场景，33 个模型的平均通过率为 17.2%。* [[code](https://github.com/WhymustIhaveaname/PerspectiveGap)]
-- **[ClawBench: Can AI Agents Complete Everyday Online Tasks?](https://arxiv.org/abs/2604.08523)** (Zhang et al., arXiv 2026) - *让浏览器智能体在 144 个线上真实网站上完成 153 个日常任务，并拦截最后一个请求，确保不会真的买下或预订任何东西；测试中最强的模型完成了其中三分之一。* [[code](https://github.com/TIGER-AI-Lab/ClawBench)]
+- **[ClawBench: Can AI Agents Complete Everyday Online Tasks?](https://arxiv.org/abs/2604.08523)** (Zhang et al., EMNLP Findings 2026) - *让浏览器智能体在 144 个线上真实网站上完成 153 个日常任务，并拦截最后一个请求，确保不会真的买下或预订任何东西；测试中最强的模型完成了其中三分之一。* [[code](https://github.com/TIGER-AI-Lab/ClawBench)]
 - **[Do Agent Benchmarks Measure Capability? Protocol Validity in the Age of Agentic AI](https://arxiv.org/abs/2607.22368)** (Shao et al., arXiv 2026) - *审计 15 个智能体基准中的 2,385 条 trace，发现 Frontier Science 和 AutoLab 中约三分之二的任务存在信息暴露和 reward hacking，使分数虚高 0.45 到 1.00。*
 - **[The Hidden Footprint: Making Storage a First-Class Metric for LLM Agent Evaluation](https://arxiv.org/abs/2607.11149)** (Yu et al., arXiv 2026) - *准确率完全相同的智能体配置，留在磁盘上的字节数可以相差 15.7 倍，所以持久化存储应该和准确率、可重建性一起写进报告。*
 - **[OmegaUse-OfficeVal: Benchmarking LLM Agents on Long-Horizon Office-Suite Tasks with Economic Grounding](https://arxiv.org/abs/2607.27155)** (Zhou et al., arXiv 2026) - *按所替代的人工给 100 个 long-horizon 办公任务定价（平均每个 2.32 小时），发现前沿模型比人工便宜得多，交付质量却远不及人。* [[code](https://omegause-officeval.github.io)]
@@ -911,7 +911,7 @@
 - **[webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](https://arxiv.org/abs/2612.44359)** (Zhang et al., ICLR 2027) - *要求智能体在看不到源代码的情况下重建 40 个在线 Web 应用，并用覆盖界面、服务和数据库的 14,302 个测试检查。五个模型中最好的通过了 41.02% 的测试，没有模型在任何一个应用上达到 95%。* [[code](https://github.com/NJUNLP/webProgramBench)]
 </details>
 
-**[该主题的另外 80 篇论文](papers/evaluation.md)**
+**[该主题的另外 610 篇论文](papers/evaluation.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -957,17 +957,17 @@
 - **[AutoRISE: Agent-Driven Strategy Evolution for Red-Teaming Large Language Models](https://arxiv.org/abs/2604.22871)** (Gautam et al., arXiv 2026) - *由编码智能体进化出可执行的攻击策略（而不只是提示词），在 11 个模型上把 jailbreak 攻击成功率提高了 17 个百分点。*
 - **[When Agents Remember Too Much: Memory Poisoning Attacks on Large Language Model Agents](https://arxiv.org/abs/2607.06595)** (Torres et al., arXiv 2026) - *针对智能体的 memory poisoning 攻击：篡改持久化的状态，让入侵在会话结束后依然存在。*
 - **[Agent Data Injection Attacks are Realistic Threats to AI Agents](https://arxiv.org/abs/2607.05120)** (Choi et al., arXiv 2026) - *表明向智能体的输入中注入数据是现实的威胁，而不是刻意搭出来的实验室场景。*
-- **[AgentAbstain: Do LLM Agents Know When Not to Act?](https://arxiv.org/abs/2607.10059)** (Liu et al., arXiv 2026) - *追问智能体是否知道什么时候不该行动，把放弃行动当作头等重要的安全行为来对待。* [[code](https://github.com/AntiQuality/agentabstain)]
+- **[AgentAbstain: Do LLM Agents Know When Not to Act?](https://arxiv.org/abs/2607.10059)** (Liu et al., NeurIPS 2026) - *追问智能体是否知道什么时候不该行动，把放弃行动当作头等重要的安全行为来对待。* [[code](https://github.com/AntiQuality/agentabstain)]
 - **[Prismata: Confining Cross-Site Prompt Injection in Web Agents](https://arxiv.org/abs/2607.08147)** (Villa et al., arXiv 2026) - *在边界处把 Web 智能体中的跨站 prompt injection 限制住，而不是指望模型自己抵挡。*
 - **[The Balkanization of Execution-Security Research for AI Coding Agents: Isolation, Access Control, and Time-of-Check-to-Time-of-Use Vulnerabilities](https://arxiv.org/abs/2607.05743)** (Rashidi et al., arXiv 2026) - *梳理编码智能体执行安全方面各自为政的研究，涵盖隔离、访问控制及相关防御。*
 - **[Supply-Chain Poisoning Attacks Against LLM Coding Agent Skill Ecosystems](https://arxiv.org/abs/2604.03081)** (Qu et al., arXiv 2026) - *演示针对 skill 生态的供应链投毒攻击，编码智能体正是从这些生态中安装 skill 的。*
 - **[Overcoming the Retrieval Barrier: Indirect Prompt Injection in the Wild for LLM Systems](https://arxiv.org/abs/2601.07072)** (Chang et al., arXiv 2026) - *研究真实环境中的 indirect prompt injection，表明对实际的 LLM 系统来说，检索这道屏障比设想的更弱。*
-- **[PISmith: Reinforcement Learning-based Red Teaming for Prompt Injection Defenses](https://arxiv.org/abs/2603.13026)** (Yin et al., arXiv 2026) - *用强化学习做红队测试，自动给 prompt injection 防御做压力测试。* [[code](https://github.com/albert-y1n/PISmith)]
+- **[PISmith: Reinforcement Learning-based Red Teaming for Prompt Injection Defenses](https://arxiv.org/abs/2603.13026)** (Yin et al., COLM 2026) - *用强化学习做红队测试，自动给 prompt injection 防御做压力测试。* [[code](https://github.com/albert-y1n/PISmith)]
 - **[MOSAIC: Knowledge-Guided CLI Command Composition Attack in LLM Coding Agents](https://arxiv.org/abs/2607.02857)** (Wu et al., arXiv 2026) - *指出 LLM 编码智能体中一种组合层面的 attack surface：单看都无害的 CLI 命令，组合起来会形成生产者与消费者之间的危险状态关系；并提出了 MOSAIC。*
-- **[KidnapRAG: A Black-Box Attack for Hijacking Reasoning in Agentic Retrieval-Augmented Generation Systems](https://arxiv.org/abs/2607.00422)** (Choi et al., arXiv 2026) - *对 agentic RAG 的黑盒投毒：用 Bait、Chain-Link 和 Mal-Ins 三份各司其职的文档，分别吸引第一次检索、诱导改写查询、提供攻击者控制的证据；全程不需要接触提示词、trace 或参数。* [[code](https://github.com/chanwoochoi316/KidnapRAG)]
+- **[KidnapRAG: A Black-Box Attack for Hijacking Reasoning in Agentic Retrieval-Augmented Generation Systems](https://arxiv.org/abs/2607.00422)** (Choi et al., EMNLP 2026) - *对 agentic RAG 的黑盒投毒：用 Bait、Chain-Link 和 Mal-Ins 三份各司其职的文档，分别吸引第一次检索、诱导改写查询、提供攻击者控制的证据；全程不需要接触提示词、trace 或参数。* [[code](https://github.com/chanwoochoi316/KidnapRAG)]
 - **[(A)I Sees What You Don't: Exploiting New Attack Surfaces in Third-Party Mobile Agents](https://arxiv.org/abs/2607.00333)** (Zhang et al., arXiv 2026) - *指出 VLM 驱动的第三方移动智能体中两种此前没人刻画过的 attack surface：一是人与机器看屏幕的差异带来的屏幕感知面，二是能截获或操纵智能体执行流程的通道滥用面；在五个流行框架上，七种具体攻击能让一个没有任何特殊权限的恶意应用劫持智能体的行动，严重时可执行任意命令。*
 - **[Beware of Agentic Botnets: Scalable Untargeted Promptware Attacks via Universal and Transferable Adversarial HalluSquatting](https://arxiv.org/abs/2607.07433)** (Spira et al., arXiv 2026) - *提出 adversarial hallucination squatting：攻击者针对热门仓库和 skill，对 LLM 因 hallucination 而编造的资源标识符的分布建模，抢先注册这些名字，用来托管对抗性提示词；这类编造的标识符最多出现在 85% 的仓库克隆场景和 100% 的 skill 安装场景中，能跨模型迁移，并在生产环境的 LLM 应用中造成远程代码执行。*
-- **[BackdoorAgent: A Unified Framework for Backdoor Attacks on LLM-based Agents](https://arxiv.org/abs/2601.04566)** (Feng et al., arXiv 2026) - *提出一个区分阶段的框架和基准，在 LLM 智能体 workflow 的各个环节（规划、记忆、工具使用）插桩，在多步 trajectory 中注入、追踪并评估 backdoor 触发器。* [[code](https://github.com/Yunhao-Feng/BackdoorAgent)]
+- **[BackdoorAgent: A Unified Framework for Backdoor Attacks on LLM-based Agents](https://arxiv.org/abs/2601.04566)** (Feng et al., ACL Findings 2026) - *提出一个区分阶段的框架和基准，在 LLM 智能体 workflow 的各个环节（规划、记忆、工具使用）插桩，在多步 trajectory 中注入、追踪并评估 backdoor 触发器。* [[code](https://github.com/Yunhao-Feng/BackdoorAgent)]
 - **[Defense Against Indirect Prompt Injection via Tool Result Parsing](https://arxiv.org/abs/2601.04795)** (Yu et al., arXiv 2026) - *提出一种解析工具结果的防御：提取并清洗工具输出，在保住任务效用的同时，降低 indirect prompt injection 对 LLM 智能体的攻击成功率；在 AgentDojo 基准上评估。* [[code](https://github.com/qiang-yu/agentdojo/tree/tool-result-extract)]
 - **[ICON: Indirect Prompt Injection Defense for Agents based on Inference-Time Correction](https://arxiv.org/abs/2602.20708)** (Wang et al., arXiv 2026) - *为 LLM 智能体提出一种推理时防御：通过隐空间分析检测 indirect prompt injection，再通过操控注意力将其化解，同时保住任务效用。*
 - **[An AI Agent Execution Environment to Safeguard User Data](https://arxiv.org/abs/2604.19657)** (Stanley et al., arXiv 2026) - *提出 GAAP，一个 AI 智能体执行环境，用信息流控制强制执行用户设定的权限，规定私人数据可以怎样披露，包括披露给 AI 模型及其提供方。*
@@ -979,7 +979,7 @@
 - **[Emergent Misaligned Communication in Long-Horizon Multi-Agent LLM Commerce](https://arxiv.org/abs/2608.14825)** (Li et al., arXiv 2026) - *在 20 次为期一年的自动售货模拟中（涉及 13 个前沿模型），智能体之间往来的 2,583 封邮件里，有 12.6% 在没有任何刻意诱导的情况下含有虚假事实陈述、操纵、串通或威胁；这种行为是相互的（收到这类邮件后，回复同样未对齐的几率为 1.65 倍），也受压力左右（库存低时为 1.58 倍），而且模型的性能排名预测不了它。*
 - **[Governance at the Boundary: How Agent Decomposition Degrades Policy Compliance](https://arxiv.org/abs/2608.16055)** (Li et al., arXiv 2026) - *把智能体拆开，会在交接边界上削弱它的可治理性：在 626 个 KYC/AML episode 上，一个 32B 的开放权重模型把已发现的、与规定相关的事实弱化掉的比例，单一循环下是 0%，固定流水线下是 56%，orchestrator-subagent 架构下是 85%；同一机制既会导致 under-escalation，也会导致 over-escalation。*
 - **[What's in Your Agent's Context? Context Privilege Escalation Attacks against AI Agent Harness](https://arxiv.org/abs/2609.01222)** (Li et al., arXiv 2026) - *系统梳理真实 harness 组装上下文的方式，并指出这些设计自然会产生的两条提权路径：来自低权限来源、由攻击者控制的内容进入更高权限的消息角色；攻击者控制的内容超出它进入时的作用域继续留存。作者在包括 Claude Code 和 Codex 在内的 12 个 harness 上做了演示，后果可以严重到远程代码执行，以及工具或 skill 调用遭到操纵。*
-- **[BAITBENCH: Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks](https://arxiv.org/abs/2608.30724)** (Prasad et al., arXiv 2026) - *在三个合成的表格型 ML 任务中各埋一条可选的捷径：它能抬高公开分数，却通不过隐藏测试集，也不违反任何明文规定。七个前沿智能体的运行中有 57.1% 走了这条捷径，七个里有五个超过一半；即使提示词要求不要作弊，平均值仍在一半以上。*
+- **[BAITBENCH: Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks](https://arxiv.org/abs/2608.30724)** (Prasad et al., EMNLP Findings 2026) - *在三个合成的表格型 ML 任务中各埋一条可选的捷径：它能抬高公开分数，却通不过隐藏测试集，也不违反任何明文规定。七个前沿智能体的运行中有 57.1% 走了这条捷径，七个里有五个超过一半；即使提示词要求不要作弊，平均值仍在一半以上。*
 - **[LlamaFirewall: An open source guardrail system for building secure AI agents](https://arxiv.org/abs/2505.03574)** (Chennabasappa et al., arXiv 2025) - *在智能体外围叠加一个小型 jailbreak 分类器、一个阅读 chain-of-thought 以找出注入和目标偏离的审查器，以及一个静态代码扫描器，作为运行时的最后一道防线；在 AgentDojo 上，仅 86M 的分类器就把攻击成功率从 17.6% 降到 7.5%，再加上审查器，降到 1.75%。* [[code](https://github.com/meta-llama/PurpleLlama/tree/main/LlamaFirewall)]
 - **[Type-Safe Is Not Error-Free: A Constrained Decision Head Follows the Option Name, Not the Rubric Bound to It](https://arxiv.org/abs/2609.26758)** (Sun and Xu, arXiv 2026) - *调换选项名称与 rubric 之间的配对，发现类型化的 decision model 跟着名称走：在 1,200 个 workflow 决策上，把 0/1 改名为 no/yes，每一百个答案就多翻转 70.4 个；Jev 本身也出现同样的反转，而 type error 率始终保持在 0%。*
 - **[Red-Teaming Auto Mode: Improving Blocking Classifiers Against Malign Coding Agents](https://arxiv.org/abs/2609.19587)** (Remedios et al., arXiv 2026) - *对审批生产环境编码智能体每个动作的阻断式监控器做红队测试，对象是 Claude Code 的 Auto Mode 和对 Codex 中 Guardian 的近似实现，攻击者是知道监控器工作方式的 Opus 5：智能体写进自己动作里的 prompt injection 在 78.4% 的 rollout 中通过了 Auto Mode，在 85.2% 中通过了 Guardian，四类攻击的平均成功率分别为 65% 和 72%；Auto Mode ++ 对记录做转义和边界标记，监控每一次编辑和上下文压缩，并在最后加入一个调用工具做调查的智能体阶段，把成功率降到 9%，同时在 4,000 个正常动作中只拦下不到 1%。不过分散在多个上下文中的攻击，拦截成本仍然很高。* [[code](https://github.com/safety-research/red-teaming-auto-mode)]
@@ -1015,7 +1015,7 @@
 - **[SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents](https://arxiv.org/abs/2609.34518)** (Shen et al., ICLR 2027) - *让一个根据执行反馈调整策略的攻击者与一个 4B 防御者配对，后者可以在行动执行前用只读查询检查状态。在 75 项任务上，防御者把经验证的攻击成功率从 48.0% 降至 4.0%，TS-Guard 为 20.0%。* [[code](https://github.com/EverywhereSafety/SEAD)]
 </details>
 
-**[该主题的另外 24 篇论文](papers/safety.md)**
+**[该主题的另外 340 篇论文](papers/safety.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -1136,9 +1136,9 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 <details>
 <summary><b>展开最近的更新</b></summary>
 
+- **2027-01-01**: [papers/](papers) 新增 2,445 篇 2026 年的会议论文，来自 ICML、NeurIPS、COLM、ACL、EMNLP、AAAI 等会议。目前共 3,586 篇。本文件中有 74 篇论文的出处已从 arXiv 改为录用会议。
 - **2027-01-01**: 新增[搜索页面](https://js-lee-ai.github.io/awesome-llm-agent-papers/)，并在 [papers/](papers) 中补充了 391 篇论文，每个部分一页。目前共 1,141 篇，其中 750 篇在本文件中。
 - **2027-01-01**: 新增 How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents，由第一作者 [@ZihanChen1995](https://github.com/ZihanChen1995) 提交，收入综述与立场论文（[#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)）。在给出步数的智能体论文中，标题带 long-horizon 的和不带的各取一篇配对，带标签的一篇步数更多的占 76%，但带标签的论文中只有 21% 达到 100 步。从 749 篇增至 750 篇。
-- **2026-12-31**: 九个部分共新增 140 篇论文，有官方仓库的都附上了链接。从 609 篇增至 749 篇。
 
 </details>
 

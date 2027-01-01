@@ -4,13 +4,13 @@ These pages continue the sections of [the main list](../README.md). A paper is l
 
 | Section | Papers |
 |---|---|
-| [📚 Surveys & Position Papers](surveys.md) | 3 |
-| [🏗️ Agent Architectures & Frameworks](architectures.md) | 16 |
-| [🧠 Planning & Reasoning](planning.md) | 41 |
-| [💾 Memory](memory.md) | 16 |
-| [🔧 Tool Use](tool-use.md) | 50 |
-| [🤝 Multi-Agent Systems](multi-agent.md) | 49 |
-| [🌐 Interactive Environments](environments.md) | 44 |
-| [🚀 Applications](applications.md) | 68 |
-| [📊 Evaluation & Benchmarks](evaluation.md) | 80 |
-| [🛡️ Safety & Alignment](safety.md) | 24 |
+| [📚 Surveys & Position Papers](surveys.md) | 65 |
+| [🏗️ Agent Architectures & Frameworks](architectures.md) | 160 |
+| [🧠 Planning & Reasoning](planning.md) | 213 |
+| [💾 Memory](memory.md) | 212 |
+| [🔧 Tool Use](tool-use.md) | 346 |
+| [🤝 Multi-Agent Systems](multi-agent.md) | 297 |
+| [🌐 Interactive Environments](environments.md) | 235 |
+| [🚀 Applications](applications.md) | 358 |
+| [📊 Evaluation & Benchmarks](evaluation.md) | 610 |
+| [🛡️ Safety & Alignment](safety.md) | 340 |
