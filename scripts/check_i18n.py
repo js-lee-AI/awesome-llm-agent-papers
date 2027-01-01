@@ -48,6 +48,7 @@ TERMS = ROOT / "scripts" / "i18n_terms.json"
 # Section and page titles, fixed per language. Keys are the English text with
 # any trailing "(N)" count removed.
 TITLES = {
+    "📈 The list in numbers": {"ko": "📈 숫자로 보는 목록", "zh": "📈 清单数据概览", "ja": "📈 数字で見るリスト", "pt": "📈 A lista em números", "es": "📈 La lista en números"},
     "✨ Highlights": {"ko": "✨ 한눈에 보기", "zh": "✨ 亮点", "ja": "✨ ハイライト", "pt": "✨ Destaques", "es": "✨ Destacados"},
     "⭐ Starter Kit": {"ko": "⭐ 스타터 키트", "zh": "⭐ 入门必读", "ja": "⭐ スターターキット", "pt": "⭐ Kit inicial", "es": "⭐ Kit de inicio"},
     "🔥 10 to Watch (2026)": {"ko": "🔥 주목할 10편 (2026)", "zh": "🔥 值得关注的 10 篇 (2026)", "ja": "🔥 注目の10本 (2026)", "pt": "🔥 10 artigos para acompanhar (2026)", "es": "🔥 10 artículos para seguir (2026)"},
@@ -86,17 +87,35 @@ SUMMARY = {
                      "pt": "<summary><b>Mostrar {n} colaboradores</b></summary>",
                      "es": "<summary><b>Mostrar {n} colaboradores</b></summary>"},
 }
+# The link at the end of a section to its page under papers/.
+MORE = {"ko": "**[이 주제의 논문 {n}편 더 보기](papers/{page})**",
+        "zh": "**[该主题的另外 {n} 篇论文](papers/{page})**",
+        "ja": "**[このテーマの論文をさらに{n}本見る](papers/{page})**",
+        "pt": "**[Mais {n} artigos sobre este tema](papers/{page})**",
+        "es": "**[Otros {n} artículos sobre este tema](papers/{page})**"}
 BACK = {"ko": "↑ 목차로 돌아가기", "zh": "↑ 返回目录", "ja": "↑ 目次に戻る",
         "pt": "↑ Voltar ao sumário", "es": "↑ Volver al índice"}
 
 # The line under each section heading that maps it to the survey's chapters.
 FIXED_LINES = {
-    "<summary><b>Show all updates</b></summary>": {
-        "ko": "<summary><b>업데이트 기록 보기</b></summary>",
-        "zh": "<summary><b>展开更新记录</b></summary>",
-        "ja": "<summary><b>更新履歴を表示</b></summary>",
-        "pt": "<summary><b>Mostrar atualizações</b></summary>",
-        "es": "<summary><b>Mostrar actualizaciones</b></summary>"},
+    "<summary><b>Show recent updates</b></summary>": {
+        "ko": "<summary><b>최근 업데이트 보기</b></summary>",
+        "zh": "<summary><b>展开最近的更新</b></summary>",
+        "ja": "<summary><b>最近の更新を表示</b></summary>",
+        "pt": "<summary><b>Mostrar atualizações recentes</b></summary>",
+        "es": "<summary><b>Mostrar actualizaciones recientes</b></summary>"},
+    "Older updates are in [UPDATES.md](UPDATES.md).": {
+        "ko": "이전 업데이트는 [UPDATES.md](UPDATES.md)에 영어로 정리되어 있습니다.",
+        "zh": "更早的更新见 [UPDATES.md](UPDATES.md)（英文）。",
+        "ja": "以前の更新は[UPDATES.md](UPDATES.md)にあります（英語）。",
+        "pt": "As atualizações anteriores estão em [UPDATES.md](UPDATES.md), em inglês.",
+        "es": "Las actualizaciones anteriores están en [UPDATES.md](UPDATES.md), en inglés."},
+    "<summary><b>Show the taxonomy from the survey</b></summary>": {
+        "ko": "<summary><b>서베이의 분류 체계 그림 보기</b></summary>",
+        "zh": "<summary><b>展开综述的分类体系图</b></summary>",
+        "ja": "<summary><b>サーベイの分類体系の図を表示</b></summary>",
+        "pt": "<summary><b>Mostrar a taxonomia do survey</b></summary>",
+        "es": "<summary><b>Mostrar la taxonomía de la revisión</b></summary>"},
     "*Corresponds to §1-§3 (Introduction, Background, Taxonomy).*": {
         "ko": "*서베이 §1-§3(서론, 배경, 분류 체계)에 해당합니다.*",
         "zh": "*对应综述 §1-§3（引言、背景、分类体系）。*",
@@ -167,8 +186,9 @@ HEADING = re.compile(r"^(#{1,6}) (.*?)(?: \((\d+)\))?\s*$")
 TOC = re.compile(r"^(\s*)- \[(.*?)(?: \((\d+)\))?\]\(#([\w-]+)\)\s*$")
 TOC_GROUP = re.compile(r"^- \*\*(.*?)\*\*\s*$")
 SUMMARY_EN = re.compile(r"^<summary><b>Show (\d+) (papers|contributors)</b></summary>\s*$")
+MORE_EN = re.compile(r"^\*\*\[(\d+) more papers? on this topic\]\(papers/([\w-]+\.md)\)\*\*$")
 BACK_EN = '<sub><a href="#contents">↑ Back to Contents</a></sub>'
-LINK = re.compile(r"\]\(([^)\s]+)\)|(?:href|src)=\"([^\"]+)\"")
+LINK = re.compile(r"\]\(([^)\s]+)\)|(?:href|src|srcset)=\"([^\"]+)\"")
 ANCHOR = re.compile(r'<a id="([^"]+)"></a>')
 CODE = re.compile(r"`([^`]+)`")
 NUM = re.compile(r"\d+(?:[.,]\d+)*")
@@ -310,6 +330,12 @@ def check_pair(src: list[str], tr: list[str], lang: str, forbidden) -> tuple[lis
             if t.strip() != want:
                 err(f"toggle should read {want!r}")
             continue
+        more = MORE_EN.match(en)
+        if more:
+            want = MORE[lang].format(n=more.group(1), page=more.group(2))
+            if t.strip() != want:
+                err(f"should read {want!r}")
+            continue
         if en.strip() in FIXED_LINES:
             want = FIXED_LINES[en.strip()][lang]
             if t.strip() != want:
@@ -377,7 +403,7 @@ def fix_counts(src: list[str], tr: list[str]) -> tuple[list[str], int]:
             m = rx.match(en)
             if m and m.group(3):
                 new = re.sub(r"\((\d+)\)(?=\]\(#|\s*$)", f"({m.group(3)})", new)
-        s = SUMMARY_EN.match(en)
+        s = SUMMARY_EN.match(en) or MORE_EN.match(en)
         if s:
             new = re.sub(r"\d+", s.group(1), new, count=1)
         if new != out[i]:

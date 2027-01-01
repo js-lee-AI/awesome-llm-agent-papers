@@ -1,0 +1,48 @@
+name: Search page
+
+# The page at https://js-lee-ai.github.io/awesome-llm-agent-papers/ and the
+# images at the top of the READMEs are built from the list, so they change
+# when the list does. A pull request only builds them.
+
+on:
+  push:
+    branches: [main]
+    paths: [README.md, papers/*, site/**, scripts/build_site.py, .github/workflows/site.yml]
+  pull_request:
+    paths: [README.md, papers/*, site/**, scripts/build_site.py, .github/workflows/site.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install fonttools brotli
+      - run: python3 scripts/build_site.py _site
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

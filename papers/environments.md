@@ -1,0 +1,48 @@
+# 🌐 Interactive Environments
+
+44 papers beyond the ones in [the main list](../README.md#environments), newest first. You can also [search everything at once](https://js-lee-ai.github.io/awesome-llm-agent-papers/).
+
+- [AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search](https://arxiv.org/abs/2612.44292) (Gao et al., ICLR 2027)
+- [Code as Policies via Geometry-Conditioned Evolution](https://arxiv.org/abs/2612.30258) (Duan et al., ICLR 2027)
+- [Reframing GUI Grounding as Intent-Level Object Detection](https://arxiv.org/abs/2612.32063) (Fan et al., ICLR 2027)
+- [The Non-Player Character Bank](https://arxiv.org/abs/2612.28679) (Zhang et al., ICLR 2027)
+- [Agentic Jigsaw Interaction Learning for Enhancing Visual Perception and Reasoning in Vision-Language Models](https://arxiv.org/abs/2510.01304) (Zeng et al., ICLR 2026)
+- [CompassNav: Steering From Path Imitation To Decision Understanding In Navigation](https://arxiv.org/abs/2510.10154) (Li et al., ICLR 2026)
+- [DriveAgent-R1: Advancing VLM-based Autonomous Driving with Active Perception and Hybrid Thinking](https://arxiv.org/abs/2507.20879) (Zheng et al., ICLR 2026)
+- [Efficient Agent Training for Computer Use](https://arxiv.org/abs/2505.13909) (He et al., ICLR 2026) - *Trains Qwen2.5-VL-72B on 312 human trajectories expanded with alternative actions from Claude 3.7 Sonnet. Success on WindowsAgentArena-V2 rises from 14.9% to 36.0%, against 17.2% with human data alone and 32.6% for Claude.* [[code](https://github.com/GAIR-NLP/PC-Agent-E)]
+- [Endowing GPT-4 with a Humanoid Body: Building the Bridge Between Off-the-Shelf VLMs and the Physical World](https://arxiv.org/abs/2511.00041) (Jian et al., ICLR 2026)
+- [Experience-based Knowledge Correction for Robust Planning in Minecraft](https://arxiv.org/abs/2505.24157) (Lee et al., ICLR 2026)
+- [Grounding Computer Use Agents on Human Demonstrations](https://arxiv.org/abs/2511.07332) (Feizi et al., ICLR 2026) - *Trains 3B and 7B models to locate desktop interface elements from 56K human-annotated screenshots. With o3 as planner, the 3B model scores 50.6 on OSWorld-Verified, close to the 51.0 of JEDI-7B, which saw far more training data.*
+- [GUI-Shift: Enhancing VLM-Based GUI Agents through Self-supervised Reinforcement Learning](https://arxiv.org/abs/2505.12493) (Gao et al., ICLR 2026)
+- [GuirlVG: Incentivize GUI Visual Grounding via Empirical Exploration on Reinforcement Learning](https://arxiv.org/abs/2508.04389) (Kang et al., ICLR 2026)
+- [How Far Are LLMs from Professional Poker Players? Revisiting Game-Theoretic Reasoning with Agentic Tool Use](https://arxiv.org/abs/2602.00528) (Lin et al., ICLR 2026)
+- [JanusVLN: Decoupling Semantics and Spatiality with Dual Implicit Memory for Vision-Language Navigation](https://arxiv.org/abs/2509.22548) (Zeng et al., ICLR 2026)
+- [Lifelong Embodied Navigation Learning](https://arxiv.org/abs/2603.06073) (Wang et al., ICLR 2026)
+- [LongHorizonUI: A Unified Framework for Robust long-horizon Task Automation of GUI Agent](https://openreview.net/forum?id=BK7Mk5d4WE) (Kang et al., ICLR 2026)
+- [MobileIPL: Enhancing Mobile Agents Thinking Process via Iterative Preference Learning](https://arxiv.org/abs/2505.12299) (Huang et al., ICLR 2026)
+- [MomaGraph: State-Aware Unified Scene Graphs with Vision-Language Models for Embodied Task Planning](https://openreview.net/forum?id=2026-Oral--1794-53589fd6) (Ju et al., ICLR 2026, oral)
+- [OmniActor: A Generalist GUI and Embodied Agent for 2D&3D Worlds](https://arxiv.org/abs/2509.02322) (Yang et al., ICLR 2026)
+- [ProPerSim: Developing Proactive and Personalized AI Assistants through User-Assistant Simulation](https://arxiv.org/abs/2509.21730) (Kim et al., ICLR 2026)
+- [ProRe: A Proactive Reward System for GUI Agents via Reasoner-Actor Collaboration](https://arxiv.org/abs/2509.21823) (Dai et al., ICLR 2026)
+- [R-WoM: Retrieval-augmented World Model For Computer-use Agents](https://arxiv.org/abs/2510.11892) (Mei et al., ICLR 2026)
+- [ReCAPA: Hierarchical Predictive Correction to Mitigate Cascading Failures](https://arxiv.org/abs/2604.21232) (Zeng et al., ICLR 2026)
+- [Scaling Synthetic Task Generation for Agents via Exploration](https://arxiv.org/abs/2509.25047) (Ramrakhya et al., ICLR 2026) - *Generates training tasks for interface agents by having a model explore each app first. A 7B agent rises from 19.5% to 40.1% on AndroidWorld, but reaches only 11.4% on OSWorld, behind UI-TARS-1.5 7B at 24.5%.*
+- [Test-Time Adaptation for LLM Agents via Environment Interaction](https://arxiv.org/abs/2511.04847) (Chen et al., ICLR 2026) - *Adapts agents to unseen environments at deployment, by a small output bias or by exploring first and noting how the site behaves. Exploration lifts GPT-4.1 from 30% to 35% on WebArena, but lowers it on three of six site groups.* [[code](https://github.com/r2llab/GTTA)]
+- [Test-Time Mixture of World Models for Embodied Agents in Dynamic Environments](https://arxiv.org/abs/2601.22647) (Jang et al., ICLR 2026)
+- [WebArbiter: A Principle-Guided Reasoning Process Reward Model for Web Agents](https://arxiv.org/abs/2601.21872) (Zhang et al., ICLR 2026)
+- [WebFactory: Automated Compression of Foundational Language Intelligence into Grounded Web Agents](https://arxiv.org/abs/2603.05044) (Fan et al., ICLR 2026)
+- [ADAM: An Embodied Causal Agent in Open-World Environments](https://arxiv.org/abs/2410.22194) (Yu and Lu, ICLR 2025)
+- [DataEnvGym: Data Generation Agents in Teacher Environments with Student Feedback](https://arxiv.org/abs/2410.06215) (Khan et al., ICLR 2025, spotlight) - *Provides environments where a teacher agent generates training data and sees the student's errors each round. In the open-ended one, the average gain over GQA, MATH and LiveCodeBench is 4.60 points, against 1.10 without that feedback.*
+- [Digi-Q: Learning Q-Value Functions for Training Device-Control Agents](https://arxiv.org/abs/2502.15760) (Bai et al., ICLR 2025)
+- [DistRL: An Asynchronous Distributed Reinforcement Learning Framework for On-Device Control Agent](https://openreview.net/forum?id=LPG8pPSfQD) (Wang et al., ICLR 2025)
+- [GenEx: Generating an Explorable World](https://arxiv.org/abs/2412.09624) (Lu et al., ICLR 2025)
+- [Grounding Multimodal Large Language Model in GUI World](https://openreview.net/forum?id=M9iky9Ruhx) (Lei et al., ICLR 2025)
+- [Learning to Contextualize Web Pages for Enhanced Decision Making by LLM Agents](https://arxiv.org/abs/2503.10689) (Lee et al., ICLR 2025)
+- [NeSyC: A Neuro-symbolic Continual Learner For Complex Embodied Tasks In Open Domains](https://arxiv.org/abs/2503.00870) (Choi et al., ICLR 2025)
+- [OSCAR: Operating System Control via State-Aware Reasoning and Re-Planning](https://arxiv.org/abs/2410.18963) (Wang and Liu, ICLR 2025)
+- [ThinkBot: Embodied Instruction Following with Thought Chain Reasoning](https://arxiv.org/abs/2312.07062) (Lu et al., ICLR 2025)
+- [Towards Realistic UAV Vision-Language Navigation: Platform, Benchmark, and Methodology](https://arxiv.org/abs/2410.07087) (Wang et al., ICLR 2025)
+- [CivRealm: A Learning and Reasoning Odyssey in Civilization for Decision-Making Agents](https://arxiv.org/abs/2401.10568) (Qi et al., ICLR 2024, spotlight)
+- [Multimodal Web Navigation with Instruction-Finetuned Foundation Models](https://arxiv.org/abs/2305.11854) (Furuta et al., ICLR 2024)
+- [Plan-Seq-Learn: Language Model Guided RL for Solving Long Horizon Robotics Tasks](https://arxiv.org/abs/2405.01534) (Dalal et al., ICLR 2024)
+- [Steve-Eye: Equipping LLM-based Embodied Agents with Visual Perception in Open Worlds](https://arxiv.org/abs/2310.13255) (Zheng et al., ICLR 2024)

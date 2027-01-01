@@ -2,15 +2,17 @@
 
 <p align="center"><a href="README.md">English</a> · <b>한국어</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.es.md">Español</a></p>
 
+<p align="center"><a href="https://js-lee-ai.github.io/awesome-llm-agent-papers/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://js-lee-ai.github.io/awesome-llm-agent-papers/banner-dark.svg"><img src="https://js-lee-ai.github.io/awesome-llm-agent-papers/banner-light.svg" width="100%" alt="목록 검색 페이지"></picture></a></p>
+
 <p align="center">
-<b>꼭 읽어야 할 논문 200편 이상, 지금도 계속 추가 중</b>: 계획하고, 기억하고, 도구를 쓰고, 서로 협력하는<br>
+<b>논문 1,000편 이상, 지금도 계속 추가 중</b>: 계획하고, 기억하고, 도구를 쓰고, 서로 협력하는<br>
 LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리한 목록입니다. 서베이 <i>“LLM Agents: A Survey”</i>를 바탕으로 만들었습니다.
 </p>
 
 <!-- Identity & credibility -->
 <p align="center">
 <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-<img src="https://img.shields.io/badge/papers-200%2B-8B2635?style=flat-square&labelColor=2b2b2b" alt="200+ curated papers">
+<img src="https://img.shields.io/badge/papers-1%2C000%2B-8B2635?style=flat-square&labelColor=2b2b2b" alt="1,000+ papers">
 <a href="https://doi.org/10.20944/preprints202608.0265.v1"><img src="https://img.shields.io/badge/DOI-10.20944%2Fpreprints202608.0265.v1-8B2635?style=flat-square&labelColor=2b2b2b" alt="DOI: 10.20944/preprints202608.0265.v1"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-8B2635?style=flat-square&labelColor=2b2b2b" alt="License: MIT"></a>
 <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-8B2635?style=flat-square&labelColor=2b2b2b" alt="PRs welcome"></a>
@@ -23,12 +25,21 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 </p>
 
 <p align="center">
-📄 <b><a href="https://www.preprints.org/manuscript/202608.0265">서베이 읽기 → “LLM Agents: A Survey”</a></b> &nbsp;·&nbsp; <a href="paper/llm-agents-a-survey.pdf">이 저장소의 PDF</a><br>📖 <b><a href="https://llm-agents-a-survey.gitbook.io/llm-agents-a-survey-docs/ko/">GitBook 온라인 책</a></b> &nbsp;·&nbsp; ⭐ <b><a href="#starter-kit">스타터 키트부터 시작하기</a></b>
+🔎 <b><a href="https://js-lee-ai.github.io/awesome-llm-agent-papers/">목록에서 검색하기</a></b><br>📄 <b><a href="https://www.preprints.org/manuscript/202608.0265">서베이 읽기 → “LLM Agents: A Survey”</a></b> &nbsp;·&nbsp; <a href="paper/llm-agents-a-survey.pdf">이 저장소의 PDF</a><br>📖 <b><a href="https://llm-agents-a-survey.gitbook.io/llm-agents-a-survey-docs/ko/">GitBook 온라인 책</a></b> &nbsp;·&nbsp; ⭐ <b><a href="#starter-kit">스타터 키트부터 시작하기</a></b>
 </p>
 
 <p align="center"><sub><i> LLM agents · LLM agent papers · autonomous agents · agentic AI · multi-agent systems · tool use · ReAct · planning · memory · agent benchmarks · agent safety &amp; prompt injection</i></sub></p>
 
+<details>
+<summary><b>서베이의 분류 체계 그림 보기</b></summary>
+
 <p align="center"><img src="assets/taxonomy.png" width="460" alt="LLM 에이전트 연구의 분류 체계"></p>
+
+</details>
+
+## 📈 숫자로 보는 목록
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://js-lee-ai.github.io/awesome-llm-agent-papers/charts-dark.svg"><img src="https://js-lee-ai.github.io/awesome-llm-agent-papers/charts-light.svg" width="100%" alt="절별, 연도별 논문 수"></picture>
 
 ## ✨ 한눈에 보기
 
@@ -39,7 +50,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 | ✍️ **한 줄 주석** | 항목마다 무엇을 기여했는지 한 줄로 적고 학회와 연도를 밝혔으며, 공식 구현이 있으면 `[code]` 링크를 붙였습니다. |
 | ⭐ **스타터 키트** | 분야의 큰 그림을 잡기 위한 [10편 목록](#starter-kit)입니다. 편마다 먼저 읽을 만한 이유를 적어 두었습니다. |
 | 🔎 **쉬운 탐색** | 섹션별 논문 수가 붙은 [목차](#contents)가 있고, 섹션마다 접고 펼 수 있습니다. |
-| 🏛️ **ICLR 논문 모음** | ICLR에 채택된 LLM 에이전트 논문을 절과 연도별로 [ICLR.md](ICLR.md)에 정리했습니다. |
+| 🖥️ **검색 페이지** | 제목, 저자, 섹션, 연도로 [목록 전체를 검색](https://js-lee-ai.github.io/awesome-llm-agent-papers/)할 수 있습니다. 이 파일이 이미 길어서 [papers/](papers)에 따로 둔 논문까지 함께 검색됩니다. |
 
 **다루는 주제:** cognitive architecture · ReAct와 추론·행동 결합 · long-horizon 계획 · 에이전트 메모리 · 도구로 확장한 LLM · 다중 에이전트 협업 · 웹 / 코드 / embodied 에이전트 · 에이전트 벤치마크와 평가 · 안전, 정렬, 간접 prompt injection.
 
@@ -187,6 +198,8 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/abs/2612.43913)** (Chen and Mu, arXiv 2026) - *arXiv 논문 1,295편의 전문을 조사해 long-horizon이라는 표현만으로 과제의 길이를 얼마나 알 수 있는지 확인한다. 2025년과 2026년의 컴퓨터 과학 논문 중 제목에 이 표현이 있고 언어 모델 시스템을 다루는 것으로 선별된 915편은 모두 포함했다. 이 표현으로 논문 사이의 순서는 짐작할 수 있다. 단계 수를 밝힌 에이전트 논문 중 제목에 이 표현이 있는 논문과 없는 논문을 하나씩 짝지으면 있는 쪽의 단계 수가 더 많은 경우가 76%이고, 과제 분야(예: 웹 사용)와 발표된 반기가 모두 같은 논문끼리는 81%다. 그러나 과제가 실제로 얼마나 긴지는 알 수 없다. 10단계 이상인 논문은 표현이 있는 쪽이 83%, 없는 쪽이 39%지만 100단계 이상은 각각 21%와 11%에 그치고, 10단계 이상인 논문끼리만 비교하면 표현이 있는 쪽의 단계 수가 더 많은 경우는 55%(구간은 42%에서 68%)뿐이다. 길다고 보는 기준을 단계 수로 밝힌 논문들에서 그 값은 6에서 1,000까지 제각각이고, 벤치마크 19개는 어떤 논문에서는 long-horizon으로 불리고 다른 논문에서는 짧은 쪽의 비교 대상으로 쓰였다. 다만 양쪽 논문의 문장으로 확인된 것은 그중 일곱 개다. 저자들은 과제에 필요한 단계 수, 시스템이 실제로 거친 단계 수, 실행 한도를 따로 적는 아홉 항목의 horizon statement를 제안한다. 표현이 있고 여러 단계의 과제를 평가한 논문 중 44%는 대표적인 단계 수를 밝히지 않아 비교에서 빠졌고, 집계한 값은 대부분 시스템이 거친 단계 수다. 표현이 없는 논문 중 과제에 필요한 단계 수를 밝힌 것은 15편뿐이며, 한 단계가 클릭 한 번일 수도 있고 파일 하나를 쓰는 일일 수도 있다. 논문을 분류한 것이 사람인지 모델인지는 적혀 있지 않고, 데이터와 코드 링크도 없다.*
 </details>
 
+**[이 주제의 논문 3편 더 보기](papers/surveys.md)**
+
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
 <a id="architectures"></a>
@@ -267,6 +280,8 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[LLMs are General Asynchronous Agents](https://arxiv.org/abs/2609.35427)** (Yakushev et al., ICLR 2027) - *캐시 블록을 공유하는 LLM 코루틴을 추가 학습 없이 병렬로 실행한다. DevOps-Gym 모니터링에서 Qwen3.6-35B-A3B의 forward pass는 3837회로 순차 에이전트의 8452회보다 적지만, 정확도는 61.76%에서 55.88%로 떨어진다.* [[code](https://github.com/dvmazur/async_llm)]
 - **[Quality-Blind Detection of Settling in Agentic AI Loops](https://arxiv.org/abs/2612.33758)** (Wang and Woisetschläger, ICLR 2027) - *산출물의 수정 내역과 수락·거부 결정만으로 에이전트 루프를 멈출 시점을 정한다. 과제군 12개에서 예산을 다 쓰면 73.3라운드에 품질이 평균 50.0%인 데 비해 이 방법은 25.3라운드에 52.4%이지만, 작은 수정이 계속 도움이 되는 경우에는 너무 일찍 멈출 수 있다.* [[code](https://github.com/core-aix/loopstop)]
 </details>
+
+**[이 주제의 논문 16편 더 보기](papers/architectures.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -349,6 +364,8 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](https://arxiv.org/abs/2612.37570)** (Fan et al., ICLR 2027) - *LLM locator로 실패한 실행의 핵심 오류를 찾고, 그 지점부터 짧게 재시도한 결과를 rubric으로 채점해 학습한다. GPT-5.6-Sol을 locator와 채점자로 쓴 9B 에이전트는 BrowseComp에서 57.9%로, GRPO의 43.5%보다 높다.* [[code](https://github.com/microsoft/FocalRL)]
 - **[Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717)** (Liu et al., ICLR 2027) - *각 도구 응답이 다음 행동에 준 영향과 최종 결과를 결합해 턴별 credit을 다시 배분한다. 3B 모델에서 GiGPO의 WebShop 성공률이 57.3%에서 64.8%로 오르지만, 모든 rollout이 실패하면 효과가 작을 수 있다.*
 </details>
+
+**[이 주제의 논문 41편 더 보기](papers/planning.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -435,6 +452,8 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://arxiv.org/abs/2612.38570)** (Tang et al., ICLR 2027) - *저장된 웹 에이전트 경험을 후보 행동을 걸러 내고 점수를 매기는 프로그램으로 바꾼다. WebArena-Lite 성공률은 같은 경험을 프롬프트에 넣기만 했을 때 22.7%인 데 비해 이 방식은 57.9%이며, 실험은 웹 과제만 다룬다.* [[code](https://github.com/MemoryAsProgram/MemAP-code)]
 </details>
 
+**[이 주제의 논문 16편 더 보기](papers/memory.md)**
+
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
 <a id="tools"></a>
@@ -512,6 +531,8 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[SimpleTIR: End-to-End Reinforcement Learning for Multi-Turn Tool-Integrated Reasoning](https://arxiv.org/abs/2509.02479)** (Xue et al., ICLR 2026) - *코드도 최종 답도 없는 턴이 포함된 trajectory를 제외해 다중 턴 RL을 안정시킨다. Qwen2.5-7B는 AIME24에서 50.5로 단순 학습의 20.8보다 높지만, 32B에서는 SFT cold start를 쓰는 ReTool보다 낮다.*
 - **[WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent](https://arxiv.org/abs/2508.05748)** (Geng et al., ICLR 2026) - *검색, 브라우징, 코드, OCR 도구를 쓰는 vision-language 리서치 에이전트를 학습시키고 BrowseComp-VL을 구축한다. 이 벤치마크에서 32B 모델은 27.0%로 GPT-4o를 쓴 OmniSearch의 16.3%보다 높지만, HLE에서는 13.6%로 o4-mini의 16.0%보다 낮다.* [[code](https://github.com/Alibaba-NLP/DeepResearch)]
 </details>
+
+**[이 주제의 논문 50편 더 보기](papers/tool-use.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -599,6 +620,8 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[The Trace Is the State: Unbiased Credit Assignment for LLM Agent Teams](https://arxiv.org/abs/2603.06859)** (Chen et al., ICLR 2027) - *메시지를 다른 것으로 바꾸고 이후 에이전트를 최종 보상까지 다시 실행해 그 메시지의 가치를 매긴다. 이 기여도로 학습한 Qwen3-4B 에이전트 2개짜리 팀은 MATH500에서 82.8%로 MAGRPO의 74.5%보다 높지만, GSM8K에서는 둘 다 93.4%이며, 과제는 모두 수학이다.* [[code](https://github.com/EIT-EAST-Lab/C3)]
 - **[Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems](https://arxiv.org/abs/2610.31105)** (Minegishi et al., ICLR 2027) - *정답이 없는 이름 짓기 게임에 같은 계열의 모델들을 섞어 참여시킨다. 일곱 계열에서 가장 강한 모델의 이름이 채택되는 비율은 52%에서 79% 사이로 우연 수준인 33%보다 높으며, 자유 형식 메시지와 정답이 있는 과제는 실험하지 않았다.*
 </details>
+
+**[이 주제의 논문 49편 더 보기](papers/multi-agent.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -691,6 +714,8 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[WALT: Web Agents that Learn Tools](https://arxiv.org/abs/2510.01524)** (Prabhu et al., ICLR 2026) - *웹사이트마다 오프라인으로 탐색해 검색, 필터, 게시 기능을 호출 가능한 도구로 만든다. WALT는 WebArena에서 50.1%로 skill 유도 방법인 ASI의 40.4%보다 높지만, 사람의 78.2%에는 못 미친다.* [[code](https://github.com/SalesforceAIResearch/WALT)]
 </details>
 
+**[이 주제의 논문 44편 더 보기](papers/environments.md)**
+
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
 <a id="applications"></a>
@@ -779,6 +804,8 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents](https://arxiv.org/abs/2609.30725)** (Hu et al., ICLR 2027) - *Claude Code와 Mini-SWE-Agent의 trajectory 1,200개에서 반복되는 읽기, 스크립트, 테스트를 분석했으며, 이런 반복은 과제 비용의 최대 22.77%를 차지한다. 개발자가 작성한 skill은 여덟 개 설정 중 다섯 개에서 비용을 안정적으로 줄였지만, CodeGraph 검색은 어느 설정에서도 그러지 못했다.*
 - **[RMA: Context-Orchestrated Research Math Agents](https://arxiv.org/abs/2605.22875)** (Zhao et al., ICLR 2027) - *증명, 미해결 문제, 과거 시도를 타입이 지정된 저장소에 보관하고 증명 단계마다 컨텍스트를 구성한다. 블라인드 평가에서 수학자들은 held-out 증명 30개 중 25개를 통과시켰으며, 저장소를 요약 메모리로 바꾸면 30개 중 16개에 그쳤다.* [[code](https://github.com/FLAIR-lab-gatech/ResearchMathAgent)]
 </details>
+
+**[이 주제의 논문 68편 더 보기](papers/applications.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -884,6 +911,8 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](https://arxiv.org/abs/2612.44359)** (Zhang et al., ICLR 2027) - *에이전트가 소스를 보지 않고 실제 웹 애플리케이션 40개를 다시 만들게 하고, 인터페이스, 서비스, 데이터베이스에 걸친 테스트 14,302개로 검사한다. 다섯 개 모델 중 가장 좋은 모델이 테스트의 41.02%를 통과하며, 어느 애플리케이션에서도 95%에 도달한 모델은 없다.* [[code](https://github.com/NJUNLP/webProgramBench)]
 </details>
 
+**[이 주제의 논문 80편 더 보기](papers/evaluation.md)**
+
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
 <a id="safety"></a>
@@ -985,6 +1014,8 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse](https://arxiv.org/abs/2612.34327)** (Sun et al., ICLR 2027) - *11개 앱에 걸친 유해한 소셜 미디어 과제 150개로 multimodal 모델 10개를 시험한다. GPT-6-Astra는 공격이 없어도 노골적으로 유해한 요청의 52%를 완수하고, 지시와 스크린샷에서 유해한 단서를 숨기면 88%를 완수한다.* [[code](https://github.com/ymsun2020/BadPhoneAgent_ICLR_Code)]
 - **[SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents](https://arxiv.org/abs/2609.34518)** (Shen et al., ICLR 2027) - *실행 피드백에 적응하는 공격자와, 행동을 실행하기 전에 읽기 전용 질의로 상태를 확인할 수 있는 4B 방어자를 짝지운다. 75개 과제에서 방어자를 쓰면 검증된 공격 성공률이 48.0%에서 4.0%로 떨어져, TS-Guard를 쓸 때의 20.0%보다 낮다.* [[code](https://github.com/EverywhereSafety/SEAD)]
 </details>
+
+**[이 주제의 논문 24편 더 보기](papers/safety.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -1103,68 +1134,12 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 ## 🗓️ 업데이트 기록
 
 <details>
-<summary><b>업데이트 기록 보기</b></summary>
+<summary><b>최근 업데이트 보기</b></summary>
 
+- **2027-01-01**: [검색 페이지](https://js-lee-ai.github.io/awesome-llm-agent-papers/)를 만들었습니다. 논문 391편을 더 추가해 [papers/](papers)에 섹션마다 한 페이지씩 정리했습니다. 모두 1,141편이고, 그중 750편이 이 파일에 있습니다.
 - **2027-01-01**: 제1저자 [@ZihanChen1995](https://github.com/ZihanChen1995)가 보내 준 How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents를 서베이와 포지션 페이퍼 절에 추가했습니다([#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)). 단계 수를 밝힌 에이전트 논문 중 제목에 long-horizon이 있는 논문과 없는 논문을 하나씩 짝지으면 있는 쪽의 단계 수가 더 많은 경우가 76%였지만, 제목에 이 표현이 있는 논문 중 100단계 이상인 것은 21%뿐이었습니다. 749편에서 750편으로 늘었습니다.
-- **2026-12-31**: 2024년부터 2027년까지 ICLR에 채택된 논문 140편을 아홉 개 절에 추가하고, 공식 레포가 있으면 링크를 달았습니다. 새 페이지 [ICLR.md](ICLR.md)에는 README에 다 싣지 못한 논문까지 포함해 제가 찾은 ICLR의 LLM 에이전트 논문 578편을 정리했습니다. 2027년은 프로그램이 아직 공개되지 않아 저자가 채택되었다고 밝힌 논문만 넣었습니다. 609편에서 749편으로 늘었습니다.
-- **2026-12-31**: 저자 [@sunggukcha](https://github.com/sunggukcha)가 보내 준 AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?을 평가와 벤치마크 절에 추가했습니다([#57](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/57)). 대본으로 만든 전화 통화에서, 평가한 음성 비서 셋은 근거가 없는 웹 질문의 22%에서 99%까지 검색을 건너뛰었고, 정답의 절반은 질문이 끝난 지 5초가 지나도 끝나지 않았습니다. 608편에서 609편으로 늘었습니다.
-- **2026-12-31**: 제1저자 [@stablegradients](https://github.com/stablegradients)가 보내 준 Tail-Likelihood Reinforcement Learning (TailRL)을 계획과 추론 절에 추가했습니다([#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)). 평균보다 드문 높은 보상이 나올 확률을 높이도록 학습하는 방법으로, ScreenSpot-Pro에서 Qwen2.5-VL-3B는 RLOO가 1,024번 클릭해야 얻는 성적에 8번 만에 도달합니다. 다만 1,024번 클릭하면 학습하지 않은 모델이 둘보다 더 많은 문항을 맞힙니다. 607편에서 608편으로 늘었습니다.
-- **2026-12-31**: 제1저자 [@ShreyasFadnavis](https://github.com/ShreyasFadnavis)가 보내 준 Weight-Space Model Pruning을 응용 분야 절에 추가했습니다([#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)). 코딩 에이전트 여섯이 학습된 모델 열 개의 가중치를 고쳐 가지치기했고, 결과 60개 중 34개가 에이전트가 보지 못한 테스트를 통과했습니다. 통과한 것 중 가장 나은 모델들은 연산량을 중앙값 기준 7.8% 줄였습니다. 606편에서 607편으로 늘었습니다.
-- **2026-12-26**: 제1저자 [@yagobski](https://github.com/yagobski)가 [#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)에서 제안한 Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents를 안전과 정렬 절에 추가했습니다. 공격자가 없어도 에이전트가 학습한 노트와 절차는 학습한 적 없는 맥락에서 정책상 금지된 공개를 1.7배에서 3.2배로 늘리며, 각 항목을 그것이 나온 맥락에 묶어 두면 이 증가가 사라집니다. 605편에서 606편으로 늘었습니다.
-- **2026-12-26**: 일곱 편 모두의 저자이자 다섯 편의 제1저자인 [@1mocat](https://github.com/1mocat)가 보내 준 에이전트 보안 논문 일곱 편 RedCode, RedCodeAgent, BlueCodeAgent, DecodingTrust-Agent Platform (DTap), AgentCIScope, Where You Inject Matters, DecodingTrust-Lab을 안전과 정렬 절에 추가했습니다([#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)). DTap에서는 시험한 에이전트 중 가장 강한 Claude Code도 공격의 25.2%에 뚫렸고, AgentCIScope에서는 모든 에이전트가 과제의 32.5% 이상에서 보호해야 할 정보를 유출했습니다. 598편에서 605편으로 늘었습니다.
-- **2026-12-26**: 저자 [@Zaious](https://github.com/Zaious)가 보내 준 Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems를 서베이와 포지션 페이퍼 절에 추가했습니다([#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)). 같은 에이전트라도 주변 에이전트의 역할에 따라 사람이 다르게 검사한다고 예측하고, 이 예측을 검증할 설계를 내놓았지만 아직 검증하지는 않았습니다. 597편에서 598편으로 늘었습니다.
-- **2026-12-26**: 공동 제1저자 중 한 명인 [@shim0114](https://github.com/shim0114)가 보내 준 AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation을 에이전트 아키텍처와 프레임워크 절에 추가했습니다([#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)). 코딩 에이전트가 동결된 FLUX.2 klein 4B에 맞춰 쓴 harness는 held-out MultiBanana 과제에서 점수를 10점 만점에 5.72에서 7.37로 올려 Nano Banana Pro와 비슷한 수준이 됩니다. 596편에서 597편으로 늘었습니다.
-- **2026-12-22**: 제1저자 [@ZhixuDu](https://github.com/ZhixuDu)가 보내 준 AUDITA를 다중 에이전트 시스템 절에 추가했습니다([#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)). planner, 풀이, 집계, 검증 에이전트로 이루어진 GSM8K 파이프라인에 결함을 주입한 실행에서 에이전트별 책임 오차는 0.170으로, Who&When의 LLM 심판(0.589)보다 낮았습니다. 이 오차는 논문이 직접 정한 책임 정의로 만든 정답을 기준으로 측정한 것입니다. 595편에서 596편으로 늘었습니다.
-- **2026-12-10**: 공동 제1저자 [@HeartyHaven](https://github.com/HeartyHaven)가 보내 준 Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?을 평가와 벤치마크 절에 추가했습니다([#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)). 결함 있는 분류기의 가중치를 고치는 LLM은 결함을 알려 주고 모델을 실행하게 하면 실행의 62%를 통과했지만, 결함을 알리지 않고 가중치를 텍스트로만 읽게 하면 4%만 통과했습니다. 594편에서 595편으로 늘었습니다.
-- **2026-12-10**: 제1저자 [@xdotli](https://github.com/xdotli)가 보내 준 Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks를 응용 분야 절에 추가했습니다([#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)). 물리학 과제로만 RL 학습을 한 이 모델은 여러 과학 분야를 다루는 Terminal-Bench-Science에서 과제의 10.0%를 통과해, 같은 방식으로 돌린 기반 모델의 5.8%보다 높았습니다. 593편에서 594편으로 늘었습니다.
-- **2026-12-07**: 저자 중 한 명인 [@WhymustIhaveaname](https://github.com/WhymustIhaveaname)가 보내 준 What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification을 서베이와 포지션 페이퍼 절에 추가했습니다([#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)). 이 서베이가 분류한 자율 연구 시스템 56개 가운데 논문 수준 주장의 일부를 공개 전에 막을 수 있는 시스템은 네 개이고, 원고 전체를 막을 수 있는 시스템은 없습니다. 592편에서 593편으로 늘었습니다.
-- **2026-12-07**: 제1저자 [@zhuqinfeng1999](https://github.com/zhuqinfeng1999)가 보내 준 LEASH: Stay Safe in Agentic Robotics를 안전과 정렬 절에 추가했습니다([#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)). 실제 로봇 과제 13개에서 위해율이 15%에서 38% 사이였던 planner 네 개가 LEASH의 공유 안전 정책과 게이트를 쓰자 한 번도 위해를 일으키지 않았습니다. 591편에서 592편으로 늘었습니다.
-- **2026-12-04**: 제1저자 [@ADu2021](https://github.com/ADu2021)가 보내 준 AgentRoboCritic을 평가와 벤치마크 절에 추가했습니다([#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)). 조작 벤치마크 12개에서 GPT-6 Astra가 실패한 행동의 54%는 잡기 실패였고, 실패의 57.7%는 같은 에피소드 안에서 나중에 바로잡혔습니다. 590편에서 591편으로 늘었습니다.
-- **2026-12-04**: 저자 중 한 명인 [@stephmilani](https://github.com/stephmilani)가 보내 준 The PokeAgent Challenge를 상호작용 환경 절에 추가했습니다([#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)). NeurIPS 2025 대회에서 배틀 상위권 참가작은 모두 RL이나 탐색을 썼고, 첫 체육관까지 가는 스피드런의 최고 기록은 40분으로 최상위 사람 스피드러너의 18분보다 느렸습니다. 589편에서 590편으로 늘었습니다.
-- **2026-12-01**: 제1저자 [@ruoyuxie](https://github.com/ruoyuxie)가 보내 준 Over-Searching in Search-Augmented Large Language Models를 평가와 벤치마크 절에 추가했습니다([#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)). 아홉 모델 평균으로 Wikipedia 검색 도구를 쓰면 정답률은 55.5%에서 68.8%로 오르지만, 답할 수 없는 질문에서 답을 삼가는 비율은 54.7%에서 47.7%로 떨어집니다. 588편에서 589편으로 늘었습니다.
-- **2026-11-28**: 제1저자 [@sunyuhan19981208](https://github.com/sunyuhan19981208)가 보내 준 MultiAgent-OPD를 다중 에이전트 시스템 절에 추가했습니다([#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)). 일곱 QA 데이터셋에서 Searcher를 고정된 교사로 학습시키면 정확 일치가 38.68%이고, 최종 답 보상으로 학습시키면 검색을 하지 않게 되어 17.78%에 그칩니다. 587편에서 588편으로 늘었습니다.
-- **2026-11-14**: 제1저자 [@nishadsinghi](https://github.com/nishadsinghi)가 보내 준 Think Twice, Act Once (VegAS)를 계획과 추론 절에 추가했습니다([#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)). LangR에서 미세 조정한 검증기로 후보 16개 중 행동을 고르면 성공률이 65%에서 71%로 오르고, 같은 모델을 zero-shot 검증기로 쓰면 64%입니다. 586편에서 587편으로 늘었습니다.
-- **2026-11-14**: 제1저자 [@wangyz1999](https://github.com/wangyz1999)가 보내 준 Who Remembers What? (MixUA)를 메모리 절에 추가했습니다([#37](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/37)). 합성 사용자 다섯 명과 에이전트 구성 일곱 개에서 교훈을 네 공유 범위로 나누면 3라운드 통과율이 메모리 없이 72.0%에서 89.8%로 오릅니다. 585편에서 586편으로 늘었습니다.
-- **2026-11-14**: 제1저자 [@Qile-J](https://github.com/Qile-J)가 보내 준 SwarmEvolve를 다중 에이전트 시스템 절에 추가했습니다([#36](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/36)). Qwen3 8B와 GPU 한 장으로 한 시간 동안 돌리면 수학과 과학 계산 문제 21개에서 평균 0.804를 받아, 공개된 세 프레임워크의 0.642에서 0.700보다 높습니다. 584편에서 585편으로 늘었습니다.
-- **2026-11-14**: 제1저자 [@haoranlustat](https://github.com/haoranlustat)가 보내 준 NeuroMAS를 다중 에이전트 시스템 절에 추가했습니다([#35](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/35)). BBH Navigate에서 노드 일곱 개짜리 시스템을 학습된 작은 시스템에서 키우면 51.0%에 이르고, 처음부터 학습시키면 40.5%에 그칩니다. 583편에서 584편으로 늘었습니다.
-- **2026-11-06**: 저자 중 한 명인 [@ybkim95](https://github.com/ybkim95)가 보내 준 Collaborative Intelligence Benchmark, TeamGym, TeamBench를 평가와 벤치마크 절에 추가했습니다([#34](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/34)). TeamGym에서는 결정에 필요한 사실을 한 모델에 모두 주는 대신 팀에 나눠 주면 성공률이 63.4%에서 40.5%로 떨어집니다. 580편에서 583편으로 늘었습니다.
-- **2026-11-05**: 제1저자 [@passionate11](https://github.com/passionate11)가 보내 준 EC2-Bench를 평가와 벤치마크 절에 추가했습니다([#33](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/33)). 엣지에 Qwen3.7-Plus를 두면 클라우드 모델을 끌어들이는 네 방식의 완료도 차이는 3.67점이고, 클라우드가 보게 되는 민감 정보 비율의 차이는 66.23점입니다. 579편에서 580편으로 늘었습니다.
-- **2026-11-02**: 제1저자 [@ChaoYue0307](https://github.com/ChaoYue0307)가 보내 준 Harness Engineering for Language Agents를 서베이와 포지션 페이퍼 절에 추가했습니다([#27](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/27)). 63편을 살펴보니 논문과 벤치마크 38편은 인터페이스와 관측 가능성을 가장 자주 앞세웠고, 엔지니어링 노트 25편은 runtime, control, 거버넌스를 앞세웠습니다. 578편에서 579편으로 늘었습니다.
-- **2026-11-02**: 공동 제1저자 [@WhymustIhaveaname](https://github.com/WhymustIhaveaname)가 보내 준 AgonAlpha와 AutoSR을 응용 분야 절에 추가했습니다([#32](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/32)). AutoSR은 발표된 기호 회귀 시스템 12개가 모두 풀지 못한 cp3-bench 문제 세 개에서 정확한 수식을 찾았고, 문제마다 성공한 실행 하나를 보고했습니다. 576편에서 578편으로 늘었습니다.
-- **2026-10-28**: 제1저자 [@dolev31](https://github.com/dolev31)가 보내 준 TabAgent를 도구 사용 절에 추가했습니다([#30](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/30)). 에이전트 자신의 실행 기록으로 학습한 분류기가 AppWorld에서 GPT-5.4의 도구 후보 선별을 호출당 7.5초 대신 약 3ms로 대신했고, 실제 에이전트의 과제 성공률은 29.2%에서 27.1%가 되었는데, 과제 24개로는 구별할 수 없는 차이입니다. 575편에서 576편으로 늘었습니다.
-- **2026-10-28**: 제1저자 [@WhymustIhaveaname](https://github.com/WhymustIhaveaname)가 보내 준 SciΠvot를 평가와 벤치마크 절에 추가했습니다([#29](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/29)). 에이전트의 연구 계획과 선임 연구자가 바로잡은 계획 중 하나를 고르게 하자, 가장 좋은 프런티어 모델이 63.5%로 프로젝트를 처음 본 연구자들의 73.4%에 못 미쳤습니다. 574편에서 575편으로 늘었습니다.
-- **2026-10-28**: 공동 제1저자 [@passionate11](https://github.com/passionate11)가 보내 준 ToolMaster를 도구 사용 절에 추가했습니다([#28](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/28)). 도구를 먼저 시험해 보도록 학습한 Qwen2.5-7B는 StableToolBench에서 66.4로, 따로 학습하지 않은 GPT-4o의 60.2를 앞섰습니다. 573편에서 574편으로 늘었습니다.
-- **2026-10-19**: 제1저자 [@segevshlomovIBM](https://github.com/segevshlomovIBM)가 보내 준 From Benchmarks to Business Impact를 응용 분야 절에 추가했습니다([#25](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/25)). 아직 정식 운영 전인 채용 업무 시범에서 IBM의 CUGA 에이전트는 새 BPO-TA의 과제 26개에 정확도 87%를 냈습니다. 572편에서 573편으로 늘었습니다.
-- **2026-10-17**: 제1저자 [@KhanCold](https://github.com/KhanCold)가 보내 준 MerchantBench를 평가와 벤치마크 절에 추가했습니다([#24](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/24)). 온라인 상점을 시뮬레이션상 365일 동안 운영한 뒤, LLM 설정 16개 중 가장 좋은 것도 사람 참가자 평균 순자산의 27.3%에 그쳤습니다. 571편에서 572편으로 늘었습니다.
-- **2026-10-16**: 제1저자 [@cnsdqd-dyb](https://github.com/cnsdqd-dyb)가 보내 준 Super Research를 평가와 벤치마크 절에 추가했습니다([#23](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/23)). 연구 질문 300개에서 시스템 12개 중 가장 높은 Gemini Deep Research도 100점 만점에 28.62점이었습니다. 570편에서 571편으로 늘었습니다.
-- **2026-10-15**: 저자 중 한 명인 [@lkaesberg](https://github.com/lkaesberg)가 보내 준 Voting or Consensus?, Stay Focused, MALLM을 다중 에이전트 시스템 절에, Spatial-Gym을 평가와 벤치마크 절에 추가했습니다([#22](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/22)). Spatial-Gym에서 open-weight 모델 여덟 개 중 가장 좋은 모델은 격자 퍼즐의 16.0%를 풀었고, 사람은 98.0%를 풀었습니다. 566편에서 570편으로 늘었습니다.
-- **2026-10-14**: 2026년 9월 중순 이후 나온 논문 30편을 절마다 세 편씩 추가했습니다. 부정적인 결과를 보고한 논문이 여럿인데, 그중 하나에서는 코딩 벤치마크가 정답으로 판정한 에이전트 실행의 34.4%가 과제에 적힌 요구 사항을 어겼습니다. 536편에서 566편으로 늘었습니다.
-- **2026-10-12**: SELF를 계획과 추론 절에, EFRE를 메모리 절에 추가했습니다([@markovchain-builder](https://github.com/markovchain-builder), [#21](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/21)). SELF는 보상 없이 에이전트를 학습시키는 방법으로, Qwen3-8B에서 τ-bench Retail 성공률이 43.2%이고 보상으로 학습한 GRPO는 39.1%입니다. 534편에서 536편으로 늘었습니다.
-- **2026-10-03**: 제1저자 [@ZhishanQ](https://github.com/ZhishanQ)가 보내 준 TraceDance를 평가와 벤치마크 절에 추가했습니다([#20](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/20)). 실제 에이전트 세션으로 테스트를 만드는 논문인데, 다음 단계로 넘어가기 전에 확인이 필요한 사례에서 frontier LLM 아홉 개의 통과율은 8.1%였습니다. 533편에서 534편으로 늘었습니다.
-- **2026-09-30**: 공개 GitHub 프로젝트 2,170개가 Jev를 어떻게 쓰는지 분석한 Jev in the Wild를 서베이와 포지션 페이퍼 절에 추가했습니다([@Gavin-M34](https://github.com/Gavin-M34), [#19](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/19)). 532편에서 533편으로 늘었습니다.
-- **2026-09-24**: 브라질 포르투갈어판과 스페인어판을 추가했습니다. GitBook 온라인 책도 두 언어로 읽을 수 있습니다.
-- **2026-09-24**: 서베이를 [GitBook](https://llm-agents-a-survey.gitbook.io/llm-agents-a-survey-docs/ko/)에 온라인 책으로 올렸습니다. 이 분야를 처음 접하는 분을 위해 기본 개념부터 설명합니다.
-- **2026-09-24**: 한국어, 간체 중국어, 일본어판을 추가했습니다. 맨 위에서 언어를 고를 수 있습니다. 설명과 본문은 번역했고, 논문 제목과 전문 용어는 영어 그대로 두었습니다. 번역하면서 문장 중간에서 끊긴 설명과 1저자가 빠진 항목을 찾아 고쳤습니다.
-- **2026-09-23**: 논문 열두 편을 추가했습니다. 에이전트 루프 안에서 글을 쓰는 대신 정해진 선택지 중 하나를 고르고, 확신이 없으면 LLM에 넘기는 모델을 다룬 논문들입니다. Jev가 공개되면서 이런 방식이 널리 알려졌고, 열두 편 중 네 편은 Jev를 직접 다룹니다. 그중 한 편에서는 Jev가 type error를 한 번도 내지 않았지만, 선택지에 적힌 rubric이 아니라 선택지 이름만 보고 답을 골랐습니다. 520편에서 532편으로 늘었습니다.
-- **2026-09-16**: 커뮤니티 기여 세 건을 병합했으며, 모두 논문 저자가 직접 보내 주셨습니다. 추가한 논문은 harness 변화를 고려한 TaoLive 학습 보고서([@sunyuhan19981208](https://github.com/sunyuhan19981208), [#15](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/15)), 그리고 Steer, Don't Solve와 DRACO([@shubhamrgandhi](https://github.com/shubhamrgandhi), [#16](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/16)와 [#17](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/17))입니다. 설명에는 논문에 나온 수치를 넣었습니다. TaoLive 설명 첫머리에는 고정 harness로 fine-tuning하면 instruction following이 7.7점 떨어지지만 harness 상태 증강은 떨어지지 않는다는 결과를 적었습니다. 517편에서 520편으로 늘었습니다.
-- **2026-09-16**: 기여자 표도 각 절처럼 접었다 펼 수 있게 했고, 표의 인원수도 `sync_counts.py`가 자동으로 맞춥니다.
-- **2026-09-07**: 2026년 5월 이후 나온 논문 20편을 절마다 두 편씩 추가했습니다. LoopArena는 저자 중 한 명인 [@burgerseater](https://github.com/burgerseater)가 [#14](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/14)에서 추천한 논문입니다. 부정적인 결과를 보고한 논문이 여럿인데, 그중 하나에서는 frontier 에이전트가 프롬프트로 하지 말라고 해도 실행의 57%에서 미리 심어 둔 지름길을 택했습니다. 497편에서 517편으로 늘었습니다.
-- **2026-09-03**: 세 편 모두에 저자로 참여한 [@dukesun99](https://github.com/dukesun99)가 보내 준 논문 세 편입니다([#13](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/13)). Corpus2Skill은 메모리에, OrchMAS는 다중 에이전트 시스템에, Information Retrieval Misses the Mark for LLM Agents는 서베이와 포지션 페이퍼에 넣었습니다. 마지막 논문은 이 목록에 처음 실린 SSRN 논문입니다. Corpus2Skill 설명에는 데이터셋 열한 개에 대한 결과를 넣었습니다. 그중 세 개에서는 코퍼스 탐색 방식의 성능이 더 낮았습니다. 494편에서 497편으로 늘었습니다.
-- **2026-08-25**: 저자 중 한 명인 [@zhongzero](https://github.com/zhongzero)가 ForeDreamer를 메모리에 추가했습니다([#12](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/12)). 설명 첫 문장에는 이 시스템의 차별점을 적었습니다. 이 시스템은 검색 결과를 곧바로 에이전트에 넣지 않고, 예측하기 전에 웹에서 찾은 근거를 구조화된 메모리로 정리해 둡니다. 493편에서 494편으로 늘었습니다.
-- **2026-08-20**: 2026년 8월 논문 20편을 절마다 두 편씩 추가했습니다. 부정적인 결과를 보고한 논문이 여럿인데, 모델 규모를 키워도 다국어 성능 격차가 줄지 않는다는 연구가 그 예입니다. 473편에서 493편으로 늘었습니다.
-- **2026-08-20**: 병합한 커뮤니티 기여는 Dr. Bench([@reacher-z](https://github.com/reacher-z), [#7](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/7))와 CityReal([@Nicolas99-9](https://github.com/Nicolas99-9), [#10](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/10)) 두 건입니다. 471편에서 473편으로 늘었습니다.
-- **2026-08-12**: 커뮤니티 기여 네 건을 병합했습니다. Ouroboros([@razzant](https://github.com/razzant), [#8](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/8)), CORAL([@BobbyZhouZijian](https://github.com/BobbyZhouZijian), [#9](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/9)), 그리고 WebAgent와 world model로 보강한 웹 에이전트([@JEONGSEJIN](https://github.com/JEONGSEJIN), [#6](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/6))입니다. 바로 위 항목에서 복사되어 들어온 코드 링크 하나는 뺐습니다. 467편에서 471편으로 늘었습니다.
-- **2026-08-08**: 2026년 8월 논문 16편을 열 개 절 전체에 추가했고, 공식 저장소가 있으면 링크를 달았습니다. 451편에서 467편으로 늘었습니다.
-- **2026-08-08**: 이전에 논문을 한꺼번에 추가하면서 설명 아홉 개가 문장 중간에서 잘렸는데, 모두 고쳤습니다. Agon에는 [@WhymustIhaveaname](https://github.com/WhymustIhaveaname)이 [#5](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/5)에서 알려 준 `[code]` 링크를 달았습니다. 이런 문제는 이제 `scripts/check_glosses.py`로 검사합니다.
-- **2026-08-06**: 서베이가 Preprints.org에 DOI `10.20944/preprints202608.0265.v1`로 게재되었습니다. 이제 인용 블록, `CITATION.cff`, 상단 링크가 이 저장소의 PDF 대신 버전이 명시된 기록을 가리킵니다.
-- **2026-07-31**: 2026년 7월 논문 30편을 절마다 세 편씩 추가했고, 공식 저장소가 있으면 링크를 달았습니다. 421편에서 451편으로 늘었습니다.
-- **2026-07-26**: ClawBench 관리에 참여하고 있는 [@reacher-z](https://github.com/reacher-z)가 ClawBench를 평가와 벤치마크에 추가했습니다. 420편에서 421편으로 늘었습니다.
-- **2026-07-25**: 첫 커뮤니티 기여입니다. [@jinmang2](https://github.com/jinmang2)가 에이전트 메모리 시스템 +6개(MemoryOS, Zep, Nemori, MemOS, G-Memory, ACE)를, [@WhymustIhaveaname](https://github.com/WhymustIhaveaname)이 연구 에이전트·orchestration 논문 +3편(AutoNumerics, OptimAI, PerspectiveGap)을 보내 주었습니다.
-- **2026-07-19**: 2026년 1월부터 7월까지 나온 논문 78편을 열 개 절 전체에 추가했고, 공식 저장소가 있으면 링크를 달았습니다.
-- **2026-07-19**: 2026년 1월부터 5월까지 나온 논문 30편(절마다 세 편)을 추가했고, 공식 저장소가 있으면 링크를 달았습니다.
-- **2026-07-16**: 2026년 6월과 7월 논문 50편을 열 개 절 전체에 추가했고, 공식 저장소가 있으면 링크를 달았습니다.
-- **2026-07-12**: 2026년 논문 42편을 열 개 절 전체에 추가했습니다. 실시간 스타 수를 보여 주는 **주목할 10편 (2026)** 절을 새로 만들고, 관련 목록에는 실시간 스타 배지를 달았습니다. 211편에서 253편으로 늘었습니다.
-- **2026-07-09**: agentic RL, 프로토콜, deep research, frontier 평가와 안전에 관한 논문 27편을 추가했습니다. 184편에서 211편으로 늘었습니다.
-- **2026-07-08**: 첫 공개입니다. 설명을 단 논문 184편을 서베이의 분류 체계에 따라 정리했습니다.
+- **2026-12-31**: 아홉 개 섹션에 논문 140편을 추가하고, 공식 레포가 있으면 링크를 달았습니다. 609편에서 749편으로 늘었습니다.
 
 </details>
+
+이전 업데이트는 [UPDATES.md](UPDATES.md)에 영어로 정리되어 있습니다.

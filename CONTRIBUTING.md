@@ -12,6 +12,8 @@ Add an entry to the correct section of [`README.md`](README.md), matching the ex
 
 Then open a pull request.
 
+The pages under [`papers/`](papers) continue the sections of `README.md` for papers that don't fit there. Check both before adding a paper, or use the [search page](https://js-lee-ai.github.io/awesome-llm-agent-papers/).
+
 ## Requirements
 
 - A working **arXiv or DOI link** is mandatory.
@@ -29,6 +31,8 @@ python3 scripts/sync_counts.py
 ```
 
 It recounts every section and updates all three. CI runs `sync_counts.py --check` on pull requests touching `README.md` and fails if the numbers disagree with the actual entries.
+
+The pages under `papers/` have counts too, and `python3 scripts/sync_papers.py` takes care of those. It also reports a paper that is listed twice. The search page is built from the list after every merge, so there is nothing to edit there.
 
 To have it run automatically before each commit, enable the repo's hooks once per clone:
 

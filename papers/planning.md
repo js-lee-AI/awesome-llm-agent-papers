@@ -1,0 +1,45 @@
+# 🧠 Planning & Reasoning
+
+41 papers beyond the ones in [the main list](../README.md#planning), newest first. You can also [search everything at once](https://js-lee-ai.github.io/awesome-llm-agent-papers/).
+
+- [DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints](https://arxiv.org/abs/2612.47551) (Lee et al., ICLR 2027) - *Reserves execution funds before drafting more plans and repairs only after large shortfalls, failed actions or unaffordable routes. Spends 15-22% less than tuned baselines on five benchmarks; gains of 0 to 3.0 points lack paired intervals.*
+- [Generate Multiple Actions, Execute One: Experience-Guided Action Selection for LLM Agent Reinforcement Learning](https://arxiv.org/abs/2612.36829) (Guo et al., ICLR 2027)
+- [Matched-Context Group Policy Optimization for LLM Agent Training](https://arxiv.org/abs/2610.13755) (Zhang et al., ICLR 2027)
+- [Tree-Aware Posterior Distillation for Long-Horizon Agentic Reinforcement Learning](https://arxiv.org/abs/2610.23181) (Zou et al., ICLR 2027)
+- [Adaptive Social Learning via Mode Policy Optimization for Language Agents](https://arxiv.org/abs/2505.02156) (Wang et al., ICLR 2026)
+- [Agentic Reinforcement Learning with Implicit Step Rewards](https://arxiv.org/abs/2509.19199) (Liu et al., ICLR 2026) - *Trains a process reward model alongside the policy to score each step. VisualSokoban success is 91.7% against 86.3% for plain RLOO, the best baseline; the 2.4-point WebShop lead over GiGPO is within one standard deviation.*
+- [ATLAS: Constraints-Aware Multi-Agent Collaboration for Real-World Travel Planning](https://arxiv.org/abs/2509.25586) (Choi et al., ICLR 2026)
+- [BED-LLM: Intelligent Information Gathering with LLMs and Bayesian Experimental Design](https://arxiv.org/abs/2508.21184) (Choudhury et al., ICLR 2026)
+- [Code Driven Planning with Domain-Adaptive Selector](https://openreview.net/forum?id=yDbJHQlrbf) (Tian et al., ICLR 2026)
+- [DreamPhase: Offline Imagination and Uncertainty-Guided Planning for Large-Language-Model Agents](https://openreview.net/forum?id=81PJ2KPnmK) (Hamidi et al., ICLR 2026)
+- [Dynamic Speculative Agent Planning](https://arxiv.org/abs/2509.01920) (Guan et al., ICLR 2026)
+- [From Assumptions to Actions: Turning LLM Reasoning into Uncertainty-Aware Planning for Embodied Agents](https://arxiv.org/abs/2602.04326) (Seo et al., ICLR 2026)
+- [Grounding Generative Planners in Verifiable Logic: A Hybrid Architecture for Trustworthy Embodied AI](https://arxiv.org/abs/2602.08373) (Wu et al., ICLR 2026)
+- [Group Verification-based Policy Optimization for Interactive Coding Agents](https://openreview.net/forum?id=RY47Tq0VsV) (Dai et al., ICLR 2026)
+- [Information Gain-based Policy Optimization: A Simple and Effective Approach for Multi-Turn Search Agents](https://arxiv.org/abs/2510.14967) (Wang et al., ICLR 2026) - *Rewards each search turn by how much it raises the policy's probability of the correct answer. The average score on seven QA datasets is 60.2 against 51.9 for GRPO with a 7B model, but training needs ground-truth answers.* [[code](https://github.com/GuoqingWang1/IGPO)]
+- [Learn the Ropes, Then Trust the Wins: Self-imitation with Progressive Exploration for Agentic Reinforcement Learning](https://arxiv.org/abs/2509.22601) (Qin et al., ICLR 2026)
+- [LLMs are Greedy Agents: Effects of RL Fine-tuning on Decision-Making Abilities](https://arxiv.org/abs/2504.16078) (Schmied et al., ICLR 2026)
+- [Natural Language PDDL (NL-PDDL) for Open-world Goal-oriented Commonsense Regression Planning in Embodied AI](https://openreview.net/forum?id=kWCNhRdcDI) (Liu et al., ICLR 2026)
+- [Solving the Granularity Mismatch: Hierarchical Preference Learning for Long-Horizon LLM Agents](https://arxiv.org/abs/2510.03253) (Gao et al., ICLR 2026)
+- [Spinning Straw into Gold: Relabeling LLM Agent Trajectories in Hindsight for Successful Demonstrations](https://arxiv.org/abs/2607.04235) (Li et al., ICLR 2026)
+- [ToolTree: Efficient LLM Tool Planning via Dual-Feedback Monte Carlo Tree Search and Bidirectional Pruning](https://openreview.net/forum?id=Ef5O9gNNLE) (Yang et al., ICLR 2026)
+- [Toward Efficient Exploration by Large Language Model Agents](https://arxiv.org/abs/2504.20997) (Arumugam and Griffiths, ICLR 2026) - *Assigns the steps of posterior sampling RL to three LLMs. It explores better than Reflexion and in-context RL on a combination lock and Wordle, but planning breaks down as environments with random transitions grow larger.*
+- [When Greedy Wins: Emergent Exploitation Bias in Meta-Bandit LLM Training](https://arxiv.org/abs/2509.24923) (Chen et al., ICLR 2026)
+- [Active Task Disambiguation with LLMs](https://arxiv.org/abs/2502.04485) (Kobalczyk et al., ICLR 2025, spotlight)
+- [Better than Your Teacher: LLM Agents that learn from Privileged AI Feedback](https://arxiv.org/abs/2410.05434) (Choudhury and Sodhi, ICLR 2025)
+- [Discriminator-Guided Embodied Planning for LLM Agent](https://openreview.net/forum?id=TjP1d8PP8l) (Qian et al., ICLR 2025)
+- [Empowering LLM Agents with Zero-Shot Optimal Decision-Making through Q-learning](https://openreview.net/forum?id=JsVIGVntnQ) (Chai et al., ICLR 2025)
+- [Enhancing Language Model Agents using Diversity of Thoughts](https://openreview.net/forum?id=ZsP3YbYeE9) (Lingam et al., ICLR 2025)
+- [From An LLM Swarm To A PDDL-Empowered HIVE: Planning Self-Executed Instructions In A Multi-Modal Jungle](https://arxiv.org/abs/2412.12839) (Vyas et al., ICLR 2025)
+- [Intelligent Go-Explore: Standing on the Shoulders of Giant Foundation Models](https://arxiv.org/abs/2405.15143) (Lu et al., ICLR 2025) - *Lets a foundation model choose which saved states to revisit, which actions to try and what to archive. With GPT-4 it solves 88% of TextWorld Coin Collector games where ReAct and Reflexion solve none, but it assumes states can be restored.* [[code](https://github.com/conglu1997/intelligent-go-explore)]
+- [Interactive Speculative Planning: Enhance Agent Efficiency through Co-design of System and User Interface](https://arxiv.org/abs/2410.00079) (Hua et al., ICLR 2025)
+- [Language Agents Meet Causality -- Bridging LLMs and Causal World Models](https://arxiv.org/abs/2410.19923) (Gkountouras et al., ICLR 2025)
+- [Learning to Clarify: Multi-turn Conversations with Action-Based Contrastive Self-Training](https://arxiv.org/abs/2406.00222) (Chen et al., ICLR 2025)
+- [Monte Carlo Planning with Large Language Model for Text-Based Game Agents](https://arxiv.org/abs/2504.16855) (Shi et al., ICLR 2025)
+- [On the Modeling Capabilities of Large Language Models for Sequential Decision Making](https://arxiv.org/abs/2410.05656) (Klissarov et al., ICLR 2025)
+- [Rational Decision-Making Agent with Learning Internal Utility Judgment](https://openreview.net/forum?id=GEBkyKZOc4) (Ye et al., ICLR 2025)
+- [Scaling Autonomous Agents via Automatic Reward Modeling And Planning](https://arxiv.org/abs/2502.12130) (Chen et al., ICLR 2025)
+- [Strategist: Self-improvement of LLM Decision Making via Bi-Level Tree Search](https://arxiv.org/abs/2408.10635) (Light et al., ICLR 2025)
+- [Plug-and-Play Policy Planner for Large Language Model Powered Dialogue Agents](https://arxiv.org/abs/2311.00262) (Deng et al., ICLR 2024)
+- [ToolChain*: Efficient Action Space Navigation in Large Language Models with A* Search](https://arxiv.org/abs/2310.13227) (Zhuang et al., ICLR 2024) - *Plans API calls with A-star search over a tree of possible actions, scoring past and estimated future cost. With GPT-3.5-turbo it averages 68.5% success on four ToolBench tasks against 64.8% for MCTS, and takes less time.*
+- [True Knowledge Comes from Practice: Aligning Large Language Models with Embodied Environments via Reinforcement Learning](https://openreview.net/forum?id=hILVmJ4Uvu) (Tan et al., ICLR 2024)

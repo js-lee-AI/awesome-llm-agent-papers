@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LLM Agent Papers</title>
+<meta property="og:title" content="LLM Agent Papers">
+<meta property="og:image" content="https://js-lee-ai.github.io/awesome-llm-agent-papers/social-preview.png">
+<meta name="description" content="Search papers on LLM agents by title, author, section and year.">
+<style>
+@font-face{font-family:Libertine;src:url(fonts/LinLibertine_R.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Libertine;font-weight:700;src:url(fonts/LinLibertine_RB.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Lato;src:url(fonts/Lato-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Lato;font-weight:700;src:url(fonts/Lato-Bold.woff2) format("woff2");font-display:swap}
+:root{--panel:#7b1e2b;--panel-ink:#fff;--panel-soft:#ecc9cd;--panel-track:#96434e;--panel-hit:#fff;--panel-on:#5d1420;
+--page:#fff;--ink:#241a1c;--soft:#6a5c5f;--line:#e6dfe0;--accent:#8b2635;--pale:#ecd9dc;--field:#f8f5f6;--mark:#f7dfa8}
+@media(prefers-color-scheme:dark){:root{--panel:#4f121c;--panel-soft:#dcb3b8;--panel-track:#74303b;--panel-on:#380b13;
+--page:#1c1617;--ink:#f1e9ea;--soft:#b3a4a7;--line:#3a2f31;--accent:#e58e9a;--pale:#54363b;--field:#282021;--mark:#6d5518}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 Lato,Arial,sans-serif;display:grid;grid-template-columns:340px minmax(0,1fr);min-height:100vh}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.panel{background:var(--panel);color:var(--panel-ink);padding:36px 28px 28px;position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column}
+.panel :focus-visible{outline-color:#fff}
+h1{font:700 38px/1.05 Libertine,Georgia,serif;margin:0 0 12px}
+.panel p{margin:0 0 26px;color:var(--panel-soft)}
+.secs{list-style:none;margin:0 -12px;padding:0}
+.secs button{display:grid;grid-template-columns:1fr auto;gap:2px 10px;width:100%;text-align:left;background:none;border:0;border-radius:4px;padding:7px 12px 9px;cursor:pointer}
+.secs button:hover{background:var(--panel-on)}
+.secs button[aria-pressed=true]{background:var(--panel-on);font-weight:700}
+.secs .n{font-variant-numeric:tabular-nums;color:var(--panel-soft)}
+.bar{grid-column:1/-1;height:5px;position:relative}
+.bar i{position:absolute;left:0;top:0;height:5px;border-radius:0 3px 3px 0;background:var(--panel-track)}
+.bar i+i{background:var(--panel-hit);transition:width .18s}
+.links{margin-top:auto;padding-top:26px;display:flex;flex-wrap:wrap;gap:6px 18px}
+main{padding:36px clamp(20px,4vw,64px) 80px;max-width:1040px;width:100%}
+.find{position:sticky;top:0;background:var(--page);padding:8px 0 12px;margin-top:-8px;z-index:2}
+.box{display:flex;align-items:center;gap:12px;border:2px solid var(--accent);border-radius:6px;background:var(--page);padding:0 16px}
+.box svg{flex:none;color:var(--accent)}
+.box input{flex:1;min-width:0;border:0;background:none;outline:0;font-size:20px;height:56px}
+.box input::placeholder{color:var(--soft);opacity:1}
+.box:focus-within{outline:3px solid var(--pale)}
+kbd{font:14px Lato,sans-serif;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.years{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:14px 0 20px;max-width:620px}
+.years button{display:flex;flex-direction:column;justify-content:flex-end;background:none;border:0;padding:0;cursor:pointer;border-radius:4px;color:var(--soft);font-size:14px}
+.years .col{height:72px;position:relative;border-bottom:1px solid var(--line)}
+.years i{position:absolute;bottom:0;left:0;right:0;border-radius:3px 3px 0 0;background:var(--pale)}
+.years i+i{background:var(--accent);transition:height .18s}
+.years .n{font-variant-numeric:tabular-nums;color:var(--ink)}
+.years button[aria-pressed=true]{color:var(--ink);font-weight:700}
+.years button:hover .col,.years button[aria-pressed=true] .col{background:var(--field)}
+.tools{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px}
+.tools output{font-weight:700;margin-right:auto}
+.tools label{display:flex;gap:7px;align-items:center;cursor:pointer}
+.tools input{accent-color:var(--accent);width:16px;height:16px}
+.tools select{background:var(--field);border:1px solid var(--line);border-radius:4px;padding:5px 8px}
+.clear{background:none;border:0;color:var(--accent);text-decoration:underline;cursor:pointer;padding:0}
+ol{list-style:none;margin:0;padding:0}
+ol li{padding:18px 0;border-bottom:1px solid var(--line)}
+ol h2{font:700 21px/1.28 Libertine,Georgia,serif;margin:0 0 3px;text-wrap:pretty}
+ol h2 a{text-decoration:none}
+ol h2 a:hover{color:var(--accent);text-decoration:underline}
+.meta{color:var(--soft);display:flex;flex-wrap:wrap;gap:0 16px;font-size:15px}
+.meta a{color:var(--accent)}
+.note{margin:6px 0 0;max-width:76ch;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.note.open{display:block}
+.full{background:none;border:0;padding:2px 0;color:var(--accent);text-decoration:underline;cursor:pointer}
+mark{background:var(--mark);color:inherit;border-radius:2px}
+.more{margin-top:24px;background:var(--accent);color:var(--page);border:0;border-radius:6px;padding:12px 22px;cursor:pointer;font-weight:700}
+.none{padding:36px 0;max-width:60ch}
+@media(max-width:860px){body{display:block}.panel{position:static;height:auto;padding:24px 20px 18px}.panel p{margin-bottom:14px}h1{font-size:32px}
+.secs{display:flex;overflow:auto;gap:4px;margin:0 -20px;padding:0 14px}.secs li{flex:0 0 190px}.links{padding-top:16px}main{padding-top:20px}kbd{display:none}.years{gap:3px}.years .col{height:54px}.box input{font-size:17px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<aside class="panel">
+  <h1>LLM Agent Papers</h1>
+  <p>A reading list on agents built with language models, sorted by the part of the agent each paper studies.</p>
+  <ul class="secs" id="secs" aria-label="Sections"></ul>
+  <div class="links">
+    <a href="https://github.com/js-lee-AI/awesome-llm-agent-papers">GitHub</a>
+    <a href="https://www.preprints.org/manuscript/202608.0265">The survey</a>
+    <a href="https://llm-agents-a-survey.gitbook.io/llm-agents-a-survey-docs/">Online book</a>
+  </div>
+</aside>
+<main>
+  <div class="find">
+    <label class="box">
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="9.5" cy="9.5" r="6.5"/><path d="m14.5 14.5 5 5"/></svg>
+      <input id="q" type="search" placeholder="Search by title, author, venue or topic" aria-label="Search papers" autocomplete="off" spellcheck="false">
+      <kbd>/</kbd>
+    </label>
+  </div>
+  <div class="years" id="years" role="group" aria-label="Papers per year"></div>
+  <div class="tools">
+    <output id="count" aria-live="polite"></output>
+    <button class="clear" id="clear" hidden>Clear filters</button>
+    <label><input type="checkbox" id="star"> Starter Kit</label>
+    <label><input type="checkbox" id="code"> Has code</label>
+    <label>Sort <select id="sort"><option value="kit">Starter Kit first</option><option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">Title</option></select></label>
+  </div>
+  <ol id="list"></ol>
+  <div class="none" id="none" hidden>No papers match. Try fewer words, or clear the filters.</div>
+  <button class="more" id="more" hidden></button>
+</main>
+<script>
+const $=id=>document.getElementById(id),PAGE=40;
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fold=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+let D,years,secTotal,yearTotal,shown=PAGE,hits=[];
+const S={q:"",s:new Set(),y:new Set(),star:false,code:false,sort:"kit"};
+
+function load(){
+  const p=new URLSearchParams(location.hash.slice(1));
+  S.q=p.get("q")||"";S.s=new Set((p.get("section")||"").split(",").filter(Boolean).map(Number));
+  S.y=new Set((p.get("year")||"").split(",").filter(Boolean).map(Number));
+  S.star=p.has("first");S.code=p.has("code");S.sort=p.get("sort")||"kit";
+  $("q").value=S.q;$("star").checked=S.star;$("code").checked=S.code;$("sort").value=S.sort;
+}
+function save(){
+  const p=new URLSearchParams();
+  if(S.q)p.set("q",S.q);if(S.s.size)p.set("section",[...S.s]);if(S.y.size)p.set("year",[...S.y]);
+  if(S.star)p.set("first",1);if(S.code)p.set("code",1);if(S.sort!="kit")p.set("sort",S.sort);
+  const h=p.toString();history.replaceState(null,"",h?"#"+h:location.pathname+location.search);
+}
+function hl(s,words){
+  s=s||"";if(!words.length)return esc(s);
+  const f=[...s].map(c=>fold(c)[0]||" ").join("");let on=new Uint8Array(f.length);
+  for(const w of words)for(let i=f.indexOf(w);i>=0;i=f.indexOf(w,i+1))on.fill(1,i,i+w.length);
+  let out="",open=false;[...s].forEach((c,i)=>{if(on[i]&&!open){out+="<mark>";open=true}if(!on[i]&&open){out+="</mark>";open=false}out+=esc(c)});
+  return out+(open?"</mark>":"");
+}
+function update(keep){
+  const words=fold(S.q).split(/\s+/).filter(Boolean);
+  const base=D.papers.filter(p=>words.every(w=>p.x.includes(w))&&(!S.star||p.k)&&(!S.code||p.c));
+  const sc=Array(D.sections.length).fill(0),yc={};
+  for(const p of base){if(!S.y.size||S.y.has(p.y))sc[p.s]++;if(!S.s.size||S.s.has(p.s))yc[p.y]=(yc[p.y]||0)+1}
+  hits=base.filter(p=>(!S.s.size||S.s.has(p.s))&&(!S.y.size||S.y.has(p.y)));
+  if(S.sort=="kit")hits.sort((a,b)=>b.k-a.k);
+  if(S.sort=="old")hits.reverse();
+  if(S.sort=="az")hits.sort((a,b)=>a.t.localeCompare(b.t));
+  const sm=Math.max(...secTotal),ym=Math.max(...Object.values(yearTotal));
+  $("secs").querySelectorAll("button").forEach((b,i)=>{b.setAttribute("aria-pressed",S.s.has(i));b.querySelector(".n").textContent=sc[i];
+    b.querySelector("i+i").style.width=sc[i]/sm*100+"%"});
+  $("years").querySelectorAll("button").forEach((b,i)=>{const y=years[i],n=yc[y]||0;b.setAttribute("aria-pressed",S.y.has(y));
+    b.title=`${n} of ${yearTotal[y]} papers from ${y}`;b.querySelector(".n").textContent=n;b.querySelector("i+i").style.height=n/ym*100+"%"});
+  const all=D.papers.length;
+  $("count").textContent=hits.length==all?`${all.toLocaleString("en")} papers`:`${hits.length.toLocaleString("en")} of ${all.toLocaleString("en")} papers`;
+  $("clear").hidden=!(S.q||S.s.size||S.y.size||S.star||S.code);
+  if(!keep)shown=PAGE;
+  $("list").innerHTML=hits.slice(0,shown).map(p=>`<li><h2><a href="${esc(p.u)}">${hl(p.t,words)}</a></h2><div class="meta"><span>${hl(p.a,words)}, ${hl(p.v,words)}</span><span>${esc(D.sections[p.s])}</span>${p.k?"<span>Starter Kit</span>":""}${p.c?`<a href="${esc(p.c)}">Code</a>`:""}</div>${p.n?`<p class="note">${hl(p.n,words)}</p>`:""}</li>`).join("");
+  for(const n of $("list").querySelectorAll(".note"))if(n.scrollHeight>n.clientHeight+2)n.insertAdjacentHTML("afterend",'<button class="full">Show full note</button>');
+  const left=hits.length-shown;$("more").hidden=left<=0;$("more").textContent=`Show ${Math.min(PAGE,left)} more`;
+  $("none").hidden=hits.length>0;save();
+}
+fetch("papers.json").then(r=>r.json()).then(d=>{
+  D=d;secTotal=Array(d.sections.length).fill(0);yearTotal={};
+  for(const p of d.papers){p.x=fold([p.t,p.a,p.v,p.n,d.sections[p.s]].join(" "));secTotal[p.s]++;yearTotal[p.y]=(yearTotal[p.y]||0)+1}
+  years=Object.keys(yearTotal).map(Number).sort();
+  const sm=Math.max(...secTotal),ym=Math.max(...Object.values(yearTotal));
+  $("secs").innerHTML=d.sections.map((s,i)=>`<li><button><span>${esc(s)}</span><span class="n"></span><span class="bar"><i style="width:${secTotal[i]/sm*100}%"></i><i></i></span></button></li>`).join("");
+  $("years").innerHTML=years.map(y=>`<button><span class="n"></span><span class="col"><i style="height:${yearTotal[y]/ym*100}%"></i><i></i></span><span>${y}</span></button>`).join("");
+  const flip=(set,v)=>{set.has(v)?set.delete(v):set.add(v);update()};
+  $("secs").querySelectorAll("button").forEach((b,i)=>b.onclick=()=>flip(S.s,i));
+  $("years").querySelectorAll("button").forEach((b,i)=>b.onclick=()=>flip(S.y,years[i]));
+  $("q").oninput=e=>{S.q=e.target.value.trim();update()};
+  $("star").onchange=e=>{S.star=e.target.checked;update()};$("code").onchange=e=>{S.code=e.target.checked;update()};
+  $("sort").onchange=e=>{S.sort=e.target.value;update()};
+  $("more").onclick=()=>{shown+=PAGE;update(true)};
+  $("clear").onclick=()=>{S.q="";S.s.clear();S.y.clear();S.star=S.code=false;$("q").value="";$("star").checked=$("code").checked=false;update();$("q").focus()};
+  $("list").onclick=e=>{if(e.target.className=="full"){e.target.previousElementSibling.classList.add("open");e.target.remove()}};
+  addEventListener("keydown",e=>{if(e.key=="/"&&!/INPUT|SELECT/.test(document.activeElement.tagName)){e.preventDefault();$("q").focus()}});
+  addEventListener("hashchange",()=>{load();update()});
+  load();update();
+}).catch(()=>{$("none").hidden=false;$("none").innerHTML='The list could not be loaded. Reload the page, or read it <a href="https://github.com/js-lee-AI/awesome-llm-agent-papers">on GitHub</a>.'});
+</script>
+</body>
+</html>

@@ -8,8 +8,8 @@
 # Skip for one commit with:  git commit --no-verify
 set -euo pipefail
 
-# Only run when a README is part of this commit.
-if ! git diff --cached --name-only | grep -qE '^README(\.[A-Za-z-]+)?\.md$'; then
+# Only run when a README or a page under papers/ is part of this commit.
+if ! git diff --cached --name-only | grep -qE '^(README(\.[A-Za-z-]+)?\.md|papers/.*\.md)$'; then
     exit 0
 fi
 
@@ -22,6 +22,11 @@ fi
 
 before="$(git hash-object "$repo_root/README.md")"
 python3 "$repo_root/scripts/sync_counts.py"
+if ! python3 "$repo_root/scripts/sync_papers.py"; then
+    echo "pre-commit: the papers above are on the list twice, keep one entry." >&2
+    exit 1
+fi
+git add "$repo_root"/papers/*.md
 after="$(git hash-object "$repo_root/README.md")"
 
 if [ "$before" != "$after" ]; then

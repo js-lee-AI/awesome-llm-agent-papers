@@ -1,6 +1,6 @@
 name: Check the list
 
-# Two ways this list has quietly gone wrong, both invisible in a rendered diff:
+# Ways this list has quietly gone wrong, all invisible in a rendered diff:
 #
 #   counts   each section states its size in three places (Contents, heading,
 #            "Show N papers"), and a PR that touches one leaves the other two
@@ -10,18 +10,22 @@ name: Check the list
 #   i18n     the translated READMEs (ko, zh-CN, ja, pt-BR, es) follow
 #            README.md line for line, and an addition made in English only
 #            leaves them a paper behind.
+#   papers   the pages under papers/ carry counts of their own, and a paper
+#            must not be both there and in README.md.
 #
-# All three are cheap to check and none is cheap to spot by eye.
+# All of them are cheap to check and none is cheap to spot by eye.
 
 on:
   pull_request:
     paths:
       - README*.md
+      - papers/*
       - scripts/*
   push:
     branches: [main]
     paths:
       - README*.md
+      - papers/*
       - scripts/*
   workflow_dispatch:
 
@@ -38,6 +42,8 @@ jobs:
           python-version: "3.12"
       - name: Verify section counts match the number of entries
         run: python3 scripts/sync_counts.py --check
+      - name: Verify the pages under papers/ and look for repeated entries
+        run: python3 scripts/sync_papers.py --check
       - name: Verify no gloss was cut off mid-sentence
         run: python3 scripts/check_glosses.py
       # Contributors edit README.md only and the maintainer brings the

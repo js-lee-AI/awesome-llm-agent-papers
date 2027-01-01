@@ -2,15 +2,17 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a> · <b>简体中文</b> · <a href="README.ja.md">日本語</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.es.md">Español</a></p>
 
+<p align="center"><a href="https://js-lee-ai.github.io/awesome-llm-agent-papers/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://js-lee-ai.github.io/awesome-llm-agent-papers/banner-dark.svg"><img src="https://js-lee-ai.github.io/awesome-llm-agent-papers/banner-light.svg" width="100%" alt="本清单的搜索页面"></picture></a></p>
+
 <p align="center">
-<b>200+ 篇必读论文，持续增加中</b>：一份带注解的阅读清单，帮你构建会规划、会记忆、<br>
+<b>1,000+ 篇论文，持续增加中</b>：一份带注解的阅读清单，帮你构建会规划、会记忆、<br>
 会使用工具、能相互协作的 LLM 智能体。本清单是综述 <i>“LLM Agents: A Survey”</i> 的配套资料。
 </p>
 
 <!-- Identity & credibility -->
 <p align="center">
 <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-<img src="https://img.shields.io/badge/papers-200%2B-8B2635?style=flat-square&labelColor=2b2b2b" alt="200+ curated papers">
+<img src="https://img.shields.io/badge/papers-1%2C000%2B-8B2635?style=flat-square&labelColor=2b2b2b" alt="1,000+ papers">
 <a href="https://doi.org/10.20944/preprints202608.0265.v1"><img src="https://img.shields.io/badge/DOI-10.20944%2Fpreprints202608.0265.v1-8B2635?style=flat-square&labelColor=2b2b2b" alt="DOI: 10.20944/preprints202608.0265.v1"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-8B2635?style=flat-square&labelColor=2b2b2b" alt="License: MIT"></a>
 <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-8B2635?style=flat-square&labelColor=2b2b2b" alt="PRs welcome"></a>
@@ -23,12 +25,21 @@
 </p>
 
 <p align="center">
-📄 <b><a href="https://www.preprints.org/manuscript/202608.0265">阅读综述 → “LLM Agents: A Survey”</a></b> &nbsp;·&nbsp; <a href="paper/llm-agents-a-survey.pdf">本仓库中的 PDF</a><br>📖 <b><a href="https://llm-agents-a-survey.gitbook.io/llm-agents-a-survey-docs/zh/">GitBook 在线电子书</a></b> &nbsp;·&nbsp; ⭐ <b><a href="#starter-kit">从入门必读开始</a></b>
+🔎 <b><a href="https://js-lee-ai.github.io/awesome-llm-agent-papers/">搜索论文清单</a></b><br>📄 <b><a href="https://www.preprints.org/manuscript/202608.0265">阅读综述 → “LLM Agents: A Survey”</a></b> &nbsp;·&nbsp; <a href="paper/llm-agents-a-survey.pdf">本仓库中的 PDF</a><br>📖 <b><a href="https://llm-agents-a-survey.gitbook.io/llm-agents-a-survey-docs/zh/">GitBook 在线电子书</a></b> &nbsp;·&nbsp; ⭐ <b><a href="#starter-kit">从入门必读开始</a></b>
 </p>
 
 <p align="center"><sub><i> LLM agents · LLM agent papers · autonomous agents · agentic AI · multi-agent systems · tool use · ReAct · planning · memory · agent benchmarks · agent safety &amp; prompt injection</i></sub></p>
 
+<details>
+<summary><b>展开综述的分类体系图</b></summary>
+
 <p align="center"><img src="assets/taxonomy.png" width="460" alt="LLM 智能体研究的分类体系"></p>
+
+</details>
+
+## 📈 清单数据概览
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://js-lee-ai.github.io/awesome-llm-agent-papers/charts-dark.svg"><img src="https://js-lee-ai.github.io/awesome-llm-agent-papers/charts-light.svg" width="100%" alt="各部分和各年份的论文数"></picture>
 
 ## ✨ 亮点
 
@@ -39,7 +50,7 @@
 | ✍️ **附有注解** | 每个条目都用一句话说明它的贡献，注明会议或期刊及年份；有官方实现的，还附上 `[code]` 链接。 |
 | ⭐ **入门必读** | 一份帮你快速入门的 [10 篇论文清单](#starter-kit)，并说明每篇为什么值得先读。 |
 | 🔎 **便于查找** | [目录](#contents)标出每个部分的论文数，各部分都可以折叠。 |
-| 🏛️ **ICLR 论文专页** | [ICLR.md](ICLR.md) 按章节和年份列出被 ICLR 接收的 LLM 智能体论文。 |
+| 🖥️ **搜索页面** | 可以按标题、作者、部分和年份[搜索整个清单](https://js-lee-ai.github.io/awesome-llm-agent-papers/)。由于本文件已经很长，一部分论文单独放在 [papers/](papers) 中，也能一并搜到。 |
 
 **涵盖主题：** cognitive architecture · ReAct 与边推理边行动 · long-horizon 规划 · 智能体记忆 · 工具增强的 LLM · 多智能体协作 · Web / 代码 / embodied 智能体 · 智能体基准与评估 · 安全、对齐与间接 prompt injection。
 
@@ -187,6 +198,8 @@
 - **[How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/abs/2612.43913)** (Chen and Mu, arXiv 2026) - *审查 1,295 篇 arXiv 论文的全文，考察仅凭 long-horizon 这个标签能在多大程度上判断任务长度，其中包括 2025 年和 2026 年标题中带有该标签、经筛选认定研究语言模型系统的全部 915 篇计算机科学论文。凭这个标签可以给论文排序：在给出步数的智能体论文中，标题带标签的和不带标签的各取一篇配对，带标签的一篇步数更多的占 76%；如果两篇的任务场景相同（例如网页操作），又在同一个半年内发布，则占 81%。但任务究竟有多长，从标签看不出来：达到 10 步的论文在带标签的一方占 83%，在不带标签的一方占 39%，而达到 100 步的分别只有 21% 和 11%；只比较达到 10 步的论文时，带标签的论文步数更多的情况仅占 55%，区间为 42% 到 68%。各论文用步数给出的“长”的界限从 6 到 1,000 不等；有 19 个基准在一篇论文中被称为 long-horizon，在另一篇中却被当作较短的对照，不过其中只有七个在双方论文中都找到了明确的原文。作者提出包含九个字段的 horizon statement，把任务所需的步数、系统实际走的步数和运行上限分开报告。带标签且评估多步任务的论文中，44% 没有给出典型步数，因此不在比较范围内；统计到的步数大多是系统实际走的步数；不带标签的论文中只有 15 篇给出了任务所需的步数；而且一步既可能是一次点击，也可能是写一个文件。论文没有说明编码工作是由人还是由模型完成的，也没有提供数据或代码的链接。*
 </details>
 
+**[该主题的另外 3 篇论文](papers/surveys.md)**
+
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="architectures"></a>
@@ -267,6 +280,8 @@
 - **[LLMs are General Asynchronous Agents](https://arxiv.org/abs/2609.35427)** (Yakushev et al., ICLR 2027) - *并行运行共享缓存块的 LLM 协程，无需额外训练。在 DevOps-Gym 监控任务上，Qwen3.6-35B-A3B 需要 3837 次 forward pass，顺序执行的智能体需要 8452 次，但准确率从 61.76% 降至 55.88%。* [[code](https://github.com/dvmazur/async_llm)]
 - **[Quality-Blind Detection of Settling in Agentic AI Loops](https://arxiv.org/abs/2612.33758)** (Wang and Woisetschläger, ICLR 2027) - *只根据产物的编辑情况和接受或拒绝的决定来停止智能体循环。在 12 类任务上，它平均用 25.3 轮达到 52.4% 的质量，而跑满预算时用 73.3 轮达到 50.0%；但如果小幅编辑仍在持续带来改进，它可能停得过早。* [[code](https://github.com/core-aix/loopstop)]
 </details>
+
+**[该主题的另外 16 篇论文](papers/architectures.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -349,6 +364,8 @@
 - **[Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](https://arxiv.org/abs/2612.37570)** (Fan et al., ICLR 2027) - *用一个 LLM 定位器找出失败运行中的关键错误，再从该处开始做简短重试，按 rubric 评分并用于训练。一个 9B 智能体在 BrowseComp 上得分 57.9%，使用 GRPO 时为 43.5%；定位器和评分器都是 GPT-5.6-Sol。* [[code](https://github.com/microsoft/FocalRL)]
 - **[Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717)** (Liu et al., ICLR 2027) - *结合每次工具响应对下一步行动的影响与最终结果，在各轮之间重新分配 credit。在 3B 模型上，GiGPO 的 WebShop 成功率从 57.3% 升至 64.8%，但当所有 rollout 都失败时，它可能帮助不大。*
 </details>
+
+**[该主题的另外 41 篇论文](papers/planning.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -435,6 +452,8 @@
 - **[Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://arxiv.org/abs/2612.38570)** (Tang et al., ICLR 2027) - *把存储的网页智能体经验转成程序，用来筛选候选行动并打分。在 WebArena-Lite 上成功率达到 57.9%，而仅把同样的经验放进提示时为 22.7%；测试只涉及网页任务。* [[code](https://github.com/MemoryAsProgram/MemAP-code)]
 </details>
 
+**[该主题的另外 16 篇论文](papers/memory.md)**
+
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="tools"></a>
@@ -512,6 +531,8 @@
 - **[SimpleTIR: End-to-End Reinforcement Learning for Multi-Turn Tool-Integrated Reasoning](https://arxiv.org/abs/2509.02479)** (Xue et al., ICLR 2026) - *如果 trajectory 中某一轮既没有代码也没有最终答案，就丢弃整条 trajectory，从而稳定多轮 RL。Qwen2.5-7B 在 AIME24 上达到 50.5，朴素训练为 20.8；但在 32B 规模上不及采用 SFT 冷启动的 ReTool。*
 - **[WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent](https://arxiv.org/abs/2508.05748)** (Geng et al., ICLR 2026) - *训练一个配备搜索、浏览、代码和 OCR 工具的 vision-language 研究智能体，并构建 BrowseComp-VL。32B 模型在该基准上得分 27.0%，使用 GPT-4o 的 OmniSearch 为 16.3%；但它在 HLE 上为 13.6%，低于 o4-mini 的 16.0%。* [[code](https://github.com/Alibaba-NLP/DeepResearch)]
 </details>
+
+**[该主题的另外 50 篇论文](papers/tool-use.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -599,6 +620,8 @@
 - **[The Trace Is the State: Unbiased Credit Assignment for LLM Agent Teams](https://arxiv.org/abs/2603.06859)** (Chen et al., ICLR 2027) - *替换一条消息并重新运行下游智能体直至得到最终奖励，以此估计该消息的价值。用这种信用分配训练的 Qwen3-4B 团队由 2 个智能体组成，在 MATH500 上达到 82.8%，MAGRPO 为 74.5%，但两者在 GSM8K 上都是 93.4%；所有任务都是数学题。* [[code](https://github.com/EIT-EAST-Lab/C3)]
 - **[Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems](https://arxiv.org/abs/2610.31105)** (Minegishi et al., ICLR 2027) - *让同一系列的不同模型参加没有正确答案的命名博弈。在七个模型系列中，最强模型的标签在 52% 至 79% 的试验中胜出，随机水平为 33%；自由形式的消息和有正确答案的任务尚未测试。*
 </details>
+
+**[该主题的另外 49 篇论文](papers/multi-agent.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -691,6 +714,8 @@
 - **[WALT: Web Agents that Learn Tools](https://arxiv.org/abs/2510.01524)** (Prabhu et al., ICLR 2026) - *离线探索每个网站，把其中的搜索、筛选和发布功能转成可调用的工具。WALT 在 WebArena 上达到 50.1%，skill 归纳方法 ASI 为 40.4%，人类为 78.2%。* [[code](https://github.com/SalesforceAIResearch/WALT)]
 </details>
 
+**[该主题的另外 44 篇论文](papers/environments.md)**
+
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="applications"></a>
@@ -779,6 +804,8 @@
 - **[Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents](https://arxiv.org/abs/2609.30725)** (Hu et al., ICLR 2027) - *分析 1,200 条 Claude Code 和 Mini-SWE-Agent 的 trajectory，考察重复的读取、脚本和测试，这些操作最多占任务成本的 22.77%。开发者编写的 skill 在八种设置中的五种里稳定降低成本，CodeGraph 检索则在所有设置中都未能做到。*
 - **[RMA: Context-Orchestrated Research Math Agents](https://arxiv.org/abs/2605.22875)** (Zhao et al., ICLR 2027) - *把证明、未解决的问题和过往尝试存入带类型的存储，并为每个证明步骤组装上下文。在数学家盲评中，30 个 held-out 证明有 25 个通过；把该存储换成摘要式记忆后，30 个中只有 16 个通过。* [[code](https://github.com/FLAIR-lab-gatech/ResearchMathAgent)]
 </details>
+
+**[该主题的另外 68 篇论文](papers/applications.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -884,6 +911,8 @@
 - **[webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](https://arxiv.org/abs/2612.44359)** (Zhang et al., ICLR 2027) - *要求智能体在看不到源代码的情况下重建 40 个在线 Web 应用，并用覆盖界面、服务和数据库的 14,302 个测试检查。五个模型中最好的通过了 41.02% 的测试，没有模型在任何一个应用上达到 95%。* [[code](https://github.com/NJUNLP/webProgramBench)]
 </details>
 
+**[该主题的另外 80 篇论文](papers/evaluation.md)**
+
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
 <a id="safety"></a>
@@ -985,6 +1014,8 @@
 - **[BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse](https://arxiv.org/abs/2612.34327)** (Sun et al., ICLR 2027) - *用覆盖 11 个应用的 150 项有害社交媒体任务测试 10 个 multimodal 模型。在没有攻击的情况下，GPT-6-Astra 会完成 52% 的明显有害请求；把指令和截图中的有害线索隐藏后，这一比例为 88%。* [[code](https://github.com/ymsun2020/BadPhoneAgent_ICLR_Code)]
 - **[SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents](https://arxiv.org/abs/2609.34518)** (Shen et al., ICLR 2027) - *让一个根据执行反馈调整策略的攻击者与一个 4B 防御者配对，后者可以在行动执行前用只读查询检查状态。在 75 项任务上，防御者把经验证的攻击成功率从 48.0% 降至 4.0%，TS-Guard 为 20.0%。* [[code](https://github.com/EverywhereSafety/SEAD)]
 </details>
+
+**[该主题的另外 24 篇论文](papers/safety.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -1103,68 +1134,12 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 ## 🗓️ 更新记录
 
 <details>
-<summary><b>展开更新记录</b></summary>
+<summary><b>展开最近的更新</b></summary>
 
+- **2027-01-01**: 新增[搜索页面](https://js-lee-ai.github.io/awesome-llm-agent-papers/)，并在 [papers/](papers) 中补充了 391 篇论文，每个部分一页。目前共 1,141 篇，其中 750 篇在本文件中。
 - **2027-01-01**: 新增 How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents，由第一作者 [@ZihanChen1995](https://github.com/ZihanChen1995) 提交，收入综述与立场论文（[#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)）。在给出步数的智能体论文中，标题带 long-horizon 的和不带的各取一篇配对，带标签的一篇步数更多的占 76%，但带标签的论文中只有 21% 达到 100 步。从 749 篇增至 750 篇。
-- **2026-12-31**: 在九个章节中新增 140 篇 2024 至 2027 年被 ICLR 接收的论文，有官方仓库的都附上了链接。新页面 [ICLR.md](ICLR.md) 列出了我找到的 578 篇 ICLR 上关于 LLM 智能体的论文，包括这里没有收录的。2027 年的会议日程尚未公布，因此只收录作者说明已被接收的论文。从 609 篇增至 749 篇。
-- **2026-12-31**: 新增 AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?，由作者本人 [@sunggukcha](https://github.com/sunggukcha) 提交，收入评估与基准（[#57](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/57)）。在照脚本进行的电话对话中，受测的三个语音助手在缺少证据的网络问题上有 22% 到 99% 没有检索，它们的正确答案有一半在提问结束 5 秒后仍未说完。从 608 篇增至 609 篇。
-- **2026-12-31**: 新增 Tail-Likelihood Reinforcement Learning (TailRL)，由第一作者 [@stablegradients](https://github.com/stablegradients) 提交，收入规划与推理（[#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)）。它的训练目标是提高少见的高奖励出现的概率，而不是平均奖励；在 ScreenSpot-Pro 上，Qwen2.5-VL-3B 只需点 8 次就能达到 RLOO 点 1,024 次的成绩，不过同样点 1,024 次时，未经训练的模型命中的题目比两者都多。从 607 篇增至 608 篇。
-- **2026-12-31**: 新增 Weight-Space Model Pruning，由第一作者 [@ShreyasFadnavis](https://github.com/ShreyasFadnavis) 提交，收入应用领域（[#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)）。六个编码智能体通过编辑权重为十个训练好的模型做剪枝，60 个结果中有 34 个通过了它们从未见过的测试，最好的通过版本节省的计算量中位数为 7.8%。从 606 篇增至 607 篇。
-- **2026-12-26**: 新增 Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents，由第一作者 [@yagobski](https://github.com/yagobski) 在 [#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51) 中推荐，收入安全与对齐。即使没有攻击者，智能体学到的笔记和流程也会让它在从未学习过的情境中把政策禁止的泄露增至 1.7 到 3.2 倍；把每一项绑定到它所来自的情境，这一增幅就会消失。从 605 篇增至 606 篇。
-- **2026-12-26**: 新增七篇智能体安全论文：RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters 和 DecodingTrust-Lab，由七篇论文共同的作者、其中五篇的第一作者 [@1mocat](https://github.com/1mocat) 提交，收入安全与对齐（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。在 DTap 中，即使是被测智能体里最稳健的 Claude Code 也有 25.2% 的攻击成功；在 AgentCIScope 中，每个智能体都在至少 32.5% 的任务中泄露了应受保护的信息。从 598 篇增至 605 篇。
-- **2026-12-26**: 新增 Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems，由作者本人 [@Zaious](https://github.com/Zaious) 提交，收入综述与立场论文（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。它预测同一个智能体会因周围智能体的角色不同而受到人们不同的检查，并为这一预测给出了检验设计，但尚未检验。从 597 篇增至 598 篇。
-- **2026-12-26**: 新增 AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation，由两位共同第一作者之一 [@shim0114](https://github.com/shim0114) 提交，收入智能体架构与框架（[#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)）。编码智能体为冻结的 FLUX.2 klein 4B 写出的 harness 在 held-out MultiBanana 任务上把得分从 5.72 提高到 7.37（满分 10），与 Nano Banana Pro 相当。从 596 篇增至 597 篇。
-- **2026-12-22**: 新增 AUDITA，由第一作者 [@ZhixuDu](https://github.com/ZhixuDu) 提交，收入多智能体系统（[#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)）。在由 planner、求解、汇总、验证智能体组成并注入了故障的 GSM8K 流水线上，它对每个智能体的责任误差为 0.170，Who&When 的 LLM 评估者为 0.589；这一误差是以按论文自己的责任定义构建的标准答案来衡量的。从 595 篇增至 596 篇。
-- **2026-12-10**: 新增 Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?，由共同第一作者之一 [@HeartyHaven](https://github.com/HeartyHaven) 提交，收入评估与基准（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。通过编辑权重修复有缺陷分类器的 LLM，在告知缺陷并允许运行模型时有 62% 的运行通过，在不告知缺陷且只能以文本读取权重时只有 4% 通过。从 594 篇增至 595 篇。
-- **2026-12-10**: 新增 Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks，由第一作者 [@xdotli](https://github.com/xdotli) 提交，收入应用领域（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。只用物理任务做 RL 训练后，该模型在涵盖多个学科的 Terminal-Bench-Science 上通过 10.0% 的任务，以同样方式运行的基础模型为 5.8%。从 593 篇增至 594 篇。
-- **2026-12-07**: 新增 What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification，由作者之一 [@WhymustIhaveaname](https://github.com/WhymustIhaveaname) 提交，收入综述与立场论文（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）。在它编码的 56 个自主科研系统中，有四个能在发布前拦下部分论文级主张，没有一个能拦下整篇稿件。从 592 篇增至 593 篇。
-- **2026-12-07**: 新增 LEASH: Stay Safe in Agentic Robotics，由第一作者 [@zhuqinfeng1999](https://github.com/zhuqinfeng1999) 提交，收入安全与对齐（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。在 13 个真实机器人任务上，原本有 15% 到 38% 的运行造成伤害的四个 planner，在使用 LEASH 的共享安全策略和关卡后没有再造成伤害。从 591 篇增至 592 篇。
-- **2026-12-04**: 新增 AgentRoboCritic，由第一作者 [@ADu2021](https://github.com/ADu2021) 提交，收入评估与基准（[#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)）。在 12 个操作基准上，GPT-6 Astra 失败的动作中有 54% 是抓取失败，57.7% 的失败在同一 episode 的后续动作中得到纠正。从 590 篇增至 591 篇。
-- **2026-12-04**: 新增 The PokeAgent Challenge，由作者之一 [@stephmilani](https://github.com/stephmilani) 提交，收入交互环境（[#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)）。在其 NeurIPS 2025 比赛中，对战的前列参赛作品全部使用 RL 或搜索，打到第一个道馆的最快速通用时 40 分钟，最快的人类速通玩家为 18 分钟。从 589 篇增至 590 篇。
-- **2026-12-01**: 新增 Over-Searching in Search-Augmented Large Language Models，由第一作者 [@ruoyuxie](https://github.com/ruoyuxie) 提交，收入评估与基准（[#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)）。九个模型平均来看，使用 Wikipedia 检索工具后答对率从 55.5% 升到 68.8%，在无法回答的问题上拒答的比例却从 54.7% 降到 47.7%。从 588 篇增至 589 篇。
-- **2026-11-28**: 新增 MultiAgent-OPD，由第一作者 [@sunyuhan19981208](https://github.com/sunyuhan19981208) 提交，收入多智能体系统（[#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)）。在七个问答数据集上，让 Searcher 向冻结的教师学习，精确匹配率为 38.68%，改用最终答案奖励训练则会停止搜索，只有 17.78%。从 587 篇增至 588 篇。
-- **2026-11-14**: 新增 Think Twice, Act Once (VegAS)，由第一作者 [@nishadsinghi](https://github.com/nishadsinghi) 提交，收入规划与推理（[#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)）。在 LangR 上，用微调过的验证器从 16 个样本中挑选每一步动作，成功率从 65% 升到 71%，把同一模型当作 zero-shot 验证器则是 64%。从 586 篇增至 587 篇。
-- **2026-11-14**: 新增 Who Remembers What? (MixUA)，由第一作者 [@wangyz1999](https://github.com/wangyz1999) 提交，收入记忆（[#37](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/37)）。在五个合成用户和七种智能体配置下，把经验分到四种共享范围后，第 3 轮通过率从无记忆的 72.0% 升到 89.8%。从 585 篇增至 586 篇。
-- **2026-11-14**: 新增 SwarmEvolve，由第一作者 [@Qile-J](https://github.com/Qile-J) 提交，收入多智能体系统（[#36](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/36)）。用 Qwen3 8B 在一块 GPU 上运行一小时，它在 21 个数学和科学计算问题上平均得分 0.804，三个开源框架为 0.642 到 0.700。从 584 篇增至 585 篇。
-- **2026-11-14**: 新增 NeuroMAS，由第一作者 [@haoranlustat](https://github.com/haoranlustat) 提交，收入多智能体系统（[#35](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/35)）。在 BBH Navigate 上，由训练好的小系统扩展而成的七节点系统达到 51.0%，从头训练则只有 40.5%。从 583 篇增至 584 篇。
-- **2026-11-06**: 新增 Collaborative Intelligence Benchmark、TeamGym 和 TeamBench，由作者之一 [@ybkim95](https://github.com/ybkim95) 提交，收入评估与基准（[#34](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/34)）。在 TeamGym 中，把决策所需的事实分给团队成员而不是全部交给一个模型，成功率从 63.4% 降到 40.5%。从 580 篇增至 583 篇。
-- **2026-11-05**: 新增 EC2-Bench，由第一作者 [@passionate11](https://github.com/passionate11) 提交，收入评估与基准（[#33](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/33)）。端侧用 Qwen3.7-Plus 时，引入云端模型的四种方式在完成度上只差 3.67 分，在云端看到的敏感信息比例上却差 66.23 分。从 579 篇增至 580 篇。
-- **2026-11-02**: 新增 Harness Engineering for Language Agents，由第一作者 [@ChaoYue0307](https://github.com/ChaoYue0307) 提交，收入综述与立场论文（[#27](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/27)）。在它梳理的 63 篇工作中，38 篇论文和基准最常突出接口和可观测性，25 篇工程笔记则更常突出 runtime、control 和治理。从 578 篇增至 579 篇。
-- **2026-11-02**: 新增 AgonAlpha 和 AutoSR，由共同第一作者之一 [@WhymustIhaveaname](https://github.com/WhymustIhaveaname) 提交，收入应用领域（[#32](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/32)）。在 12 个已发表的符号回归系统都没能解出的三个 cp3-bench 问题上，AutoSR 找到了准确的方程，每个问题报告一次成功的运行。从 576 篇增至 578 篇。
-- **2026-10-28**: 新增 TabAgent，由第一作者 [@dolev31](https://github.com/dolev31) 提交，收入工具使用（[#30](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/30)）。用智能体自身运行记录训练的分类器，在 AppWorld 上接替 GPT-5.4 的候选工具筛选，每次约 3 ms 而不是 7.5 s；实际运行的智能体任务成功率从 29.2% 变为 27.1%，在 24 个任务上无法区分这一差距。从 575 篇增至 576 篇。
-- **2026-10-28**: 新增 SciΠvot，由第一作者 [@WhymustIhaveaname](https://github.com/WhymustIhaveaname) 提交，收入评估与基准（[#29](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/29)）。在智能体的研究计划和资深研究者纠正后的计划之间选择时，最好的前沿模型为 63.5%，初次接触这些项目的研究者为 73.4%。从 574 篇增至 575 篇。
-- **2026-10-28**: 新增 ToolMaster，由共同第一作者之一 [@passionate11](https://github.com/passionate11) 提交，收入工具使用（[#28](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/28)）。经过先试用工具的训练，Qwen2.5-7B 在 StableToolBench 上达到 66.4，未经训练的 GPT-4o 为 60.2。从 573 篇增至 574 篇。
-- **2026-10-19**: 新增 From Benchmarks to Business Impact，由第一作者 [@segevshlomovIBM](https://github.com/segevshlomovIBM) 提交，收入应用领域（[#25](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/25)）。在尚未正式投产的招聘业务试点中，IBM 的 CUGA 智能体在新建 BPO-TA 的 26 个任务上准确率为 87%。从 572 篇增至 573 篇。
-- **2026-10-17**: 新增 MerchantBench，由第一作者 [@KhanCold](https://github.com/KhanCold) 提交，收入评估与基准（[#24](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/24)）。在模拟经营网店 365 天之后，16 个 LLM 配置中最好的一个，最终净资产也只有人类参与者平均值的 27.3%。从 571 篇增至 572 篇。
-- **2026-10-16**: 新增 Super Research，由第一作者 [@cnsdqd-dyb](https://github.com/cnsdqd-dyb) 提交，收入评估与基准（[#23](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/23)）。在它的 300 个研究问题上，12 个系统中得分最高的 Gemini Deep Research 也只有 28.62 分（满分 100）。从 570 篇增至 571 篇。
-- **2026-10-15**: 新增 Voting or Consensus?、Stay Focused 和 MALLM，收入多智能体系统，另有 Spatial-Gym 收入评估与基准，均由作者之一提交（[@lkaesberg](https://github.com/lkaesberg)，[#22](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/22)）。在 Spatial-Gym 中，八个开放权重模型里最好的一个解出 16.0% 的网格谜题，人类为 98.0%。从 566 篇增至 570 篇。
-- **2026-10-14**: 新增 2026 年 9 月中旬以来发表的 30 篇论文，每个章节三篇。这一批里有不少负面结果，例如其中一项研究发现，编码基准判为正确的智能体运行中，有 34.4% 违反了任务中写明的要求。从 536 篇增至 566 篇。
-- **2026-10-12**: 新增 SELF 和 EFRE，分别收入规划与推理和记忆（[@markovchain-builder](https://github.com/markovchain-builder)，[#21](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/21)）。SELF 不用奖励训练智能体，使用 Qwen3-8B 时在 τ-bench Retail 上达到 43.2%，用奖励训练的 GRPO 为 39.1%。从 534 篇增至 536 篇。
-- **2026-10-03**: 新增 TraceDance，由第一作者 [@ZhishanQ](https://github.com/ZhishanQ) 提交，收入评估与基准（[#20](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/20)）。它用真实的智能体会话构建测试；在需要先做检查再继续的实例上，九个前沿 LLM 的通过率只有 8.1%。从 533 篇增至 534 篇。
-- **2026-09-30**: 新增 Jev in the Wild，分析 2,170 个公开 GitHub 项目如何使用 Jev，收入综述与立场论文（[@Gavin-M34](https://github.com/Gavin-M34)，[#19](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/19)）。从 532 篇增至 533 篇。
-- **2026-09-24**: 新增巴西葡萄牙语版和西班牙语版，GitBook 上的在线电子书也有这两种语言的版本。
-- **2026-09-24**: 综述的在线电子书已发布在 [GitBook](https://llm-agents-a-survey.gitbook.io/llm-agents-a-survey-docs/zh/) 上，面向刚接触这一领域的读者，从基本概念讲起。
-- **2026-09-24**: 新增韩文、简体中文和日文版本，可以在页面顶部选择语言。说明和正文都已翻译，论文标题和专业术语保留英文。翻译时还发现了一些在句子中途断掉的说明和缺少第一作者的条目，已经改正。
-- **2026-09-23**: 新增十二篇论文，研究的是这样一类模型：在智能体循环中不生成文本，只从预先定义的选项中做选择，没有把握时再转交给 LLM。Jev 发布后，这种做法受到广泛关注，其中四篇直接研究 Jev。在其中一篇里，Jev 没有报过一次 type error，却是只看选项的名称做出选择，而没有按选项里写明的 rubric 判断。从 520 篇增至 532 篇。
-- **2026-09-16**: 合并了三项社区贡献，都来自论文作者本人：TaoLive 的 harness 感知训练报告（[@sunyuhan19981208](https://github.com/sunyuhan19981208)，[#15](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/15)），以及 Steer, Don't Solve 和 DRACO（[@shubhamrgandhi](https://github.com/shubhamrgandhi)，[#16](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/16) 和 [#17](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/17)）。注释里补上了论文给出的数字；TaoLive 那条先写它的主要发现：固定 harness 的微调会让指令遵循下降 7.7 分，而 harness 状态增强不会造成下降。从 517 篇增至 520 篇。
-- **2026-09-16**: 贡献者表格现在和各章节一样可以折叠，`sync_counts.py` 也会自动更新表中的人数。
-- **2026-09-07**: 新增 2026 年 5 月以来发表的 20 篇论文，每个章节两篇。LoopArena 由作者之一 [@burgerseater](https://github.com/burgerseater) 在 [#14](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/14) 中推荐。这一批里有不少负面结果，例如其中一项研究发现，即使提示词要求不要走捷径，前沿智能体仍在 57% 的运行中走了预先埋好的捷径。从 497 篇增至 517 篇。
-- **2026-09-03**: 新增三篇论文，由在三篇中都署名的 [@dukesun99](https://github.com/dukesun99) 提交（[#13](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/13)）：Corpus2Skill 收入记忆，OrchMAS 收入多智能体系统，Information Retrieval Misses the Mark for LLM Agents 收入综述与立场论文。最后这篇是清单里第一篇 SSRN 论文。Corpus2Skill 的注释写进了它在十一个数据集上的结果，其中有三个数据集上语料导航表现更差。从 494 篇增至 497 篇。
-- **2026-08-25**: ForeDreamer 收入记忆，由论文作者之一 [@zhongzero](https://github.com/zhongzero) 提交（[#12](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/12)）。注释现在开门见山地写出这个系统的不同之处：在预测之前先把网络上的证据变成结构化记忆，而不是把检索结果直接喂给智能体。从 493 篇增至 494 篇。
-- **2026-08-20**: 新增 20 篇 2026 年 8 月的论文，每个章节两篇。其中有几篇报告了负面结果，例如多语言差距并不随模型规模扩大而缩小。从 473 篇增至 493 篇。
-- **2026-08-20**: 合并了两项社区贡献：Dr. Bench（[@reacher-z](https://github.com/reacher-z)，[#7](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/7)）和 CityReal（[@Nicolas99-9](https://github.com/Nicolas99-9)，[#10](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/10)）。从 471 篇增至 473 篇。
-- **2026-08-12**: 合并了四项社区贡献：Ouroboros（[@razzant](https://github.com/razzant)，[#8](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/8)）、CORAL（[@BobbyZhouZijian](https://github.com/BobbyZhouZijian)，[#9](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/9)），以及 WebAgent 和用世界模型增强的 Web 智能体（[@JEONGSEJIN](https://github.com/JEONGSEJIN)，[#6](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/6)）。另外删掉了一个代码链接，它是从上一个条目照抄过来的。从 467 篇增至 471 篇。
-- **2026-08-08**: 新增 16 篇 2026 年 8 月的论文，覆盖全部十个章节，有官方仓库的都附上了链接。从 451 篇增至 467 篇。
-- **2026-08-08**: 此前一次批量补录让九条注释在句子中间断掉，现已全部修正；Agon 也补上了 [@WhymustIhaveaname](https://github.com/WhymustIhaveaname) 在 [#5](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/5) 中提供的 `[code]` 链接。现在有 `scripts/check_glosses.py` 专门检查这个问题。
-- **2026-08-06**: 本综述已发布在 Preprints.org 上，DOI 为 `10.20944/preprints202608.0265.v1`。引用代码块、`CITATION.cff` 和页首链接现在都指向这条带版本号的记录，而不是本仓库里的 PDF。
-- **2026-07-31**: 新增 30 篇 2026 年 7 月的论文，每个章节三篇，有官方仓库的都附上了链接。从 421 篇增至 451 篇。
-- **2026-07-26**: ClawBench 收入评估与基准，由参与维护它的 [@reacher-z](https://github.com/reacher-z) 提交。从 420 篇增至 421 篇。
-- **2026-07-25**: 第一批社区贡献：[@jinmang2](https://github.com/jinmang2) 新增 6 个智能体记忆系统（MemoryOS、Zep、Nemori、MemOS、G-Memory、ACE），[@WhymustIhaveaname](https://github.com/WhymustIhaveaname) 新增 3 篇研究智能体与编排方向的论文（AutoNumerics、OptimAI、PerspectiveGap）。
-- **2026-07-19**: 新增 78 篇 2026 年 1 月至 7 月的论文，覆盖全部十个章节，有官方仓库的都附上了链接。
-- **2026-07-19**: 新增 30 篇 2026 年 1 月至 5 月的论文（每个章节三篇），有官方仓库的都附上了链接。
-- **2026-07-16**: 新增 50 篇 2026 年 6 月和 7 月的论文，覆盖全部十个章节，有官方仓库的都附上了链接。
-- **2026-07-12**: 新增 42 篇 2026 年的论文，覆盖全部十个章节；另外新设 **值得关注的 10 篇 (2026)** 一节，附实时 star 数，相关清单也加上了实时 star 徽章。从 211 篇增至 253 篇。
-- **2026-07-09**: 新增 27 篇论文，涉及 agentic RL、协议、deep research、前沿评估与安全。从 184 篇增至 211 篇。
-- **2026-07-08**: 首次发布。收录 184 篇带注释的论文，按本综述的分类体系组织。
+- **2026-12-31**: 九个部分共新增 140 篇论文，有官方仓库的都附上了链接。从 609 篇增至 749 篇。
 
 </details>
+
+更早的更新见 [UPDATES.md](UPDATES.md)（英文）。

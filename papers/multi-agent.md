@@ -1,0 +1,53 @@
+# 🤝 Multi-Agent Systems
+
+49 papers beyond the ones in [the main list](../README.md#multi-agent), newest first. You can also [search everything at once](https://js-lee-ai.github.io/awesome-llm-agent-papers/).
+
+- [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](https://arxiv.org/abs/2612.37607) (Lin et al., ICLR 2027)
+- [Cost or Coverage: Agent Orchestration under Access Scopes](https://arxiv.org/abs/2612.43082) (Zhao and Zhu, ICLR 2027)
+- [Emergent Communication Topologies from Local Reasoning Refinements in Multi-Agent Systems](https://arxiv.org/abs/2612.34994) (Cheng et al., ICLR 2027)
+- [Adaptive Collaboration with Humans: Metacognitive Policy Optimization for Multi-Agent LLMs with Continual Learning](https://arxiv.org/abs/2603.07972) (Yang et al., ICLR 2026)
+- [Aegis: Automated Error Generation and Attribution for Multi-Agent Systems](https://arxiv.org/abs/2509.14295) (Kong et al., ICLR 2026)
+- [BOAD: Discovering Hierarchical Software Engineering Agents via Bandit Optimization](https://arxiv.org/abs/2512.23631) (Xu et al., ICLR 2026)
+- [CARD: Towards Conditional Design of Multi-agent Topological Structures](https://arxiv.org/abs/2603.01089) (Wu et al., ICLR 2026)
+- [CoMAS: Co-Evolving Multi-Agent Systems via Interaction Rewards](https://arxiv.org/abs/2510.08529) (Xue et al., ICLR 2026) - *Trains Qwen2.5-3B-Instruct agents with RL on rewards from their own discussions, without external verifiers. GSM8K accuracy rises from 52.6% to 72.4% in the AutoGen setup, but single-agent gains are at most 3.66 points.* [[code](https://github.com/xxyQwQ/CoMAS)]
+- [Completing Missing Annotation: Multi-Agent Debate for Accurate and Scalable Relevant Assessment for IR Benchmarks](https://arxiv.org/abs/2602.06526) (Ban et al., ICLR 2026)
+- [Context Learning for Multi-Agent Discussion](https://arxiv.org/abs/2602.02350) (Hua et al., ICLR 2026)
+- [Eigen-Agent: Adaptive Multi-Agent Scientific Reasoning with Monitor-Based RAG](https://arxiv.org/abs/2509.21193) (Tang et al., ICLR 2026)
+- [Emergent Coordination in Multi-Agent Language Models](https://arxiv.org/abs/2510.05174) (Riedl, ICLR 2026) - *Measures synergy among LLM agents with information decomposition in a number-guessing game without direct communication. Personas plus a prompt to think about other agents align the group, but success rates show no statistical difference.* [[code](https://github.com/riedlc/AI-GBS)]
+- [GraphPlanner: Graph Memory-Augmented Agentic Routing for Multi-Agent LLMs](https://arxiv.org/abs/2604.23626) (Feng et al., ICLR 2026)
+- [HAMLET: A Hierarchical and Adaptive Multi-Agent Framework for Live Embodied Theatrics](https://arxiv.org/abs/2507.15518) (Jiang et al., ICLR 2026)
+- [KVComm: Enabling Efficient LLM Communication through Selective KV Sharing](https://arxiv.org/abs/2510.03346) (Shi et al., ICLR 2026)
+- [Learning to Summarize by Learning to Quiz: Adversarial Agentic Collaboration for Long Document Summarization](https://arxiv.org/abs/2509.20900) (Wang et al., ICLR 2026)
+- [MAD-Logic: Multi-Agent Debate Enhances Symbolic Translation and Reasoning](https://openreview.net/forum?id=rdE9qxGfIv) (Yang et al., ICLR 2026)
+- [MARTI: A Framework for Multi-Agent LLM Systems Reinforced Training and Inference](https://openreview.net/forum?id=E7jZqo0A50) (Zhang et al., ICLR 2026)
+- [MAS²: Self-Generative, Self-Configuring, Self-Rectifying Multi-Agent Systems](https://arxiv.org/abs/2509.24323) (Wang et al., ICLR 2026)
+- [MATA: A Trainable Hierarchical Automaton System for Multi-Agent Visual Reasoning](https://arxiv.org/abs/2601.19204) (Cai et al., ICLR 2026)
+- [Measuring and Mitigating Rapport Bias of Large Language Models under Multi-Agent Social Interactions](https://openreview.net/forum?id=gF31wuYdk7) (Song et al., ICLR 2026)
+- [Multi-Agent Debate with Memory Masking](https://arxiv.org/abs/2603.20215) (Tian et al., ICLR 2026)
+- [Opponent Shaping in LLM Agents](https://arxiv.org/abs/2510.08255) (Segura et al., ICLR 2026)
+- [PixelCraft: A Multi-Agent System for High-Fidelity Visual Reasoning on Structured Images](https://arxiv.org/abs/2509.25185) (Zhang et al., ICLR 2026)
+- [Social Agents: Collective Intelligence Improves LLM Predictions](https://openreview.net/forum?id=73J3hsato3) (Bhattacharyya et al., ICLR 2026)
+- [Stochastic Self-Organization in Multi-Agent Systems](https://arxiv.org/abs/2510.00685) (Tastan et al., ICLR 2026)
+- [TUMIX: Multi-Agent Test-Time Scaling with Tool-Use Mixture](https://arxiv.org/abs/2510.01279) (Chen et al., ICLR 2026) - *Runs 15 agents with different text, code and search strategies in parallel over shared refinement rounds. At near-equal cost it averages 72.3 against 70.3 for the best baseline on Gemini-2.5-Pro, and 60.6 against 55.5 on Gemini-2.5-Flash.*
+- [Unlocking the Power of Multi-Agent LLM for Reasoning: From Lazy Agents to Deliberation](https://arxiv.org/abs/2511.02303) (Zhang et al., ICLR 2026)
+- [Visual Multi-Agent System: Mitigating Hallucination Snowballing via Visual Flow](https://arxiv.org/abs/2509.21789) (Yu et al., ICLR 2026)
+- [When Agents "Misremember" Collectively: Exploring the Mandela Effect in LLM-based Multi-Agent Systems](https://arxiv.org/abs/2602.00428) (Xu et al., ICLR 2026)
+- [Why Keep Your Doubts to Yourself? Trading Visual Uncertainties among Vision-Language Models](https://openreview.net/forum?id=zeqCjGQB4U) (Zhang et al., ICLR 2026)
+- [ACC-Collab: An Actor-Critic Approach to Multi-Agent LLM Collaboration](https://arxiv.org/abs/2411.00053) (Estornell et al., ICLR 2025)
+- [Agent-Oriented Planning in Multi-Agent Systems](https://arxiv.org/abs/2410.02189) (Li et al., ICLR 2025)
+- [Agents' Room: Narrative Generation through Multi-step Collaboration](https://arxiv.org/abs/2410.02603) (Huot et al., ICLR 2025)
+- [Breaking Mental Set to Improve Reasoning through Diverse Multi-Agent Debate](https://openreview.net/forum?id=t6QHYUOQL7) (Liu et al., ICLR 2025)
+- [CaPo: Cooperative Plan Optimization for Efficient Embodied Multi-Agent Cooperation](https://arxiv.org/abs/2411.04679) (Liu et al., ICLR 2025)
+- [COMBO: Compositional World Models for Embodied Multi-Agent Cooperation](https://arxiv.org/abs/2404.10775) (Zhang et al., ICLR 2025)
+- [Cut the Crap: An Economical Communication Pipeline for LLM-based Multi-Agent Systems](https://arxiv.org/abs/2410.02506) (Zhang et al., ICLR 2025) - *Prunes redundant messages between agents in one shot. Added to a five-agent GPT-4 GPTSwarm on GSM8K, it cuts cost from $234.76 to $57.17 with accuracy at 90.58% against 89.74%, though MMLU accuracy falls by 0.93 points.* [[code](https://github.com/yanweiyue/AgentPrune)]
+- [EMOS: Embodiment-aware Heterogeneous Multi-robot Operating System with LLM Agents](https://arxiv.org/abs/2410.22662) (Chen et al., ICLR 2025)
+- [Exploring Prosocial Irrationality for LLM Agents: A Social Cognition View](https://arxiv.org/abs/2405.14744) (Liu et al., ICLR 2025)
+- [Flow: Modularized Agentic Workflow Automation](https://arxiv.org/abs/2501.07834) (Niu et al., ICLR 2025)
+- [Hypothetical Minds: Scaffolding Theory of Mind for Multi-Agent Tasks with Large Language Models](https://arxiv.org/abs/2407.07086) (Cross et al., ICLR 2025)
+- [Internet of Agents: Weaving a Web of Heterogeneous Agents for Collaborative Intelligence](https://arxiv.org/abs/2407.07061) (Chen et al., ICLR 2025, spotlight) - *Connects third-party agents across devices through a chat-like protocol with dynamic teaming. It wins 76.5% of open-ended comparisons against AutoGPT alone, but costs $0.99 per task against $0.39, with $0.53 spent on communication.* [[code](https://github.com/OpenBMB/IoA)]
+- [Multi-LLM-Agents Debate - Performance, Efficiency, and Scaling Challenges](https://openreview.net/forum?id=Wv0J0bEly5) (Zhang et al., ICLR 2025)
+- [Multiagent Finetuning: Self Improvement with Diverse Reasoning Chains](https://arxiv.org/abs/2501.05707) (Subramaniam et al., ICLR 2025)
+- [Self-Evolving Multi-Agent Collaboration Networks for Software Development](https://arxiv.org/abs/2410.16946) (Hu et al., ICLR 2025)
+- [When LLMs Play the Telephone Game: Cultural Attractors as Conceptual Tools to Evaluate LLMs in Multi-turn Settings](https://arxiv.org/abs/2407.04503) (Perez et al., ICLR 2025)
+- [Chain-of-Experts: When LLMs Meet Complex Operations Research Problems](https://openreview.net/forum?id=HobyL1B9CZ) (Xiao et al., ICLR 2024)
+- [Let Models Speak Ciphers: Multiagent Debate through Embeddings](https://arxiv.org/abs/2310.06272) (Pham et al., ICLR 2024)

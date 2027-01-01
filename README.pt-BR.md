@@ -2,15 +2,17 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <b>Português</b> · <a href="README.es.md">Español</a></p>
 
+<p align="center"><a href="https://js-lee-ai.github.io/awesome-llm-agent-papers/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://js-lee-ai.github.io/awesome-llm-agent-papers/banner-dark.svg"><img src="https://js-lee-ai.github.io/awesome-llm-agent-papers/banner-light.svg" width="100%" alt="Página de busca da lista"></picture></a></p>
+
 <p align="center">
-<b>Mais de 200 artigos essenciais, atualizados com frequência</b>: a lista de leitura comentada para construir<br>
+<b>Mais de 1.000 artigos, atualizados com frequência</b>: a lista de leitura comentada para construir<br>
 agentes LLM que planejam, lembram, usam ferramentas e cooperam. Acompanha o survey <i>“LLM Agents: A Survey”</i>.
 </p>
 
 <!-- Identity & credibility -->
 <p align="center">
 <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-<img src="https://img.shields.io/badge/papers-200%2B-8B2635?style=flat-square&labelColor=2b2b2b" alt="200+ curated papers">
+<img src="https://img.shields.io/badge/papers-1%2C000%2B-8B2635?style=flat-square&labelColor=2b2b2b" alt="1,000+ papers">
 <a href="https://doi.org/10.20944/preprints202608.0265.v1"><img src="https://img.shields.io/badge/DOI-10.20944%2Fpreprints202608.0265.v1-8B2635?style=flat-square&labelColor=2b2b2b" alt="DOI: 10.20944/preprints202608.0265.v1"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-8B2635?style=flat-square&labelColor=2b2b2b" alt="License: MIT"></a>
 <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-8B2635?style=flat-square&labelColor=2b2b2b" alt="PRs welcome"></a>
@@ -23,12 +25,21 @@ agentes LLM que planejam, lembram, usam ferramentas e cooperam. Acompanha o surv
 </p>
 
 <p align="center">
-📄 <b><a href="https://www.preprints.org/manuscript/202608.0265">Leia o survey → “LLM Agents: A Survey”</a></b> &nbsp;·&nbsp; <a href="paper/llm-agents-a-survey.pdf">PDF neste repositório</a><br>📖 <b><a href="https://llm-agents-a-survey.gitbook.io/llm-agents-a-survey-docs/pt/">Livro online no GitBook</a></b> &nbsp;·&nbsp; ⭐ <b><a href="#starter-kit">Comece pelo Kit inicial</a></b>
+🔎 <b><a href="https://js-lee-ai.github.io/awesome-llm-agent-papers/">Pesquise na lista</a></b><br>📄 <b><a href="https://www.preprints.org/manuscript/202608.0265">Leia o survey → “LLM Agents: A Survey”</a></b> &nbsp;·&nbsp; <a href="paper/llm-agents-a-survey.pdf">PDF neste repositório</a><br>📖 <b><a href="https://llm-agents-a-survey.gitbook.io/llm-agents-a-survey-docs/pt/">Livro online no GitBook</a></b> &nbsp;·&nbsp; ⭐ <b><a href="#starter-kit">Comece pelo Kit inicial</a></b>
 </p>
 
 <p align="center"><sub><i> LLM agents · LLM agent papers · autonomous agents · agentic AI · multi-agent systems · tool use · ReAct · planning · memory · agent benchmarks · agent safety &amp; prompt injection</i></sub></p>
 
+<details>
+<summary><b>Mostrar a taxonomia do survey</b></summary>
+
 <p align="center"><img src="assets/taxonomy.png" width="460" alt="Taxonomia da pesquisa sobre agentes LLM"></p>
+
+</details>
+
+## 📈 A lista em números
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://js-lee-ai.github.io/awesome-llm-agent-papers/charts-dark.svg"><img src="https://js-lee-ai.github.io/awesome-llm-agent-papers/charts-light.svg" width="100%" alt="Artigos por seção e por ano"></picture>
 
 ## ✨ Destaques
 
@@ -39,7 +50,7 @@ agentes LLM que planejam, lembram, usam ferramentas e cooperam. Acompanha o surv
 | ✍️ **Com comentários** | Cada entrada traz uma nota de uma linha sobre a contribuição do artigo, o local e o ano de publicação e, quando existe uma implementação oficial, um link `[code]`. |
 | ⭐ **Kit inicial** | Uma [lista de 10 artigos](#starter-kit) para você se situar na área, com uma nota explicando por que vale a pena ler cada um primeiro. |
 | 🔎 **Fácil de navegar** | Um [sumário](#contents) com o número de artigos por seção, e seções que podem ser recolhidas. |
-| 🏛️ **Artigos da ICLR numa só página** | [ICLR.md](ICLR.md) lista os artigos sobre agentes LLM aceitos na ICLR, por seção e ano. |
+| 🖥️ **Página de busca** | [Pesquise em toda a lista](https://js-lee-ai.github.io/awesome-llm-agent-papers/) por título, autor, seção e ano. A busca inclui os artigos de [papers/](papers), que ficam à parte porque este arquivo já está longo. |
 
 **Tópicos abordados:** cognitive architectures · ReAct e a combinação de raciocínio e ação · planejamento long-horizon · memória de agentes · LLMs com acesso a ferramentas · colaboração multiagente · agentes web / de código / embodied · benchmarks e avaliação de agentes · segurança, alinhamento e prompt injection indireta.
 
@@ -187,6 +198,8 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
 - **[How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/abs/2612.43913)** (Chen and Mu, arXiv 2026) - *Examina o texto completo de 1.295 artigos do arXiv para ver o quanto o rótulo long-horizon informa sobre a extensão das tarefas, incluindo todos os 915 artigos de ciência da computação de 2025 e 2026 que o trazem no título e que a triagem classificou como artigos sobre sistemas com modelos de linguagem. O rótulo permite ordenar os artigos: entre os artigos de agentes que informam um número de passos, o que tem o rótulo no título informa um número maior do que o de um artigo sem o rótulo em 76% dos pares, e em 81% quando os dois são da mesma área de tarefas, como o uso da web, e do mesmo semestre. Mas ele não diz quão longas são as tarefas: 83% dos artigos com o rótulo chegam a 10 passos, contra 39% dos artigos sem ele, mas só 21% contra 11% chegam a 100, e, entre os que chegam a 10, o artigo com o rótulo tem o número maior em apenas 55% dos pares, com intervalo de 42% a 68%. Os limites que os artigos dão em passos para chamar uma tarefa de longa vão de 6 a 1.000, e 19 benchmarks são chamados de long-horizon num artigo e usados como o contraste curto em outro, embora só sete deles tenham sido confirmados com trechos dos dois lados. Os autores propõem um horizon statement de nove campos, que informa separadamente os passos que a tarefa exige, os passos que o sistema deu e os limites da execução. Dos artigos com o rótulo que avaliam tarefas de vários passos, 44% não dão um número típico e ficam fora da comparação; a maioria dos números é de passos dados por um sistema; só 15 artigos sem o rótulo informam os passos que a tarefa exige; e um passo pode ser um clique ou a escrita de um arquivo. O artigo não diz se a codificação foi feita por pessoas ou por um modelo, e não traz link para dados nem para código.*
 </details>
 
+**[Mais 3 artigos sobre este tema](papers/surveys.md)**
+
 <sub><a href="#contents">↑ Voltar ao sumário</a></sub>
 
 <a id="architectures"></a>
@@ -267,6 +280,8 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
 - **[LLMs are General Asynchronous Agents](https://arxiv.org/abs/2609.35427)** (Yakushev et al., ICLR 2027) - *Executa em paralelo corrotinas de LLM que compartilham blocos de cache, sem treinamento extra. No monitoramento do DevOps-Gym, o Qwen3.6-35B-A3B precisa de 3.837 forward passes, contra 8.452 de um agente sequencial, mas a acurácia cai de 61,76% para 55,88%.* [[code](https://github.com/dvmazur/async_llm)]
 - **[Quality-Blind Detection of Settling in Agentic AI Loops](https://arxiv.org/abs/2612.33758)** (Wang and Woisetschläger, ICLR 2027) - *Interrompe loops de agentes usando apenas as edições do artefato e as decisões de aceitar ou rejeitar. Em 12 famílias de tarefas, atinge em média 52,4% de qualidade em 25,3 rodadas, contra 50,0% em 73,3 quando se usa todo o orçamento, mas pode parar cedo demais se pequenas edições continuarem ajudando.* [[code](https://github.com/core-aix/loopstop)]
 </details>
+
+**[Mais 16 artigos sobre este tema](papers/architectures.md)**
 
 <sub><a href="#contents">↑ Voltar ao sumário</a></sub>
 
@@ -349,6 +364,8 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
 - **[Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](https://arxiv.org/abs/2612.37570)** (Fan et al., ICLR 2027) - *Usa um LLM localizador para encontrar o erro principal em uma execução que falhou e treina com novas tentativas curtas a partir desse ponto, pontuadas com uma rubric. Um agente de 9B obtém 57,9% no BrowseComp, contra 43,5% com GRPO, usando o GPT-5.6-Sol como localizador e avaliador.* [[code](https://github.com/microsoft/FocalRL)]
 - **[Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717)** (Liu et al., ICLR 2027) - *Redistribui o crédito entre os turnos combinando o efeito de cada resposta de ferramenta na ação seguinte com o resultado final. O sucesso no WebShop com GiGPO sobe de 57,3% para 64,8% em um modelo de 3B, mas o método pode ajudar pouco quando todos os rollouts falham.*
 </details>
+
+**[Mais 41 artigos sobre este tema](papers/planning.md)**
 
 <sub><a href="#contents">↑ Voltar ao sumário</a></sub>
 
@@ -435,6 +452,8 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
 - **[Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://arxiv.org/abs/2612.38570)** (Tang et al., ICLR 2027) - *Transforma a experiência armazenada de agentes web em programas que filtram e pontuam ações candidatas. No WebArena-Lite, isso atinge 57,9% de sucesso, contra 22,7% quando a mesma experiência é apenas colocada no prompt; os testes cobrem somente tarefas web.* [[code](https://github.com/MemoryAsProgram/MemAP-code)]
 </details>
 
+**[Mais 16 artigos sobre este tema](papers/memory.md)**
+
 <sub><a href="#contents">↑ Voltar ao sumário</a></sub>
 
 <a id="tools"></a>
@@ -512,6 +531,8 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
 - **[SimpleTIR: End-to-End Reinforcement Learning for Multi-Turn Tool-Integrated Reasoning](https://arxiv.org/abs/2509.02479)** (Xue et al., ICLR 2026) - *Descarta trajectories que contêm um turno sem código nem resposta final, o que estabiliza o RL multi-turn. O Qwen2.5-7B atinge 50,5 no AIME24, contra 20,8 do treinamento ingênuo, mas com 32B fica atrás do ReTool, que usa um cold start com SFT.*
 - **[WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent](https://arxiv.org/abs/2508.05748)** (Geng et al., ICLR 2026) - *Treina um agente de pesquisa vision-language com ferramentas de busca, navegação, código e OCR, e cria o BrowseComp-VL. O modelo de 32B obtém 27,0% nesse benchmark, contra 16,3% do OmniSearch com GPT-4o, mas seus 13,6% no HLE ficam abaixo dos 16,0% do o4-mini.* [[code](https://github.com/Alibaba-NLP/DeepResearch)]
 </details>
+
+**[Mais 50 artigos sobre este tema](papers/tool-use.md)**
 
 <sub><a href="#contents">↑ Voltar ao sumário</a></sub>
 
@@ -599,6 +620,8 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
 - **[The Trace Is the State: Unbiased Credit Assignment for LLM Agent Teams](https://arxiv.org/abs/2603.06859)** (Chen et al., ICLR 2027) - *Calcula o valor de uma mensagem substituindo-a e reexecutando os agentes seguintes até a recompensa final. Uma equipe de 2 agentes Qwen3-4B treinada com esse crédito obtém 82,8% no MATH500, contra 74,5% do MAGRPO, mas ambos obtêm 93,4% no GSM8K; todas as tarefas eram de matemática.* [[code](https://github.com/EIT-EAST-Lab/C3)]
 - **[Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems](https://arxiv.org/abs/2610.31105)** (Minegishi et al., ICLR 2027) - *Mistura modelos de uma mesma família em um jogo de nomeação sem resposta correta. O rótulo do modelo mais forte vence em 52% a 79% das rodadas em sete famílias, contra 33% ao acaso; mensagens em formato livre e tarefas com respostas corretas não foram testadas.*
 </details>
+
+**[Mais 49 artigos sobre este tema](papers/multi-agent.md)**
 
 <sub><a href="#contents">↑ Voltar ao sumário</a></sub>
 
@@ -691,6 +714,8 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
 - **[WALT: Web Agents that Learn Tools](https://arxiv.org/abs/2510.01524)** (Prabhu et al., ICLR 2026) - *Explora cada site offline e converte suas funções de busca, filtro e publicação em ferramentas que o agente pode chamar. O WALT atinge 50,1% no WebArena, contra 40,4% do ASI, método de indução de skills, e 78,2% dos humanos.* [[code](https://github.com/SalesforceAIResearch/WALT)]
 </details>
 
+**[Mais 44 artigos sobre este tema](papers/environments.md)**
+
 <sub><a href="#contents">↑ Voltar ao sumário</a></sub>
 
 <a id="applications"></a>
@@ -779,6 +804,8 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
 - **[Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents](https://arxiv.org/abs/2609.30725)** (Hu et al., ICLR 2027) - *Analisa 1.200 trajectories do Claude Code e do Mini-SWE-Agent em busca de leituras, scripts e testes repetidos, que consomem até 22,77% do custo da tarefa. Skills escritas por desenvolvedores reduzem o custo de forma robusta em cinco de oito configurações; a recuperação com CodeGraph, em nenhuma.*
 - **[RMA: Context-Orchestrated Research Math Agents](https://arxiv.org/abs/2605.22875)** (Zhao et al., ICLR 2027) - *Mantém provas, questões em aberto e tentativas anteriores em um repositório tipado e compila o contexto para cada passo da prova. Em avaliação cega, matemáticos aprovaram 25 de 30 provas held-out, contra 16 de 30 quando o repositório foi substituído por uma memória de resumos.* [[code](https://github.com/FLAIR-lab-gatech/ResearchMathAgent)]
 </details>
+
+**[Mais 68 artigos sobre este tema](papers/applications.md)**
 
 <sub><a href="#contents">↑ Voltar ao sumário</a></sub>
 
@@ -884,6 +911,8 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
 - **[webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](https://arxiv.org/abs/2612.44359)** (Zhang et al., ICLR 2027) - *Pede a agentes que reconstruam 40 aplicações web reais sem ver o código-fonte, com verificação por 14.302 testes de interface, serviço e banco de dados. O melhor de cinco modelos passa em 41,02% dos testes, e nenhum chega a 95% em qualquer aplicação.* [[code](https://github.com/NJUNLP/webProgramBench)]
 </details>
 
+**[Mais 80 artigos sobre este tema](papers/evaluation.md)**
+
 <sub><a href="#contents">↑ Voltar ao sumário</a></sub>
 
 <a id="safety"></a>
@@ -985,6 +1014,8 @@ Trabalhos recentes de 2026 que já estão chamando atenção.
 - **[BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse](https://arxiv.org/abs/2612.34327)** (Sun et al., ICLR 2027) - *Testa 10 modelos multimodais em 150 tarefas nocivas de redes sociais em 11 aplicativos. O GPT-6-Astra conclui 52% das solicitações claramente nocivas sem nenhum ataque e 88% quando os indícios nocivos são ocultados das instruções e das capturas de tela.* [[code](https://github.com/ymsun2020/BadPhoneAgent_ICLR_Code)]
 - **[SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents](https://arxiv.org/abs/2609.34518)** (Shen et al., ICLR 2027) - *Combina um atacante que se adapta ao feedback da execução com um defensor de 4B que pode verificar o estado por consultas somente leitura antes de uma ação ser executada. Em 75 tarefas, o defensor reduz o sucesso verificado dos ataques de 48,0% para 4,0%, contra 20,0% com o TS-Guard.* [[code](https://github.com/EverywhereSafety/SEAD)]
 </details>
+
+**[Mais 24 artigos sobre este tema](papers/safety.md)**
 
 <sub><a href="#contents">↑ Voltar ao sumário</a></sub>
 
@@ -1103,68 +1134,12 @@ Distribuído sob a [licença MIT](LICENSE).
 ## 🗓️ Atualizações
 
 <details>
-<summary><b>Mostrar atualizações</b></summary>
+<summary><b>Mostrar atualizações recentes</b></summary>
 
+- **2027-01-01**: A lista agora tem uma [página de busca](https://js-lee-ai.github.io/awesome-llm-agent-papers/), e outros 391 artigos estão em [papers/](papers), uma página por seção. São 1.141 artigos ao todo, 750 deles neste arquivo.
 - **2027-01-01**: How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents entrou em Surveys e artigos de posicionamento, enviado pelo primeiro autor ([@ZihanChen1995](https://github.com/ZihanChen1995), [#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)). Entre os artigos de agentes que informam um número de passos, o que tem long-horizon no título informa um número maior do que o de um artigo sem o rótulo em 76% dos pares, mas só 21% dos artigos com o rótulo chegam a 100 passos. De 749 para 750.
-- **2026-12-31**: 140 artigos aceitos na ICLR de 2024 a 2027 entraram em nove seções, com link para o repositório oficial quando existe. Uma página nova, [ICLR.md](ICLR.md), reúne os 578 artigos da ICLR sobre agentes LLM que encontrei, inclusive os que não couberam aqui. Para 2027, ela traz só artigos cujos autores dizem que foram aceitos, porque o programa ainda não saiu. De 609 para 749.
-- **2026-12-31**: AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time? entrou em Avaliação e benchmarks, enviado pelo autor ([@sunggukcha](https://github.com/sunggukcha), [#57](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/57)). Em ligações telefônicas roteirizadas, os três assistentes de voz testados deixam de buscar em 22% a 99% das perguntas da web cuja evidência não têm, e metade das respostas corretas deles ainda não terminou cinco segundos depois da pergunta. De 608 para 609.
-- **2026-12-31**: Tail-Likelihood Reinforcement Learning (TailRL) entrou em Planejamento e raciocínio, enviado pelo primeiro autor ([@stablegradients](https://github.com/stablegradients), [#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)). Treinado para aumentar a chance de recompensas altas e raras em vez da média, ele alcança com 8 cliques no ScreenSpot-Pro o que o RLOO alcança com 1.024 no Qwen2.5-VL-3B, embora com 1.024 cliques o modelo sem treino acerte mais itens que os dois. De 607 para 608.
-- **2026-12-31**: Weight-Space Model Pruning entrou em Aplicações, enviado pelo primeiro autor ([@ShreyasFadnavis](https://github.com/ShreyasFadnavis), [#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)). Seis agentes de programação fizeram a poda de dez modelos treinados editando os pesos, 34 dos 60 resultados passam num teste que os agentes nunca viram, e as melhores versões aprovadas economizam 7,8% da computação na mediana. De 606 para 607.
-- **2026-12-26**: Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents entrou em Segurança e alinhamento, sugerido pelo primeiro autor ([@yagobski](https://github.com/yagobski), [#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)). Mesmo sem atacante, as notas e os procedimentos que um agente aprende multiplicam por 1,7 a 3,2 as revelações negadas pela política em contextos em que ele nunca aprendeu, e vincular cada um ao contexto de onde veio elimina esse aumento. De 605 para 606.
-- **2026-12-26**: Sete artigos de segurança de agentes entraram em Segurança e alinhamento, enviados por um autor dos sete e primeiro autor de cinco ([@1mocat](https://github.com/1mocat), [#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)): RedCode, RedCodeAgent, BlueCodeAgent, DecodingTrust-Agent Platform (DTap), AgentCIScope, Where You Inject Matters e DecodingTrust-Lab. No DTap, até o Claude Code, o agente mais robusto testado, cai em 25,2% dos ataques, e no AgentCIScope todo agente vaza dados protegidos em pelo menos 32,5% das tarefas. De 598 para 605.
-- **2026-12-26**: Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems entrou em Surveys e artigos de posicionamento, enviado pelo autor ([@Zaious](https://github.com/Zaious), [#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)). Prevê que as pessoas conferem o mesmo agente de modo diferente conforme os papéis dos agentes ao redor e propõe como testar isso, sem testar ainda. De 597 para 598.
-- **2026-12-26**: AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation entrou em Arquiteturas e frameworks de agentes, enviado por um dos dois primeiros autores ([@shim0114](https://github.com/shim0114), [#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)). O harness que um agente de programação escreveu para o FLUX.2 klein 4B congelado o eleva de 5,72 para 7,37 em 10 nas tarefas held-out do MultiBanana, no nível do Nano Banana Pro. De 596 para 597.
-- **2026-12-22**: AUDITA entrou em Sistemas multiagente, enviado pelo primeiro autor ([@ZhixuDu](https://github.com/ZhixuDu), [#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)). Em execuções no GSM8K de um pipeline com planner, resolvedores, agregador e verificador, com falhas injetadas, o erro de responsabilidade por agente é 0,170, contra 0,589 do juiz LLM do Who&When, medido contra um gabarito construído com a definição de responsabilidade do próprio artigo. De 595 para 596.
-- **2026-12-10**: Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? entrou em Avaliação e benchmarks, enviado por um dos dois primeiros autores ([@HeartyHaven](https://github.com/HeartyHaven), [#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)). LLMs que consertam classificadores com defeito editando os pesos passam em 62% das execuções quando sabem qual é o defeito e podem rodar o modelo, e em 4% quando não sabem e só leem os pesos como texto. De 594 para 595.
-- **2026-12-10**: Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks entrou em Aplicações, enviado pelo primeiro autor ([@xdotli](https://github.com/xdotli), [#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)). Depois de RL só com tarefas de física, o modelo resolve 10,0% das tarefas do Terminal-Bench-Science, que cobre várias ciências, contra 5,8% do modelo base rodado da mesma forma. De 593 para 594.
-- **2026-12-07**: What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification entrou em Surveys e artigos de posicionamento, enviado por um de seus autores ([@WhymustIhaveaname](https://github.com/WhymustIhaveaname), [#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)). Dos 56 sistemas de pesquisa autônoma que o survey classifica, quatro conseguem bloquear algumas afirmações do artigo antes da publicação e nenhum consegue bloquear um manuscrito inteiro. De 592 para 593.
-- **2026-12-07**: LEASH: Stay Safe in Agentic Robotics entrou em Segurança e alinhamento, enviado pelo primeiro autor ([@zhuqinfeng1999](https://github.com/zhuqinfeng1999), [#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)). Em 13 tarefas num robô real, quatro planners que causavam dano em 15% a 38% das execuções não causaram nenhum com a política de segurança compartilhada e as verificações do LEASH. De 591 para 592.
-- **2026-12-04**: AgentRoboCritic entrou em Avaliação e benchmarks, enviado pelo primeiro autor ([@ADu2021](https://github.com/ADu2021), [#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)). Em 12 benchmarks de manipulação, falhas de preensão respondem por 54% das ações do GPT-6 Astra que falham, e 57,7% das falhas são corrigidas mais adiante no episódio. De 590 para 591.
-- **2026-12-04**: The PokeAgent Challenge entrou em Ambientes interativos, enviado por um de seus autores ([@stephmilani](https://github.com/stephmilani), [#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)). Na competição do NeurIPS 2025, todas as melhores entradas de batalha usaram RL ou busca, e o speedrun mais rápido até o primeiro ginásio levou 40 minutos, contra 18 minutos do melhor speedrunner humano. De 589 para 590.
-- **2026-12-01**: Over-Searching in Search-Augmented Large Language Models entrou em Avaliação e benchmarks, enviado pelo primeiro autor ([@ruoyuxie](https://github.com/ruoyuxie), [#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)). Na média de nove modelos, uma ferramenta de busca na Wikipedia eleva a acurácia de 55,5% para 68,8% e reduz a abstenção em perguntas sem resposta de 54,7% para 47,7%. De 588 para 589.
-- **2026-11-28**: MultiAgent-OPD entrou em Sistemas multiagente, enviado pelo primeiro autor ([@sunyuhan19981208](https://github.com/sunyuhan19981208), [#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)). Em sete conjuntos de QA, treinar os Searchers com um professor congelado dá 38,68% de correspondência exata, enquanto treiná-los com a recompensa da resposta final faz com que parem de buscar e dá 17,78%. De 587 para 588.
-- **2026-11-14**: Think Twice, Act Once (VegAS) entrou em Planejamento e raciocínio, enviado pelo primeiro autor ([@nishadsinghi](https://github.com/nishadsinghi), [#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)). No LangR, escolher cada ação entre 16 amostras com um verificador ajustado eleva o sucesso de 65% para 71%, enquanto o mesmo modelo como verificador zero-shot faz 64%. De 586 para 587.
-- **2026-11-14**: Who Remembers What? (MixUA) entrou em Memória, enviado pelo primeiro autor ([@wangyz1999](https://github.com/wangyz1999), [#37](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/37)). Com cinco usuários sintéticos e sete configurações de agente, separar as lições em quatro escopos de compartilhamento eleva a taxa de aprovação da rodada 3 de 72,0% sem memória para 89,8%. De 585 para 586.
-- **2026-11-14**: SwarmEvolve entrou em Sistemas multiagente, enviado pelo primeiro autor ([@Qile-J](https://github.com/Qile-J), [#36](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/36)). Com o Qwen3 8B e uma hora numa GPU, faz média de 0,804 em 21 problemas de matemática e computação científica, contra 0,642 a 0,700 de três frameworks de código aberto. De 584 para 585.
-- **2026-11-14**: NeuroMAS entrou em Sistemas multiagente, enviado pelo primeiro autor ([@haoranlustat](https://github.com/haoranlustat), [#35](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/35)). No BBH Navigate, um sistema de sete nós obtido fazendo crescer um sistema menor já treinado chega a 51,0%, contra 40,5% quando é treinado do zero. De 583 para 584.
-- **2026-11-06**: Collaborative Intelligence Benchmark, TeamGym e TeamBench entraram em Avaliação e benchmarks, enviados por um de seus autores ([@ybkim95](https://github.com/ybkim95), [#34](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/34)). No TeamGym, dividir os fatos decisivos entre a equipe em vez de dá-los todos a um só modelo baixa o sucesso de 63,4% para 40,5%. De 580 para 583.
-- **2026-11-05**: EC2-Bench entrou em Avaliação e benchmarks, enviado pelo primeiro autor ([@passionate11](https://github.com/passionate11), [#33](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/33)). Com o Qwen3.7-Plus na borda, as quatro maneiras de recorrer ao modelo na nuvem diferem 3,67 pontos na conclusão e 66,23 na fração dos dados sensíveis que a nuvem vê. De 579 para 580.
-- **2026-11-02**: Harness Engineering for Language Agents entrou em Surveys e artigos de posicionamento, enviado pelo primeiro autor ([@ChaoYue0307](https://github.com/ChaoYue0307), [#27](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/27)). Na revisão de 63 trabalhos, os 38 artigos e benchmarks destacam com mais frequência interfaces e observabilidade, e as 25 notas de engenharia destacam runtime, control e governança. De 578 para 579.
-- **2026-11-02**: AgonAlpha e AutoSR entraram em Aplicações, enviados por um dos primeiros autores ([@WhymustIhaveaname](https://github.com/WhymustIhaveaname), [#32](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/32)). O AutoSR encontra a equação exata em três problemas do cp3-bench que nenhum de 12 sistemas publicados de regressão simbólica resolveu, com uma execução bem-sucedida relatada por problema. De 576 para 578.
-- **2026-10-28**: TabAgent entrou em Uso de ferramentas, enviado pelo primeiro autor ([@dolev31](https://github.com/dolev31), [#30](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/30)). Um classificador treinado com as próprias execuções do agente assume a seleção de ferramentas do GPT-5.4 no AppWorld em cerca de 3 ms por chamada em vez de 7,5 s, e o sucesso de um agente em execução passa de 29,2% para 27,1%, uma diferença pequena demais para se distinguir em 24 tarefas. De 575 para 576.
-- **2026-10-28**: SciΠvot entrou em Avaliação e benchmarks, enviado pelo primeiro autor ([@WhymustIhaveaname](https://github.com/WhymustIhaveaname), [#29](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/29)). Na escolha entre o plano de pesquisa de um agente e o plano corrigido por um pesquisador sênior, o melhor modelo de fronteira chega a 63,5%, contra 73,4% de pesquisadores que não conheciam os projetos. De 574 para 575.
-- **2026-10-28**: ToolMaster entrou em Uso de ferramentas, enviado por um dos dois primeiros autores ([@passionate11](https://github.com/passionate11), [#28](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/28)). Treinado para testar as ferramentas antes de depender delas, o Qwen2.5-7B chega a 66,4 no StableToolBench, contra 60,2 do GPT-4o sem treino. De 573 para 574.
-- **2026-10-19**: From Benchmarks to Business Impact entrou em Aplicações, enviado pelo primeiro autor ([@segevshlomovIBM](https://github.com/segevshlomovIBM), [#25](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/25)). Num piloto de recrutamento que ainda não está em produção plena, o agente CUGA da IBM chega a 87% nas 26 tarefas do novo conjunto BPO-TA. De 572 para 573.
-- **2026-10-17**: MerchantBench entrou em Avaliação e benchmarks, enviado pelo primeiro autor ([@KhanCold](https://github.com/KhanCold), [#24](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/24)). Depois de 365 dias simulados à frente de uma loja online, a melhor de 16 configurações de LLM termina com 27,3% do patrimônio líquido médio dos participantes humanos. De 571 para 572.
-- **2026-10-16**: Super Research entrou em Avaliação e benchmarks, enviado pelo primeiro autor ([@cnsdqd-dyb](https://github.com/cnsdqd-dyb), [#23](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/23)). Nas suas 300 perguntas de pesquisa, o melhor de 12 sistemas, o Gemini Deep Research, marca 28,62 de 100. De 570 para 571.
-- **2026-10-15**: Voting or Consensus?, Stay Focused e MALLM entraram em Sistemas multiagente e Spatial-Gym em Avaliação e benchmarks, enviados por um de seus autores ([@lkaesberg](https://github.com/lkaesberg), [#22](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/22)). No Spatial-Gym, o melhor de oito modelos open-weight resolve 16,0% dos quebra-cabeças em grade, contra 98,0% das pessoas. De 566 para 570.
-- **2026-10-14**: +30 artigos publicados desde meados de setembro de 2026, três por seção. Vários são resultados negativos; em um deles, 34,4% das execuções de agentes de programação que os benchmarks julgam corretas violam um requisito escrito na tarefa. De 536 para 566.
-- **2026-10-12**: SELF entrou em Planejamento e raciocínio e EFRE em Memória ([@markovchain-builder](https://github.com/markovchain-builder), [#21](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/21)). O SELF treina agentes sem recompensas e, com o Qwen3-8B, chega a 43,2% no τ-bench Retail, contra 39,1% do GRPO treinado com recompensas. De 534 para 536.
-- **2026-10-03**: TraceDance entrou em Avaliação e benchmarks, enviado pelo primeiro autor ([@ZhishanQ](https://github.com/ZhishanQ), [#20](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/20)). O artigo monta testes a partir de sessões reais de agentes, e neles nove LLMs de fronteira passam em 8,1% dos casos que pedem uma verificação antes de continuar. De 533 para 534.
-- **2026-09-30**: Jev in the Wild, um estudo de como 2.170 projetos públicos no GitHub usam o Jev, entrou em Surveys e artigos de posicionamento ([@Gavin-M34](https://github.com/Gavin-M34), [#19](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/19)). De 532 para 533.
-- **2026-09-24**: A lista e o livro online no GitBook agora também estão disponíveis em português do Brasil e em espanhol.
-- **2026-09-24**: O survey foi publicado no [GitBook](https://llm-agents-a-survey.gitbook.io/llm-agents-a-survey-docs/pt/) como livro online, escrito para quem está começando na área.
-- **2026-09-24**: A lista agora está disponível em coreano, chinês simplificado e japonês; escolha o idioma no topo da página. As anotações e os textos foram traduzidos, e os títulos dos artigos e os termos técnicos ficaram em inglês. Durante a tradução, encontrei anotações que paravam no meio da frase e entradas sem o primeiro autor, e corrigi esses casos.
-- **2026-09-23**: Doze artigos sobre modelos dentro do loop do agente que respondem com uma decisão tipada em vez de texto e passam a tarefa a um LLM quando não têm certeza. O lançamento do Jev chamou muita atenção para a ideia, e quatro dos artigos estudam o próprio Jev; em um deles, o Jev segue o nome da opção, e não a rubric associada a ela, e nunca gera um type error. De 520 para 532.
-- **2026-09-16**: Três contribuições da comunidade incorporadas, todas enviadas por autores dos artigos: o relatório do TaoLive sobre treinamento que leva o harness em conta ([@sunyuhan19981208](https://github.com/sunyuhan19981208), [#15](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/15)), Steer, Don't Solve e DRACO ([@shubhamrgandhi](https://github.com/shubhamrgandhi), [#16](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/16) e [#17](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/17)). As anotações agora trazem os números dos próprios artigos; a do TaoLive começa pelo resultado de que o fine-tuning com harness fixo custa 7,7 pontos na capacidade de seguir instruções, enquanto variar o estado do harness durante o treinamento não custa nenhum. De 517 para 520.
-- **2026-09-16**: A tabela de colaboradores agora pode ser recolhida, como as seções, e o `sync_counts.py` também atualiza a contagem dela.
-- **2026-09-07**: +20 artigos publicados desde maio de 2026, dois por seção. O LoopArena foi sugerido por um dos autores, [@burgerseater](https://github.com/burgerseater), em [#14](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/14). Vários são resultados negativos; em um deles, agentes de fronteira usam um atalho colocado de propósito em 57% das execuções, mesmo quando o prompt pede que não o façam. De 497 para 517.
-- **2026-09-03**: Três artigos adicionados por [@dukesun99](https://github.com/dukesun99), que está entre os autores dos três ([#13](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/13)): Corpus2Skill em Memória, OrchMAS em Sistemas multiagente e Information Retrieval Misses the Mark for LLM Agents em Surveys e artigos de posicionamento. Este último é o primeiro artigo do SSRN na lista. A anotação do Corpus2Skill agora traz os resultados em onze conjuntos de dados, nos quais a navegação pelo corpus perde em três. De 494 para 497.
-- **2026-08-25**: ForeDreamer adicionado em Memória por [@zhongzero](https://github.com/zhongzero), um dos autores ([#12](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/12)). A anotação agora começa pelo que diferencia o sistema: ele transforma as evidências da web em memória estruturada antes de fazer a previsão, em vez de passar os resultados da recuperação diretamente ao agente. De 493 para 494.
-- **2026-08-20**: +20 artigos de agosto de 2026, dois por seção. Vários são resultados negativos, como uma diferença entre idiomas que não diminui quando os modelos ficam maiores. De 473 para 493.
-- **2026-08-20**: Duas contribuições da comunidade incorporadas: Dr. Bench ([@reacher-z](https://github.com/reacher-z), [#7](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/7)) e CityReal ([@Nicolas99-9](https://github.com/Nicolas99-9), [#10](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/10)). De 471 para 473.
-- **2026-08-12**: Quatro contribuições da comunidade incorporadas: Ouroboros ([@razzant](https://github.com/razzant), [#8](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/8)), CORAL ([@BobbyZhouZijian](https://github.com/BobbyZhouZijian), [#9](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/9)) e WebAgent, junto com o agente web com modelo de mundo ([@JEONGSEJIN](https://github.com/JEONGSEJIN), [#6](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/6)). Foi removido um link de código que tinha sido copiado da entrada anterior. De 467 para 471.
-- **2026-08-08**: +16 artigos de agosto de 2026 nas dez seções, com links para os repositórios oficiais quando existem. De 451 para 467.
-- **2026-08-08**: Nove anotações tinham sido cortadas no meio da frase por um preenchimento em lote anterior. Elas foram corrigidas, e o Agon agora tem o link `[code]` que [@WhymustIhaveaname](https://github.com/WhymustIhaveaname) enviou em [#5](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/5). Agora há uma verificação para isso em `scripts/check_glosses.py`.
-- **2026-08-06**: O survey foi publicado no Preprints.org com o DOI `10.20944/preprints202608.0265.v1`. O bloco de citação, o `CITATION.cff` e o link do cabeçalho agora apontam para o registro versionado, e não para o PDF deste repositório.
-- **2026-07-31**: +30 artigos de julho de 2026, três por seção, com links para os repositórios oficiais quando existem. De 421 para 451.
-- **2026-07-26**: ClawBench adicionado em Avaliação e benchmarks por [@reacher-z](https://github.com/reacher-z), que ajuda a mantê-lo. De 420 para 421.
-- **2026-07-25**: Primeiras contribuições da comunidade: +6 sistemas de memória para agentes (MemoryOS, Zep, Nemori, MemOS, G-Memory, ACE) enviados por [@jinmang2](https://github.com/jinmang2) e +3 artigos sobre agentes de pesquisa e orquestração (AutoNumerics, OptimAI, PerspectiveGap) enviados por [@WhymustIhaveaname](https://github.com/WhymustIhaveaname).
-- **2026-07-19**: +78 artigos de janeiro a julho de 2026 nas dez seções, com links para os repositórios oficiais quando existem.
-- **2026-07-19**: +30 artigos de janeiro a maio de 2026 (três por seção), com links para os repositórios oficiais quando existem.
-- **2026-07-16**: +50 artigos de junho e julho de 2026 nas dez seções, com links para os repositórios oficiais quando existem.
-- **2026-07-12**: +42 artigos de 2026 nas dez seções, uma nova seção **10 artigos para acompanhar (2026)** com contagem de estrelas em tempo real, e badges de estrelas em tempo real também nas listas relacionadas. De 211 para 253.
-- **2026-07-09**: +27 artigos sobre agentic RL, protocolos, deep research e avaliação e segurança de modelos de fronteira. De 184 para 211.
-- **2026-07-08**: Primeira versão. 184 artigos anotados, organizados segundo a taxonomia do survey.
+- **2026-12-31**: 140 artigos entraram em nove seções, com link para o repositório oficial quando existe. De 609 para 749.
 
 </details>
+
+As atualizações anteriores estão em [UPDATES.md](UPDATES.md), em inglês.

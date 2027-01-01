@@ -2,15 +2,17 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a> · <b>日本語</b> · <a href="README.pt-BR.md">Português</a> · <a href="README.es.md">Español</a></p>
 
+<p align="center"><a href="https://js-lee-ai.github.io/awesome-llm-agent-papers/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://js-lee-ai.github.io/awesome-llm-agent-papers/banner-dark.svg"><img src="https://js-lee-ai.github.io/awesome-llm-agent-papers/banner-light.svg" width="100%" alt="リストの検索ページ"></picture></a></p>
+
 <p align="center">
-<b>必読論文 200 本以上、随時追加中</b>：計画し、記憶し、ツールを使い、互いに協力する<br>
+<b>論文 1,000 本以上、随時追加中</b>：計画し、記憶し、ツールを使い、互いに協力する<br>
 LLMエージェントを作るときに読むべき論文を、一行の説明付きで整理したリストです。サーベイ「<i>LLM Agents: A Survey</i>」をもとに作っています。
 </p>
 
 <!-- Identity & credibility -->
 <p align="center">
 <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-<img src="https://img.shields.io/badge/papers-200%2B-8B2635?style=flat-square&labelColor=2b2b2b" alt="200+ curated papers">
+<img src="https://img.shields.io/badge/papers-1%2C000%2B-8B2635?style=flat-square&labelColor=2b2b2b" alt="1,000+ papers">
 <a href="https://doi.org/10.20944/preprints202608.0265.v1"><img src="https://img.shields.io/badge/DOI-10.20944%2Fpreprints202608.0265.v1-8B2635?style=flat-square&labelColor=2b2b2b" alt="DOI: 10.20944/preprints202608.0265.v1"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-8B2635?style=flat-square&labelColor=2b2b2b" alt="License: MIT"></a>
 <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-8B2635?style=flat-square&labelColor=2b2b2b" alt="PRs welcome"></a>
@@ -23,12 +25,21 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 </p>
 
 <p align="center">
-📄 <b><a href="https://www.preprints.org/manuscript/202608.0265">サーベイを読む →「LLM Agents: A Survey」</a></b> &nbsp;·&nbsp; <a href="paper/llm-agents-a-survey.pdf">このリポジトリにあるPDF</a><br>📖 <b><a href="https://llm-agents-a-survey.gitbook.io/llm-agents-a-survey-docs/ja/">GitBookのオンラインブック</a></b> &nbsp;·&nbsp; ⭐ <b><a href="#starter-kit">まずはスターターキットから</a></b>
+🔎 <b><a href="https://js-lee-ai.github.io/awesome-llm-agent-papers/">リストを検索する</a></b><br>📄 <b><a href="https://www.preprints.org/manuscript/202608.0265">サーベイを読む →「LLM Agents: A Survey」</a></b> &nbsp;·&nbsp; <a href="paper/llm-agents-a-survey.pdf">このリポジトリにあるPDF</a><br>📖 <b><a href="https://llm-agents-a-survey.gitbook.io/llm-agents-a-survey-docs/ja/">GitBookのオンラインブック</a></b> &nbsp;·&nbsp; ⭐ <b><a href="#starter-kit">まずはスターターキットから</a></b>
 </p>
 
 <p align="center"><sub><i> LLM agents · LLM agent papers · autonomous agents · agentic AI · multi-agent systems · tool use · ReAct · planning · memory · agent benchmarks · agent safety &amp; prompt injection</i></sub></p>
 
+<details>
+<summary><b>サーベイの分類体系の図を表示</b></summary>
+
 <p align="center"><img src="assets/taxonomy.png" width="460" alt="LLMエージェント研究の分類体系"></p>
+
+</details>
+
+## 📈 数字で見るリスト
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://js-lee-ai.github.io/awesome-llm-agent-papers/charts-dark.svg"><img src="https://js-lee-ai.github.io/awesome-llm-agent-papers/charts-light.svg" width="100%" alt="セクション別と年別の論文数"></picture>
 
 ## ✨ ハイライト
 
@@ -39,7 +50,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 | ✍️ **注釈付き** | 各項目に、その論文が何をもたらしたかを述べた一行の説明文と、学会・論文誌と年を載せています。公式実装があれば`[code]`リンクも付けています。 |
 | ⭐ **スターターキット** | 全体像をつかむための[10 本のリスト](#starter-kit)です。それぞれに、最初に読む価値がある理由を添えました。 |
 | 🔎 **たどりやすい構成** | セクションごとの論文数を載せた[目次](#contents)があり、各セクションは折りたたんで表示されます。 |
-| 🏛️ **ICLR論文の一覧** | ICLRに採択されたLLMエージェント論文を、節と年ごとに[ICLR.md](ICLR.md)にまとめています。 |
+| 🖥️ **検索ページ** | タイトル、著者、セクション、年で[リスト全体を検索](https://js-lee-ai.github.io/awesome-llm-agent-papers/)できます。このファイルがすでに長いため[papers/](papers)に分けて置いた論文も、まとめて検索できます。 |
 
 **扱うトピック**：cognitive architecture · ReActと推論・行動の統合 · long-horizonな計画 · エージェントのメモリ · ツールで拡張したLLM · マルチエージェントの協調 · Web／コード／embodiedのエージェント · エージェントのベンチマークと評価 · 安全性、アライメント、間接的なprompt injection。
 
@@ -187,6 +198,8 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/abs/2612.43913)** (Chen and Mu, arXiv 2026) - *arXivの論文 1,295 本の全文を調べ、long-horizonというラベルだけでタスクの長さがどこまで分かるかを検討する。2025 年と 2026 年の計算機科学の論文のうち、題名にこのラベルがあり、言語モデルのシステムを扱うと判定された 915 本はすべて含めている。このラベルから、論文どうしの順序は推測できる。ステップ数を示したエージェントの論文から、題名にラベルのあるものとないものを一本ずつ組にすると、ある側のステップ数のほうが多い組は 76% で、分野（ウェブ利用など）も発表された半年も同じ論文どうしでは 81% になる。しかし、タスクが実際にどれだけ長いかは分からない。10 ステップ以上の論文はラベルのある側で 83%、ない側で 39% だが、100 ステップ以上はそれぞれ 21% と 11% にとどまり、10 ステップ以上の論文どうしに限ると、ラベルのある側のステップ数が多い組は 55%（区間は 42% から 68%）しかない。長いとみなす基準をステップ数で示した値は 6 から 1,000 までばらばらで、19 個のベンチマークは、ある論文ではlong-horizonと呼ばれ、別の論文では短い側の比較対象として使われている。ただし、両方の論文の記述で確認できたのはそのうち七つだけである。著者らは、タスクに必要なステップ数、システムが実際に要したステップ数、実行の上限を分けて書く九項目のhorizon statementを提案する。ラベルがあり、複数ステップのタスクを評価した論文の 44% は代表的なステップ数を示しておらず、比較に入っていない。集計した値の大半はシステムが要したステップ数で、ラベルのない論文のうちタスクに必要なステップ数を示したものは 15 本しかなく、一ステップはクリック一回のこともあれば、ファイル一つを書くこともある。論文の分類を人が行ったのかモデルが行ったのかは書かれておらず、データやコードへのリンクもない。*
 </details>
 
+**[このテーマの論文をさらに3本見る](papers/surveys.md)**
+
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
 <a id="architectures"></a>
@@ -267,6 +280,8 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[LLMs are General Asynchronous Agents](https://arxiv.org/abs/2609.35427)** (Yakushev et al., ICLR 2027) - *キャッシュブロックを共有するLLMのコルーチンを、追加の訓練なしで並列に動かす。DevOps-Gymの監視タスクでQwen3.6-35B-A3Bのforward passは、逐次エージェントの 8452 回に対し 3837 回で済むが、精度は 61.76% から 55.88% に下がる。* [[code](https://github.com/dvmazur/async_llm)]
 - **[Quality-Blind Detection of Settling in Agentic AI Loops](https://arxiv.org/abs/2612.33758)** (Wang and Woisetschläger, ICLR 2027) - *成果物の編集と採否の判断だけを使って、エージェントのループを止める時点を決める。12 のタスク群の平均で、予算を使い切ると 73.3 ラウンドで品質 50.0% のところ、25.3 ラウンドで 52.4% になる。ただし小さな編集で改善が続く場合は、早く止めすぎることがある。* [[code](https://github.com/core-aix/loopstop)]
 </details>
+
+**[このテーマの論文をさらに16本見る](papers/architectures.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -349,6 +364,8 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](https://arxiv.org/abs/2612.37570)** (Fan et al., ICLR 2027) - *失敗した実行の決定的な誤りをLLMで特定し、その時点からの短い再試行をrubricで採点して学習に使う。9BエージェントのBrowseCompのスコアは 57.9% で、GRPOでは 43.5% だった。誤りの特定と採点にはGPT-5.6-Solを用いる。* [[code](https://github.com/microsoft/FocalRL)]
 - **[Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717)** (Liu et al., ICLR 2027) - *各ツール応答が次の行動に与える影響と最終結果を組み合わせ、ターン間で貢献度を割り当て直す。3BモデルではGiGPOのWebShop成功率が 57.3% から 64.8% に上がるが、すべてのrolloutが失敗する場合は効果が小さい可能性がある。*
 </details>
+
+**[このテーマの論文をさらに41本見る](papers/planning.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -435,6 +452,8 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://arxiv.org/abs/2612.38570)** (Tang et al., ICLR 2027) - *保存したwebエージェントの経験を、行動の候補を絞り込んで採点するプログラムに変換する。WebArena-Liteの成功率は 57.9% で、同じ経験をプロンプトに入れるだけの場合は 22.7% である。検証はwebタスクに限られる。* [[code](https://github.com/MemoryAsProgram/MemAP-code)]
 </details>
 
+**[このテーマの論文をさらに16本見る](papers/memory.md)**
+
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
 <a id="tools"></a>
@@ -512,6 +531,8 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[SimpleTIR: End-to-End Reinforcement Learning for Multi-Turn Tool-Integrated Reasoning](https://arxiv.org/abs/2509.02479)** (Xue et al., ICLR 2026) - *コードも最終回答もないターンを含むtrajectoryを除外し、マルチターンRLを安定させる。Qwen2.5-7BはAIME24で 50.5 に達し、単純な訓練の 20.8 を上回るが、32BではSFTによるコールドスタートを用いるReToolに及ばない。*
 - **[WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent](https://arxiv.org/abs/2508.05748)** (Geng et al., ICLR 2026) - *検索、閲覧、コード、OCRのツールを使うvision-languageのリサーチエージェントを訓練し、BrowseComp-VLも構築する。32Bモデルは同ベンチマークで 27.0% と、GPT-4oを用いたOmniSearchの 16.3% を上回るが、HLEでは 13.6% で、o4-miniの 16.0% を下回る。* [[code](https://github.com/Alibaba-NLP/DeepResearch)]
 </details>
+
+**[このテーマの論文をさらに50本見る](papers/tool-use.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -599,6 +620,8 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[The Trace Is the State: Unbiased Credit Assignment for LLM Agent Teams](https://arxiv.org/abs/2603.06859)** (Chen et al., ICLR 2027) - *メッセージを差し替えて下流のエージェントを最終報酬まで再実行し、その価値を測る。この値で訓練したQwen3-4Bの 2 エージェントのチームは、MATH500で 82.8% とMAGRPOの 74.5% を上回るが、GSM8Kではともに 93.4% である。タスクはすべて数学である。* [[code](https://github.com/EIT-EAST-Lab/C3)]
 - **[Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems](https://arxiv.org/abs/2610.31105)** (Minegishi et al., ICLR 2027) - *正解のない命名ゲームで、同じ系列のモデルを混ぜて対話させる。七つの系列で最も強いモデルのラベルが試行の 52% から 79% で採用され、偶然の場合の 33% を上回る。自由形式のメッセージと正解のあるタスクは検証していない。*
 </details>
+
+**[このテーマの論文をさらに49本見る](papers/multi-agent.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -691,6 +714,8 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[WALT: Web Agents that Learn Tools](https://arxiv.org/abs/2510.01524)** (Prabhu et al., ICLR 2026) - *各Webサイトを事前にオフラインで探索し、検索、絞り込み、投稿の機能を呼び出し可能なツールに変える。WebArenaでの成功率はWALTが 50.1%、skillを帰納する手法のASIが 40.4%、人間が 78.2% である。* [[code](https://github.com/SalesforceAIResearch/WALT)]
 </details>
 
+**[このテーマの論文をさらに44本見る](papers/environments.md)**
+
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
 <a id="applications"></a>
@@ -779,6 +804,8 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents](https://arxiv.org/abs/2609.30725)** (Hu et al., ICLR 2027) - *Claude CodeとMini-SWE-Agentの 1,200 件のtrajectoryを分析し、ファイルの読み込みやスクリプト、テストの実行の繰り返しがタスクのコストの最大 22.77% を占めることを示す。開発者が書いたskillは八つの設定のうち五つで安定してコストを減らしたが、CodeGraphによる検索はどの設定でも減らせなかった。*
 - **[RMA: Context-Orchestrated Research Math Agents](https://arxiv.org/abs/2605.22875)** (Zhao et al., ICLR 2027) - *証明、未解決の課題、過去の試みを型付きのストアに保存し、証明の各ステップに合わせてコンテキストを組み立てる。数学者による盲検評価ではheld-outの証明 30 件中 25 件が合格したが、ストアを要約メモリに置き換えると 30 件中 16 件に減った。* [[code](https://github.com/FLAIR-lab-gatech/ResearchMathAgent)]
 </details>
+
+**[このテーマの論文をさらに68本見る](papers/applications.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -884,6 +911,8 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](https://arxiv.org/abs/2612.44359)** (Zhang et al., ICLR 2027) - *ソースを見せずに、稼働中のWebアプリケーション 40 件をエージェントに再構築させ、インターフェース、サービス、データベースにわたる 14,302 件のテストで検証する。五つのモデルのうち最高のものでもテストの通過率は 41.02% で、どのモデルも 95% に達したアプリケーションは一つもない。* [[code](https://github.com/NJUNLP/webProgramBench)]
 </details>
 
+**[このテーマの論文をさらに80本見る](papers/evaluation.md)**
+
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
 <a id="safety"></a>
@@ -985,6 +1014,8 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse](https://arxiv.org/abs/2612.34327)** (Sun et al., ICLR 2027) - *11 のアプリにわたる 150 件の有害なソーシャルメディアのタスクで、10 のmultimodalモデルを評価する。GPT-6-Astraは、攻撃なしでも明らかに有害な要求の 52% を遂行し、指示とスクリーンショットから有害な手がかりを隠すと 88% を遂行する。* [[code](https://github.com/ymsun2020/BadPhoneAgent_ICLR_Code)]
 - **[SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents](https://arxiv.org/abs/2609.34518)** (Shen et al., ICLR 2027) - *実行結果のフィードバックに適応する攻撃側と、行動の実行前に読み取り専用のクエリで状態を確認できる4Bの防御側を組み合わせる。75 件のタスクで、防御側は検証済みの攻撃成功率を 48.0% から 4.0% に下げた。TS-Guardでは 20.0% だった。* [[code](https://github.com/EverywhereSafety/SEAD)]
 </details>
+
+**[このテーマの論文をさらに24本見る](papers/safety.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -1103,68 +1134,12 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 ## 🗓️ 更新履歴
 
 <details>
-<summary><b>更新履歴を表示</b></summary>
+<summary><b>最近の更新を表示</b></summary>
 
+- **2027-01-01**: [検索ページ](https://js-lee-ai.github.io/awesome-llm-agent-papers/)を作りました。さらに論文 391 本を[papers/](papers)に追加し、セクションごとに 1 ページにまとめています。全部で 1,141 本、そのうち 750 本がこのファイルにあります。
 - **2027-01-01**: 第一著者の[@ZihanChen1995](https://github.com/ZihanChen1995)が送ってくれたHow Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agentsを「サーベイとポジションペーパー」に追加しました（[#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)）。ステップ数を示したエージェントの論文から、題名にlong-horizonのあるものとないものを一本ずつ組にすると、ある側のステップ数のほうが多い組は 76% ですが、ラベルのある論文で 100 ステップ以上のものは 21% だけです。749 本から 750 本になりました。
-- **2026-12-31**: 2024 年から 2027 年のICLRに採択された論文 140 本を九つの節に追加し、公式リポジトリがあるものにはリンクを付けました。新しいページ[ICLR.md](ICLR.md)には、ここに載せきれなかったものも含め、私が見つけたICLRのLLMエージェント論文 578 本をまとめています。2027 年はプログラムがまだ公開されていないため、著者が採択を明記している論文だけを載せています。609 本から 749 本になりました。
-- **2026-12-31**: 著者の[@sunggukcha](https://github.com/sunggukcha)が送ってくれたAICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?を「評価とベンチマーク」に追加しました（[#57](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/57)）。台本どおりの電話の通話で、評価した三つの音声アシスタントは証拠がないウェブの質問の 22% から 99% で検索をせず、正しい答えの半分は質問の終わりから 5 秒たっても言い終わっていませんでした。608 本から 609 本になりました。
-- **2026-12-31**: 第一著者の[@stablegradients](https://github.com/stablegradients)が送ってくれたTail-Likelihood Reinforcement Learning (TailRL)を「計画と推論」に追加しました（[#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)）。平均ではなく、まれな高い報酬が出る確率を上げるように学習する方法で、ScreenSpot-ProではQwen2.5-VL-3BがRLOOの 1,024 回のクリックでの成績に 8 回で届きます。ただし 1,024 回クリックさせると、学習していないモデルのほうがどちらよりも多くの問題に当たります。607 本から 608 本になりました。
-- **2026-12-31**: 第一著者の[@ShreyasFadnavis](https://github.com/ShreyasFadnavis)が送ってくれたWeight-Space Model Pruningを「応用分野」に追加しました（[#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)）。六つのコーディングエージェントが学習済みモデル十個の重みを編集して枝刈りし、結果 60 個のうち 34 個がエージェントの見ていないテストに合格しました。合格した中で最も良いものが減らした計算量は、中央値で 7.8% です。606 本から 607 本になりました。
-- **2026-12-26**: 第一著者の[@yagobski](https://github.com/yagobski)が[#51](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/51)で提案したLearned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agentsを「安全性とアライメント」に追加しました。攻撃者がいなくても、エージェントが学んだノートや手順は、学習したことのない文脈で方針上禁じられた開示を 1.7 倍から 3.2 倍に増やし、各項目をその出どころの文脈に結び付けるとこの増加は消えます。605 本から 606 本になりました。
-- **2026-12-26**: 七本すべての著者で、うち五本の第一著者である[@1mocat](https://github.com/1mocat)が送ってくれたエージェントのセキュリティに関する論文七本、RedCode、RedCodeAgent、BlueCodeAgent、DecodingTrust-Agent Platform (DTap)、AgentCIScope、Where You Inject Matters、DecodingTrust-Labを「安全性とアライメント」に追加しました（[#54](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/54)）。DTapでは試したエージェントの中で最も堅牢なClaude Codeでも攻撃の 25.2% に破られ、AgentCIScopeではどのエージェントもタスクの 32.5% 以上で守るべき情報を漏らしました。598 本から 605 本になりました。
-- **2026-12-26**: 著者の[@Zaious](https://github.com/Zaious)が送ってくれたAgentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systemsを「サーベイとポジションペーパー」に追加しました（[#53](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/53)）。同じエージェントでも周りのエージェントの役割によって人の確認の仕方が変わると予測し、その検証の設計を示していますが、まだ検証はしていません。597 本から 598 本になりました。
-- **2026-12-26**: 二人の共同第一著者の一人である[@shim0114](https://github.com/shim0114)が送ってくれたAutoRef: Harness Optimization for Agentic Multi-Reference Image Generationを「エージェントのアーキテクチャとフレームワーク」に追加しました（[#52](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/52)）。凍結したFLUX.2 klein 4Bのためにコーディングエージェントが書いたharnessは、held-outのMultiBananaタスクでスコアを 10 点満点で 5.72 から 7.37 に上げ、Nano Banana Proと同等になります。596 本から 597 本になりました。
-- **2026-12-22**: 第一著者の[@ZhixuDu](https://github.com/ZhixuDu)が送ってくれたAUDITAを「マルチエージェントシステム」に追加しました（[#50](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/50)）。planner、解答役、集約役、検証器からなるGSM8Kのパイプラインに故障を注入した実行で、エージェントごとの責任の誤差は 0.170 となり、Who&WhenのLLM評価者の 0.589 を下回りました。この誤差は、論文自身が定めた責任の定義で作った正解を基準に測ったものです。595 本から 596 本になりました。
-- **2026-12-10**: 共同第一著者の[@HeartyHaven](https://github.com/HeartyHaven)が送ってくれたBench-DoReMi: Can LLMs Repair Domain Models with Missing Information?を「評価とベンチマーク」に追加しました（[#47](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/47)）。重みを編集して欠陥のある分類器を直すLLMは、欠陥を知らされモデルを実行できる場合は実行の 62% で合格しましたが、知らされず重みをテキストとして読むだけの場合は 4% でした。594 本から 595 本になりました。
-- **2026-12-10**: 第一著者の[@xdotli](https://github.com/xdotli)が送ってくれたFeynman-0 Flash: First Steps Toward Scalable RL on Science Tasksを「応用分野」に追加しました（[#46](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/46)）。物理のタスクだけでRLを行ったこのモデルは、複数の科学分野にまたがるTerminal-Bench-Scienceでタスクの 10.0% に合格し、同じ方法で動かしたベースモデルの 5.8% を上回りました。593 本から 594 本になりました。
-- **2026-12-07**: 著者の一人の[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)が送ってくれたWhat's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verificationを「サーベイとポジションペーパー」に追加しました（[#45](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/45)）。このサーベイが分類した自律的な研究システム 56 個のうち、論文レベルの主張の一部を公開前に止められるものは四つで、原稿全体を止められるものはありません。592 本から 593 本になりました。
-- **2026-12-07**: 第一著者の[@zhuqinfeng1999](https://github.com/zhuqinfeng1999)が送ってくれたLEASH: Stay Safe in Agentic Roboticsを「安全性とアライメント」に追加しました（[#44](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/44)）。実ロボットの 13 タスクで、実行の 15% から 38% で危害を起こしていたplanner四つが、LEASHの共有の安全ポリシーとゲートを使うと一度も危害を起こしませんでした。591 本から 592 本になりました。
-- **2026-12-04**: 第一著者の[@ADu2021](https://github.com/ADu2021)が送ってくれたAgentRoboCriticを「評価とベンチマーク」に追加しました（[#43](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/43)）。12 の操作ベンチマークで、GPT-6 Astraが失敗した行動の 54% は把持の失敗で、失敗の 57.7% は同じエピソードの後の行動で立て直されました。590 本から 591 本になりました。
-- **2026-12-04**: 著者の一人の[@stephmilani](https://github.com/stephmilani)が送ってくれたThe PokeAgent Challengeを「インタラクティブ環境」に追加しました（[#42](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/42)）。NeurIPS 2025 のコンペティションでは、対戦の上位参加作はすべてRLか探索を使い、最初のジムまでのスピードランの最速記録は 40 分で、トップの人間スピードランナーの 18 分には届きませんでした。589 本から 590 本になりました。
-- **2026-12-01**: 第一著者の[@ruoyuxie](https://github.com/ruoyuxie)が送ってくれたOver-Searching in Search-Augmented Large Language Modelsを「評価とベンチマーク」に追加しました（[#41](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/41)）。九つのモデルの平均で、Wikipediaの検索ツールを使うと正答率は 55.5% から 68.8% に上がりますが、答えられない質問で回答を控える割合は 54.7% から 47.7% に下がります。588 本から 589 本になりました。
-- **2026-11-28**: 第一著者の[@sunyuhan19981208](https://github.com/sunyuhan19981208)が送ってくれたMultiAgent-OPDを「マルチエージェントシステム」に追加しました（[#39](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/39)）。七つのQAデータセットで、Searcherを凍結した教師から学習させると完全一致は 38.68% になり、最終回答の報酬で学習させると検索をしなくなって 17.78% にとどまります。587 本から 588 本になりました。
-- **2026-11-14**: 第一著者の[@nishadsinghi](https://github.com/nishadsinghi)が送ってくれたThink Twice, Act Once (VegAS)を「計画と推論」に追加しました（[#38](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/38)）。LangRでは、微調整した検証器で 16 個の候補から行動を選ぶと成功率が 65% から 71% に上がり、同じモデルをzero-shotの検証器にすると 64% です。586 本から 587 本になりました。
-- **2026-11-14**: 第一著者の[@wangyz1999](https://github.com/wangyz1999)が送ってくれたWho Remembers What? (MixUA)を「メモリ」に追加しました（[#37](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/37)）。合成ユーザー五人と七つのエージェント構成で、教訓を四つの共有範囲に分けると、第 3 ラウンドの合格率がメモリなしの 72.0% から 89.8% に上がります。585 本から 586 本になりました。
-- **2026-11-14**: 第一著者の[@Qile-J](https://github.com/Qile-J)が送ってくれたSwarmEvolveを「マルチエージェントシステム」に追加しました（[#36](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/36)）。Qwen3 8BとGPU 一枚で一時間動かすと、数学と科学計算の 21 問で平均 0.804 となり、公開されている三つの枠組みの 0.642 から 0.700 を上回ります。584 本から 585 本になりました。
-- **2026-11-14**: 第一著者の[@haoranlustat](https://github.com/haoranlustat)が送ってくれたNeuroMASを「マルチエージェントシステム」に追加しました（[#35](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/35)）。BBH Navigateでは、ノード七つのシステムを学習済みの小さなシステムから広げると 51.0% に達し、最初から学習させると 40.5% にとどまります。583 本から 584 本になりました。
-- **2026-11-06**: 著者の一人の[@ybkim95](https://github.com/ybkim95)が送ってくれたCollaborative Intelligence Benchmark、TeamGym、TeamBenchを「評価とベンチマーク」に追加しました（[#34](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/34)）。TeamGymでは、決定に必要な事実を一つのモデルにすべて渡す代わりにチームに分けると、成功率が 63.4% から 40.5% に下がります。580 本から 583 本になりました。
-- **2026-11-05**: 第一著者の[@passionate11](https://github.com/passionate11)が送ってくれたEC2-Benchを「評価とベンチマーク」に追加しました（[#33](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/33)）。エッジにQwen3.7-Plusを置くと、クラウドモデルを使う四つのやり方の完了度の差は 3.67 点ですが、クラウドに見える機密情報の割合の差は 66.23 点です。579 本から 580 本になりました。
-- **2026-11-02**: 第一著者の[@ChaoYue0307](https://github.com/ChaoYue0307)が送ってくれたHarness Engineering for Language Agentsを「サーベイとポジションペーパー」に追加しました（[#27](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/27)）。調べた 63 本のうち、論文とベンチマーク 38 本はインターフェースと可観測性を最も多く前面に出し、エンジニアリングノート 25 本はruntime、control、ガバナンスを前面に出していました。578 本から 579 本になりました。
-- **2026-11-02**: 共同第一著者の[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)が送ってくれたAgonAlphaとAutoSRを「応用分野」に追加しました（[#32](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/32)）。AutoSRは、発表済みの記号回帰システム 12 個がどれも解けなかったcp3-benchの三問で正確な式を見つけました。報告されているのは各問題で成功した実行一回です。576 本から 578 本になりました。
-- **2026-10-28**: 第一著者の[@dolev31](https://github.com/dolev31)が送ってくれたTabAgentを「ツール利用」に追加しました（[#30](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/30)）。エージェント自身の実行記録で学習した分類器が、AppWorldでGPT-5.4のツール絞り込みを、呼び出し一回あたり 7.5 秒ではなく約 3 ms で代わりに行いました。稼働中のエージェントのタスク成功率は 29.2% から 27.1% になりましたが、24 タスクでは見分けられない差です。575 本から 576 本になりました。
-- **2026-10-28**: 第一著者の[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)が送ってくれたSciΠvotを「評価とベンチマーク」に追加しました（[#29](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/29)）。エージェントの研究計画と上級研究者が正した計画のどちらかを選ばせると、最良のフロンティアモデルは 63.5% で、プロジェクトを初めて見る研究者の 73.4% に届きませんでした。574 本から 575 本になりました。
-- **2026-10-28**: 共同第一著者の[@passionate11](https://github.com/passionate11)が送ってくれたToolMasterを「ツール利用」に追加しました（[#28](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/28)）。ツールをまず試すよう学習したQwen2.5-7Bは、StableToolBenchで 66.4 となり、学習なしのGPT-4oの 60.2 を上回りました。573 本から 574 本になりました。
-- **2026-10-19**: 第一著者の[@segevshlomovIBM](https://github.com/segevshlomovIBM)が送ってくれたFrom Benchmarks to Business Impactを「応用分野」に追加しました（[#25](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/25)）。まだ本番運用前の採用業務の試験で、IBMのCUGAエージェントは新しいBPO-TAの 26 タスクで正解率 87% でした。572 本から 573 本になりました。
-- **2026-10-17**: 第一著者の[@KhanCold](https://github.com/KhanCold)が送ってくれたMerchantBenchを「評価とベンチマーク」に追加しました（[#24](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/24)）。シミュレーション上の 365 日間オンラインストアを運営した結果、16 のLLM設定のうち最も良いものでも、人間の参加者の平均純資産の 27.3% にとどまりました。571 本から 572 本になりました。
-- **2026-10-16**: 第一著者の[@cnsdqd-dyb](https://github.com/cnsdqd-dyb)が送ってくれたSuper Researchを「評価とベンチマーク」に追加しました（[#23](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/23)）。300 の研究課題で、12 のシステムのうち最も高いGemini Deep Researchでも 100 点満点中 28.62 点でした。570 本から 571 本になりました。
-- **2026-10-15**: 著者の一人である[@lkaesberg](https://github.com/lkaesberg)が送ってくれたVoting or Consensus?、Stay Focused、MALLMを「マルチエージェントシステム」に、Spatial-Gymを「評価とベンチマーク」に追加しました（[#22](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/22)）。Spatial-Gymでは、八つのopen-weightモデルのうち最良のものでもグリッドパズルの 16.0% しか解けず、人間は 98.0% を解きました。566 本から 570 本になりました。
-- **2026-10-14**: 2026 年 9 月中旬以降に出た論文を、セクションごとに三本ずつ計 30 本追加しました。否定的な結果を報告した論文がいくつかあり、そのうちの一本では、コーディングベンチマークが正解と判定したエージェントの実行の 34.4% が、タスクに書かれた要件を破っていました。536 本から 566 本になりました。
-- **2026-10-12**: SELFを「計画と推論」に、EFREを「メモリ」に追加しました（[@markovchain-builder](https://github.com/markovchain-builder)、[#21](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/21)）。SELFは報酬なしでエージェントを学習させる手法で、Qwen3-8Bではτ-bench Retailで 43.2% に達し、報酬で学習したGRPOは 39.1% でした。534 本から 536 本になりました。
-- **2026-10-03**: 第一著者の[@ZhishanQ](https://github.com/ZhishanQ)が送ってくれたTraceDanceを「評価とベンチマーク」に追加しました（[#20](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/20)）。実際のエージェントのセッションからテストを作る論文で、先に進む前に確認が必要な事例では、九つのフロンティアLLMの合格率は 8.1% でした。533 本から 534 本になりました。
-- **2026-09-30**: 公開GitHubプロジェクト 2,170 件でのJevの使われ方を分析したJev in the Wildを「サーベイとポジションペーパー」に追加しました（[@Gavin-M34](https://github.com/Gavin-M34)、[#19](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/19)）。532 本から 533 本になりました。
-- **2026-09-24**: ブラジル・ポルトガル語版とスペイン語版を追加しました。GitBook のオンラインブックもこの 2 つの言語で読めます。
-- **2026-09-24**: サーベイを[GitBook](https://llm-agents-a-survey.gitbook.io/llm-agents-a-survey-docs/ja/)にオンラインブックとして公開しました。この分野に初めて触れる人向けに、基本的な概念から説明しています。
-- **2026-09-24**: 韓国語、簡体字中国語、日本語版を追加しました。言語はページ上部で選べます。説明文と本文は翻訳し、論文のタイトルと専門用語は英語のままにしています。翻訳しながら、文が途中で切れていた説明文と、筆頭著者が抜けていた項目を見つけて直しました。
-- **2026-09-23**: 論文を十二本追加しました。エージェントのループの中で、文章を書かずに決められた選択肢から答えを選び、確信が持てないときはLLMに任せるモデルを扱った論文です。Jevの公開でこの考え方が広く知られるようになり、十二本のうち四本はJevそのものを扱っています。そのうち一本では、Jevはtype errorを一度も出しませんでしたが、選択肢に書かれたrubricではなく、選択肢の名前だけを見て答えを選んでいました。520 本から 532 本になりました。
-- **2026-09-16**: コミュニティからの追加を三件マージしました。いずれも論文の著者本人からの投稿で、harnessを意識した学習を扱うTaoLiveのレポート（[@sunyuhan19981208](https://github.com/sunyuhan19981208)、[#15](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/15)）と、Steer, Don't SolveおよびDRACO（[@shubhamrgandhi](https://github.com/shubhamrgandhi)、[#16](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/16)と[#17](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/17)）です。説明文には論文に載っている数値を入れました。TaoLiveの説明文では、harnessを固定したファインチューニングでは指示追従が 7.7 ポイント落ちる一方、harnessの状態を拡張しても落ちないという結果を最初に書いています。517 本から 520 本になりました。
-- **2026-09-16**: コントリビューターの表を、各セクションと同じように折りたたみ表示にしました。表の人数も `sync_counts.py` が自動で更新します。
-- **2026-09-07**: 2026 年 5 月以降に出た論文を、セクションごとに二本ずつ計 20 本追加しました。LoopArenaは、著者の一人である[@burgerseater](https://github.com/burgerseater)が[#14](https://github.com/js-lee-AI/awesome-llm-agent-papers/issues/14)で推薦してくれた論文です。否定的な結果を報告した論文がいくつかあり、そのうちの一本では、プロンプトでやめるよう頼んでも、フロンティアエージェントが 57% の実行で仕込まれた近道を使いました。497 本から 517 本になりました。
-- **2026-09-03**: [@dukesun99](https://github.com/dukesun99)が、自身が著者に名を連ねる論文を三本追加してくれました（[#13](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/13)）。内訳は、「メモリ」にCorpus2Skill、「マルチエージェントシステム」にOrchMAS、「サーベイとポジションペーパー」にInformation Retrieval Misses the Mark for LLM Agentsです。最後の一本は、このリストで初めてのSSRN掲載論文です。Corpus2Skillの説明文には十一のデータセットでの結果を入れました。そのうち三つでは、コーパスのナビゲーションのほうが成績が低くなっています。494 本から 497 本になりました。
-- **2026-08-25**: 著者の一人である[@zhongzero](https://github.com/zhongzero)が、ForeDreamerを「メモリ」に追加してくれました（[#12](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/12)）。説明文の冒頭では、このシステムならではの点を述べています。検索結果をそのままエージェントに渡すのではなく、予測の前にWebの証拠を構造化されたメモリに変えるという点です。493 本から 494 本になりました。
-- **2026-08-20**: 2026 年 8 月の論文を、セクションごとに二本ずつ計 20 本追加しました。否定的な結果を報告した論文もいくつかあり、たとえばモデルの規模を大きくしても多言語間の差は縮まらないという研究です。473 本から 493 本になりました。
-- **2026-08-20**: コミュニティからの追加を二件マージしました。Dr. Bench（[@reacher-z](https://github.com/reacher-z)、[#7](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/7)）とCityReal（[@Nicolas99-9](https://github.com/Nicolas99-9)、[#10](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/10)）です。471 本から 473 本になりました。
-- **2026-08-12**: コミュニティからの追加を四件マージしました。Ouroboros（[@razzant](https://github.com/razzant)、[#8](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/8)）、CORAL（[@BobbyZhouZijian](https://github.com/BobbyZhouZijian)、[#9](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/9)）、そしてWebAgentと世界モデルで強化したWebエージェント（[@JEONGSEJIN](https://github.com/JEONGSEJIN)、[#6](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/6)）です。一つ上の項目からコピーされていたコードリンクを一件削除しました。467 本から 471 本になりました。
-- **2026-08-08**: 2026 年 8 月の論文 16 本を、十のセクションすべてに追加しました。公式リポジトリがあるものにはリンクを付けています。451 本から 467 本になりました。
-- **2026-08-08**: 以前の一括追加で、九本の説明文が文の途中で切れていたので、すべて直しました。Agonには[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)が[#5](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/5)で教えてくれた `[code]` リンクを付けました。この問題は今後 `scripts/check_glosses.py` で検出します。
-- **2026-08-06**: サーベイをPreprints.orgで公開しました。DOIは `10.20944/preprints202608.0265.v1` です。引用ブロック、`CITATION.cff`、冒頭のリンクは、このリポジトリのPDFではなく、バージョン付きの記録を指すようにしました。
-- **2026-07-31**: 2026 年 7 月の論文を、セクションごとに三本ずつ計 30 本追加し、公式リポジトリがあるものにはリンクを付けました。421 本から 451 本になりました。
-- **2026-07-26**: ClawBenchの保守に携わる[@reacher-z](https://github.com/reacher-z)が、ClawBenchを「評価とベンチマーク」に追加してくれました。420 本から 421 本になりました。
-- **2026-07-25**: 初めてのコミュニティ貢献です。[@jinmang2](https://github.com/jinmang2)からエージェントのメモリシステム +6 件（MemoryOS、Zep、Nemori、MemOS、G-Memory、ACE）、[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)から研究エージェントとorchestrationの論文 +3 本（AutoNumerics、OptimAI、PerspectiveGap）が届きました。
-- **2026-07-19**: 2026 年 1 月から 7 月の論文 78 本を、十のセクションすべてに追加しました。公式リポジトリがあるものにはリンクを付けています。
-- **2026-07-19**: 2026 年 1 月から 5 月の論文 30 本（セクションごとに三本）を追加し、公式リポジトリがあるものにはリンクを付けました。
-- **2026-07-16**: 2026 年 6 月と 7 月の論文 50 本を、十のセクションすべてに追加しました。公式リポジトリがあるものにはリンクを付けています。
-- **2026-07-12**: 2026 年の論文 42 本を、十のセクションすべてに追加しました。あわせて、スター数をリアルタイムで表示する **注目の10本 (2026)** セクションを新設し、関連リストにもリアルタイムのスター数バッジを付けました。211 本から 253 本になりました。
-- **2026-07-09**: agentic RL、プロトコル、deep research、フロンティアの評価と安全性に関する論文を 27 本追加しました。184 本から 211 本になりました。
-- **2026-07-08**: 最初の公開です。説明付きの論文 184 本を、サーベイの分類体系に沿って整理しました。
+- **2026-12-31**: 九つのセクションに論文 140 本を追加し、公式リポジトリがあるものにはリンクを付けました。609 本から 749 本になりました。
 
 </details>
+
+以前の更新は[UPDATES.md](UPDATES.md)にあります（英語）。
