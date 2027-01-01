@@ -96,7 +96,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - [⭐ スターターキット](#starter-kit)
 - [🔥 注目の10本 (2026)](#to-watch)
 - **🧭 背景**
-  - [📚 サーベイとポジションペーパー (64)](#surveys)
+  - [📚 サーベイとポジションペーパー (65)](#surveys)
   - [🏗️ エージェントのアーキテクチャとフレームワーク (69)](#architectures)
 - **🧱 第1部：中核となる構成要素**
   - [🧠 計画と推論 (68)](#planning)
@@ -113,11 +113,11 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 ## 🧭 背景
 
 <a id="surveys"></a>
-### 📚 サーベイとポジションペーパー (64)
+### 📚 サーベイとポジションペーパー (65)
 *サーベイの§1-§3（序論、背景、分類体系）に対応します。*
 
 <details>
-<summary><b>64本の論文を表示</b></summary>
+<summary><b>65本の論文を表示</b></summary>
 
 - **[A Survey on Large Language Model based Autonomous Agents](https://arxiv.org/abs/2308.11432)** (Wang et al., arXiv 2023) - *LLMエージェントの総合サーベイの定番で、引用数も最も多い。* ⭐ [[code](https://github.com/Paitesanshi/LLM-Agent-Survey)]
 - **[The Rise and Potential of Large Language Model Based Agents: A Survey](https://arxiv.org/abs/2309.07864)** (Xi et al., arXiv 2023) - *Wang et al. 2023と並んで分野の土台を築いた、二大総合サーベイの一つ。* [[code](https://github.com/WooooDyy/LLM-Agent-Paper-List)]
@@ -184,6 +184,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime](https://doi.org/10.20944/preprints202603.1756.v2)** (He et al., Preprints 2026) - *モデルを取り巻く層をcontrol（指示文、リポジトリマップ、テスト、権限）、agency（モデルが行動するときに通るツール、インターフェース、役割）、runtime（メモリ、チェックポイント、リトライ、予算）に分け、エージェントのharnessをモデルと並べて報告するためのテンプレートHarnessCardを提案するポジションペーパーである。63 本の文献を調べたところ、論文とベンチマーク 38 本は可観測性、インターフェース、フィードバックを最も多く前面に出し、エンジニアリングノート、プロトコル、記事 25 本はruntime、control、ガバナンスを前面に出していた。著者らは、この調査は選んだ資料に解釈を含むタグを付けてどの部分が見えているかを確かめたもので、分野全体を数えたものではないと述べており、少数のフロンティア企業のエンジニアリングノートに大きく依拠し、モデルの効果とharnessの効果を切り分ける実験は行っていない。*
 - **[What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://doi.org/10.21203/rs.3.rs-10060294/v1)** (Ren et al., Research Square 2026) - *自律的な研究システム 56 個を、ループの構造、検証器のゲートの範囲、orchestrationの方式、研究ライフサイクルの範囲など七つの軸で人手で分類し、各システムを支える公開の根拠に等級を付ける。論文レベルの主張の一部をゲートで止められるシステムは四つだけで、原稿全体を止められるものはなく、15 個が分野横断を掲げるが分野横断の検証を示したものはなく、結果を止められる検査（実行、非公開の採点器、形式的な契約など）は一回の実行、一つのパッチ、一つの数値といった狭い対象しか扱わない。分類は 2026 年 6 月までの公開文書に基づき、二人で独立に分類して一致度を測ることはしておらず、残した 368 本は完全なPRISMA検索ではなく中心的な論文から広げていく探索で集めたもので、著者らは隣り合う根拠の等級は区別できないとしている。*
 - **[Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems](https://doi.org/10.3389/fcomp.2026.1860996)** (Lee, Frontiers in Computer Science 2026) - *マルチエージェントシステムで各エージェントに与えるアイデンティティ（名前、persona、役割）を、人間のオペレーターがそのエージェントにどう向き合い、どう確認するかを決めるインターフェースとして扱う仮説・理論論文である。アイデンティティの信号、行動のプライミング、協調的なガバナンスという三つのメカニズムと、アイデンティティがどれだけ忠実に伝わるかを四段階に分けた尺度を示し、それらを反証可能な予測にする。人はIdeatorエージェントの出力をAuditorエージェントの出力より確認せずに受け入れ、同じエージェントでも周りのエージェントの役割によって確認の仕方を変えると予測し、後者には事前登録の設計を付けている。まだ何も検証されていない。事例は、著者が設計者、オペレーター、観察者を一人で兼ねた著者自身の 38 エージェントのシステムChronicleCoreだけであり、論文自体もマルチエージェントのAI構成で書いたと述べている。*
+- **[How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/abs/2612.43913)** (Chen and Mu, arXiv 2026) - *arXivの論文 1,295 本の全文を調べ、long-horizonというラベルだけでタスクの長さがどこまで分かるかを検討する。2025 年と 2026 年の計算機科学の論文のうち、題名にこのラベルがあり、言語モデルのシステムを扱うと判定された 915 本はすべて含めている。このラベルから、論文どうしの順序は推測できる。ステップ数を示したエージェントの論文から、題名にラベルのあるものとないものを一本ずつ組にすると、ある側のステップ数のほうが多い組は 76% で、分野（ウェブ利用など）も発表された半年も同じ論文どうしでは 81% になる。しかし、タスクが実際にどれだけ長いかは分からない。10 ステップ以上の論文はラベルのある側で 83%、ない側で 39% だが、100 ステップ以上はそれぞれ 21% と 11% にとどまり、10 ステップ以上の論文どうしに限ると、ラベルのある側のステップ数が多い組は 55%（区間は 42% から 68%）しかない。長いとみなす基準をステップ数で示した値は 6 から 1,000 までばらばらで、19 個のベンチマークは、ある論文ではlong-horizonと呼ばれ、別の論文では短い側の比較対象として使われている。ただし、両方の論文の記述で確認できたのはそのうち七つだけである。著者らは、タスクに必要なステップ数、システムが実際に要したステップ数、実行の上限を分けて書く九項目のhorizon statementを提案する。ラベルがあり、複数ステップのタスクを評価した論文の 44% は代表的なステップ数を示しておらず、比較に入っていない。集計した値の大半はシステムが要したステップ数で、ラベルのない論文のうちタスクに必要なステップ数を示したものは 15 本しかなく、一ステップはクリック一回のこともあれば、ファイル一つを書くこともある。論文の分類を人が行ったのかモデルが行ったのかは書かれておらず、データやコードへのリンクもない。*
 </details>
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
@@ -1042,10 +1043,11 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 このリストはコミュニティの手で保守されています。論文の提案、確認、説明文の執筆に協力してくださったすべての方に感謝します。
 
 <details>
-<summary><b>42人のコントリビューターを表示</b></summary>
+<summary><b>43人のコントリビューターを表示</b></summary>
 
 | | コントリビューター | 貢献内容 |
 |---|---|---|
+| <a href="https://github.com/ZihanChen1995"><img src="https://github.com/ZihanChen1995.png?size=48" width="48" height="48" alt="@ZihanChen1995"></a> | **[@ZihanChen1995](https://github.com/ZihanChen1995)** | 「サーベイとポジションペーパー」に、論文 1,295 本を調べてlong-horizonというラベルからタスクの長さがどこまで分かるかを検討した研究（How Long Is Long-Horizon?）（[#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)）。第一著者による投稿 |
 | <a href="https://github.com/sunggukcha"><img src="https://github.com/sunggukcha.png?size=48" width="48" height="48" alt="@sunggukcha"></a> | **[@sunggukcha](https://github.com/sunggukcha)** | 「評価とベンチマーク」に、音声アシスタントがいつ再検索すべきか、発信者が時間内に答えを聞けるかを電話の通話で評価するAICC Bench（[#57](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/57)）。著者本人による投稿 |
 | <a href="https://github.com/stablegradients"><img src="https://github.com/stablegradients.png?size=48" width="48" height="48" alt="@stablegradients"></a> | **[@stablegradients](https://github.com/stablegradients)** | 「計画と推論」に、連続的な報酬で平均よりもまれな高報酬のrolloutを重視するRLの目的関数Tail-Likelihood Reinforcement Learning (TailRL)（[#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)）。第一著者による投稿 |
 | <a href="https://github.com/ShreyasFadnavis"><img src="https://github.com/ShreyasFadnavis.png?size=48" width="48" height="48" alt="@ShreyasFadnavis"></a> | **[@ShreyasFadnavis](https://github.com/ShreyasFadnavis)** | 「応用分野」に、六つのコーディングエージェントが学習済みモデル十個の重みを層ごとに編集して枝刈りするWeight-Space Model Pruning（[#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)）。第一著者による投稿 |
@@ -1103,6 +1105,7 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 <details>
 <summary><b>更新履歴を表示</b></summary>
 
+- **2027-01-01**: 第一著者の[@ZihanChen1995](https://github.com/ZihanChen1995)が送ってくれたHow Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agentsを「サーベイとポジションペーパー」に追加しました（[#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)）。ステップ数を示したエージェントの論文から、題名にlong-horizonのあるものとないものを一本ずつ組にすると、ある側のステップ数のほうが多い組は 76% ですが、ラベルのある論文で 100 ステップ以上のものは 21% だけです。749 本から 750 本になりました。
 - **2026-12-31**: 2024 年から 2027 年のICLRに採択された論文 140 本を九つの節に追加し、公式リポジトリがあるものにはリンクを付けました。新しいページ[ICLR.md](ICLR.md)には、ここに載せきれなかったものも含め、私が見つけたICLRのLLMエージェント論文 578 本をまとめています。2027 年はプログラムがまだ公開されていないため、著者が採択を明記している論文だけを載せています。609 本から 749 本になりました。
 - **2026-12-31**: 著者の[@sunggukcha](https://github.com/sunggukcha)が送ってくれたAICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?を「評価とベンチマーク」に追加しました（[#57](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/57)）。台本どおりの電話の通話で、評価した三つの音声アシスタントは証拠がないウェブの質問の 22% から 99% で検索をせず、正しい答えの半分は質問の終わりから 5 秒たっても言い終わっていませんでした。608 本から 609 本になりました。
 - **2026-12-31**: 第一著者の[@stablegradients](https://github.com/stablegradients)が送ってくれたTail-Likelihood Reinforcement Learning (TailRL)を「計画と推論」に追加しました（[#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)）。平均ではなく、まれな高い報酬が出る確率を上げるように学習する方法で、ScreenSpot-ProではQwen2.5-VL-3BがRLOOの 1,024 回のクリックでの成績に 8 回で届きます。ただし 1,024 回クリックさせると、学習していないモデルのほうがどちらよりも多くの問題に当たります。607 本から 608 本になりました。

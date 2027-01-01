@@ -96,7 +96,7 @@
 - [⭐ 入门必读](#starter-kit)
 - [🔥 值得关注的 10 篇 (2026)](#to-watch)
 - **🧭 背景**
-  - [📚 综述与立场论文 (64)](#surveys)
+  - [📚 综述与立场论文 (65)](#surveys)
   - [🏗️ 智能体架构与框架 (69)](#architectures)
 - **🧱 第一部分：核心组成**
   - [🧠 规划与推理 (68)](#planning)
@@ -113,11 +113,11 @@
 ## 🧭 背景
 
 <a id="surveys"></a>
-### 📚 综述与立场论文 (64)
+### 📚 综述与立场论文 (65)
 *对应综述 §1-§3（引言、背景、分类体系）。*
 
 <details>
-<summary><b>展开 64 篇论文</b></summary>
+<summary><b>展开 65 篇论文</b></summary>
 
 - **[A Survey on Large Language Model based Autonomous Agents](https://arxiv.org/abs/2308.11432)** (Wang et al., arXiv 2023) - *最经典、引用量最高的通用 LLM 智能体综述。* ⭐ [[code](https://github.com/Paitesanshi/LLM-Agent-Survey)]
 - **[The Rise and Potential of Large Language Model Based Agents: A Survey](https://arxiv.org/abs/2309.07864)** (Xi et al., arXiv 2023) - *与 Wang et al. 2023 并称两篇开创性的通用综述。* [[code](https://github.com/WooooDyy/LLM-Agent-Paper-List)]
@@ -184,6 +184,7 @@
 - **[Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime](https://doi.org/10.20944/preprints202603.1756.v2)** (He et al., Preprints 2026) - *立场论文，把模型周围的这一层分成 control（指令、仓库地图、测试、权限）、agency（模型行动时经由的工具、接口和角色）和 runtime（记忆、检查点、重试、预算），并提出 HarnessCard，一种把智能体的 harness 与模型一起报告的模板。在对 63 篇工作的梳理中，38 篇论文和基准最常突出可观测性、接口和反馈，25 篇工程笔记、协议和文章则更常突出 runtime、control 和治理。作者说明，这项梳理是在挑选出的材料上用带有解读成分的标签查看哪些部分更显眼，而不是对整个领域的统计；论文在很大程度上依赖少数前沿机构的工程笔记，也没有做区分模型效应与 harness 效应的实验。*
 - **[What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://doi.org/10.21203/rs.3.rs-10060294/v1)** (Ren et al., Research Square 2026) - *按七个维度手工编码 56 个自主科研系统，包括循环拓扑、验证关卡的范围、编排方式和研究生命周期覆盖，并为每个系统背后的公开证据评级：只有四个系统对部分论文级主张设置关卡，没有一个对整篇稿件设置关卡；15 个声称跨学科，但没有一个展示跨学科验证；能拦下结果的检查，如执行检查、隐藏评分器和形式化契约，只覆盖一次运行、一个补丁或一个数字这类狭窄对象。编码只依据截至 2026 年 6 月的公开文献，没有做双人编码，也没有报告编码者间一致性；保留的 368 篇是从核心论文出发逐步扩展检索得到的，而不是完整的 PRISMA 检索；作者也认为相邻的证据等级之间并无明确区别。*
 - **[Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems](https://doi.org/10.3389/fcomp.2026.1860996)** (Lee, Frontiers in Computer Science 2026) - *假设与理论论文，把多智能体系统中赋予每个智能体的身份（名称、persona、角色）看作一种界面，它决定人类操作者如何对待和检查这个智能体；提出身份信号、行为启动、协作治理三种机制，以及衡量身份传达得有多忠实的四级量表，并把它们写成可证伪的预测：人们接受 Ideator 智能体的输出时会比接受 Auditor 智能体的输出检查得更少，同一个智能体也会因周围智能体的角色不同而受到不同的检查，后一项附有预注册设计。这些都还没有检验：唯一的案例是作者自己的 38 个智能体的系统 ChronicleCore，作者同时担任设计者、操作者和观察者；论文还说明它本身是借助多智能体 AI 配置写成的。*
+- **[How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/abs/2612.43913)** (Chen and Mu, arXiv 2026) - *审查 1,295 篇 arXiv 论文的全文，考察仅凭 long-horizon 这个标签能在多大程度上判断任务长度，其中包括 2025 年和 2026 年标题中带有该标签、经筛选认定研究语言模型系统的全部 915 篇计算机科学论文。凭这个标签可以给论文排序：在给出步数的智能体论文中，标题带标签的和不带标签的各取一篇配对，带标签的一篇步数更多的占 76%；如果两篇的任务场景相同（例如网页操作），又在同一个半年内发布，则占 81%。但任务究竟有多长，从标签看不出来：达到 10 步的论文在带标签的一方占 83%，在不带标签的一方占 39%，而达到 100 步的分别只有 21% 和 11%；只比较达到 10 步的论文时，带标签的论文步数更多的情况仅占 55%，区间为 42% 到 68%。各论文用步数给出的“长”的界限从 6 到 1,000 不等；有 19 个基准在一篇论文中被称为 long-horizon，在另一篇中却被当作较短的对照，不过其中只有七个在双方论文中都找到了明确的原文。作者提出包含九个字段的 horizon statement，把任务所需的步数、系统实际走的步数和运行上限分开报告。带标签且评估多步任务的论文中，44% 没有给出典型步数，因此不在比较范围内；统计到的步数大多是系统实际走的步数；不带标签的论文中只有 15 篇给出了任务所需的步数；而且一步既可能是一次点击，也可能是写一个文件。论文没有说明编码工作是由人还是由模型完成的，也没有提供数据或代码的链接。*
 </details>
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
@@ -1042,10 +1043,11 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 这份清单由社区共同维护。感谢每一位推荐、核实或注释过论文的朋友：
 
 <details>
-<summary><b>展开 42 位贡献者</b></summary>
+<summary><b>展开 43 位贡献者</b></summary>
 
 | | 贡献者 | 贡献内容 |
 |---|---|---|
+| <a href="https://github.com/ZihanChen1995"><img src="https://github.com/ZihanChen1995.png?size=48" width="48" height="48" alt="@ZihanChen1995"></a> | **[@ZihanChen1995](https://github.com/ZihanChen1995)** | 一项审查 1,295 篇论文、考察 long-horizon 标签能在多大程度上说明任务长度的研究（How Long Is Long-Horizon?），收入综述与立场论文（[#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)）。由第一作者提交 |
 | <a href="https://github.com/sunggukcha"><img src="https://github.com/sunggukcha.png?size=48" width="48" height="48" alt="@sunggukcha"></a> | **[@sunggukcha](https://github.com/sunggukcha)** | AICC Bench：用电话对话测试语音助手何时应该再次检索、来电者能否及时听到答案，收入评估与基准（[#57](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/57)）。由作者本人提交 |
 | <a href="https://github.com/stablegradients"><img src="https://github.com/stablegradients.png?size=48" width="48" height="48" alt="@stablegradients"></a> | **[@stablegradients](https://github.com/stablegradients)** | Tail-Likelihood Reinforcement Learning (TailRL)：面向连续奖励的 RL 目标函数，比起平均水平更看重少见的高奖励 rollout，收入规划与推理（[#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)）。由第一作者提交 |
 | <a href="https://github.com/ShreyasFadnavis"><img src="https://github.com/ShreyasFadnavis.png?size=48" width="48" height="48" alt="@ShreyasFadnavis"></a> | **[@ShreyasFadnavis](https://github.com/ShreyasFadnavis)** | Weight-Space Model Pruning：让六个编码智能体逐层编辑权重，为十个训练好的模型做剪枝，收入应用领域（[#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)）。由第一作者提交 |
@@ -1103,6 +1105,7 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 <details>
 <summary><b>展开更新记录</b></summary>
 
+- **2027-01-01**: 新增 How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents，由第一作者 [@ZihanChen1995](https://github.com/ZihanChen1995) 提交，收入综述与立场论文（[#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)）。在给出步数的智能体论文中，标题带 long-horizon 的和不带的各取一篇配对，带标签的一篇步数更多的占 76%，但带标签的论文中只有 21% 达到 100 步。从 749 篇增至 750 篇。
 - **2026-12-31**: 在九个章节中新增 140 篇 2024 至 2027 年被 ICLR 接收的论文，有官方仓库的都附上了链接。新页面 [ICLR.md](ICLR.md) 列出了我找到的 578 篇 ICLR 上关于 LLM 智能体的论文，包括这里没有收录的。2027 年的会议日程尚未公布，因此只收录作者说明已被接收的论文。从 609 篇增至 749 篇。
 - **2026-12-31**: 新增 AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?，由作者本人 [@sunggukcha](https://github.com/sunggukcha) 提交，收入评估与基准（[#57](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/57)）。在照脚本进行的电话对话中，受测的三个语音助手在缺少证据的网络问题上有 22% 到 99% 没有检索，它们的正确答案有一半在提问结束 5 秒后仍未说完。从 608 篇增至 609 篇。
 - **2026-12-31**: 新增 Tail-Likelihood Reinforcement Learning (TailRL)，由第一作者 [@stablegradients](https://github.com/stablegradients) 提交，收入规划与推理（[#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)）。它的训练目标是提高少见的高奖励出现的概率，而不是平均奖励；在 ScreenSpot-Pro 上，Qwen2.5-VL-3B 只需点 8 次就能达到 RLOO 点 1,024 次的成绩，不过同样点 1,024 次时，未经训练的模型命中的题目比两者都多。从 607 篇增至 608 篇。

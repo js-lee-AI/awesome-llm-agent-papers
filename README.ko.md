@@ -96,7 +96,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - [⭐ 스타터 키트](#starter-kit)
 - [🔥 주목할 10편 (2026)](#to-watch)
 - **🧭 배경**
-  - [📚 서베이와 포지션 페이퍼 (64)](#surveys)
+  - [📚 서베이와 포지션 페이퍼 (65)](#surveys)
   - [🏗️ 에이전트 아키텍처와 프레임워크 (69)](#architectures)
 - **🧱 제1부: 핵심 구성 요소**
   - [🧠 계획과 추론 (68)](#planning)
@@ -113,11 +113,11 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 ## 🧭 배경
 
 <a id="surveys"></a>
-### 📚 서베이와 포지션 페이퍼 (64)
+### 📚 서베이와 포지션 페이퍼 (65)
 *서베이 §1-§3(서론, 배경, 분류 체계)에 해당합니다.*
 
 <details>
-<summary><b>논문 64편 보기</b></summary>
+<summary><b>논문 65편 보기</b></summary>
 
 - **[A Survey on Large Language Model based Autonomous Agents](https://arxiv.org/abs/2308.11432)** (Wang et al., arXiv 2023) - *가장 많이 인용되는 범용 LLM 에이전트 서베이이자 이 분야의 표준 문헌이다.* ⭐ [[code](https://github.com/Paitesanshi/LLM-Agent-Survey)]
 - **[The Rise and Potential of Large Language Model Based Agents: A Survey](https://arxiv.org/abs/2309.07864)** (Xi et al., arXiv 2023) - *Wang et al. 2023과 함께 이 분야의 기틀을 놓은 두 종합 서베이 중 하나다.* [[code](https://github.com/WooooDyy/LLM-Agent-Paper-List)]
@@ -184,6 +184,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime](https://doi.org/10.20944/preprints202603.1756.v2)** (He et al., Preprints 2026) - *모델을 둘러싼 층을 control(지시문, 저장소 지도, 테스트, 권한), agency(모델이 행동할 때 거치는 도구, 인터페이스, 역할), runtime(메모리, 체크포인트, 재시도, 예산)으로 나누고, 에이전트의 harness를 모델과 함께 보고하는 양식인 HarnessCard를 제안하는 포지션 페이퍼다. 63편을 살펴본 결과, 논문과 벤치마크 38편은 관측 가능성, 인터페이스, 피드백을 가장 자주 앞세웠고, 엔지니어링 노트, 프로토콜, 기사 25편은 runtime, control, 거버넌스를 앞세웠다. 저자들은 이 조사가 골라 낸 자료에 해석이 들어간 태그를 붙여 어떤 부분이 드러나 있는지 본 것이지 분야 전체를 센 것은 아니라고 밝히며, 소수 프런티어 기업의 엔지니어링 노트에 크게 기대고, 모델의 효과와 harness의 효과를 가르는 실험은 하지 않았다.*
 - **[What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://doi.org/10.21203/rs.3.rs-10060294/v1)** (Ren et al., Research Square 2026) - *자율 연구 시스템 56개를 루프 구조, 검증기 게이트의 범위, orchestration 방식, 연구 생애 주기 범위 등 일곱 축으로 직접 분류하고, 각 시스템을 뒷받침하는 공개 근거에 등급을 매긴다. 논문 수준 주장의 일부를 게이트로 거르는 시스템은 네 개뿐이고 원고 전체를 거르는 시스템은 없으며, 15개는 여러 분야에 걸친다고 내세우지만 여러 분야에서 검증한 시스템은 없고, 결과를 막을 수 있는 검사(실행, 숨겨진 채점기, 형식 계약 등)는 실행 한 번, 패치 하나, 수치 하나 같은 좁은 대상만 다룬다. 분류는 2026년 6월까지의 공개 문서에 근거하고, 두 사람이 따로 분류해 일치도를 재는 과정 없이 이루어졌으며, 남긴 368편은 전체 PRISMA 검색이 아니라 핵심 논문에서 출발해 검색을 넓혀 가는 방식으로 모았고, 저자들은 인접한 근거 등급끼리는 구별되지 않는다고 본다.*
 - **[Agentic social affordance framework (ASAF): Agent identity design as a collaboration interface in multi-agent systems](https://doi.org/10.3389/fcomp.2026.1860996)** (Lee, Frontiers in Computer Science 2026) - *다중 에이전트 시스템에서 각 에이전트에 주는 정체성(이름, persona, 역할)을, 사람 운영자가 그 에이전트를 어떻게 대하고 검사하는지를 정하는 인터페이스로 보는 가설·이론 논문이다. 정체성 신호, 행동 점화, 협업 거버넌스라는 세 가지 메커니즘과 정체성이 얼마나 충실하게 드러나는지를 나눈 네 단계 척도를 제시하고, 이를 반증 가능한 예측으로 바꾼다. 사람은 Ideator 에이전트의 출력을 Auditor 에이전트의 출력보다 덜 검사하고 받아들이며, 같은 에이전트라도 주변 에이전트의 역할에 따라 다르게 검사한다고 예측하고, 뒤의 예측에는 사전 등록 설계를 붙였다. 아직 검증된 것은 없다. 사례는 저자가 설계자, 운영자, 관찰자를 함께 맡은 저자 본인의 에이전트 38개짜리 시스템 ChronicleCore 하나뿐이고, 논문은 자신도 다중 에이전트 AI 구성으로 썼다고 밝힌다.*
+- **[How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/abs/2612.43913)** (Chen and Mu, arXiv 2026) - *arXiv 논문 1,295편의 전문을 조사해 long-horizon이라는 표현만으로 과제의 길이를 얼마나 알 수 있는지 확인한다. 2025년과 2026년의 컴퓨터 과학 논문 중 제목에 이 표현이 있고 언어 모델 시스템을 다루는 것으로 선별된 915편은 모두 포함했다. 이 표현으로 논문 사이의 순서는 짐작할 수 있다. 단계 수를 밝힌 에이전트 논문 중 제목에 이 표현이 있는 논문과 없는 논문을 하나씩 짝지으면 있는 쪽의 단계 수가 더 많은 경우가 76%이고, 과제 분야(예: 웹 사용)와 발표된 반기가 모두 같은 논문끼리는 81%다. 그러나 과제가 실제로 얼마나 긴지는 알 수 없다. 10단계 이상인 논문은 표현이 있는 쪽이 83%, 없는 쪽이 39%지만 100단계 이상은 각각 21%와 11%에 그치고, 10단계 이상인 논문끼리만 비교하면 표현이 있는 쪽의 단계 수가 더 많은 경우는 55%(구간은 42%에서 68%)뿐이다. 길다고 보는 기준을 단계 수로 밝힌 논문들에서 그 값은 6에서 1,000까지 제각각이고, 벤치마크 19개는 어떤 논문에서는 long-horizon으로 불리고 다른 논문에서는 짧은 쪽의 비교 대상으로 쓰였다. 다만 양쪽 논문의 문장으로 확인된 것은 그중 일곱 개다. 저자들은 과제에 필요한 단계 수, 시스템이 실제로 거친 단계 수, 실행 한도를 따로 적는 아홉 항목의 horizon statement를 제안한다. 표현이 있고 여러 단계의 과제를 평가한 논문 중 44%는 대표적인 단계 수를 밝히지 않아 비교에서 빠졌고, 집계한 값은 대부분 시스템이 거친 단계 수다. 표현이 없는 논문 중 과제에 필요한 단계 수를 밝힌 것은 15편뿐이며, 한 단계가 클릭 한 번일 수도 있고 파일 하나를 쓰는 일일 수도 있다. 논문을 분류한 것이 사람인지 모델인지는 적혀 있지 않고, 데이터와 코드 링크도 없다.*
 </details>
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
@@ -1042,10 +1043,11 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 이 목록은 커뮤니티가 함께 관리합니다. 논문을 제안하고, 검증하고, 설명을 달아 주신 모든 분께 감사드립니다:
 
 <details>
-<summary><b>기여자 42명 보기</b></summary>
+<summary><b>기여자 43명 보기</b></summary>
 
 | | 기여자 | 기여 내용 |
 |---|---|---|
+| <a href="https://github.com/ZihanChen1995"><img src="https://github.com/ZihanChen1995.png?size=48" width="48" height="48" alt="@ZihanChen1995"></a> | **[@ZihanChen1995](https://github.com/ZihanChen1995)** | 서베이와 포지션 페이퍼 절에 논문 1,295편을 조사해 long-horizon이라는 표현으로 과제 길이를 얼마나 알 수 있는지 확인한 How Long Is Long-Horizon? 추가([#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)). 제1저자가 직접 제출 |
 | <a href="https://github.com/sunggukcha"><img src="https://github.com/sunggukcha.png?size=48" width="48" height="48" alt="@sunggukcha"></a> | **[@sunggukcha](https://github.com/sunggukcha)** | 평가와 벤치마크 절에 음성 비서가 언제 다시 검색해야 하는지, 발신자가 제때 답을 듣는지를 전화 통화로 평가하는 AICC Bench 추가([#57](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/57)). 저자가 직접 제출 |
 | <a href="https://github.com/stablegradients"><img src="https://github.com/stablegradients.png?size=48" width="48" height="48" alt="@stablegradients"></a> | **[@stablegradients](https://github.com/stablegradients)** | 계획과 추론 절에 연속적인 보상에서 평균보다 드물게 나오는 높은 보상의 rollout을 중시하는 RL 목적 함수 Tail-Likelihood Reinforcement Learning (TailRL) 추가([#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)). 제1저자가 직접 제출 |
 | <a href="https://github.com/ShreyasFadnavis"><img src="https://github.com/ShreyasFadnavis.png?size=48" width="48" height="48" alt="@ShreyasFadnavis"></a> | **[@ShreyasFadnavis](https://github.com/ShreyasFadnavis)** | 응용 분야 절에 코딩 에이전트 여섯이 학습된 모델 열 개의 가중치를 레이어별로 고쳐 가지치기하는 Weight-Space Model Pruning 추가([#55](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/55)). 제1저자가 직접 제출 |
@@ -1103,6 +1105,7 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 <details>
 <summary><b>업데이트 기록 보기</b></summary>
 
+- **2027-01-01**: 제1저자 [@ZihanChen1995](https://github.com/ZihanChen1995)가 보내 준 How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents를 서베이와 포지션 페이퍼 절에 추가했습니다([#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)). 단계 수를 밝힌 에이전트 논문 중 제목에 long-horizon이 있는 논문과 없는 논문을 하나씩 짝지으면 있는 쪽의 단계 수가 더 많은 경우가 76%였지만, 제목에 이 표현이 있는 논문 중 100단계 이상인 것은 21%뿐이었습니다. 749편에서 750편으로 늘었습니다.
 - **2026-12-31**: 2024년부터 2027년까지 ICLR에 채택된 논문 140편을 아홉 개 절에 추가하고, 공식 레포가 있으면 링크를 달았습니다. 새 페이지 [ICLR.md](ICLR.md)에는 README에 다 싣지 못한 논문까지 포함해 제가 찾은 ICLR의 LLM 에이전트 논문 578편을 정리했습니다. 2027년은 프로그램이 아직 공개되지 않아 저자가 채택되었다고 밝힌 논문만 넣었습니다. 609편에서 749편으로 늘었습니다.
 - **2026-12-31**: 저자 [@sunggukcha](https://github.com/sunggukcha)가 보내 준 AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?을 평가와 벤치마크 절에 추가했습니다([#57](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/57)). 대본으로 만든 전화 통화에서, 평가한 음성 비서 셋은 근거가 없는 웹 질문의 22%에서 99%까지 검색을 건너뛰었고, 정답의 절반은 질문이 끝난 지 5초가 지나도 끝나지 않았습니다. 608편에서 609편으로 늘었습니다.
 - **2026-12-31**: 제1저자 [@stablegradients](https://github.com/stablegradients)가 보내 준 Tail-Likelihood Reinforcement Learning (TailRL)을 계획과 추론 절에 추가했습니다([#56](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/56)). 평균보다 드문 높은 보상이 나올 확률을 높이도록 학습하는 방법으로, ScreenSpot-Pro에서 Qwen2.5-VL-3B는 RLOO가 1,024번 클릭해야 얻는 성적에 8번 만에 도달합니다. 다만 1,024번 클릭하면 학습하지 않은 모델이 둘보다 더 많은 문항을 맞힙니다. 607편에서 608편으로 늘었습니다.
