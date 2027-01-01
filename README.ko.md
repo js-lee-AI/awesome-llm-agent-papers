@@ -198,7 +198,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/abs/2612.43913)** (Chen and Mu, arXiv 2026) - *arXiv 논문 1,295편의 전문을 조사해 long-horizon이라는 표현만으로 과제의 길이를 얼마나 알 수 있는지 확인한다. 2025년과 2026년의 컴퓨터 과학 논문 중 제목에 이 표현이 있고 언어 모델 시스템을 다루는 것으로 선별된 915편은 모두 포함했다. 이 표현으로 논문 사이의 순서는 짐작할 수 있다. 단계 수를 밝힌 에이전트 논문 중 제목에 이 표현이 있는 논문과 없는 논문을 하나씩 짝지으면 있는 쪽의 단계 수가 더 많은 경우가 76%이고, 과제 분야(예: 웹 사용)와 발표된 반기가 모두 같은 논문끼리는 81%다. 그러나 과제가 실제로 얼마나 긴지는 알 수 없다. 10단계 이상인 논문은 표현이 있는 쪽이 83%, 없는 쪽이 39%지만 100단계 이상은 각각 21%와 11%에 그치고, 10단계 이상인 논문끼리만 비교하면 표현이 있는 쪽의 단계 수가 더 많은 경우는 55%(구간은 42%에서 68%)뿐이다. 길다고 보는 기준을 단계 수로 밝힌 논문들에서 그 값은 6에서 1,000까지 제각각이고, 벤치마크 19개는 어떤 논문에서는 long-horizon으로 불리고 다른 논문에서는 짧은 쪽의 비교 대상으로 쓰였다. 다만 양쪽 논문의 문장으로 확인된 것은 그중 일곱 개다. 저자들은 과제에 필요한 단계 수, 시스템이 실제로 거친 단계 수, 실행 한도를 따로 적는 아홉 항목의 horizon statement를 제안한다. 표현이 있고 여러 단계의 과제를 평가한 논문 중 44%는 대표적인 단계 수를 밝히지 않아 비교에서 빠졌고, 집계한 값은 대부분 시스템이 거친 단계 수다. 표현이 없는 논문 중 과제에 필요한 단계 수를 밝힌 것은 15편뿐이며, 한 단계가 클릭 한 번일 수도 있고 파일 하나를 쓰는 일일 수도 있다. 논문을 분류한 것이 사람인지 모델인지는 적혀 있지 않고, 데이터와 코드 링크도 없다.*
 </details>
 
-**[이 주제의 논문 65편 더 보기](papers/surveys.md)**
+**[이 주제의 논문 66편 더 보기](papers/surveys.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -281,7 +281,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[Quality-Blind Detection of Settling in Agentic AI Loops](https://arxiv.org/abs/2612.33758)** (Wang and Woisetschläger, ICLR 2027) - *산출물의 수정 내역과 수락·거부 결정만으로 에이전트 루프를 멈출 시점을 정한다. 과제군 12개에서 예산을 다 쓰면 73.3라운드에 품질이 평균 50.0%인 데 비해 이 방법은 25.3라운드에 52.4%이지만, 작은 수정이 계속 도움이 되는 경우에는 너무 일찍 멈출 수 있다.* [[code](https://github.com/core-aix/loopstop)]
 </details>
 
-**[이 주제의 논문 160편 더 보기](papers/architectures.md)**
+**[이 주제의 논문 163편 더 보기](papers/architectures.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -365,7 +365,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717)** (Liu et al., ICLR 2027) - *각 도구 응답이 다음 행동에 준 영향과 최종 결과를 결합해 턴별 credit을 다시 배분한다. 3B 모델에서 GiGPO의 WebShop 성공률이 57.3%에서 64.8%로 오르지만, 모든 rollout이 실패하면 효과가 작을 수 있다.*
 </details>
 
-**[이 주제의 논문 213편 더 보기](papers/planning.md)**
+**[이 주제의 논문 221편 더 보기](papers/planning.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -452,7 +452,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://arxiv.org/abs/2612.38570)** (Tang et al., ICLR 2027) - *저장된 웹 에이전트 경험을 후보 행동을 걸러 내고 점수를 매기는 프로그램으로 바꾼다. WebArena-Lite 성공률은 같은 경험을 프롬프트에 넣기만 했을 때 22.7%인 데 비해 이 방식은 57.9%이며, 실험은 웹 과제만 다룬다.* [[code](https://github.com/MemoryAsProgram/MemAP-code)]
 </details>
 
-**[이 주제의 논문 212편 더 보기](papers/memory.md)**
+**[이 주제의 논문 222편 더 보기](papers/memory.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -532,7 +532,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent](https://arxiv.org/abs/2508.05748)** (Geng et al., ICLR 2026) - *검색, 브라우징, 코드, OCR 도구를 쓰는 vision-language 리서치 에이전트를 학습시키고 BrowseComp-VL을 구축한다. 이 벤치마크에서 32B 모델은 27.0%로 GPT-4o를 쓴 OmniSearch의 16.3%보다 높지만, HLE에서는 13.6%로 o4-mini의 16.0%보다 낮다.* [[code](https://github.com/Alibaba-NLP/DeepResearch)]
 </details>
 
-**[이 주제의 논문 346편 더 보기](papers/tool-use.md)**
+**[이 주제의 논문 355편 더 보기](papers/tool-use.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -578,7 +578,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[The Long-Horizon Task Mirage? Diagnosing Where and Why Agentic Systems Break](https://arxiv.org/abs/2604.11978)** (Wang et al., arXiv 2026) - *Long-horizon 과제에서 agentic 시스템이 어디서 왜 실패하는지 진단하고, 겉으로 보이는 long-horizon 능력의 상당 부분이 실제 능력이 아니라고 주장한다.*
 - **[GoAgent: Group-of-Agents Communication Topology Generation for LLM-based Multi-Agent Systems](https://arxiv.org/abs/2603.19677)** (Chen et al., arXiv 2026) - *다중 에이전트 시스템의 communication topology를 손으로 고정하지 않고 group-of-agents 그래프로 생성한다.*
 - **[Reinforcement Learning for LLM-based Multi-Agent Systems through Orchestration Traces](https://arxiv.org/abs/2605.02801)** (Zhang et al., arXiv 2026) - *Orchestration trace를 가지고 강화학습으로 다중 에이전트 시스템을 end-to-end로 학습시킨다.*
-- **[Learning Latency-Aware Orchestration for Multi-Agent Systems](https://arxiv.org/abs/2607.13359)** (Shi et al., arXiv 2026) - *총비용이 아니라 실행의 critical path를 겨냥한다. 학습 중에는 지연을 고려한 실행 그래프를 배우고 실행 중에는 중복된 에이전트 상호작용을 잘라 내, 정확도는 비슷하게 유지하면서 end-to-end 지연을 50% 넘게 줄인다.*
+- **[Learning Latency-Aware Orchestration for Multi-Agent Systems](https://arxiv.org/abs/2607.13359)** (Shi et al., NeurIPS 2026) - *총비용이 아니라 실행의 critical path를 겨냥한다. 학습 중에는 지연을 고려한 실행 그래프를 배우고 실행 중에는 중복된 에이전트 상호작용을 잘라 내, 정확도는 비슷하게 유지하면서 end-to-end 지연을 50% 넘게 줄인다.*
 - **[ProACT: Towards Breakdown-Aware Proactive Agent in Multi-User Collaboration](https://arxiv.org/abs/2607.03730)** (Yang et al., arXiv 2026) - *대화형 에이전트가 화자가 표시된 다중 사용자 대화를 관찰하고, 현재 턴에 개입이 필요한 협업 붕괴가 있는지 탐지한 뒤, 가만히 있을지 아니면 겨냥한 협업 skill로 끼어들지 정하게 하는 프레임워크 ProACT를 제안한다. 턴 단위 예제 3,244개와 백본 다섯 개에서 적절성, 흐름을 끊지 않는 정도, 간결성 모두 바로 대화하는 방식을 앞선다.*
 - **[MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks](https://arxiv.org/abs/2601.14652)** (Ke et al., ICML 2026) - *LLM 다중 에이전트 조율을 다중 에이전트 시스템 전체를 한 번에 생성하는 강화학습 문제(holistic orchestration)로 정식화하고, 과제 차원 다섯 개를 갖춘 통제된 벤치마크 MASBENCH를 내놓는다.*
 - **[Security Threat Modeling for Emerging AI-Agent Protocols: A Comparative Analysis of MCP, A2A, Agora, and ANP](https://arxiv.org/abs/2602.11327)** (Anbiaee et al., arXiv 2026) - *AI 에이전트 통신 프로토콜 네 가지(MCP, A2A, Agora, ANP)에 위협 모델링을 적용하고, 생성, 운영, 갱신 단계에 걸친 프로토콜 수준 위험 열두 가지를 찾아내는 정성적 위험 프레임워크를 제시한다. 여러 서버를 조합했을 때 도구가 엉뚱한 제공자 쪽에서 실행되는 빈도를 재는 MCP 사례 연구도 함께 싣는다.*
@@ -621,7 +621,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems](https://arxiv.org/abs/2610.31105)** (Minegishi et al., ICLR 2027) - *정답이 없는 이름 짓기 게임에 같은 계열의 모델들을 섞어 참여시킨다. 일곱 계열에서 가장 강한 모델의 이름이 채택되는 비율은 52%에서 79% 사이로 우연 수준인 33%보다 높으며, 자유 형식 메시지와 정답이 있는 과제는 실험하지 않았다.*
 </details>
 
-**[이 주제의 논문 297편 더 보기](papers/multi-agent.md)**
+**[이 주제의 논문 300편 더 보기](papers/multi-agent.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -714,7 +714,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[WALT: Web Agents that Learn Tools](https://arxiv.org/abs/2510.01524)** (Prabhu et al., ICLR 2026) - *웹사이트마다 오프라인으로 탐색해 검색, 필터, 게시 기능을 호출 가능한 도구로 만든다. WALT는 WebArena에서 50.1%로 skill 유도 방법인 ASI의 40.4%보다 높지만, 사람의 78.2%에는 못 미친다.* [[code](https://github.com/SalesforceAIResearch/WALT)]
 </details>
 
-**[이 주제의 논문 235편 더 보기](papers/environments.md)**
+**[이 주제의 논문 241편 더 보기](papers/environments.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -805,7 +805,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[RMA: Context-Orchestrated Research Math Agents](https://arxiv.org/abs/2605.22875)** (Zhao et al., ICLR 2027) - *증명, 미해결 문제, 과거 시도를 타입이 지정된 저장소에 보관하고 증명 단계마다 컨텍스트를 구성한다. 블라인드 평가에서 수학자들은 held-out 증명 30개 중 25개를 통과시켰으며, 저장소를 요약 메모리로 바꾸면 30개 중 16개에 그쳤다.* [[code](https://github.com/FLAIR-lab-gatech/ResearchMathAgent)]
 </details>
 
-**[이 주제의 논문 358편 더 보기](papers/applications.md)**
+**[이 주제의 논문 377편 더 보기](papers/applications.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -911,7 +911,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](https://arxiv.org/abs/2612.44359)** (Zhang et al., ICLR 2027) - *에이전트가 소스를 보지 않고 실제 웹 애플리케이션 40개를 다시 만들게 하고, 인터페이스, 서비스, 데이터베이스에 걸친 테스트 14,302개로 검사한다. 다섯 개 모델 중 가장 좋은 모델이 테스트의 41.02%를 통과하며, 어느 애플리케이션에서도 95%에 도달한 모델은 없다.* [[code](https://github.com/NJUNLP/webProgramBench)]
 </details>
 
-**[이 주제의 논문 610편 더 보기](papers/evaluation.md)**
+**[이 주제의 논문 632편 더 보기](papers/evaluation.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -1015,7 +1015,7 @@ LLM 에이전트를 만들 때 읽을 논문을 한 줄 설명과 함께 정리�
 - **[SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents](https://arxiv.org/abs/2609.34518)** (Shen et al., ICLR 2027) - *실행 피드백에 적응하는 공격자와, 행동을 실행하기 전에 읽기 전용 질의로 상태를 확인할 수 있는 4B 방어자를 짝지운다. 75개 과제에서 방어자를 쓰면 검증된 공격 성공률이 48.0%에서 4.0%로 떨어져, TS-Guard를 쓸 때의 20.0%보다 낮다.* [[code](https://github.com/EverywhereSafety/SEAD)]
 </details>
 
-**[이 주제의 논문 340편 더 보기](papers/safety.md)**
+**[이 주제의 논문 349편 더 보기](papers/safety.md)**
 
 <sub><a href="#contents">↑ 목차로 돌아가기</a></sub>
 
@@ -1136,7 +1136,7 @@ GitHub의 **Cite this repository** 버튼은 [`CITATION.cff`](CITATION.cff)를 �
 <details>
 <summary><b>최근 업데이트 보기</b></summary>
 
-- **2027-01-01**: ICML, NeurIPS, COLM, ACL, EMNLP, AAAI 등 2026년 학회에서 발표된 논문 2,445편을 [papers/](papers)에 추가했습니다. 이제 모두 3,586편입니다. 이 파일에서는 논문 74편의 표기를 arXiv에서 채택된 학회로 바꿨습니다.
+- **2027-01-01**: ICML, NeurIPS, COLM, ACL, EMNLP, AAAI 등 2026년 학회에서 발표된 논문 2,535편을 [papers/](papers)에 추가했습니다. 이제 모두 3,676편입니다. 이 파일에서는 논문 75편의 표기를 arXiv에서 채택된 학회로 바꿨습니다.
 - **2027-01-01**: [검색 페이지](https://js-lee-ai.github.io/awesome-llm-agent-papers/)를 만들었습니다. 논문 391편을 더 추가해 [papers/](papers)에 섹션마다 한 페이지씩 정리했습니다. 모두 1,141편이고, 그중 750편이 이 파일에 있습니다.
 - **2027-01-01**: 제1저자 [@ZihanChen1995](https://github.com/ZihanChen1995)가 보내 준 How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents를 서베이와 포지션 페이퍼 절에 추가했습니다([#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)). 단계 수를 밝힌 에이전트 논문 중 제목에 long-horizon이 있는 논문과 없는 논문을 하나씩 짝지으면 있는 쪽의 단계 수가 더 많은 경우가 76%였지만, 제목에 이 표현이 있는 논문 중 100단계 이상인 것은 21%뿐이었습니다. 749편에서 750편으로 늘었습니다.
 

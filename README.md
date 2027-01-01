@@ -198,7 +198,7 @@ Fresh 2026 work that is already drawing attention.
 - **[How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/abs/2612.43913)** (Chen and Mu, arXiv 2026) - *Audits the full texts of 1,295 arXiv papers to see how much the label long-horizon says about task length, including all 915 computer-science papers of 2025 and 2026 that have it in the title and were screened as being about language-model systems. The label does rank papers: among agent papers that give a step count, one with the label in its title has the larger count than one without it in 76% of pairings, and in 81% when both come from the same setting, such as web use, and the same half-year. It doesn't say how long the tasks are: 83% of labelled papers reach 10 steps against 39% of unlabelled ones, but only 21% against 11% reach 100, and among papers that reach 10 the labelled one has the larger count in just 55% of pairings, with an interval from 42% to 68%. The cutoffs for long that papers state in steps run from 6 to 1,000, and 19 benchmarks are called long-horizon in one paper and used as the short contrast in another, though quotes from both sides confirm only seven of them. The authors propose a nine-field horizon statement that reports the steps a task requires, the steps a system took and the run limits separately. Of the labelled papers that evaluate multi-step tasks, 44% give no typical count and are left out of the comparison; most of the counts are steps a system took; only 15 unlabelled papers give the steps a task requires; and one step can be a click or the writing of a file. The paper doesn't say whether people or a model did the coding, and it links no data or code.*
 </details>
 
-**[65 more papers on this topic](papers/surveys.md)**
+**[66 more papers on this topic](papers/surveys.md)**
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
@@ -281,7 +281,7 @@ Fresh 2026 work that is already drawing attention.
 - **[Quality-Blind Detection of Settling in Agentic AI Loops](https://arxiv.org/abs/2612.33758)** (Wang and Woisetschläger, ICLR 2027) - *Stops agent loops using only artifact edits and accept or reject decisions. Over 12 task families it averages 52.4% quality in 25.3 rounds, against 50.0% in 73.3 when run to budget, but can stop early if small edits keep helping.* [[code](https://github.com/core-aix/loopstop)]
 </details>
 
-**[160 more papers on this topic](papers/architectures.md)**
+**[163 more papers on this topic](papers/architectures.md)**
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
@@ -365,7 +365,7 @@ Fresh 2026 work that is already drawing attention.
 - **[Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717)** (Liu et al., ICLR 2027) - *Reassigns credit across turns by combining each tool response's effect on the next action with the final outcome. WebShop success with GiGPO rises from 57.3% to 64.8% on a 3B model, but it may help little when all rollouts fail.*
 </details>
 
-**[213 more papers on this topic](papers/planning.md)**
+**[221 more papers on this topic](papers/planning.md)**
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
@@ -452,7 +452,7 @@ Fresh 2026 work that is already drawing attention.
 - **[Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://arxiv.org/abs/2612.38570)** (Tang et al., ICLR 2027) - *Turns stored web-agent experience into programs that filter and score candidate actions. On WebArena-Lite this reaches 57.9% success, versus 22.7% when the same experience is only placed in the prompt; tests cover web tasks only.* [[code](https://github.com/MemoryAsProgram/MemAP-code)]
 </details>
 
-**[212 more papers on this topic](papers/memory.md)**
+**[222 more papers on this topic](papers/memory.md)**
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
@@ -532,7 +532,7 @@ Fresh 2026 work that is already drawing attention.
 - **[WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent](https://arxiv.org/abs/2508.05748)** (Geng et al., ICLR 2026) - *Trains a vision-language research agent with search, browsing, code and OCR tools, and builds BrowseComp-VL. The 32B model scores 27.0% there against 16.3% for OmniSearch with GPT-4o, but 13.6% on HLE is below o4-mini at 16.0%.* [[code](https://github.com/Alibaba-NLP/DeepResearch)]
 </details>
 
-**[346 more papers on this topic](papers/tool-use.md)**
+**[355 more papers on this topic](papers/tool-use.md)**
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
@@ -578,7 +578,7 @@ Fresh 2026 work that is already drawing attention.
 - **[The Long-Horizon Task Mirage? Diagnosing Where and Why Agentic Systems Break](https://arxiv.org/abs/2604.11978)** (Wang et al., arXiv 2026) - *Diagnoses where and why agentic systems break on long-horizon tasks, arguing much apparent long-horizon competence is a mirage.*
 - **[GoAgent: Group-of-Agents Communication Topology Generation for LLM-based Multi-Agent Systems](https://arxiv.org/abs/2603.19677)** (Chen et al., arXiv 2026) - *Generates the communication topology of a multi-agent system as a group-of-agents graph rather than fixing it by hand.*
 - **[Reinforcement Learning for LLM-based Multi-Agent Systems through Orchestration Traces](https://arxiv.org/abs/2605.02801)** (Zhang et al., arXiv 2026) - *Trains a multi-agent system end to end from orchestration traces with reinforcement learning.*
-- **[Learning Latency-Aware Orchestration for Multi-Agent Systems](https://arxiv.org/abs/2607.13359)** (Shi et al., arXiv 2026) - *Targets the critical execution path rather than total cost, learning latency-aware execution graphs during training and pruning redundant agent interactions at run time, for over 50% lower end-to-end latency at competitive accuracy.*
+- **[Learning Latency-Aware Orchestration for Multi-Agent Systems](https://arxiv.org/abs/2607.13359)** (Shi et al., NeurIPS 2026) - *Targets the critical execution path rather than total cost, learning latency-aware execution graphs during training and pruning redundant agent interactions at run time, for over 50% lower end-to-end latency at competitive accuracy.*
 - **[ProACT: Towards Breakdown-Aware Proactive Agent in Multi-User Collaboration](https://arxiv.org/abs/2607.03730)** (Yang et al., arXiv 2026) - *Proposes ProACT, a framework that lets conversational agents observe speaker-attributed multi-user dialogue, detect whether the current turn contains a collaboration breakdown warranting intervention, and decide whether to stay silent or step in with a targeted collaboration skill; across 3,244 turn-level examples and five backbones it beats direct chat on appropriateness, non-interruptiveness and conciseness.*
 - **[MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks](https://arxiv.org/abs/2601.14652)** (Ke et al., ICML 2026) - *Formulates LLM multi-agent coordination as a reinforcement learning problem that generates an entire multi-agent system at once (holistic orchestration) and introduces MASBENCH, a controlled benchmark with five task dimensions.*
 - **[Security Threat Modeling for Emerging AI-Agent Protocols: A Comparative Analysis of MCP, A2A, Agora, and ANP](https://arxiv.org/abs/2602.11327)** (Anbiaee et al., arXiv 2026) - *Applies threat modeling to four AI-agent communication protocols (MCP, A2A, Agora, ANP), introducing a qualitative risk framework that identifies twelve protocol-level risks across the creation, operation and update phases, plus an MCP case study that measures how often a tool runs from the wrong provider when several servers are composed.*
@@ -621,7 +621,7 @@ Fresh 2026 work that is already drawing attention.
 - **[Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems](https://arxiv.org/abs/2610.31105)** (Minegishi et al., ICLR 2027) - *Mixes models of one family in a naming game with no correct answer. The strongest model's label wins 52% to 79% of trials across seven families, against 33% by chance; free-form messages and tasks with correct answers are untested.*
 </details>
 
-**[297 more papers on this topic](papers/multi-agent.md)**
+**[300 more papers on this topic](papers/multi-agent.md)**
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
@@ -714,7 +714,7 @@ Fresh 2026 work that is already drawing attention.
 - **[WALT: Web Agents that Learn Tools](https://arxiv.org/abs/2510.01524)** (Prabhu et al., ICLR 2026) - *Explores each website offline and turns its search, filter and posting functions into callable tools. WALT reaches 50.1% on WebArena, against 40.4% for the skill-induction method ASI and 78.2% for humans.* [[code](https://github.com/SalesforceAIResearch/WALT)]
 </details>
 
-**[235 more papers on this topic](papers/environments.md)**
+**[241 more papers on this topic](papers/environments.md)**
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
@@ -805,7 +805,7 @@ Fresh 2026 work that is already drawing attention.
 - **[RMA: Context-Orchestrated Research Math Agents](https://arxiv.org/abs/2605.22875)** (Zhao et al., ICLR 2027) - *Keeps proofs, open issues and past attempts in a typed store and compiles context for each proof step. Blinded mathematicians passed 25 of 30 held-out proofs, against 16 of 30 when the store was replaced by summary memory.* [[code](https://github.com/FLAIR-lab-gatech/ResearchMathAgent)]
 </details>
 
-**[358 more papers on this topic](papers/applications.md)**
+**[377 more papers on this topic](papers/applications.md)**
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
@@ -911,7 +911,7 @@ Fresh 2026 work that is already drawing attention.
 - **[webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](https://arxiv.org/abs/2612.44359)** (Zhang et al., ICLR 2027) - *Asks agents to rebuild 40 live web applications without seeing the source, checked by 14,302 tests across interface, service and database. The best of five models passes 41.02% of tests, and none reaches 95% on any application.* [[code](https://github.com/NJUNLP/webProgramBench)]
 </details>
 
-**[610 more papers on this topic](papers/evaluation.md)**
+**[632 more papers on this topic](papers/evaluation.md)**
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
@@ -1015,7 +1015,7 @@ Fresh 2026 work that is already drawing attention.
 - **[SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents](https://arxiv.org/abs/2609.34518)** (Shen et al., ICLR 2027) - *Pairs an attacker that adapts to execution feedback with a 4B defender that can check state by read-only queries before an action runs. On 75 tasks the defender cuts verified attack success from 48.0% to 4.0%, against 20.0% for TS-Guard.* [[code](https://github.com/EverywhereSafety/SEAD)]
 </details>
 
-**[340 more papers on this topic](papers/safety.md)**
+**[349 more papers on this topic](papers/safety.md)**
 
 <sub><a href="#contents">↑ Back to Contents</a></sub>
 
@@ -1136,7 +1136,7 @@ Released under the [MIT License](LICENSE).
 <details>
 <summary><b>Show recent updates</b></summary>
 
-- **2027-01-01**: 2,445 more papers from 2026 conferences are in [papers/](papers), including ICML, NeurIPS, COLM, ACL, EMNLP and AAAI. 3,586 papers altogether. 74 entries in this file now name the venue that accepted the paper.
+- **2027-01-01**: 2,535 more papers from 2026 conferences are in [papers/](papers), including ICML, NeurIPS, COLM, ACL, EMNLP and AAAI. 3,676 papers altogether. 75 entries in this file now name the venue that accepted the paper.
 - **2027-01-01**: The list now has a [search page](https://js-lee-ai.github.io/awesome-llm-agent-papers/), and 391 more papers are in [papers/](papers), one page per section. 1,141 papers altogether, 750 of them in this file.
 - **2027-01-01**: How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents added to Surveys & Position Papers by its first author ([@ZihanChen1995](https://github.com/ZihanChen1995), [#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)). Among agent papers that give a step count, one with long-horizon in its title has the larger count than one without the label in 76% of pairings, but only 21% of the labelled papers reach 100 steps. 749 to 750.
 

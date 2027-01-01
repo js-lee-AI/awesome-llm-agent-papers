@@ -106,7 +106,8 @@ mark{background:var(--mark);color:inherit;border-radius:2px}
 <script>
 const $=id=>document.getElementById(id),PAGE=40;
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const fold=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const GREEK={α:"alpha",β:"beta",γ:"gamma",δ:"delta",λ:"lambda",μ:"mu",π:"pi",σ:"sigma",τ:"tau",φ:"phi",χ:"chi",ψ:"psi",ω:"omega"};
+const fold=s=>s.normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[α-ω]/g,c=>GREEK[c]||c);
 let D,years,secTotal,yearTotal,shown=PAGE,hits=[];
 const S={q:"",s:new Set(),y:new Set(),star:false,code:false,sort:"kit"};
 

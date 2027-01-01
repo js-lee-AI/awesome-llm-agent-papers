@@ -1,6 +1,6 @@
 # 🏗️ Agent Architectures & Frameworks
 
-160 papers beyond the ones in [the main list](../README.md#architectures), newest first. You can also [search everything at once](https://js-lee-ai.github.io/awesome-llm-agent-papers/).
+163 papers beyond the ones in [the main list](../README.md#architectures), newest first. You can also [search everything at once](https://js-lee-ai.github.io/awesome-llm-agent-papers/).
 
 - [Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics](https://arxiv.org/abs/2612.33056) (Yuan et al., ICLR 2027)
 - [0xClaw: Autonomous Open-ended Agents with Phase-aware Budget Allocation and Temporal Pressure](https://aclanthology.org/2026.findings-emnlp.415/) (Zhou et al., EMNLP Findings 2026)
@@ -60,6 +60,7 @@
 - [EvoSkill: Automated Skill Discovery for Multi-Agent Systems](https://proceedings.colm.cc/paper_files/paper/2026/hash/2d9a0718883f4a2eecee3c69c7213b05-Abstract-Conference.html) (Alzubi et al., COLM 2026)
 - [EvoSkillBank: Hierarchical Skill Self-Evolution and Skill-Bank Governance for Continual Agent Learning](https://proceedings.colm.cc/paper_files/paper/2026/hash/96ea61ab9092264dd2d12a41685eb051-Abstract-Conference.html) (Zhou et al., COLM 2026)
 - [Expanding the Capability Frontier of LLM Agents with ZPD-Guided Data Synthesis](https://openreview.net/forum?id=c5bf47nDx1) (Chen et al., ICLR 2026)
+- [Failure-Driven Workflow Refinement](https://openreview.net/forum?id=GbYHY1RVUa) (Zhang et al., ICML 2026)
 - [Failures are Treasures: Constructing a Pedagogical Bridge for Agentic Strategy Distillation](https://aclanthology.org/2026.findings-acl.938/) (Guo et al., ACL Findings 2026)
 - [FAMA: Failure-Aware Meta-Agentic Framework for Open-Source LLMs in Interactive Tool Use Environments](https://aclanthology.org/2026.findings-acl.1716/) (Saeidi et al., ACL Findings 2026)
 - [FlashEvolve: Accelerating Agent Self-Evolution with Asynchronous Stage Orchestration](https://openreview.net/forum?id=hQqV68QK4q) (Hu et al., NeurIPS 2026)
@@ -99,6 +100,7 @@
 - [MOSAIC: Scaling Long-Horizon Language Agents via Multi-Scale Adaptive Inference Control](https://openreview.net/forum?id=U7oqLxPLgG) (He et al., NeurIPS 2026)
 - [Multi-Stream LLMs: Unblocking Language Models with Parallel Streams of Thoughts, Inputs and Outputs](https://openreview.net/forum?id=3w6cPaCQ2A) (Su et al., NeurIPS 2026)
 - [Multi-View Encoders for Performance Prediction in LLM-Based Agentic Workflows](https://arxiv.org/abs/2505.19764) (Trirat et al., ICLR 2026)
+- [NitroBox: Lightning-Fast Sandbox for Large-Scale RL Training](https://openreview.net/forum?id=wmjiv6thuV) (Nie et al., NeurIPS 2026)
 - [OASIS: Online Anchor-calibrated Self-Improvement System](https://aclanthology.org/2026.findings-emnlp.2150/) (Wang et al., EMNLP Findings 2026)
 - [OctoTools: A Multi-Agent Framework with Extensible Tools for Complex Reasoning](https://aclanthology.org/2026.acl-long.1/) (Lu et al., ACL 2026)
 - [On Time, Within Budget: Constraint-Driven Online Resource Allocation for Agentic Workflows](https://openreview.net/forum?id=9n93yn1m1m) (Wang et al., NeurIPS 2026)
@@ -142,6 +144,7 @@
 - [Student-Centered Distillation Narrows the Agentic Gap Between Small and Large LLMs](https://openreview.net/forum?id=KaTYG9LGJv) (Lyu et al., ICML 2026)
 - [Supplement Generation Training for Enhancing Agentic Task Performance](https://aclanthology.org/2026.findings-acl.2021/) (Cho et al., ACL Findings 2026)
 - [Tapas Are Free! Training-Free Adaptation of Programmatic Agents via LLM-Guided Program Synthesis in Dynamic Environments](https://ojs.aaai.org/index.php/AAAI/article/view/40189) (Hu et al., AAAI 2026)
+- [Teaching LLMs to Self-Evolve: Cultivating Core Meta-Skills with Reinforcement Learning](https://proceedings.colm.cc/paper_files/paper/2026/hash/c290d4373c495b2cad0625d6288260f0-Abstract-Conference.html) (Wu et al., COLM 2026)
 - [Textual Equilibrium Propagation for Deep Compound AI Systems](https://arxiv.org/abs/2601.21064) (Chen et al., ICLR 2026)
 - [The Geometry of Agent Skills: Non-Commutative Composition in Representation Space](https://openreview.net/forum?id=y5GTIdP1fS) (Wu et al., NeurIPS 2026)
 - [The Optimizer Is the Agent: Reasoning-Driven Search across Prompts, Programs, and ML Workflows](https://proceedings.colm.cc/paper_files/paper/2026/hash/414f31013a771e4325c29aefecae5471-Abstract-Conference.html) (Li et al., COLM 2026)

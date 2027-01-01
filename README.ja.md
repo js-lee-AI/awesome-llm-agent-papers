@@ -198,7 +198,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/abs/2612.43913)** (Chen and Mu, arXiv 2026) - *arXivの論文 1,295 本の全文を調べ、long-horizonというラベルだけでタスクの長さがどこまで分かるかを検討する。2025 年と 2026 年の計算機科学の論文のうち、題名にこのラベルがあり、言語モデルのシステムを扱うと判定された 915 本はすべて含めている。このラベルから、論文どうしの順序は推測できる。ステップ数を示したエージェントの論文から、題名にラベルのあるものとないものを一本ずつ組にすると、ある側のステップ数のほうが多い組は 76% で、分野（ウェブ利用など）も発表された半年も同じ論文どうしでは 81% になる。しかし、タスクが実際にどれだけ長いかは分からない。10 ステップ以上の論文はラベルのある側で 83%、ない側で 39% だが、100 ステップ以上はそれぞれ 21% と 11% にとどまり、10 ステップ以上の論文どうしに限ると、ラベルのある側のステップ数が多い組は 55%（区間は 42% から 68%）しかない。長いとみなす基準をステップ数で示した値は 6 から 1,000 までばらばらで、19 個のベンチマークは、ある論文ではlong-horizonと呼ばれ、別の論文では短い側の比較対象として使われている。ただし、両方の論文の記述で確認できたのはそのうち七つだけである。著者らは、タスクに必要なステップ数、システムが実際に要したステップ数、実行の上限を分けて書く九項目のhorizon statementを提案する。ラベルがあり、複数ステップのタスクを評価した論文の 44% は代表的なステップ数を示しておらず、比較に入っていない。集計した値の大半はシステムが要したステップ数で、ラベルのない論文のうちタスクに必要なステップ数を示したものは 15 本しかなく、一ステップはクリック一回のこともあれば、ファイル一つを書くこともある。論文の分類を人が行ったのかモデルが行ったのかは書かれておらず、データやコードへのリンクもない。*
 </details>
 
-**[このテーマの論文をさらに65本見る](papers/surveys.md)**
+**[このテーマの論文をさらに66本見る](papers/surveys.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -281,7 +281,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[Quality-Blind Detection of Settling in Agentic AI Loops](https://arxiv.org/abs/2612.33758)** (Wang and Woisetschläger, ICLR 2027) - *成果物の編集と採否の判断だけを使って、エージェントのループを止める時点を決める。12 のタスク群の平均で、予算を使い切ると 73.3 ラウンドで品質 50.0% のところ、25.3 ラウンドで 52.4% になる。ただし小さな編集で改善が続く場合は、早く止めすぎることがある。* [[code](https://github.com/core-aix/loopstop)]
 </details>
 
-**[このテーマの論文をさらに160本見る](papers/architectures.md)**
+**[このテーマの論文をさらに163本見る](papers/architectures.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -365,7 +365,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717)** (Liu et al., ICLR 2027) - *各ツール応答が次の行動に与える影響と最終結果を組み合わせ、ターン間で貢献度を割り当て直す。3BモデルではGiGPOのWebShop成功率が 57.3% から 64.8% に上がるが、すべてのrolloutが失敗する場合は効果が小さい可能性がある。*
 </details>
 
-**[このテーマの論文をさらに213本見る](papers/planning.md)**
+**[このテーマの論文をさらに221本見る](papers/planning.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -452,7 +452,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://arxiv.org/abs/2612.38570)** (Tang et al., ICLR 2027) - *保存したwebエージェントの経験を、行動の候補を絞り込んで採点するプログラムに変換する。WebArena-Liteの成功率は 57.9% で、同じ経験をプロンプトに入れるだけの場合は 22.7% である。検証はwebタスクに限られる。* [[code](https://github.com/MemoryAsProgram/MemAP-code)]
 </details>
 
-**[このテーマの論文をさらに212本見る](papers/memory.md)**
+**[このテーマの論文をさらに222本見る](papers/memory.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -532,7 +532,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent](https://arxiv.org/abs/2508.05748)** (Geng et al., ICLR 2026) - *検索、閲覧、コード、OCRのツールを使うvision-languageのリサーチエージェントを訓練し、BrowseComp-VLも構築する。32Bモデルは同ベンチマークで 27.0% と、GPT-4oを用いたOmniSearchの 16.3% を上回るが、HLEでは 13.6% で、o4-miniの 16.0% を下回る。* [[code](https://github.com/Alibaba-NLP/DeepResearch)]
 </details>
 
-**[このテーマの論文をさらに346本見る](papers/tool-use.md)**
+**[このテーマの論文をさらに355本見る](papers/tool-use.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -578,7 +578,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[The Long-Horizon Task Mirage? Diagnosing Where and Why Agentic Systems Break](https://arxiv.org/abs/2604.11978)** (Wang et al., arXiv 2026) - *エージェントシステムがlong-horizonなタスクのどこで、なぜ破綻するのかを診断し、long-horizonなタスクでの能力とされるものの多くは見かけにすぎないと論じる。*
 - **[GoAgent: Group-of-Agents Communication Topology Generation for LLM-based Multi-Agent Systems](https://arxiv.org/abs/2603.19677)** (Chen et al., arXiv 2026) - *マルチエージェントシステムのcommunication topologyを手で固定するのではなく、エージェントのグループからなるグラフとして生成する。*
 - **[Reinforcement Learning for LLM-based Multi-Agent Systems through Orchestration Traces](https://arxiv.org/abs/2605.02801)** (Zhang et al., arXiv 2026) - *Orchestrationのトレースを使い、強化学習でマルチエージェントシステムをend-to-endに学習する。*
-- **[Learning Latency-Aware Orchestration for Multi-Agent Systems](https://arxiv.org/abs/2607.13359)** (Shi et al., arXiv 2026) - *総コストではなく実行のcritical pathに狙いを定め、学習時にレイテンシを考慮した実行グラフを学び、実行時には冗長なエージェント間のやり取りを刈り込む。同等の精度を保ちながら、end-to-endのレイテンシを 50% 以上下げる。*
+- **[Learning Latency-Aware Orchestration for Multi-Agent Systems](https://arxiv.org/abs/2607.13359)** (Shi et al., NeurIPS 2026) - *総コストではなく実行のcritical pathに狙いを定め、学習時にレイテンシを考慮した実行グラフを学び、実行時には冗長なエージェント間のやり取りを刈り込む。同等の精度を保ちながら、end-to-endのレイテンシを 50% 以上下げる。*
 - **[ProACT: Towards Breakdown-Aware Proactive Agent in Multi-User Collaboration](https://arxiv.org/abs/2607.03730)** (Yang et al., arXiv 2026) - *フレームワークProACTを提案する。会話エージェントが、発話者がひも付いた複数ユーザーの対話を観察し、現在のターンに介入が必要な協調の破綻が含まれるかを検出したうえで、黙っているか、的を絞った協調のskillで介入するかを決める。ターン単位の 3,244 例と五つのbackboneにわたって、適切さ、話を遮らないこと、簡潔さで、直接チャットする方式を上回った。*
 - **[MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks](https://arxiv.org/abs/2601.14652)** (Ke et al., ICML 2026) - *LLMのマルチエージェント協調を、マルチエージェントシステム全体を一度に生成する強化学習の問題（holistic orchestration）として定式化し、五つのタスク次元をもつ統制されたベンチマークMASBENCHも導入した。*
 - **[Security Threat Modeling for Emerging AI-Agent Protocols: A Comparative Analysis of MCP, A2A, Agora, and ANP](https://arxiv.org/abs/2602.11327)** (Anbiaee et al., arXiv 2026) - *AIエージェントの四つの通信プロトコル（MCP、A2A、Agora、ANP）に脅威モデリングを適用する。作成、運用、更新の各段階にわたってプロトコルレベルのリスクを十二種類特定する定性的なリスクフレームワークを示し、あわせてMCPの事例研究では、複数のサーバーを組み合わせたときに誤ったプロバイダのツールが実行される頻度を測る。*
@@ -621,7 +621,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems](https://arxiv.org/abs/2610.31105)** (Minegishi et al., ICLR 2027) - *正解のない命名ゲームで、同じ系列のモデルを混ぜて対話させる。七つの系列で最も強いモデルのラベルが試行の 52% から 79% で採用され、偶然の場合の 33% を上回る。自由形式のメッセージと正解のあるタスクは検証していない。*
 </details>
 
-**[このテーマの論文をさらに297本見る](papers/multi-agent.md)**
+**[このテーマの論文をさらに300本見る](papers/multi-agent.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -714,7 +714,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[WALT: Web Agents that Learn Tools](https://arxiv.org/abs/2510.01524)** (Prabhu et al., ICLR 2026) - *各Webサイトを事前にオフラインで探索し、検索、絞り込み、投稿の機能を呼び出し可能なツールに変える。WebArenaでの成功率はWALTが 50.1%、skillを帰納する手法のASIが 40.4%、人間が 78.2% である。* [[code](https://github.com/SalesforceAIResearch/WALT)]
 </details>
 
-**[このテーマの論文をさらに235本見る](papers/environments.md)**
+**[このテーマの論文をさらに241本見る](papers/environments.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -805,7 +805,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[RMA: Context-Orchestrated Research Math Agents](https://arxiv.org/abs/2605.22875)** (Zhao et al., ICLR 2027) - *証明、未解決の課題、過去の試みを型付きのストアに保存し、証明の各ステップに合わせてコンテキストを組み立てる。数学者による盲検評価ではheld-outの証明 30 件中 25 件が合格したが、ストアを要約メモリに置き換えると 30 件中 16 件に減った。* [[code](https://github.com/FLAIR-lab-gatech/ResearchMathAgent)]
 </details>
 
-**[このテーマの論文をさらに358本見る](papers/applications.md)**
+**[このテーマの論文をさらに377本見る](papers/applications.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -911,7 +911,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](https://arxiv.org/abs/2612.44359)** (Zhang et al., ICLR 2027) - *ソースを見せずに、稼働中のWebアプリケーション 40 件をエージェントに再構築させ、インターフェース、サービス、データベースにわたる 14,302 件のテストで検証する。五つのモデルのうち最高のものでもテストの通過率は 41.02% で、どのモデルも 95% に達したアプリケーションは一つもない。* [[code](https://github.com/NJUNLP/webProgramBench)]
 </details>
 
-**[このテーマの論文をさらに610本見る](papers/evaluation.md)**
+**[このテーマの論文をさらに632本見る](papers/evaluation.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -1015,7 +1015,7 @@ LLMエージェントを作るときに読むべき論文を、一行の説明�
 - **[SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents](https://arxiv.org/abs/2609.34518)** (Shen et al., ICLR 2027) - *実行結果のフィードバックに適応する攻撃側と、行動の実行前に読み取り専用のクエリで状態を確認できる4Bの防御側を組み合わせる。75 件のタスクで、防御側は検証済みの攻撃成功率を 48.0% から 4.0% に下げた。TS-Guardでは 20.0% だった。* [[code](https://github.com/EverywhereSafety/SEAD)]
 </details>
 
-**[このテーマの論文をさらに340本見る](papers/safety.md)**
+**[このテーマの論文をさらに349本見る](papers/safety.md)**
 
 <sub><a href="#contents">↑ 目次に戻る</a></sub>
 
@@ -1136,7 +1136,7 @@ GitHubの**Cite this repository**ボタンは[`CITATION.cff`](CITATION.cff)を�
 <details>
 <summary><b>最近の更新を表示</b></summary>
 
-- **2027-01-01**: ICML、NeurIPS、COLM、ACL、EMNLP、AAAI など、2026 年の会議で発表された論文 2,445 本を[papers/](papers)に追加しました。全部で 3,586 本になりました。このファイルでは、論文 74 本の出典を arXiv から採択された会議に改めました。
+- **2027-01-01**: ICML、NeurIPS、COLM、ACL、EMNLP、AAAI など、2026 年の会議で発表された論文 2,535 本を[papers/](papers)に追加しました。全部で 3,676 本になりました。このファイルでは、論文 75 本の出典を arXiv から採択された会議に改めました。
 - **2027-01-01**: [検索ページ](https://js-lee-ai.github.io/awesome-llm-agent-papers/)を作りました。さらに論文 391 本を[papers/](papers)に追加し、セクションごとに 1 ページにまとめています。全部で 1,141 本、そのうち 750 本がこのファイルにあります。
 - **2027-01-01**: 第一著者の[@ZihanChen1995](https://github.com/ZihanChen1995)が送ってくれたHow Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agentsを「サーベイとポジションペーパー」に追加しました（[#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)）。ステップ数を示したエージェントの論文から、題名にlong-horizonのあるものとないものを一本ずつ組にすると、ある側のステップ数のほうが多い組は 76% ですが、ラベルのある論文で 100 ステップ以上のものは 21% だけです。749 本から 750 本になりました。
 

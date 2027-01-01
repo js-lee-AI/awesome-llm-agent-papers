@@ -198,7 +198,7 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 - **[How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/abs/2612.43913)** (Chen and Mu, arXiv 2026) - *Examina el texto completo de 1295 artículos de arXiv para ver cuánto informa la etiqueta long-horizon sobre la longitud de las tareas, incluidos los 915 artículos de informática de 2025 y 2026 que la llevan en el título y que el cribado clasificó como artículos sobre sistemas con modelos de lenguaje. La etiqueta permite ordenar los artículos: entre los artículos de agentes que dan un número de pasos, el que lleva la etiqueta en el título da un número mayor que el que no la lleva en el 76% de los pares, y en el 81% cuando ambos son de la misma área de tareas, como el uso de la web, y del mismo semestre. Pero no dice cuán largas son las tareas: el 83% de los artículos con la etiqueta llega a 10 pasos, frente al 39% de los que no la llevan, pero solo el 21% frente al 11% llega a 100, y, entre los que llegan a 10, el artículo con la etiqueta tiene el número mayor en apenas el 55% de los pares, con un intervalo del 42% al 68%. Los umbrales que los artículos dan en pasos para llamar larga a una tarea van de 6 a 1000, y 19 benchmarks se llaman long-horizon en un artículo y se usan como contraste corto en otro, aunque solo siete de ellos se confirmaron con citas de ambos lados. Los autores proponen un horizon statement de nueve campos, que informa por separado de los pasos que exige la tarea, los pasos que dio el sistema y los límites de la ejecución. De los artículos con la etiqueta que evalúan tareas de varios pasos, el 44% no da un número típico y queda fuera de la comparación; la mayoría de los números son pasos dados por un sistema; solo 15 artículos sin la etiqueta dan los pasos que exige la tarea; y un paso puede ser un clic o la escritura de un archivo. El artículo no dice si la codificación la hicieron personas o un modelo, y no enlaza datos ni código.*
 </details>
 
-**[Otros 65 artículos sobre este tema](papers/surveys.md)**
+**[Otros 66 artículos sobre este tema](papers/surveys.md)**
 
 <sub><a href="#contents">↑ Volver al índice</a></sub>
 
@@ -281,7 +281,7 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 - **[Quality-Blind Detection of Settling in Agentic AI Loops](https://arxiv.org/abs/2612.33758)** (Wang and Woisetschläger, ICLR 2027) - *Detiene los bucles de agentes usando solo las ediciones del artefacto y las decisiones de aceptar o rechazar. En 12 familias de tareas promedia un 52,4% de calidad en 25,3 rondas, frente al 50,0% en 73,3 al agotar el presupuesto, pero puede parar antes de tiempo si las ediciones pequeñas siguen ayudando.* [[code](https://github.com/core-aix/loopstop)]
 </details>
 
-**[Otros 160 artículos sobre este tema](papers/architectures.md)**
+**[Otros 163 artículos sobre este tema](papers/architectures.md)**
 
 <sub><a href="#contents">↑ Volver al índice</a></sub>
 
@@ -365,7 +365,7 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 - **[Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717)** (Liu et al., ICLR 2027) - *Reasigna el crédito entre turnos combinando el efecto de cada respuesta de herramienta en la acción siguiente con el resultado final. El éxito en WebShop con GiGPO sube del 57,3% al 64,8% en un modelo de 3B, pero puede ayudar poco cuando fallan todos los rollouts.*
 </details>
 
-**[Otros 213 artículos sobre este tema](papers/planning.md)**
+**[Otros 221 artículos sobre este tema](papers/planning.md)**
 
 <sub><a href="#contents">↑ Volver al índice</a></sub>
 
@@ -452,7 +452,7 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 - **[Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://arxiv.org/abs/2612.38570)** (Tang et al., ICLR 2027) - *Convierte la experiencia almacenada de un agente web en programas que filtran y puntúan las acciones candidatas. En WebArena-Lite alcanza un 57,9% de éxito, frente al 22,7% cuando la misma experiencia solo se incluye en el prompt; las pruebas abarcan únicamente tareas web.* [[code](https://github.com/MemoryAsProgram/MemAP-code)]
 </details>
 
-**[Otros 212 artículos sobre este tema](papers/memory.md)**
+**[Otros 222 artículos sobre este tema](papers/memory.md)**
 
 <sub><a href="#contents">↑ Volver al índice</a></sub>
 
@@ -532,7 +532,7 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 - **[WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent](https://arxiv.org/abs/2508.05748)** (Geng et al., ICLR 2026) - *Entrena un agente de investigación de visión y lenguaje con herramientas de búsqueda, navegación, código y OCR, y construye BrowseComp-VL. El modelo de 32B obtiene ahí un 27,0% frente al 16,3% de OmniSearch con GPT-4o, pero su 13,6% en HLE es inferior al 16,0% de o4-mini.* [[code](https://github.com/Alibaba-NLP/DeepResearch)]
 </details>
 
-**[Otros 346 artículos sobre este tema](papers/tool-use.md)**
+**[Otros 355 artículos sobre este tema](papers/tool-use.md)**
 
 <sub><a href="#contents">↑ Volver al índice</a></sub>
 
@@ -578,7 +578,7 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 - **[The Long-Horizon Task Mirage? Diagnosing Where and Why Agentic Systems Break](https://arxiv.org/abs/2604.11978)** (Wang et al., arXiv 2026) - *Diagnostica dónde y por qué fallan los sistemas agénticos en tareas long-horizon, y sostiene que buena parte de la aparente competencia en tareas long-horizon es un espejismo.*
 - **[GoAgent: Group-of-Agents Communication Topology Generation for LLM-based Multi-Agent Systems](https://arxiv.org/abs/2603.19677)** (Chen et al., arXiv 2026) - *Genera la communication topology de un sistema multiagente como un grafo de grupos de agentes, en lugar de fijarla a mano.*
 - **[Reinforcement Learning for LLM-based Multi-Agent Systems through Orchestration Traces](https://arxiv.org/abs/2605.02801)** (Zhang et al., arXiv 2026) - *Entrena un sistema multiagente de forma end-to-end a partir de trazas de orquestación con aprendizaje por refuerzo.*
-- **[Learning Latency-Aware Orchestration for Multi-Agent Systems](https://arxiv.org/abs/2607.13359)** (Shi et al., arXiv 2026) - *Optimiza el critical path de la ejecución en lugar del gasto total: aprende durante el entrenamiento grafos de ejecución que tienen en cuenta la latencia y poda en tiempo de ejecución las interacciones redundantes entre agentes, con lo que reduce la latencia end-to-end en más del 50% con una exactitud competitiva.*
+- **[Learning Latency-Aware Orchestration for Multi-Agent Systems](https://arxiv.org/abs/2607.13359)** (Shi et al., NeurIPS 2026) - *Optimiza el critical path de la ejecución en lugar del gasto total: aprende durante el entrenamiento grafos de ejecución que tienen en cuenta la latencia y poda en tiempo de ejecución las interacciones redundantes entre agentes, con lo que reduce la latencia end-to-end en más del 50% con una exactitud competitiva.*
 - **[ProACT: Towards Breakdown-Aware Proactive Agent in Multi-User Collaboration](https://arxiv.org/abs/2607.03730)** (Yang et al., arXiv 2026) - *Propone ProACT, un framework con el que los agentes conversacionales observan un diálogo entre varios usuarios en el que cada intervención se atribuye a su hablante, detectan si el turno actual contiene una ruptura de la colaboración que justifique intervenir y deciden si guardar silencio o entrar en la conversación con una skill de colaboración específica; en 3244 ejemplos por turno y con cinco modelos base, supera al chat directo en pertinencia, en ausencia de interrupciones y en concisión.*
 - **[MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks](https://arxiv.org/abs/2601.14652)** (Ke et al., ICML 2026) - *Formula la coordinación multiagente de LLM como un problema de aprendizaje por refuerzo que genera un sistema multiagente completo de una sola vez (orquestación holística) e introduce MASBENCH, un benchmark controlado con cinco dimensiones de tarea.*
 - **[Security Threat Modeling for Emerging AI-Agent Protocols: A Comparative Analysis of MCP, A2A, Agora, and ANP](https://arxiv.org/abs/2602.11327)** (Anbiaee et al., arXiv 2026) - *Aplica modelado de amenazas a cuatro protocolos de comunicación entre agentes de IA (MCP, A2A, Agora, ANP) y propone un marco cualitativo de riesgos que identifica doce riesgos propios de los protocolos en las fases de creación, operación y actualización, además de un caso de estudio sobre MCP que mide con qué frecuencia se ejecuta una herramienta del proveedor equivocado cuando se combinan varios servidores.*
@@ -621,7 +621,7 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 - **[Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems](https://arxiv.org/abs/2610.31105)** (Minegishi et al., ICLR 2027) - *Mezcla modelos de una misma familia en un juego de nombres sin respuesta correcta. La etiqueta del modelo más fuerte gana entre el 52% y el 79% de los ensayos en siete familias, frente al 33% por azar; no se prueban los mensajes de formato libre ni las tareas con respuesta correcta.*
 </details>
 
-**[Otros 297 artículos sobre este tema](papers/multi-agent.md)**
+**[Otros 300 artículos sobre este tema](papers/multi-agent.md)**
 
 <sub><a href="#contents">↑ Volver al índice</a></sub>
 
@@ -714,7 +714,7 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 - **[WALT: Web Agents that Learn Tools](https://arxiv.org/abs/2510.01524)** (Prabhu et al., ICLR 2026) - *Explora cada sitio web offline y convierte sus funciones de búsqueda, filtrado y publicación en herramientas invocables. WALT alcanza el 50,1% en WebArena, frente al 40,4% de ASI, un método de inducción de skills, y al 78,2% de los humanos.* [[code](https://github.com/SalesforceAIResearch/WALT)]
 </details>
 
-**[Otros 235 artículos sobre este tema](papers/environments.md)**
+**[Otros 241 artículos sobre este tema](papers/environments.md)**
 
 <sub><a href="#contents">↑ Volver al índice</a></sub>
 
@@ -805,7 +805,7 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 - **[RMA: Context-Orchestrated Research Math Agents](https://arxiv.org/abs/2605.22875)** (Zhao et al., ICLR 2027) - *Guarda demostraciones, cuestiones abiertas e intentos previos en un almacén tipado y compila el contexto para cada paso de la demostración. En una evaluación ciega, los matemáticos aprobaron 25 de 30 demostraciones held-out, frente a 16 de 30 al sustituir el almacén por una memoria de resúmenes.* [[code](https://github.com/FLAIR-lab-gatech/ResearchMathAgent)]
 </details>
 
-**[Otros 358 artículos sobre este tema](papers/applications.md)**
+**[Otros 377 artículos sobre este tema](papers/applications.md)**
 
 <sub><a href="#contents">↑ Volver al índice</a></sub>
 
@@ -911,7 +911,7 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 - **[webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](https://arxiv.org/abs/2612.44359)** (Zhang et al., ICLR 2027) - *Pide a los agentes que reconstruyan 40 aplicaciones web en funcionamiento sin ver el código fuente y comprueba el resultado con 14.302 tests de interfaz, servicio y base de datos. El mejor de cinco modelos supera el 41,02% de los tests, y ninguno llega al 95% en ninguna aplicación.* [[code](https://github.com/NJUNLP/webProgramBench)]
 </details>
 
-**[Otros 610 artículos sobre este tema](papers/evaluation.md)**
+**[Otros 632 artículos sobre este tema](papers/evaluation.md)**
 
 <sub><a href="#contents">↑ Volver al índice</a></sub>
 
@@ -1015,7 +1015,7 @@ Trabajos de 2026, publicados hace poco, que ya están llamando la atención.
 - **[SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents](https://arxiv.org/abs/2609.34518)** (Shen et al., ICLR 2027) - *Combina un atacante que se adapta a los resultados de la ejecución con un defensor de 4B que puede comprobar el estado mediante consultas de solo lectura antes de que se ejecute una acción. En 75 tareas, el defensor reduce el éxito verificado de los ataques del 48,0% al 4,0%, frente al 20,0% con TS-Guard.* [[code](https://github.com/EverywhereSafety/SEAD)]
 </details>
 
-**[Otros 340 artículos sobre este tema](papers/safety.md)**
+**[Otros 349 artículos sobre este tema](papers/safety.md)**
 
 <sub><a href="#contents">↑ Volver al índice</a></sub>
 
@@ -1136,7 +1136,7 @@ Publicado bajo la [licencia MIT](LICENSE).
 <details>
 <summary><b>Mostrar actualizaciones recientes</b></summary>
 
-- **2027-01-01**: Hay otros 2.445 artículos de congresos de 2026 en [papers/](papers), entre ellos ICML, NeurIPS, COLM, ACL, EMNLP y AAAI. Son 3.586 artículos en total. En este archivo, 74 artículos que figuraban como arXiv ahora indican el congreso que los aceptó.
+- **2027-01-01**: Hay otros 2.535 artículos de congresos de 2026 en [papers/](papers), entre ellos ICML, NeurIPS, COLM, ACL, EMNLP y AAAI. Son 3.676 artículos en total. En este archivo, 75 artículos que figuraban como arXiv ahora indican el congreso que los aceptó.
 - **2027-01-01**: La lista ya tiene una [página de búsqueda](https://js-lee-ai.github.io/awesome-llm-agent-papers/), y hay otros 391 artículos en [papers/](papers), una página por sección. Son 1.141 artículos en total, 750 de ellos en este archivo.
 - **2027-01-01**: How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents se añadió a Revisiones y artículos de posición, enviado por su primer autor ([@ZihanChen1995](https://github.com/ZihanChen1995), [#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)). Entre los artículos de agentes que dan un número de pasos, el que lleva long-horizon en el título da un número mayor que el que no lleva la etiqueta en el 76% de los pares, pero solo el 21% de los artículos con la etiqueta llega a 100 pasos. De 749 a 750.
 

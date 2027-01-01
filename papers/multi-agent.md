@@ -1,6 +1,6 @@
 # 🤝 Multi-Agent Systems
 
-297 papers beyond the ones in [the main list](../README.md#multi-agent), newest first. You can also [search everything at once](https://js-lee-ai.github.io/awesome-llm-agent-papers/).
+300 papers beyond the ones in [the main list](../README.md#multi-agent), newest first. You can also [search everything at once](https://js-lee-ai.github.io/awesome-llm-agent-papers/).
 
 - [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](https://arxiv.org/abs/2612.37607) (Lin et al., ICLR 2027)
 - [Cost or Coverage: Agent Orchestration under Access Scopes](https://arxiv.org/abs/2612.43082) (Zhao and Zhu, ICLR 2027)
@@ -44,6 +44,7 @@
 - [CAMO: An Agentic Framework for Automated Causal Discovery from Micro Behaviors to Macro Emergence in LLM Agent Simulations](https://aclanthology.org/2026.findings-acl.1224/) (Yu et al., ACL Findings 2026)
 - [Can Persona-Conditioned Language Agents Simulate Counterfactual Online Discourse Dynamics?](https://aclanthology.org/2026.emnlp-main.1733/) (Lu et al., EMNLP 2026)
 - [CARD: Towards Conditional Design of Multi-agent Topological Structures](https://arxiv.org/abs/2603.01089) (Wu et al., ICLR 2026)
+- [Causal Abstention for Cost-Aware Language-Agent Collaboration](https://aclanthology.org/2026.emnlp-main.2214/) (Wei et al., EMNLP 2026)
 - [Causal Attribution Meets Impact-aware Verification: Debugging LLM-based Multi-Agent Systems via Static-Dynamic Synergy](https://aclanthology.org/2026.findings-emnlp.1310/) (Wang et al., EMNLP Findings 2026)
 - [CLASP: A Closed-Loop Behavior Alignment Framework for Social Media Agent Simulation](https://aclanthology.org/2026.emnlp-main.1426/) (Li et al., EMNLP 2026)
 - [Collaborative OS of Multi-Agent Systems](https://aclanthology.org/2026.findings-emnlp.1716/) (Kang et al., EMNLP Findings 2026)
@@ -107,6 +108,7 @@
 - [From Process Loss to Assembly Bonus: Human-Grounded Diagnosis of Multi-Agent LLM Collaboration](https://aclanthology.org/2026.findings-emnlp.1341/) (Tak et al., EMNLP Findings 2026)
 - [From Single to Societal: Analyzing Persona-Induced Bias in Multi-Agent Interactions](https://ojs.aaai.org/index.php/AAAI/article/view/40427) (Li et al., AAAI 2026)
 - [FutureWeaver: Planning Test-Time Compute for Multi-Agent Systems with Modular Collaboration](https://proceedings.colm.cc/paper_files/paper/2026/hash/aed2049f68827943dda5a63b7c4ba0a2-Abstract-Conference.html) (Jung et al., COLM 2026)
+- [GAVEL: Evidence-Contract Debate with Mechanized Scrutiny for Provenance-Grounded Fact-Checking](https://aclanthology.org/2026.findings-acl.1789/) (Xu et al., ACL Findings 2026)
 - [Generalizing Test-time Compute-optimal Scaling as an Optimizable Graph](https://openreview.net/forum?id=qLpliLv4oh) (Wang et al., NeurIPS 2026)
 - [Grammar Search for Multi-Agent Systems](https://aclanthology.org/2026.acl-long.75/) (Singh et al., ACL 2026)
 - [Graph-GRPO: Stabilizing Multi-Agent Topology Learning via Group Relative Policy Optimization](https://aclanthology.org/2026.findings-acl.1010/) (Cang et al., ACL Findings 2026)
@@ -143,6 +145,7 @@
 - [LLM-as-Scheduler: Agentic Workflow Dynamic Scheduling](https://aclanthology.org/2026.acl-long.581/) (Xiang et al., ACL 2026)
 - [LLM-Based Multi-Agent Blackboard System for Information Discovery in Data Science](https://openreview.net/forum?id=ao3zijumY7) (Salemi et al., NeurIPS 2026)
 - [LLM Collaboration with Multi-Agent Reinforcement Learning](https://ojs.aaai.org/index.php/AAAI/article/view/40487) (Liu et al., AAAI 2026)
+- [LLMs Can Predict Failure Risk, But Struggle to Predict Which Collaboration Protocol Pays Off: Cost-Aware Protocol Routing Across Reasoning Tasks](https://aclanthology.org/2026.findings-emnlp.1275/) (Yang et al., EMNLP Findings 2026)
 - [LRAgent: Efficient KV Cache Sharing for Multi-LoRA LLM Agents](https://openreview.net/forum?id=ooRukY3zjQ) (Jeon et al., ICML 2026)
 - [MACRO-LLM: LLM-Empowered Multi-Agent Collaborative Reasoning under Spatiotemporal Partial Observability](https://aclanthology.org/2026.findings-emnlp.979/) (Chen et al., EMNLP Findings 2026)
 - [MAD-Logic: Multi-Agent Debate Enhances Symbolic Translation and Reasoning](https://openreview.net/forum?id=rdE9qxGfIv) (Yang et al., ICLR 2026)

@@ -1,6 +1,6 @@
 # 🛡️ Safety & Alignment
 
-340 papers beyond the ones in [the main list](../README.md#safety), newest first. You can also [search everything at once](https://js-lee-ai.github.io/awesome-llm-agent-papers/).
+349 papers beyond the ones in [the main list](../README.md#safety), newest first. You can also [search everything at once](https://js-lee-ai.github.io/awesome-llm-agent-papers/).
 
 - [RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data](https://arxiv.org/abs/2612.45692) (Mercado and Lomuscio, ICLR 2027) - *Synthesizes the least restrictive safe set of tool calls from a first-order requirement over application data. It solves 40 of 41 benchmark-derived instances, but none needs more than a one-step check, so look-ahead is little tested.* [[code](https://github.com/alejandro-mercado/relshield-codebase)]
 - [Trident : How to Break Deep Reinforcement Learning Cyber Defenses (Agentic)](https://arxiv.org/abs/2608.04317) (Masukawa et al., ICLR 2027)
@@ -85,6 +85,7 @@
 - [ConVerse: Benchmarking Contextual Safety in Agent-to-Agent Conversations](https://aclanthology.org/2026.findings-eacl.170/) (Gomaa et al., EACL Findings 2026)
 - [CORBA: Contagious Recursive Blocking Attacks on Multi-Agent Systems Based on Large Language Models](https://aclanthology.org/2026.findings-acl.342/) (Zhou et al., ACL Findings 2026)
 - [Co-RedTeam: Orchestrated Security Discovery and Exploitation with LLM Agents](https://openreview.net/forum?id=wz57SLSTk3) (He et al., ICML 2026)
+- [Cross-User Poisoning: User-Task Boundary Failures in Multi-User Collaborative Language Agents](https://openreview.net/forum?id=y8FrK1agS0) (Patlan et al., NeurIPS 2026)
 - [CyBiasBench: Benchmarking Bias in LLM Agents for Cyber-Attack Scenarios](https://openreview.net/forum?id=eeSyiXuneO) (Lim et al., NeurIPS 2026)
 - [Deep Research Agents Bring Deeper Harm](https://proceedings.colm.cc/paper_files/paper/2026/hash/1332893b662f655660c9abdf793230cf-Abstract-Conference.html) (Chen et al., COLM 2026)
 - [Defending Agentic Fact-Checking Against Adversarial Attacks](https://aclanthology.org/2026.emnlp-main.2158/) (Liu et al., EMNLP 2026)
@@ -92,6 +93,7 @@
 - [Delegated Misalignment: How Multi-Agent Structures Amplify LLM Safety Risks](https://aclanthology.org/2026.emnlp-main.398/) (Ying et al., EMNLP 2026)
 - [Detecting Safety Violations Across Many Agent Traces](https://proceedings.colm.cc/paper_files/paper/2026/hash/02a92b52670752daf17b53f04f1ab405-Abstract-Conference.html) (Stein et al., COLM 2026)
 - [DIBench: Benchmarking Decision Integrity of GUI-based Mobile Agents Under Deceptive Injections](https://openreview.net/forum?id=TLLDufyhSM) (Hu et al., NeurIPS 2026)
+- [Distributed Attacks in Persistent-State AI Control](https://arxiv.org/abs/2607.02514) (Hills et al., COLM 2026)
 - [Don't Click That: Teaching Web Agents to Resist Deceptive Interfaces](https://aclanthology.org/2026.acl-long.310/) (Zhang et al., ACL 2026)
 - [Dual-Modality Multi-Stage Adversarial Safety Training: Robustifying Multimodal Web Agents Against Cross-Modal Attacks](https://aclanthology.org/2026.emnlp-main.12/) (Liu et al., EMNLP 2026)
 - [EcoGEO: Trajectory-Aware Evidence Ecosystems for Web-Enabled LLM Search Agents](https://openreview.net/forum?id=IWhjevkPn4) (Ye et al., NeurIPS 2026)
@@ -102,6 +104,7 @@
 - [Evaluating Coding Agents on Kernel Exploit Generation](https://aclanthology.org/2026.emnlp-main.1653/) (Jang et al., EMNLP 2026)
 - [Evaluating Demographics Effect in Policy-Governed Tool-Using Agents Across Real-World Service Domains](https://aclanthology.org/2026.findings-emnlp.1157/) (Driouich et al., EMNLP Findings 2026)
 - [Evidence Laundering: Deep Research Agents Mistake Correlated Sources for Independent Evidence](https://aclanthology.org/2026.emnlp-main.509/) (Zhou et al., EMNLP 2026)
+- [Evo-Attacker: Memory-Augmented Reinforcement Learning for Long-Horizon Tool Attacks on LLM-MAS](https://aclanthology.org/2026.acl-long.330/) (Yan et al., ACL 2026)
 - [EvoSkill Injection: Red-Teaming Autonomous Skill Generation and Evolution in Self-Evolving Agents](https://aclanthology.org/2026.emnlp-main.353/) (Kim et al., EMNLP 2026)
 - [Explainable and Fine-Grained Safeguarding of LLM Multi-Agent Systems via Bi-Level Graph Anomaly Detection](https://aclanthology.org/2026.acl-long.1407/) (Pan et al., ACL 2026)
 - [Fact2Fiction: Targeted Poisoning Attack to Agentic Fact-checking System](https://ojs.aaai.org/index.php/AAAI/article/view/40353) (He et al., AAAI 2026)
@@ -150,6 +153,7 @@
 - [Known By Their Actions: Fingerprinting LLM Browser Agents via UI Traces](https://openreview.net/forum?id=DT4P4Xo3iP) (Lugoloobi et al., NeurIPS 2026)
 - [Language-Based Agent Control](https://openreview.net/forum?id=16tteJWMPL) (Zhou et al., NeurIPS 2026)
 - [LCO: LLM-based Constraint Optimization for Safer Agentic LLMs in Real-world Tasks](https://aclanthology.org/2026.findings-acl.1390/) (Wan et al., ACL Findings 2026)
+- [Learning to Inject: Automated Prompt Injection via Reinforcement Learning](https://openreview.net/forum?id=TmeVCourtc) (Cynthia et al., NeurIPS 2026)
 - [Learning When to Act or Refuse: Guarding Agentic Reasoning Models for Safe Multi-Step Tool Use](https://openreview.net/forum?id=Stf5SF4JvR) (Agarwal et al., ICML 2026)
 - [LH-Deception: Simulating and Understanding LLM Deceptive Behaviors in Long-Horizon Interactions](https://arxiv.org/abs/2510.03999) (Xu et al., ICLR 2026)
 - [LieCraft: A Multi-Agent Framework for Evaluating Deceptive Capabilities in Language Models](https://ojs.aaai.org/index.php/AAAI/article/view/41116) (Olson et al., AAAI 2026)
@@ -187,6 +191,7 @@
 - [MMA-SafetyBench: A Benchmark for Multimodal Agent Safety Evaluation](https://openreview.net/forum?id=VrSlzRgv4r) (Wang et al., NeurIPS 2026)
 - [MobileSafetyBench: Evaluating Safety of Autonomous Agents in Mobile Device Control](https://ojs.aaai.org/index.php/AAAI/article/view/41090) (Lee et al., AAAI 2026)
 - [Model Editing as a Double-Edged Sword: Steering Agent Behavior Toward Beneficence or Harm](https://ojs.aaai.org/index.php/AAAI/article/view/40372) (Huang et al., AAAI 2026)
+- [Model Forensics: Investigating Whether Concerning Behavior Reflects Misalignment](https://openreview.net/forum?id=xa8dLRED7N) (Singh et al., NeurIPS 2026)
 - [Monitoring Decomposition Attacks with Lightweight Sequential Monitors](https://openreview.net/forum?id=HQuboWvFA1) (Yueh-Han et al., ICLR 2026)
 - [MOSAIC-Bench: Measuring Compositional Vulnerability Induction in Coding Agents](https://openreview.net/forum?id=g9BxvmeCLK) (Steinberg and Gal, NeurIPS 2026)
 - [MPCI-Bench: A Benchmark for Multimodal Pairwise Contextual Integrity Privacy Evaluation of Language Model Agents](https://openreview.net/forum?id=Dp0w9FyAUE) (Wang and Zhang, NeurIPS 2026)
@@ -220,6 +225,7 @@
 - [PrivAgentFlow: Agentic Workflow for Automating Privacy Preservation in Web Agents](https://aclanthology.org/2026.findings-emnlp.1620/) (Tang et al., EMNLP Findings 2026)
 - [PrivGate: Steering Contextual Integrity in LLMs via Latent Space Geometry](https://openreview.net/forum?id=oKizUOP7E4) (Hu et al., ICML 2026)
 - [PROACT-Agent: Progressive Runtime Oversight and Active Circuit-breaking for Real-Time Safety](https://openreview.net/forum?id=zOzXmzpHro) (Jia et al., NeurIPS 2026)
+- [ProbeCourt: Cross-Examining Black-Box LLMs for Prompt-Injection Evidence Before Tool Execution](https://aclanthology.org/2026.findings-emnlp.1869/) (Wu and Dong, EMNLP Findings 2026)
 - [PROBE: Learning to Audit Policy Compliance in Tool-Using LLM Agents](https://openreview.net/forum?id=zvLWgyQTyA) (Mishra et al., NeurIPS 2026)
 - [Prompt Injection as Role Confusion](https://openreview.net/forum?id=Lm3DQDyIsI) (Ye et al., ICML 2026)
 - [PropensityBench: Evaluating Latent Safety Risks in Large Language Models via an Agentic Approach](https://arxiv.org/abs/2511.20703) (Sehwag et al., ICLR 2026)
@@ -244,6 +250,8 @@
 - [SafeMCP: Proactive Power Regulation for LLM Agent Defense via Environment-Grounded Look-Ahead Reasoning](https://aclanthology.org/2026.acl-long.522/) (Wang et al., ACL 2026)
 - [SafeSearch: Automated Red-Teaming of LLM-Based Search Agents](https://openreview.net/forum?id=95VVL0TJNH) (Dong et al., ICML 2026)
 - [SafeSearch: Do Not Trade Safety for Utility in LLM Search Agents](https://aclanthology.org/2026.findings-eacl.146/) (Zhan et al., EACL Findings 2026)
+- [SafetyALFRED: Evaluating Safety-Conscious Planning of Multimodal Large Language Models](https://aclanthology.org/2026.findings-acl.1852/) (Torres-Fonseca et al., ACL Findings 2026)
+- [Safety Sentry: Context-Aware Human Intervention via EXECUTE-ASK-REFUSE Routing](https://aclanthology.org/2026.emnlp-main.724/) (Chen et al., EMNLP 2026)
 - [Safety Sidecar: Reflection-Driven Runtime Control for Safer Agents](https://aclanthology.org/2026.findings-acl.1542/) (Bin et al., ACL Findings 2026)
 - [SAIGuard: Communication-State Simulation for Proactive Defense of LLM Multi-Agent Systems](https://aclanthology.org/2026.findings-emnlp.623/) (Shi et al., EMNLP Findings 2026)
 - [Same Payload, Different Channel: Measuring Trust Asymmetry in Tool-Using Language Models](https://aclanthology.org/2026.emnlp-main.1757/) (Syed and Yasaei, EMNLP 2026)
@@ -326,6 +334,7 @@
 - [When Benign Inputs Lead to Severe Harms: Eliciting Unsafe Unintended Behaviors of Computer-Use Agents](https://openreview.net/forum?id=PbXNvEE0jA) (Jones et al., ICML 2026)
 - [When "Correct" Is Not Safe: Can We Trust Functionally Correct Patches Generated by Code Agents?](https://aclanthology.org/2026.acl-long.707/) (Peng et al., ACL 2026)
 - [When Correct Patches Become Vulnerable: Red Teaming LLM-Based Program Repair Agents](https://proceedings.colm.cc/paper_files/paper/2026/hash/03b1043052700b1a471996b0baf309d4-Abstract-Conference.html) (Chen et al., COLM 2026)
+- [When Efficiency Becomes a Vulnerability: Computational Cost Attacks on WebAgents](https://aclanthology.org/2026.acl-long.1775/) (Ning et al., ACL 2026)
 - [When Embedding-Based Defenses Fail: Rethinking Safety in LLM-Based Multi-Agent Systems](https://openreview.net/forum?id=j5ibZwkwqF) (Zhang et al., ICML 2026)
 - [When Lower Privileges Suffice: Investigating Over-Privileged Tool Selection in LLM Agents](https://aclanthology.org/2026.findings-emnlp.2059/) (Yang et al., EMNLP Findings 2026)
 - [When Personalization Legitimizes Risks: Uncovering Safety Vulnerabilities in Personalized Dialogue Agents](https://aclanthology.org/2026.acl-long.1260/) (Guo et al., ACL 2026)

@@ -1,6 +1,6 @@
 # 📚 Surveys & Position Papers
 
-65 papers beyond the ones in [the main list](../README.md#surveys), newest first. You can also [search everything at once](https://js-lee-ai.github.io/awesome-llm-agent-papers/).
+66 papers beyond the ones in [the main list](../README.md#surveys), newest first. You can also [search everything at once](https://js-lee-ai.github.io/awesome-llm-agent-papers/).
 
 - [A Communication-Theoretic Framework for LLM Agents: Cost-Aware Adaptive Reliability](https://openreview.net/forum?id=f9YBAJGutx) (Omidvar and Akhlaghi, NeurIPS 2026)
 - [Agentic AI Design Should be Mediated to Promote Social Welfare](https://openreview.net/forum?id=xDzlRnXKL4) (Madmon and Tennenholtz, NeurIPS 2026)
@@ -17,6 +17,7 @@
 - [Context Compression for LLM Agents: A Survey of Methods, Failure Modes, and Evaluation](https://aclanthology.org/2026.emnlp-main.2396/) (Wang et al., EMNLP 2026)
 - [Data-Centric Perspectives on Agentic Retrieval-Augmented Generation: A Survey](https://aclanthology.org/2026.findings-acl.78/) (Deng et al., ACL Findings 2026)
 - [Dialogue is the Plan: From Interface to Joint Action in Agentic AI](https://aclanthology.org/2026.acl-short.63/) (Inan et al., ACL 2026)
+- [Don't Claim Benchmark-Oriented Optimization Improves General Coding Capability: Diverse Evaluation Is Required](https://openreview.net/forum?id=xmvm5TQJnM) (Shibaev et al., NeurIPS 2026)
 - [Evaluating Physical Reasoning in LLM Agents Requires Construction Benchmarks](https://openreview.net/forum?id=42PVaAYxLX) (Deng et al., NeurIPS 2026)
 - [Exploring Agentic Multimodal Large Language Models: A Survey for AIScientists](https://aclanthology.org/2026.aacl-long.52/) (Jian et al., AACL 2026)
 - [Federation Is the Way Forward for AI Agents](https://openreview.net/forum?id=YSfv4DhSjj) (Woisetschläger et al., NeurIPS 2026)

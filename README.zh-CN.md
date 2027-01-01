@@ -198,7 +198,7 @@
 - **[How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/abs/2612.43913)** (Chen and Mu, arXiv 2026) - *审查 1,295 篇 arXiv 论文的全文，考察仅凭 long-horizon 这个标签能在多大程度上判断任务长度，其中包括 2025 年和 2026 年标题中带有该标签、经筛选认定研究语言模型系统的全部 915 篇计算机科学论文。凭这个标签可以给论文排序：在给出步数的智能体论文中，标题带标签的和不带标签的各取一篇配对，带标签的一篇步数更多的占 76%；如果两篇的任务场景相同（例如网页操作），又在同一个半年内发布，则占 81%。但任务究竟有多长，从标签看不出来：达到 10 步的论文在带标签的一方占 83%，在不带标签的一方占 39%，而达到 100 步的分别只有 21% 和 11%；只比较达到 10 步的论文时，带标签的论文步数更多的情况仅占 55%，区间为 42% 到 68%。各论文用步数给出的“长”的界限从 6 到 1,000 不等；有 19 个基准在一篇论文中被称为 long-horizon，在另一篇中却被当作较短的对照，不过其中只有七个在双方论文中都找到了明确的原文。作者提出包含九个字段的 horizon statement，把任务所需的步数、系统实际走的步数和运行上限分开报告。带标签且评估多步任务的论文中，44% 没有给出典型步数，因此不在比较范围内；统计到的步数大多是系统实际走的步数；不带标签的论文中只有 15 篇给出了任务所需的步数；而且一步既可能是一次点击，也可能是写一个文件。论文没有说明编码工作是由人还是由模型完成的，也没有提供数据或代码的链接。*
 </details>
 
-**[该主题的另外 65 篇论文](papers/surveys.md)**
+**[该主题的另外 66 篇论文](papers/surveys.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -281,7 +281,7 @@
 - **[Quality-Blind Detection of Settling in Agentic AI Loops](https://arxiv.org/abs/2612.33758)** (Wang and Woisetschläger, ICLR 2027) - *只根据产物的编辑情况和接受或拒绝的决定来停止智能体循环。在 12 类任务上，它平均用 25.3 轮达到 52.4% 的质量，而跑满预算时用 73.3 轮达到 50.0%；但如果小幅编辑仍在持续带来改进，它可能停得过早。* [[code](https://github.com/core-aix/loopstop)]
 </details>
 
-**[该主题的另外 160 篇论文](papers/architectures.md)**
+**[该主题的另外 163 篇论文](papers/architectures.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -365,7 +365,7 @@
 - **[Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717)** (Liu et al., ICLR 2027) - *结合每次工具响应对下一步行动的影响与最终结果，在各轮之间重新分配 credit。在 3B 模型上，GiGPO 的 WebShop 成功率从 57.3% 升至 64.8%，但当所有 rollout 都失败时，它可能帮助不大。*
 </details>
 
-**[该主题的另外 213 篇论文](papers/planning.md)**
+**[该主题的另外 221 篇论文](papers/planning.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -452,7 +452,7 @@
 - **[Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://arxiv.org/abs/2612.38570)** (Tang et al., ICLR 2027) - *把存储的网页智能体经验转成程序，用来筛选候选行动并打分。在 WebArena-Lite 上成功率达到 57.9%，而仅把同样的经验放进提示时为 22.7%；测试只涉及网页任务。* [[code](https://github.com/MemoryAsProgram/MemAP-code)]
 </details>
 
-**[该主题的另外 212 篇论文](papers/memory.md)**
+**[该主题的另外 222 篇论文](papers/memory.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -532,7 +532,7 @@
 - **[WebWatcher: Breaking New Frontier of Vision-Language Deep Research Agent](https://arxiv.org/abs/2508.05748)** (Geng et al., ICLR 2026) - *训练一个配备搜索、浏览、代码和 OCR 工具的 vision-language 研究智能体，并构建 BrowseComp-VL。32B 模型在该基准上得分 27.0%，使用 GPT-4o 的 OmniSearch 为 16.3%；但它在 HLE 上为 13.6%，低于 o4-mini 的 16.0%。* [[code](https://github.com/Alibaba-NLP/DeepResearch)]
 </details>
 
-**[该主题的另外 346 篇论文](papers/tool-use.md)**
+**[该主题的另外 355 篇论文](papers/tool-use.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -578,7 +578,7 @@
 - **[The Long-Horizon Task Mirage? Diagnosing Where and Why Agentic Systems Break](https://arxiv.org/abs/2604.11978)** (Wang et al., arXiv 2026) - *诊断智能体系统在 long-horizon 任务上在哪里失败、为什么失败，并指出许多看似具备的 long-horizon 能力只是假象。*
 - **[GoAgent: Group-of-Agents Communication Topology Generation for LLM-based Multi-Agent Systems](https://arxiv.org/abs/2603.19677)** (Chen et al., arXiv 2026) - *以 group-of-agents 图的形式自动生成多智能体系统的 communication topology，而不是手工固定下来。*
 - **[Reinforcement Learning for LLM-based Multi-Agent Systems through Orchestration Traces](https://arxiv.org/abs/2605.02801)** (Zhang et al., arXiv 2026) - *用强化学习，从编排 trace 出发 end-to-end 地训练多智能体系统。*
-- **[Learning Latency-Aware Orchestration for Multi-Agent Systems](https://arxiv.org/abs/2607.13359)** (Shi et al., arXiv 2026) - *优化的是执行的 critical path，而不是总成本：训练时学习考虑延迟的执行图，运行时剪掉多余的智能体交互，在准确率不相上下的情况下，把 end-to-end 延迟降低 50% 以上。*
+- **[Learning Latency-Aware Orchestration for Multi-Agent Systems](https://arxiv.org/abs/2607.13359)** (Shi et al., NeurIPS 2026) - *优化的是执行的 critical path，而不是总成本：训练时学习考虑延迟的执行图，运行时剪掉多余的智能体交互，在准确率不相上下的情况下，把 end-to-end 延迟降低 50% 以上。*
 - **[ProACT: Towards Breakdown-Aware Proactive Agent in Multi-User Collaboration](https://arxiv.org/abs/2607.03730)** (Yang et al., arXiv 2026) - *提出 ProACT 框架，让对话智能体观察标明发言人的多用户对话，判断当前这一轮是否出现了需要介入的协作破裂，再决定保持沉默，还是用有针对性的协作 skill 介入；在 3,244 个轮次级样本和五种骨干模型上，它在恰当性、不打断对话和简洁性上都胜过直接对话。*
 - **[MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks](https://arxiv.org/abs/2601.14652)** (Ke et al., ICML 2026) - *把 LLM 多智能体协调表述为一个强化学习问题，一次生成整个多智能体系统（整体编排），并提出涵盖五个任务维度的受控基准 MASBENCH。*
 - **[Security Threat Modeling for Emerging AI-Agent Protocols: A Comparative Analysis of MCP, A2A, Agora, and ANP](https://arxiv.org/abs/2602.11327)** (Anbiaee et al., arXiv 2026) - *对四种 AI 智能体通信协议（MCP、A2A、Agora、ANP）做威胁建模，提出一个定性风险框架，在创建、运行和更新阶段识别出十二种协议层面的风险；另有一项 MCP 案例研究，测量组合多个服务器时，实际运行的工具来自错误提供方的频率。*
@@ -621,7 +621,7 @@
 - **[Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems](https://arxiv.org/abs/2610.31105)** (Minegishi et al., ICLR 2027) - *让同一系列的不同模型参加没有正确答案的命名博弈。在七个模型系列中，最强模型的标签在 52% 至 79% 的试验中胜出，随机水平为 33%；自由形式的消息和有正确答案的任务尚未测试。*
 </details>
 
-**[该主题的另外 297 篇论文](papers/multi-agent.md)**
+**[该主题的另外 300 篇论文](papers/multi-agent.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -714,7 +714,7 @@
 - **[WALT: Web Agents that Learn Tools](https://arxiv.org/abs/2510.01524)** (Prabhu et al., ICLR 2026) - *离线探索每个网站，把其中的搜索、筛选和发布功能转成可调用的工具。WALT 在 WebArena 上达到 50.1%，skill 归纳方法 ASI 为 40.4%，人类为 78.2%。* [[code](https://github.com/SalesforceAIResearch/WALT)]
 </details>
 
-**[该主题的另外 235 篇论文](papers/environments.md)**
+**[该主题的另外 241 篇论文](papers/environments.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -805,7 +805,7 @@
 - **[RMA: Context-Orchestrated Research Math Agents](https://arxiv.org/abs/2605.22875)** (Zhao et al., ICLR 2027) - *把证明、未解决的问题和过往尝试存入带类型的存储，并为每个证明步骤组装上下文。在数学家盲评中，30 个 held-out 证明有 25 个通过；把该存储换成摘要式记忆后，30 个中只有 16 个通过。* [[code](https://github.com/FLAIR-lab-gatech/ResearchMathAgent)]
 </details>
 
-**[该主题的另外 358 篇论文](papers/applications.md)**
+**[该主题的另外 377 篇论文](papers/applications.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -911,7 +911,7 @@
 - **[webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?](https://arxiv.org/abs/2612.44359)** (Zhang et al., ICLR 2027) - *要求智能体在看不到源代码的情况下重建 40 个在线 Web 应用，并用覆盖界面、服务和数据库的 14,302 个测试检查。五个模型中最好的通过了 41.02% 的测试，没有模型在任何一个应用上达到 95%。* [[code](https://github.com/NJUNLP/webProgramBench)]
 </details>
 
-**[该主题的另外 610 篇论文](papers/evaluation.md)**
+**[该主题的另外 632 篇论文](papers/evaluation.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -1015,7 +1015,7 @@
 - **[SEAD: State Awareness Matters for Attacking and Defending Tool-Using Agents](https://arxiv.org/abs/2609.34518)** (Shen et al., ICLR 2027) - *让一个根据执行反馈调整策略的攻击者与一个 4B 防御者配对，后者可以在行动执行前用只读查询检查状态。在 75 项任务上，防御者把经验证的攻击成功率从 48.0% 降至 4.0%，TS-Guard 为 20.0%。* [[code](https://github.com/EverywhereSafety/SEAD)]
 </details>
 
-**[该主题的另外 340 篇论文](papers/safety.md)**
+**[该主题的另外 349 篇论文](papers/safety.md)**
 
 <sub><a href="#contents">↑ 返回目录</a></sub>
 
@@ -1136,7 +1136,7 @@ GitHub 的 **Cite this repository** 按钮会读取 [`CITATION.cff`](CITATION.cf
 <details>
 <summary><b>展开最近的更新</b></summary>
 
-- **2027-01-01**: [papers/](papers) 新增 2,445 篇 2026 年的会议论文，来自 ICML、NeurIPS、COLM、ACL、EMNLP、AAAI 等会议。目前共 3,586 篇。本文件中有 74 篇论文的出处已从 arXiv 改为录用会议。
+- **2027-01-01**: [papers/](papers) 新增 2,535 篇 2026 年的会议论文，来自 ICML、NeurIPS、COLM、ACL、EMNLP、AAAI 等会议。目前共 3,676 篇。本文件中有 75 篇论文的出处已从 arXiv 改为录用会议。
 - **2027-01-01**: 新增[搜索页面](https://js-lee-ai.github.io/awesome-llm-agent-papers/)，并在 [papers/](papers) 中补充了 391 篇论文，每个部分一页。目前共 1,141 篇，其中 750 篇在本文件中。
 - **2027-01-01**: 新增 How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents，由第一作者 [@ZihanChen1995](https://github.com/ZihanChen1995) 提交，收入综述与立场论文（[#58](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/58)）。在给出步数的智能体论文中，标题带 long-horizon 的和不带的各取一篇配对，带标签的一篇步数更多的占 76%，但带标签的论文中只有 21% 达到 100 步。从 749 篇增至 750 篇。
 

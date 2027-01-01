@@ -1,6 +1,6 @@
 # 🧠 Planning & Reasoning
 
-213 papers beyond the ones in [the main list](../README.md#planning), newest first. You can also [search everything at once](https://js-lee-ai.github.io/awesome-llm-agent-papers/).
+221 papers beyond the ones in [the main list](../README.md#planning), newest first. You can also [search everything at once](https://js-lee-ai.github.io/awesome-llm-agent-papers/).
 
 - [DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints](https://arxiv.org/abs/2612.47551) (Lee et al., ICLR 2027) - *Reserves execution funds before drafting more plans and repairs only after large shortfalls, failed actions or unaffordable routes. Spends 15-22% less than tuned baselines on five benchmarks; gains of 0 to 3.0 points lack paired intervals.*
 - [Generate Multiple Actions, Execute One: Experience-Guided Action Selection for LLM Agent Reinforcement Learning](https://arxiv.org/abs/2612.36829) (Guo et al., ICLR 2027)
@@ -19,6 +19,7 @@
 - [Agentic Multi-Turn Reasoning: A Fairness Approach](https://openreview.net/forum?id=pgIzfBqw2D) (Truong et al., NeurIPS 2026)
 - [Agentic Reinforcement Learning with Implicit Step Rewards](https://arxiv.org/abs/2509.19199) (Liu et al., ICLR 2026) - *Trains a process reward model alongside the policy to score each step. VisualSokoban success is 91.7% against 86.3% for plain RLOO, the best baseline; the 2.4-point WebShop lead over GiGPO is within one standard deviation.*
 - [Agentic Uncertainty Quantification](https://aclanthology.org/2026.findings-emnlp.1416/) (Zhang et al., EMNLP Findings 2026)
+- [Agent Learning via Early Experience](https://openreview.net/forum?id=N3dXUHY5dD) (Zhang et al., ICML 2026)
 - [AgentV-RL: Scaling Reward Modeling with Agentic Verifier](https://aclanthology.org/2026.findings-acl.1156/) (Zhang et al., ACL Findings 2026)
 - [A Goal Without a Plan Is Just a Wish: Efficient and Effective Global Planner Training for Long-Horizon Agent Tasks](https://aclanthology.org/2026.acl-long.597/) (Si et al., ACL 2026)
 - [ALSO: Adversarial Online Strategy Optimization for Social Agents](https://openreview.net/forum?id=OAvNOSbhwL) (Li et al., ICML 2026)
@@ -32,6 +33,7 @@
 - [Backjump-on-Graph: Empowering Large Language Models with Reinforced Retrospective Exploration for Agentic Knowledge Graph Reasoning](https://openreview.net/forum?id=krRRnq3E1w) (Zhang et al., ICML 2026)
 - [BED-LLM: Intelligent Information Gathering with LLMs and Bayesian Experimental Design](https://arxiv.org/abs/2508.21184) (Choudhury et al., ICLR 2026)
 - [Beyond Next-Observation Prediction: Agent-Authored World Modeling for Sequential Decision Making](https://aclanthology.org/2026.emnlp-main.599/) (Cai et al., EMNLP 2026)
+- [Beyond Policy Optimization: A Data Curation Flywheel for Sparse-Reward Long-Horizon Planning](https://aclanthology.org/2026.emnlp-main.2694/) (Wang et al., EMNLP 2026)
 - [Beyond Prediction: Steering VLM Agents with Retrospective World Modeling](https://openreview.net/forum?id=8sWyZTPe9o) (Liu et al., NeurIPS 2026)
 - [Beyond ReAct: A Planner-Centric Framework for Complex Tool-Augmented LLM Reasoning](https://ojs.aaai.org/index.php/AAAI/article/view/40676) (Wei et al., AAAI 2026)
 - [Beyond the Context Window: Scaling Agentic RL via End-to-end Optimized Context Compression](https://aclanthology.org/2026.acl-long.966/) (Lu et al., ACL 2026)
@@ -101,6 +103,7 @@
 - [Internalizing the Future: A Unified Agentic Training Paradigm for World Model Planning](https://aclanthology.org/2026.emnlp-main.698/) (Zhang et al., EMNLP 2026)
 - [Iterative Policy Optimization: Batch-Online Multi-Turn RL via Single-Turn RL](https://openreview.net/forum?id=ajJbdafVVH) (Jiang et al., NeurIPS 2026)
 - [Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates](https://openreview.net/forum?id=pLvye0zHUC) (Li et al., ICML 2026)
+- [Language-based Trial and Error Falls Behind in the Era of Experience](https://openreview.net/forum?id=XGbggvR35p) (Wang et al., ICML 2026)
 - [Latent Action Reparameterization for Efficient Agent Inference](https://openreview.net/forum?id=YmrnpGIDSb) (Huang et al., NeurIPS 2026)
 - [Learning Agentic Policy from Action Guidance](https://openreview.net/forum?id=uFfbpmnN58) (Ji et al., NeurIPS 2026)
 - [Learning CLI Agents with Structured Action Credit under Selective Observation](https://openreview.net/forum?id=VeeAaD4cYv) (Su and Wen, NeurIPS 2026)
@@ -112,6 +115,7 @@
 - [Logic Tree: Topology-Aware Backtracking for DeepResearch Agents](https://aclanthology.org/2026.findings-emnlp.844/) (Lyu et al., EMNLP Findings 2026)
 - [Lost in Distraction: LLM Planning Agents Recognize but Fail to Utilize Relevant Information under Context Noise](https://proceedings.colm.cc/paper_files/paper/2026/hash/f1ee1cca0721de55bb35cf28ab95e1b4-Abstract-Conference.html) (Liang et al., COLM 2026)
 - [MAXS: Meta-Adaptive Exploration with LLM Agents](https://aclanthology.org/2026.findings-acl.670/) (Zhang et al., ACL Findings 2026)
+- [MemPlan: Memory-Conditioned PDDL Planning for Partially Observable Text Environments](https://openreview.net/forum?id=kdC8R9ryni) (Song and Hoehndorf, NeurIPS 2026)
 - [Milestone-Guided Policy Learning for Long-Horizon Language Agents](https://openreview.net/forum?id=Ga3AR4EF6R) (Wang et al., ICML 2026)
 - [Missing Old Logits in Asynchronous Agentic RL: Semantic Mismatch and Repair Methods for Off-Policy Correction](https://openreview.net/forum?id=xJMTeTnYj4) (Guan et al., NeurIPS 2026)
 - [Mitigating Conversational Inertia in Multi-Turn Agents](https://openreview.net/forum?id=TCWXiFT7gj) (Wan et al., ICML 2026)
@@ -119,6 +123,7 @@
 - [Natural Language PDDL (NL-PDDL) for Open-world Goal-oriented Commonsense Regression Planning in Embodied AI](https://openreview.net/forum?id=kWCNhRdcDI) (Liu et al., ICLR 2026)
 - [Neglected Free Lunch from Post-training: Progress Advantage for LLM Agents](https://openreview.net/forum?id=Nd0oMzLk1y) (Oh et al., NeurIPS 2026)
 - [No More Stale Feedback: Co-Evolving Critics for Open-World Agent Learning](https://aclanthology.org/2026.acl-long.576/) (Li et al., ACL 2026)
+- [OLIVIA: Online Learning via Inference-time Action Adaptation](https://aclanthology.org/2026.emnlp-main.764/) (Yu et al., EMNLP 2026)
 - [One Frozen Simulator Is Not Enough: Simulator Collapse in Multi-Agent RL](https://aclanthology.org/2026.emnlp-main.790/) (Yu et al., EMNLP 2026)
 - [On Group Relative Policy Optimization Collapse in Agent Search: The Lazy Likelihood-Displacement](https://openreview.net/forum?id=SJ13vBxetN) (Deng et al., ICML 2026)
 - [On Information Self-Locking in Reinforcement Learning for Active Reasoning of LLM agents](https://openreview.net/forum?id=oPqm8k1CMQ) (Zou et al., ICML 2026)
@@ -130,6 +135,7 @@
 - [Phase-Aware Mixture of Experts for Agentic Reinforcement Learning](https://openreview.net/forum?id=O8jabXEYlQ) (Shengtian et al., ICML 2026)
 - [PiCA: Pivot-Based Credit Assignment For Search Agentic Reinforcement Learning](https://openreview.net/forum?id=4CNCefRkpK) (Liu et al., NeurIPS 2026)
 - [Policy and World Modeling Co-Training for Language Agents](https://aclanthology.org/2026.emnlp-main.1885/) (Lu et al., EMNLP 2026)
+- [PolyMind: Exploring Width Scaling for Reflective Reasoning in Language Agents](https://openreview.net/forum?id=NaTtE318r2) (Zhang et al., NeurIPS 2026)
 - [Post-Training LLMs as Better Decision-Making Agents: A Regret-Minimization Approach](https://openreview.net/forum?id=dclUuUHjrA) (Park et al., ICML 2026)
 - [Predicting What Changes: Causal Delta World Models for Risk-Aware LLM Agent Planning](https://openreview.net/forum?id=AiYvJPM2Oy) (Yue et al., NeurIPS 2026)
 - [Privileged Information Distillation for Language Models](https://openreview.net/forum?id=ebZcMQImhG) (Penaloza et al., ICML 2026)
@@ -143,10 +149,12 @@
 - [Reasoning and Tool-use Compete in Agentic RL: From Quantifying Interference to Disentangled Tuning](https://aclanthology.org/2026.emnlp-main.1036/) (Li et al., EMNLP 2026)
 - [Reinforcement World Model Learning for LLM-based Agents](https://openreview.net/forum?id=VUh75nf7CQ) (Yu et al., NeurIPS 2026)
 - [Reinforcing Real-world Service Agents: Balancing Utility and Cost in Task-oriented Dialogue](https://openreview.net/forum?id=EBaBxJgxli) (Gao et al., ICML 2026)
+- [ReserveGate: Reserve-Aware Evidence Scheduling for Long-Horizon Language Agents](https://aclanthology.org/2026.findings-emnlp.50/) (Cao et al., EMNLP Findings 2026)
 - [RewardFlow: Can Action-Level Reward Be Estimated from State-Graph Topology in Agentic RL?](https://openreview.net/forum?id=vgqdqXYwsC) (Feng et al., NeurIPS 2026)
 - [R-IDEAL: Reinforcing Insight-Driven Experience for Agent Learning](https://aclanthology.org/2026.emnlp-main.1658/) (Hong et al., EMNLP 2026)
 - [SALT: Step-level Advantage Assignment for Long-horizon Agents via Trajectory Graph](https://aclanthology.org/2026.findings-eacl.247/) (Li et al., EACL Findings 2026)
 - [SAPO: Step-Level Skill-Augmented Policy Optimization for Multi-Turn LLM Agents](https://openreview.net/forum?id=lu0GI2GKoK) (Wang and Jiang, NeurIPS 2026)
+- [SCOPE: Evolving Symbolic World for Planning in Open-Ended Environments](https://openreview.net/forum?id=PLJ53zWDTD) (Zhan et al., ICML 2026)
 - [Searching Videos as Trees: Self-Correcting Agents for Grounded Long Video QA](https://openreview.net/forum?id=nK3rqD3vLo) (Zhang et al., NeurIPS 2026)
 - [Selective Agent Guidance via Entropy: Learning Autonomous Policies from Imperfect VLM Teachers](https://aclanthology.org/2026.findings-emnlp.1000/) (Bonetta et al., EMNLP Findings 2026)
 - [Selective Critique for Cost-Aware LLM Agents in Long-Horizon Decision Making](https://openreview.net/forum?id=8HBYtgJQ5y) (Park et al., NeurIPS 2026)
